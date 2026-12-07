@@ -81,3 +81,11 @@ test('google: returns website, maps link and fetch time', async () => {
   assert.equal(r.maps_url, 'https://maps.example/z');
   assert.match(r.fetched_at, /^\d{4}-\d{2}-\d{2}T/);
 });
+
+test('HTTP errors carry the API explanation but never the key', async () => {
+  const fetchImpl = async () => ({ ok: false, status: 400, json: async () => ({ error: { message: 'API key not valid. Please pass a valid API key.' } }) });
+  await assert.rejects(
+    () => fetchGoogle(RESORT, { apiKey: 'SECRET123', fetchImpl }),
+    (error) => /HTTP 400/.test(error.message) && /API key not valid/.test(error.message) && !error.message.includes('SECRET123'),
+  );
+});
