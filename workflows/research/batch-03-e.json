@@ -2,44 +2,185 @@
   "way/171496460": {
     "checked_at": "2026-12-07",
     "facts": {
-      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.oyster.com/?p=89368", "https://www.expedia.com/Hurghada-Hotels-Albatros-Palace-Resort-Hurghada-All-Inclusive-Families-Couples-Only.h2233323.Hotel-Information"], "note": "Oyster lists restaurants and bars as included; Expedia listing name says all-inclusive"},
-      "dining": {"v": {"restaurants": {"n": 6, "ai": "included"}, "bars": {"n": 8, "ai": "included"}}, "lvl": "C", "src": ["https://www.oyster.com/?p=89368", "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"], "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated"},
-      "kids_club": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"]},
-      "aqua_park": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"], "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort"}
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/?p=89368",
+          "https://www.expedia.com/Hurghada-Hotels-Albatros-Palace-Resort-Hurghada-All-Inclusive-Families-Couples-Only.h2233323.Hotel-Information"
+        ],
+        "note": "Oyster lists restaurants and bars as included; Expedia listing name says all-inclusive"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 6,
+            "ai": "included"
+          },
+          "bars": {
+            "n": 8,
+            "ai": "included"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/?p=89368",
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+        ],
+        "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+        ],
+        "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort"
+      }
     },
     "upsides": [
-      {"t": "Many well-kept pools and clear snorkel-friendly sea", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d1157092"]},
-      {"t": "Good for families, snacks available on the beach", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d1157092"]},
-      {"t": "Beachfront with swimming pier and kids' club", "n": 1, "src": ["https://www.oyster.com/?p=89368"]}
+      {
+        "t": "Many well-kept pools and clear snorkel-friendly sea",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1157092"
+        ]
+      },
+      {
+        "t": "Good for families, snacks available on the beach",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1157092"
+        ]
+      },
+      {
+        "t": "Beachfront with swimming pier and kids' club",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/?p=89368"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Can get crowded", "n": 1, "src": ["https://www.oyster.com/?p=89368"]},
-      {"t": "Weak in-room Wi-Fi", "n": 1, "src": ["https://www.oyster.com/?p=89368"]},
-      {"t": "Somewhat isolated from central Hurghada", "n": 1, "src": ["https://www.oyster.com/?p=89368"]}
+      {
+        "t": "Can get crowded",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/?p=89368"
+        ]
+      },
+      {
+        "t": "Weak in-room Wi-Fi",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/?p=89368"
+        ]
+      },
+      {
+        "t": "Somewhat isolated from central Hurghada",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/?p=89368"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/99750710": {
     "checked_at": "2026-12-07",
     "facts": {
-      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.expedia.co.uk/Hurghada-Hotels-SUNRISE-Alma-Bay-Resort.h76521087.Hotel-Information"]},
-      "kids_club": {"v": true, "lvl": "B", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort", "https://uk.trip.com/hotels/hurghada-hotel-detail-3029924/grand-seas-resort-hostmark"], "note": "ages 3-12 per easyJet; extra charges may apply"},
-      "aqua_park": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort"]}
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.co.uk/Hurghada-Hotels-SUNRISE-Alma-Bay-Resort.h76521087.Hotel-Information"
+        ]
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort",
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-3029924/grand-seas-resort-hostmark"
+        ],
+        "note": "ages 3-12 per easyJet; extra charges may apply"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort"
+        ]
+      }
     },
     "upsides": [
-      {"t": "Very high cleanliness score on Expedia", "n": 1, "src": ["https://www.expedia.co.uk/Hurghada-Hotels-SUNRISE-Alma-Bay-Resort.h76521087.Hotel-Information"]}
+      {
+        "t": "Very high cleanliness score on Expedia",
+        "n": 1,
+        "src": [
+          "https://www.expedia.co.uk/Hurghada-Hotels-SUNRISE-Alma-Bay-Resort.h76521087.Hotel-Information"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Some kids' facilities may cost extra", "n": 1, "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort"]}
+      {
+        "t": "Some kids' facilities may cost extra",
+        "n": 1,
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/171496463": {
     "checked_at": "2026-12-07",
     "facts": {
-      "rooms": {"v": 387, "lvl": "C", "src": ["https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"]},
-      "dining": {"v": {"buffet": {"n": 1, "ai": "n/a"}, "a_la_carte": {"n": 4, "ai": "n/a"}, "bars": {"n": 5, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/titanic-royal-resort-and-aquapark", "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"], "note": "easyJet: 1 buffet, 4 a la carte, 5 bars; Bluebay: 4 restaurants and 6 bars"},
-      "aqua_park": {"v": false, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/titanic-royal-resort-and-aquapark", "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"], "note": "no own park; guests use the sister Titanic Resort aqua park across the road"}
+      "rooms": {
+        "v": 387,
+        "lvl": "C",
+        "src": [
+          "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"
+        ]
+      },
+      "dining": {
+        "v": {
+          "buffet": {
+            "n": 1,
+            "ai": "n/a"
+          },
+          "a_la_carte": {
+            "n": 4,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/titanic-royal-resort-and-aquapark",
+          "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"
+        ],
+        "note": "easyJet: 1 buffet, 4 a la carte, 5 bars; Bluebay: 4 restaurants and 6 bars"
+      },
+      "aqua_park": {
+        "v": false,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/titanic-royal-resort-and-aquapark",
+          "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"
+        ],
+        "note": "no own park; guests use the sister Titanic Resort aqua park across the road"
+      }
     },
     "upsides": [],
     "downsides": []
@@ -47,8 +188,30 @@
   "way/151935797": {
     "checked_at": "2026-12-07",
     "facts": {
-      "dining": {"v": {"restaurants": {"n": 4, "ai": "n/a"}, "bars": {"n": 5, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.frommers.com/destinations/hurghada/hotels/jasmine-village"], "note": "listed as Jasmine Village; single source; other listings mention only one on-site restaurant"},
-      "gym": {"v": true, "lvl": "C", "src": ["https://www.expedia.com/Hurghada-Hotels-Jasmine-Village-Resort.h9553383.Hotel-Information"]}
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.frommers.com/destinations/hurghada/hotels/jasmine-village"
+        ],
+        "note": "listed as Jasmine Village; single source; other listings mention only one on-site restaurant"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Jasmine-Village-Resort.h9553383.Hotel-Information"
+        ]
+      }
     },
     "upsides": [],
     "downsides": []
@@ -56,107 +219,429 @@
   "way/99750708": {
     "checked_at": "2026-12-07",
     "facts": {
-      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.hotels.com/ho4032608288/", "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"]},
-      "dining": {"v": {"a_la_carte": {"n": 4, "ai": "n/a"}, "bars": {"n": 5, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"], "note": "another easyJet listing gives 5 a la carte; also buffet restaurants and a snack bar"},
-      "kids_club": {"v": true, "lvl": "B", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort", "https://www.hotels.com/ho4032608288/"]},
-      "aqua_park": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"], "note": "may be shared with neighbouring Ali Baba"}
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho4032608288/",
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"
+        ]
+      },
+      "dining": {
+        "v": {
+          "a_la_carte": {
+            "n": 4,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"
+        ],
+        "note": "another easyJet listing gives 5 a la carte; also buffet restaurants and a snack bar"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort",
+          "https://www.hotels.com/ho4032608288/"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"
+        ],
+        "note": "may be shared with neighbouring Ali Baba"
+      }
     },
     "upsides": [
-      {"t": "Spacious, clean rooms, especially renovated categories", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d316672"]}
+      {
+        "t": "Spacious, clean rooms, especially renovated categories",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316672"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Dated decor in standard rooms", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d316672"]}
+      {
+        "t": "Dated decor in standard rooms",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316672"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/99750726": {
     "checked_at": "2026-12-07",
     "facts": {
-      "kids_club": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ali-baba-palace"]},
-      "aqua_park": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ali-baba-palace"]}
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ali-baba-palace"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ali-baba-palace"
+        ]
+      }
     },
     "upsides": [
-      {"t": "Good food quality and variety", "n": 1, "src": ["https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"]},
-      {"t": "Friendly, attentive staff", "n": 2, "src": ["https://www.tripadvisor.com/Hotel_Review-d316673", "https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"]}
+      {
+        "t": "Good food quality and variety",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"
+        ]
+      },
+      {
+        "t": "Friendly, attentive staff",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316673",
+          "https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Stony beach", "n": 1, "src": ["https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"]},
-      {"t": "Extra bed costs extra and depends on availability", "n": 1, "src": ["https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"]}
+      {
+        "t": "Stony beach",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"
+        ]
+      },
+      {
+        "t": "Extra bed costs extra and depends on availability",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Ali-Baba-Palace.209958.ksp"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/99750702": {
     "checked_at": "2026-12-07",
     "facts": {
-      "rooms": {"v": 364, "lvl": "C", "src": ["https://www.expedia.com/Hurghada-Hotels-SUNRISE-Crystal-Bay-Resort-Grand-Select.h3164164.Hotel-Information"]},
-      "beach_type": {"v": "lagoon", "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"], "note": "Oyster: private beach and lagoon"},
-      "dining": {"v": {"restaurants": {"n": 6, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.hotels.com/ho341091/sunrise-crystal-bay-resort-grand-select-hurghada-egypt/", "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"], "note": "bars reported as 7 and 9 by different listings, not recorded"},
-      "kids_club": {"v": true, "lvl": "B", "src": ["https://www.hotels.com/ho341091/sunrise-crystal-bay-resort-grand-select-hurghada-egypt/", "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"]}
+      "rooms": {
+        "v": 364,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-SUNRISE-Crystal-Bay-Resort-Grand-Select.h3164164.Hotel-Information"
+        ]
+      },
+      "beach_type": {
+        "v": "lagoon",
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ],
+        "note": "Oyster: private beach and lagoon"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 6,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho341091/sunrise-crystal-bay-resort-grand-select-hurghada-egypt/",
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ],
+        "note": "bars reported as 7 and 9 by different listings, not recorded"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.hotels.com/ho341091/sunrise-crystal-bay-resort-grand-select-hurghada-egypt/",
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ]
+      }
     },
     "upsides": [
-      {"t": "Private beach and lagoon near a mall", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"]},
-      {"t": "Very high ratings on Booking.com and Trip.com", "n": 2, "src": ["https://www.booking.com/reviews/eg/hotel/sunrise-crystal-bay-resort.html?aid=345379", "https://www.trip.com/hotels/hurghada-hotel-detail-2197677/sunrise-crystal-bay-resort/review.html"]},
-      {"t": "Kids' club, playground and diving on site", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"]}
+      {
+        "t": "Private beach and lagoon near a mall",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ]
+      },
+      {
+        "t": "Very high ratings on Booking.com and Trip.com",
+        "n": 2,
+        "src": [
+          "https://www.booking.com/reviews/eg/hotel/sunrise-crystal-bay-resort.html?aid=345379",
+          "https://www.trip.com/hotels/hurghada-hotel-detail-2197677/sunrise-crystal-bay-resort/review.html"
+        ]
+      },
+      {
+        "t": "Kids' club, playground and diving on site",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Lower-category rooms feel dated", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"]},
-      {"t": "A la carte restaurants need reservations", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"]}
+      {
+        "t": "Lower-category rooms feel dated",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ]
+      },
+      {
+        "t": "A la carte restaurants need reservations",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/99750727": {
     "checked_at": "2026-12-07",
     "facts": {
-      "dining": {"v": {"restaurants": {"n": 5, "ai": "n/a"}}, "lvl": "C", "src": ["https://hotels.com/ho309700/sentido-mamlouk-palace-resort-select-hurghada-egypt", "https://www.ebookers.ie/Hurghada-Hotels-Sentido-Mamlouk-Palace-Resort-Select.h2459412.Hotel-Information"], "note": "Expedia-group feed counts as one provider"},
-      "spa": {"v": true, "lvl": "C", "src": ["https://www.frommers.com/destinations/hurghada/hotels/sentido-mamlouk-palace-resort--spa-hurghada"]},
-      "gym": {"v": true, "lvl": "C", "src": ["https://www.frommers.com/destinations/hurghada/hotels/sentido-mamlouk-palace-resort--spa-hurghada"]}
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho309700/sentido-mamlouk-palace-resort-select-hurghada-egypt",
+          "https://www.ebookers.ie/Hurghada-Hotels-Sentido-Mamlouk-Palace-Resort-Select.h2459412.Hotel-Information"
+        ],
+        "note": "Expedia-group feed counts as one provider"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.frommers.com/destinations/hurghada/hotels/sentido-mamlouk-palace-resort--spa-hurghada"
+        ]
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.frommers.com/destinations/hurghada/hotels/sentido-mamlouk-palace-resort--spa-hurghada"
+        ]
+      }
     },
     "upsides": [
-      {"t": "Pool, varied food, friendly staff, fun animation team", "n": 1, "src": ["https://www.momondo.co.uk/hotels/hurghada/Sentido-Mamlouk-Palace-Resort.mhd302948.ksp"]},
-      {"t": "Clean, well-maintained hotel with excellent staff", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d739159"]},
-      {"t": "Beachfront loungers, swim-up bars and kids' facilities", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sentido-mamlouk-palace/"]}
+      {
+        "t": "Pool, varied food, friendly staff, fun animation team",
+        "n": 1,
+        "src": [
+          "https://www.momondo.co.uk/hotels/hurghada/Sentido-Mamlouk-Palace-Resort.mhd302948.ksp"
+        ]
+      },
+      {
+        "t": "Clean, well-maintained hotel with excellent staff",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d739159"
+        ]
+      },
+      {
+        "t": "Beachfront loungers, swim-up bars and kids' facilities",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sentido-mamlouk-palace/"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Crowded, with queues and hard-to-get loungers", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sentido-mamlouk-palace/"]},
-      {"t": "Some guests rate the food quality poorly", "n": 1, "src": ["https://www.momondo.co.uk/hotels/hurghada/Sentido-Mamlouk-Palace-Resort.mhd302948.ksp"]},
-      {"t": "About 25 minutes' drive from Hurghada town", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/sentido-mamlouk-palace/"]}
+      {
+        "t": "Crowded, with queues and hard-to-get loungers",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sentido-mamlouk-palace/"
+        ]
+      },
+      {
+        "t": "Some guests rate the food quality poorly",
+        "n": 1,
+        "src": [
+          "https://www.momondo.co.uk/hotels/hurghada/Sentido-Mamlouk-Palace-Resort.mhd302948.ksp"
+        ]
+      },
+      {
+        "t": "About 25 minutes' drive from Hurghada town",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sentido-mamlouk-palace/"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/99750717": {
     "checked_at": "2026-12-07",
     "facts": {
-      "aqua_park": {"v": true, "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/sunrise-select-garden-beach-resort-and-spa/"]}
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/sunrise-select-garden-beach-resort-and-spa/"
+        ]
+      }
     },
     "upsides": [
-      {"t": "Friendly staff and clean, attractive gardens", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d531863"]},
-      {"t": "Tranquil location with easy airport and beach access", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d531863"]}
+      {
+        "t": "Friendly staff and clean, attractive gardens",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d531863"
+        ]
+      },
+      {
+        "t": "Tranquil location with easy airport and beach access",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d531863"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Concerns about pricing transparency and dining options", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d531863"]}
+      {
+        "t": "Concerns about pricing transparency and dining options",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d531863"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "relation/19134244": {
     "checked_at": "2026-12-07",
     "facts": {
-      "year_built": {"v": 2004, "lvl": "C", "src": ["https://www.travelocity.com/es/Hurghada-Hoteles-Dana-Beach-Resort-Families-Couples-Only.h6421522.Informacion-Hotel"]},
-      "renovation": {"v": 2022, "lvl": "C", "src": ["https://uk.trip.com/hotels/hurghada-hotel-detail-751297/dana-beach-resort"]},
-      "rooms": {"v": 851, "lvl": "C", "src": ["https://uk.trip.com/hotels/hurghada-hotel-detail-751297/dana-beach-resort"]},
-      "beach_type": {"v": "sandy", "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/dana-beach-resort/"]},
-      "dining": {"v": {"restaurants": {"n": 6, "ai": "n/a"}}, "lvl": "B", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada", "https://www.hotels.com/ho259161"], "note": "Oyster says 5 restaurants; bars given as 8, 10 and 11 by different sources, not recorded"},
-      "kids_club": {"v": true, "lvl": "B", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada", "https://www.hotels.com/ho259161"]},
-      "aqua_park": {"v": true, "lvl": "B", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada", "https://www.oyster.com/egypt/hotels/dana-beach-resort/"]}
+      "year_built": {
+        "v": 2004,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/es/Hurghada-Hoteles-Dana-Beach-Resort-Families-Couples-Only.h6421522.Informacion-Hotel"
+        ]
+      },
+      "renovation": {
+        "v": 2022,
+        "lvl": "C",
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-751297/dana-beach-resort"
+        ]
+      },
+      "rooms": {
+        "v": 851,
+        "lvl": "C",
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-751297/dana-beach-resort"
+        ]
+      },
+      "beach_type": {
+        "v": "sandy",
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 6,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada",
+          "https://www.hotels.com/ho259161"
+        ],
+        "note": "Oyster says 5 restaurants; bars given as 8, 10 and 11 by different sources, not recorded"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada",
+          "https://www.hotels.com/ho259161"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada",
+          "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
+        ]
+      }
     },
     "upsides": [
-      {"t": "Own sandy beach and large landscaped gardens", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/dana-beach-resort/"]},
-      {"t": "Varied dining, many pools, family activities", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d573841"]},
-      {"t": "Friendly service", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d573841"]}
+      {
+        "t": "Own sandy beach and large landscaped gardens",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
+        ]
+      },
+      {
+        "t": "Varied dining, many pools, family activities",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d573841"
+        ]
+      },
+      {
+        "t": "Friendly service",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d573841"
+        ]
+      }
     ],
     "downsides": [
-      {"t": "Rooms dated, plain and sometimes small", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/dana-beach-resort/"]},
-      {"t": "In-room Wi-Fi costs extra", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/dana-beach-resort/"]},
-      {"t": "Not all rooms have balconies", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/dana-beach-resort/"]}
+      {
+        "t": "Rooms dated, plain and sometimes small",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
+        ]
+      },
+      {
+        "t": "In-room Wi-Fi costs extra",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
+        ]
+      },
+      {
+        "t": "Not all rooms have balconies",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   }

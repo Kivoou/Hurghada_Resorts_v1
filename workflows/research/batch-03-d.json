@@ -90,17 +90,24 @@
         "lvl": "B",
         "src": [
           "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
-          "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431"
+          "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/"
         ],
-        "note": "listed as adults friendly 16 years plus"
+        "note": "listed as adults friendly 16 years plus",
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "Ultra All Inclusive",
         "lvl": "B",
         "src": [
           "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
-          "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html"
-        ]
+          "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html",
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/",
+          "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642"
+        ],
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -109,11 +116,14 @@
             "ai": "n/a"
           }
         },
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/"
+          "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
+          "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort"
         ],
-        "note": "bar count unclear in listing"
+        "note": "bar count unclear in listing",
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,

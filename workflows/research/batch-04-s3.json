@@ -1,0 +1,168 @@
+{
+  "way/327114916": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 511,
+        "lvl": "X",
+        "alt": [
+          512
+        ],
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/",
+          "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
+        ],
+        "note": "listings differ: 511 vs 512 rooms"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "B",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/",
+          "https://nz.trip.com/hotels/hurghada-hotel-detail-22872727/makadi-palace-all-inclusive"
+        ],
+        "note": "guests report not all food and drink is covered"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
+        ],
+        "note": "one Booking.com listing gives 11; Thai and Mediterranean a la carte mentioned, counts not found"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Reef at the beach popular with snorkelers",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/"
+        ]
+      },
+      {
+        "t": "Thai and Mediterranean restaurants praised",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/"
+        ]
+      },
+      {
+        "t": "Attentive staff and large rooms per some guests",
+        "n": 1,
+        "src": [
+          "https://nz.trip.com/hotels/hurghada-hotel-detail-22872727/makadi-palace-all-inclusive"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Buffet food quality gets mixed reviews",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/"
+        ]
+      },
+      {
+        "t": "Rooms feel dated",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/"
+        ]
+      },
+      {
+        "t": "All-inclusive does not cover all food and drink",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/makadi-palace/"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/327116904": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/family-star-makadi",
+          "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
+        ]
+      }
+    }
+  },
+  "way/633514933": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 433,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+        ],
+        "note": "listed as JAZ Soma Beach (formerly Solymar Soma Beach), Soma Bay"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Very clean rooms and public areas",
+        "n": 1,
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+        ]
+      },
+      {
+        "t": "Spacious pools and clean sandy beach",
+        "n": 1,
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+        ]
+      },
+      {
+        "t": "Excellent service and staff",
+        "n": 1,
+        "src": [
+          "https://www.traveloka.com/en-au/hotel/egypt/jaz-soma-beach-9000000927118"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Food quality inconsistent",
+        "n": 1,
+        "src": [
+          "https://www.traveloka.com/en-au/hotel/egypt/jaz-soma-beach-9000000927118"
+        ]
+      },
+      {
+        "t": "No elevators",
+        "n": 1,
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  }
+}

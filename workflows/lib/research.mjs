@@ -150,3 +150,50 @@ export function distancesFor(geo) {
   const nearest = TOWNS.map((t) => ({ t, d: haversineKm(geo, t) })).sort((x, y) => x.d - y.d)[0];
   return { airport_km: Math.round(haversineKm(geo, AIRPORT) * 10) / 10, town_km: Math.round(nearest.d * 10) / 10, town: nearest.t.name };
 }
+
+/**
+ * Price tier ESTIMATE from OSM stars when nothing better is known: 3★ → 1, 4★ → 2, 5★ → 3.
+ * Tier 4 (luxury) is never estimated; it needs a source. Always shown as level C ("est.").
+ */
+export const estimatePriceTier = (stars) => ({ 3: 1, 4: 2, 5: 3 })[stars] ?? null;
+
+// ---- second-source audit: apply verdicts to research records
+const EXPEDIA_GROUP = /(^|\.)(expedia|hotels|hoteles|travelocity|orbitz|wotif|ebookers|vrbo|lastminute)\./;
+/** Providers that share one data feed count as one. */
+export function providerOf(url) {
+  const host = new URL(url).host.replace(/^www\./, '');
+  return EXPEDIA_GROUP.test(`.${host}.`) ? 'expedia-group' : host.split('.').slice(-2).join('.');
+}
+
+/**
+ * agree    → add the new sources; level C becomes B only if ≥ 2 independent providers now back it
+ * disagree → level X, the other value kept in `alt`, new sources added
+ * unclear  → unchanged
+ * Every audited fact is stamped with `audit` and `audited_at`. Returns counts.
+ */
+export function applyAudit(records, audit, date = '2026-12-07') {
+  const counts = { agree: 0, disagree: 0, unclear: 0, upgraded: 0, skipped: 0 };
+  for (const [ref, facts] of Object.entries(audit)) {
+    for (const [key, result] of Object.entries(facts)) {
+      const fact = records[ref]?.facts?.[key];
+      if (!fact || !['agree', 'disagree', 'unclear'].includes(result?.verdict)) { counts.skipped += 1; continue; }
+      counts[result.verdict] += 1;
+      fact.audit = result.verdict;
+      fact.audited_at = date;
+      if (result.verdict === 'unclear') continue;
+      const urls = (result.src ?? []).filter((u) => /^https:\/\/\S+$/.test(u));
+      fact.src = [...new Set([...(fact.src ?? []), ...urls])];
+      if (result.verdict === 'agree') {
+        const providers = new Set(fact.src.map(providerOf));
+        if (fact.lvl === 'C' && providers.size >= 2) { fact.lvl = 'B'; counts.upgraded += 1; }
+      } else if (result.other != null && urls.length) {
+        fact.lvl = 'X';
+        fact.alt = [...(fact.alt ?? []), result.other];
+        fact.note = [fact.note, `audit: ${result.note ?? 'independent source disagrees'}`].filter(Boolean).join('; ');
+      } else {
+        counts.disagree -= 1; counts.skipped += 1; delete fact.audit; delete fact.audited_at; // a disagreement needs a value and a source
+      }
+    }
+  }
+  return counts;
+}

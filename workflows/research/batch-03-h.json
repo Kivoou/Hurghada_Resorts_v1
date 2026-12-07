@@ -379,17 +379,22 @@
     "facts": {
       "rooms": {
         "v": 339,
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://www.expedia.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Information"
-        ]
+          "https://www.expedia.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Information",
+          "https://www.tripadvisor.com/Hotel_Review-d651120"
+        ],
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Reviews"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -410,7 +415,9 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/jaz-palmariva-beach"
         ],
-        "note": "plus 1 beach club restaurant per easyJet"
+        "note": "plus 1 beach club restaurant per easyJet",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
