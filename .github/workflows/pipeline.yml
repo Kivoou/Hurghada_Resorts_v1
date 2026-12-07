@@ -1,8 +1,10 @@
 # One pipeline for test → build → publish.
 #   pull_request : test only (required check "test" gates auto-merge)
 #   push to main : test, then publish to GitHub Pages
-#   weekly       : refresh OSM data (+ ratings if API keys are set), test, publish
+#   manual only  : Actions → Pipeline → Run workflow. With "refresh_data" ticked it fetches
+#                  fresh OSM data (+ ratings if API keys are set) before test + publish.
 #                  Nothing is committed; if OSM servers fail, the committed snapshot is used.
+#   There is deliberately NO schedule: data never refreshes automatically.
 name: Pipeline
 
 on:
@@ -10,9 +12,12 @@ on:
     branches: [main]
   push:
     branches: [main]
-  schedule:
-    - cron: '17 3 * * 1' # Mondays 03:17 UTC
   workflow_dispatch:
+    inputs:
+      refresh_data:
+        description: Fetch fresh OpenStreetMap data (and ratings, if API keys are set) before publishing
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -39,14 +44,14 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: Refresh OpenStreetMap data (scheduled/manual runs only)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      - name: Refresh OpenStreetMap data (manual runs with refresh_data only)
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_data
         continue-on-error: true # Overpass is flaky → fall back to the committed snapshot
         timeout-minutes: 12
         run: npm run osm
 
-      - name: Fetch ratings (skipped automatically without API key secrets)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      - name: Fetch ratings (manual refresh only; skipped without API key secrets)
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_data
         continue-on-error: true
         timeout-minutes: 10
         env:
