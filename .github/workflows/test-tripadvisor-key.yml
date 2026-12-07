@@ -1,0 +1,86 @@
+# Manual only. Sends the Tripadvisor test for ONE resort (search + details = 2 calls) with the
+# repository secret TRIPADVISOR_API_KEY and prints every raw response in the log.
+#
+# STRICT CALL BUDGET (workflows/lib/ta_budget.mjs): at most 300 calls in any rolling 7 days.
+# An Actions run starts from a fresh checkout, so the ledger lives on its own branch, `ta-ledger`:
+#   1. load workflows/ta_usage.json from that branch (first run: the zero ledger from main),
+#   2. run the probe (every call is written to the ledger BEFORE it is sent),
+#   3. push the ledger back to `ta-ledger`, also after a failure (failed calls count too).
+# Runs are serialised by the concurrency group, so two runs can never count from the same state.
+#
+# THIS REPOSITORY IS PUBLIC: the log below shows Tripadvisor's raw response to everyone.
+# Run it once; afterwards delete the run (Actions → the run → ⋯ → Delete workflow run).
+# Photos and reviews are deliberately not requested here.
+name: Test Tripadvisor key
+
+on:
+  workflow_dispatch:
+    inputs:
+      resort:
+        description: 'Resort id to test, e.g. hrg-001 (Casa Cook El Gouna)'
+        type: string
+        default: hrg-001
+
+permissions:
+  contents: write # only used to push the ledger to the `ta-ledger` branch
+
+concurrency:
+  group: tripadvisor-api
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check the secret is present (never prints it)
+        env:
+          KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "secret present: NO (not a repository Actions secret named exactly TRIPADVISOR_API_KEY)"; exit 1; fi
+          echo "secret present: yes (length ${#KEY})"
+
+      - name: Load the ledger from branch ta-ledger
+        run: |
+          if git ls-remote --exit-code --heads origin ta-ledger >/dev/null 2>&1; then
+            git fetch origin ta-ledger
+            git show origin/ta-ledger:workflows/ta_usage.json > workflows/ta_usage.json
+            echo "ledger loaded from branch ta-ledger"
+          else
+            echo "no ta-ledger branch yet: starting from the committed ledger"
+          fi
+          node workflows/lib/ta_budget.mjs
+
+      - name: Probe one resort (search + details)
+        env:
+          TRIPADVISOR_API_KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
+          RESORT: ${{ inputs.resort }}
+        run: node workflows/probe_tripadvisor.mjs "$RESORT"
+
+      - name: Save the ledger to branch ta-ledger (runs even after a failure)
+        if: always()
+        run: |
+          cp workflows/ta_usage.json "$RUNNER_TEMP/ta_usage.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin ta-ledger >/dev/null 2>&1; then
+            git fetch origin ta-ledger
+            git checkout -f -B ta-ledger origin/ta-ledger
+          else
+            git checkout -f --orphan ta-ledger
+            git rm -rf -q .
+          fi
+          mkdir -p workflows
+          cp "$RUNNER_TEMP/ta_usage.json" workflows/ta_usage.json
+          git add workflows/ta_usage.json
+          git commit -m "Tripadvisor call ledger after run ${GITHUB_RUN_ID}" || echo "ledger unchanged"
+          git push origin ta-ledger
+          echo "### Tripadvisor budget" >> "$GITHUB_STEP_SUMMARY"
+          node workflows/lib/ta_budget.mjs >> "$GITHUB_STEP_SUMMARY"

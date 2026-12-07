@@ -31,8 +31,6 @@ const pinned = readJson('workflows/pinned.json', []);
 const curated = readJson('workflows/curated_tags.json', []);
 const fetched = readJson('workflows/ratings.json', {});
 const holidayCheck = readJson('workflows/holidaycheck_manual.json', {});
-// Tripadvisor values seen in search snippets only: shown as level C ("Est."), never in the score.
-const tripadvisor = readJson('workflows/tripadvisor_manual.json', {});
 
 // ---- research records (all workflows/research/*.json, keyed by OSM element)
 const researchDir = rel('workflows/research');
@@ -115,18 +113,18 @@ function tag(key, cur, fact) {
 
 function ratingsFor(id, ref, record) {
   const g = fetched[id]?.google;
+  const ta = fetched[id]?.ta; // Tripadvisor Content API result (name + distance verified at fetch time)
   const h = holidayCheck[ref];
   const f = record?.facts ?? {};
   const scored = (k) => (f[k] && ['A', 'B'].includes(f[k].lvl) ? f[k] : null);
-  const ta = scored('ta');
   const hc = scored('hc') ?? (h ? { v: h, at: h.checked_at } : null);
   const ratings = {
     google_rating: g?.rating ?? null, google_count: g?.count ?? null,
     hc_rating: hc?.v.rating ?? null, hc_count: hc?.v.count ?? null,
-    ta_rating: ta?.v.rating ?? null, ta_count: ta?.v.count ?? null,
+    ta_rating: ta?.rating ?? null, ta_count: ta?.count ?? null,
   };
   const present = [g, ta, hc].filter(Boolean).length;
-  const dates = [g?.fetched_at, ta && (ta.at ?? record.checked_at), hc && (hc.at ?? record?.checked_at ?? h?.checked_at)].filter(Boolean).sort();
+  const dates = [g?.fetched_at, ta?.fetched_at, hc && (hc.at ?? record?.checked_at ?? h?.checked_at)].filter(Boolean).sort();
   return {
     ...ratings,
     google_fetched_at: g?.fetched_at ?? null,
@@ -142,10 +140,7 @@ const resorts = pinned.flatMap((p) => {
   if (!s) return [];
   const cur = tagsFor.get(s.osm_ref) ?? null;
   const record = research[p.osm_ref] ?? null;
-  const ta = tripadvisor[p.osm_ref];
   const facts = { ...(record?.facts ?? {}) };
-  // Tripadvisor estimate for resorts that have a research record (an unresearched resort would otherwise count as researched).
-  if (ta && record && !facts.ta) facts.ta = { v: { rating: ta.rating, count: ta.count }, lvl: 'C', src: [], at: ta.checked_at, note: 'search snippet only' };
   const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
   // No sourced price tier: estimate from OSM stars (level E = shown as "Estimate", never in a score).
   if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'E' };
@@ -203,7 +198,7 @@ if (problems.length) {
 const AB = ['A', 'B'];
 const FIELDS = [
   ['P1', 'Google rating', (r) => r.google_rating != null, null],
-  ['P1', 'Tripadvisor rating', (r) => r.research?.facts.ta != null, (r) => AB.includes(r.research?.facts.ta?.lvl)],
+  ['P1', 'Tripadvisor rating', (r) => r.ta_rating != null, null],
   ['P1', 'HolidayCheck rating', (r) => r.research?.facts.hc != null, (r) => AB.includes(r.research?.facts.hc?.lvl)],
   ['P1', 'Board', (r) => r.levels.food_concept, (r) => AB.includes(r.levels.food_concept)],
   ['P1', 'Price tier', (r) => r.levels.price_tier, (r) => AB.includes(r.levels.price_tier)],
