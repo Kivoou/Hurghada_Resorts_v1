@@ -7,10 +7,11 @@
 #   2. run the probe (every call is written to the ledger BEFORE it is sent),
 #   3. push the ledger back to `ta-ledger`, also after a failure (failed calls count too).
 # Runs are serialised by the concurrency group, so two runs can never count from the same state.
+# Uses the Tripadvisor TERRA API (terra.tripadvisor.com, key in the X-API-Key header).
 #
 # THIS REPOSITORY IS PUBLIC: the log below shows Tripadvisor's raw response to everyone.
 # Run it once; afterwards delete the run (Actions → the run → ⋯ → Delete workflow run).
-# Photos and reviews are deliberately not requested here.
+# Photos and reviews are not requested.
 name: Test Tripadvisor key
 
 on:
@@ -68,6 +69,7 @@ jobs:
         if: always()
         run: |
           cp workflows/ta_usage.json "$RUNNER_TEMP/ta_usage.json"
+          node workflows/lib/ta_budget.mjs > "$RUNNER_TEMP/summary.txt" # before switching branches: the scripts do not exist on ta-ledger
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin ta-ledger >/dev/null 2>&1; then
@@ -83,4 +85,4 @@ jobs:
           git commit -m "Tripadvisor call ledger after run ${GITHUB_RUN_ID}" || echo "ledger unchanged"
           git push origin ta-ledger
           echo "### Tripadvisor budget" >> "$GITHUB_STEP_SUMMARY"
-          node workflows/lib/ta_budget.mjs >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/summary.txt" >> "$GITHUB_STEP_SUMMARY"
