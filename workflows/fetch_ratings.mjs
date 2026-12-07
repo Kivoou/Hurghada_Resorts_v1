@@ -23,7 +23,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RESORTS_PATH = path.join(ROOT, 'src/data/resorts_master.json');
 const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
 
-export const MAX_MATCH_METRES = 1500; // Tripadvisor: same name; TA's pin can sit far from the OSM centre of a big site
+export const MAX_MATCH_METRES = 3000; // Tripadvisor: same name; TA's pin can sit far from the OSM centre of a big site
 export const TA_WEAK_MATCH_METRES = 300; // Tripadvisor: weak name evidence (shared distinctive word)
 export const GOOGLE_MAX_MATCH_METRES = 300; // Google: weak name evidence (shared distinctive word)
 export const GOOGLE_STRONG_MATCH_METRES = 600; // Google: same name; big sites have a centre far from Google's pin
