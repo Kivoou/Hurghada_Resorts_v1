@@ -1,0 +1,641 @@
+{
+  "way/171504392": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://in.hotels.com/ho534831/bellagio-beach-resort-hurghada-egypt"
+        ],
+        "note": "all-inclusive rates offered; some premium items may cost extra"
+      },
+      "renovation": {
+        "v": 2021,
+        "lvl": "C",
+        "src": [
+          "https://r-express.ru/workdir/files/43/bellagio-resort-presentation-2025compressed.pdf"
+        ],
+        "note": "resort presentation: main rooms fully renovated in 2021"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Beach praised as beautiful and clean",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1065229.html"
+        ]
+      },
+      {
+        "t": "Friendly staff who make guests feel special",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1065229.html"
+        ]
+      },
+      {
+        "t": "Varied, good-quality breakfast buffet",
+        "n": 1,
+        "src": [
+          "https://www.nz.kayak.com/Hurghada-Hotels-Panorama-Bungalows-Aqua-Park-Hurghada.422286.ksp"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Low-quality furniture mentioned by several guests",
+        "n": 1,
+        "src": [
+          "https://www.nz.kayak.com/Hurghada-Hotels-Panorama-Bungalows-Aqua-Park-Hurghada.422286.ksp"
+        ]
+      },
+      {
+        "t": "Beach can be small and rocky",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1065229.html"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/666242436": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "website": {
+        "v": "https://www.sunrise-resorts.com/alora-aqua-park-resort",
+        "lvl": "C",
+        "src": [
+          "https://www.sunrise-resorts.com/alora-aqua-park-resort"
+        ],
+        "note": "website from OSM data"
+      },
+      "rooms": {
+        "v": 459,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ],
+        "note": "some rate plans all-inclusive"
+      },
+      "dining": {
+        "v": {
+          "buffet": {
+            "n": 1,
+            "ai": "n/a"
+          },
+          "a_la_carte": {
+            "n": 3,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 3,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort",
+          "https://www.hotels.com/ho3585542496/"
+        ],
+        "note": "easyJet: buffet plus 3 a la carte (Italian, Asian, Egyptian) and snack bar; hotels.com says 3 restaurants and 3 bars"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort"
+        ]
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ],
+        "note": "complimentary children's club per listing"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Friendly, polite staff",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d32881585.html"
+        ]
+      },
+      {
+        "t": "Eleven pools and private beach with loungers",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ]
+      },
+      {
+        "t": "Free children's club for families",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Cleanliness scored lowest on some platforms",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ]
+      },
+      {
+        "t": "Service rated inconsistent by some guests",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ]
+      },
+      {
+        "t": "Pool access limited to daytime hours",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3585542496/"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/171504380": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 594,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.co.th/Hurghada-Hotels-Le-Jardin-Aqua-Park-Resort.h115695439.Hotel-Information"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.co.th/Hurghada-Hotels-Le-Jardin-Aqua-Park-Resort.h115695439.Hotel-Information"
+        ],
+        "note": "some rate plans all-inclusive"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-azalea-aqua-park"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.jet2holidays.com/egypt/hurghada/hurghada/sunrise-azalea-aqua-park-resort"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Spotless rooms and frequently cleaned pools",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d33122704.html"
+        ]
+      },
+      {
+        "t": "Staff and food praised in a guest review",
+        "n": 1,
+        "src": [
+          "https://www.wakacje.pl/opinie/hotele/sunrise-azalea-aqua-park-resort-h268450.html?a_aid=1150"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Wi-Fi is the lowest-rated category",
+        "n": 1,
+        "src": [
+          "https://www.expedia.com.ph/Hurghada-Hotels-Le-Jardin-Aqua-Park-Resort.h115695439.Hotel-Information"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99870856": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 290,
+        "lvl": "X",
+        "alt": [
+          293,
+          200
+        ],
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Sea-Star-Beau-Rivage.h58174928.Hotel-Information",
+          "https://au.hotels.com/ho465128/sea-star-beau-rivage-hurghada-egypt"
+        ],
+        "note": "listings give 290, 293 and 200 rooms"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "B",
+        "src": [
+          "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html",
+          "https://au.hotels.com/ho465128/sea-star-beau-rivage-hurghada-egypt"
+        ],
+        "note": "alcohol excluded from the all-inclusive rate per Booking.com"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html",
+          "https://au.hotels.com/ho465128/sea-star-beau-rivage-hurghada-egypt"
+        ],
+        "note": "Booking.com and Hotels.com list 5; another listing says 4 restaurants and 6 bars"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html"
+        ]
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Clean beach with easy access",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316684",
+          "https://fodors.fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/sea-star-beau-rivage-s895863"
+        ]
+      },
+      {
+        "t": "Friendly, helpful staff",
+        "n": 2,
+        "src": [
+          "https://fodors.fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/sea-star-beau-rivage-s895863",
+          "https://booking.com/reviews/eg/hotel/sea-star-beau-rivage.html"
+        ]
+      },
+      {
+        "t": "Clean pools and plenty of on-site amenities",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316684"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Rooms somewhat dated",
+        "n": 1,
+        "src": [
+          "https://fodors.fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/sea-star-beau-rivage-s895863"
+        ]
+      },
+      {
+        "t": "Buffet found bland by some reviewers",
+        "n": 1,
+        "src": [
+          "https://fodors.fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/sea-star-beau-rivage-s895863"
+        ]
+      },
+      {
+        "t": "Small beach area with poor sea entry",
+        "n": 1,
+        "src": [
+          "https://yandex.com.ge/navi/org/sea_star_beau_rivage/1156859652"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99870854": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "website": {
+        "v": "https://www3.hilton.com/en/hotels/egypt/hilton-hurghada-plaza-HRGHITW/index.html",
+        "lvl": "C",
+        "src": [
+          "https://hilton.com/en/hotels/hrghitw-hilton-hurghada-plaza"
+        ],
+        "note": "official Hilton page"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 6,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/hilton-hurghada-plaza-hotel",
+          "https://www.hotels.com/ho120261/hilton-hurghada-plaza-hurghada-egypt/"
+        ],
+        "note": "easyJet describes the 3 as a la carte (Turkish, Asian, seafood), plus 2 snack bars and 1 cafe"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Very clean rooms and public areas",
+        "n": 2,
+        "src": [
+          "https://www.traveloka.com/en-en/user/review/consumption/HOTEL/GENERAL/1000000120261",
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H1705304/hilton-hurghada-plaza.ssp"
+        ]
+      },
+      {
+        "t": "Attentive staff and housekeeping",
+        "n": 2,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H1705304/hilton-hurghada-plaza.ssp",
+          "https://www.tripadvisor.com/Hotel_Review-d308117.html"
+        ]
+      },
+      {
+        "t": "Fantastic beach and good location",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/1746670"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Food and drinks quality disappoints some guests",
+        "n": 1,
+        "src": [
+          "https://www.traveloka.com/en-en/user/review/consumption/HOTEL/GENERAL/1000000120261"
+        ]
+      },
+      {
+        "t": "Room key problems at check-in reported",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H1705304/hilton-hurghada-plaza.ssp"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99870848": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 112,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ]
+      },
+      "guest_profile": {
+        "v": [
+          "adults_only"
+        ],
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ananea-hurghada",
+          "https://www.hotels.com/ho3986918880/"
+        ],
+        "note": "listing says children 18 and younger not admitted, so exact minimum age unclear"
+      },
+      "dining": {
+        "v": {
+          "buffet": {
+            "n": 1,
+            "ai": "n/a"
+          },
+          "a_la_carte": {
+            "n": 2,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ],
+        "note": "bar count differs between listings (3 vs 4), omitted"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ]
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Very high cleanliness and service scores on listings",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ]
+      },
+      {
+        "t": "Within walking distance of Hurghada city centre",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3986918880/"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "One guest says it falls short of 5-star standard",
+        "n": 1,
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ananea-hurghada"
+        ]
+      },
+      {
+        "t": "Few vegetarian options reported",
+        "n": 1,
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ananea-hurghada"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/146215119": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 827,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://in.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-all-inclusive-hurghada-egypt/"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
+        ],
+        "note": "one source says 4 restaurants; bar count differs between sources"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Children's club and family services available",
+        "n": 1,
+        "src": [
+          "https://uk.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-families-and-couples-only-hurghada-egypt"
+        ]
+      },
+      {
+        "t": "Clean room with good-quality bedding",
+        "n": 1,
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-6332119/sunny-days-el-palacio-resort-and-spa-hurghada/review.html"
+        ]
+      },
+      {
+        "t": "Pleasant lagoon-side location",
+        "n": 1,
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-6332119/sunny-days-el-palacio-resort-and-spa-hurghada/review.html"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Food is the most common complaint",
+        "n": 1,
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-6332119/sunny-days-el-palacio-resort-and-spa-hurghada/review.html"
+        ]
+      },
+      {
+        "t": "Reception staff described as unhelpful",
+        "n": 1,
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-6332119/sunny-days-el-palacio-resort-and-spa-hurghada/review.html"
+        ]
+      },
+      {
+        "t": "Some guests report poor hygiene",
+        "n": 1,
+        "src": [
+          "https://yandex.com/maps/org/sunny_days_el_palacio_resort_spa/1151982460/reviews/"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99870838": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 191,
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
+        ],
+        "note": "listed as Sunny Days Mirette Family Resort"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-mirette-family-resort-all-inclusive-371549/"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
+        ]
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
+        ]
+      }
+    },
+    "upsides": [],
+    "downsides": [],
+    "period": null
+  }
+}

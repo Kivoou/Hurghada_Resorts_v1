@@ -1,0 +1,159 @@
+{
+  "way/1412981715": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {"v": 507, "lvl": "C", "src": ["https://www.travelocity.com/Hurghada-Hotels-Otium-Pyramisa-Beach-Resort.h1769008.Hotel-Information", "https://za.hotels.com/ho490264/otium-pyramisa-beach-resort-hurghada-sahl-hasheesh-sahl-hasheeh-egypt"], "note": "Expedia-group listings share one feed"},
+      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.travelocity.com/Hurghada-Hotels-Otium-Pyramisa-Beach-Resort.h1769008.Hotel-Information"], "note": "Booking.com says a soft version without alcohol"},
+      "dining": {"v": {"bars": {"n": 5, "ai": "n/a"}}, "lvl": "B", "src": ["https://www.booking.com/hotel/eg/dessole-pyramisa-sahl-hasheesh.html", "https://www.priceline.com/hotel-deals/en-us/P3000080000/H59134804/pyramisa-beach-resort-sahl-hasheesh.ssp"], "note": "restaurant count differs between listings (3 vs 3 a la carte plus main), so not recorded; Hotels.com lists 2 pool bars plus beach bar"}
+    },
+    "upsides": [
+      {"t": "Beachfront setting with direct access to sandy beach", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]},
+      {"t": "Varied, abundant breakfast", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]},
+      {"t": "Friendly staff and lively animation team", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]},
+      {"t": "Spacious, clean rooms", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]}
+    ],
+    "downsides": [
+      {"t": "Wi-Fi and some facilities need improvement", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]},
+      {"t": "Dinner gets mixed opinions", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]},
+      {"t": "Cleanliness is the lowest-scored category on Trip.com", "n": 1, "src": ["https://sa.trip.com/hotels/hurghada-hotel-detail-3066947/pyramisa-sahl-hasheesh-resort/review.html"]}
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99750731": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "year_built": {"v": 2025, "lvl": "C", "src": ["https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh"], "note": "listings describe a new property that opened in 2025"},
+      "rooms": {"v": 485, "lvl": "C", "src": ["https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh", "https://www.expedia.com/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information"], "note": "Expedia-group listings share one feed"},
+      "board": {"v": "Ultra All Inclusive", "lvl": "C", "src": ["https://www.expedia.com.au/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information", "https://www.trip.com/hotels/hurghada-hotel-detail-132687525/al-kasr-sahl-hasheesh-ultra-all-inclusive/"], "note": "listing names say Ultra All-Inclusive"},
+      "dining": {"v": {"restaurants": {"n": 5, "ai": "n/a"}, "bars": {"n": 8, "ai": "n/a"}}, "lvl": "C", "src": ["https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh", "https://www.expedia.com/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information"], "note": "per most listings; bars include a beach bar"},
+      "kids_club": {"v": true, "lvl": "C", "src": ["https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh"]}
+    },
+    "upsides": [
+      {"t": "Brand-new hotel with spacious, well-kept grounds", "n": 1, "src": ["https://www.trip.com/hotels/hurghada-hotel-detail-132687525/al-kasr-sahl-hasheesh-ultra-all-inclusive/"]},
+      {"t": "Very high guest scores on booking sites", "n": 2, "src": ["https://www.trip.com/hotels/hurghada-hotel-detail-132687525/al-kasr-sahl-hasheesh-ultra-all-inclusive/", "https://www.orbitz.com/Sahl-Hasheeh-Hotels-Al-Kasr-Sahl-Hasheesh-Ultra-All-Inclusive.h122414325.Hotel-Reviews"]},
+      {"t": "Three pools and a free kids' club", "n": 1, "src": ["https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh"]}
+    ],
+    "downsides": [
+      {"t": "Pool access limited to daytime hours", "n": 1, "src": ["https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh"]}
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99756095": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "year_built": {"v": 2014, "lvl": "C", "src": ["https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"], "note": "one listing, with 615 guestrooms in three buildings"},
+      "rooms": {"v": 615, "lvl": "C", "src": ["https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"]},
+      "kids_club": {"v": true, "lvl": "B", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/baron-palace-sahl-hasheesh", "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"]},
+      "aqua_park": {"v": true, "lvl": "C", "src": ["https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"], "note": "free water park with a slide"},
+      "spa": {"v": true, "lvl": "C", "src": ["https://www.hotels.com/ho484763"]},
+      "dive_centre": {"v": true, "lvl": "C", "src": ["https://oyster.com/egypt/hotels/baron-palace-sahl-hasheesh"]}
+    },
+    "upsides": [
+      {"t": "Picturesque sea views and tranquil setting", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d6510502"]},
+      {"t": "Helpful, kind reception staff", "n": 1, "src": ["https://www.holidaygems.co.uk/hotels/baron-palace-sahl-hasheesh"]},
+      {"t": "Private beach with on-site dive centre", "n": 1, "src": ["https://oyster.com/egypt/hotels/baron-palace-sahl-hasheesh"]}
+    ],
+    "downsides": [
+      {"t": "Busy, especially around the pool", "n": 1, "src": ["https://oyster.com/egypt/hotels/baron-palace-sahl-hasheesh"]},
+      {"t": "Some reports of poor food quality", "n": 1, "src": ["https://oyster.com/egypt/hotels/baron-palace-sahl-hasheesh"]},
+      {"t": "Remote location, long drive from Hurghada", "n": 1, "src": ["https://oyster.com/egypt/hotels/baron-palace-sahl-hasheesh"]},
+      {"t": "One guest found a stay below average", "n": 1, "src": ["https://www.holidaygems.co.uk/hotels/baron-palace-sahl-hasheesh"]}
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99751363": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {"v": 440, "lvl": "C", "src": ["https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt", "https://www.expedia.com/es/Hurghada-Hoteles-Gravity-Sahl-Hasheesh.h35269729.Informacion-Hotel"], "note": "Expedia-group listings share one feed"},
+      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"], "note": "some listings show breakfast only"},
+      "dining": {"v": {"restaurants": {"n": 5, "ai": "n/a"}, "bars": {"n": 3, "ai": "n/a"}}, "lvl": "C", "src": ["https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt", "https://www.expedia.com/es/Hurghada-Hoteles-Gravity-Sahl-Hasheesh.h35269729.Informacion-Hotel"], "note": "several restaurants are dinner-only themed venues; also a nightclub and beach bar"},
+      "kids_club": {"v": true, "lvl": "C", "src": ["https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"]},
+      "aqua_park": {"v": true, "lvl": "C", "src": ["https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"], "note": "named Gravity Hotel & Aqua Park"},
+      "spa": {"v": true, "lvl": "C", "src": ["https://uk.trip.com/hotels/hurghada-hotel-detail-35965821/gravity-sahl-hasheesh"]}
+    },
+    "upsides": [
+      {"t": "Rooms praised as clean", "n": 1, "src": ["https://wanderlog.com/place/details/9589126/gravity"]},
+      {"t": "Animation team commended", "n": 1, "src": ["https://wanderlog.com/place/details/9589126/gravity"]},
+      {"t": "Responsive guest relations team", "n": 1, "src": ["https://uk.trip.com/hotels/hurghada-hotel-detail-35965821/gravity-sahl-hasheesh"]}
+    ],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "way/673422372": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {"v": 633, "lvl": "C", "src": ["https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/"]},
+      "dining": {"v": {"restaurants": {"n": 6, "ai": "n/a"}}, "lvl": "C", "src": ["https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/", "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/jaz-elite-asteria"], "note": "easyJet describes 1 buffet plus 5 a la carte; bar counts differ (3 vs 5) so not recorded"},
+      "spa": {"v": true, "lvl": "C", "src": ["https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/"]}
+    },
+    "upsides": [
+      {"t": "Friendly, attentive staff", "n": 2, "src": ["https://www.zenhotels.com/rooms/jaz_asteria_beach", "https://www.tripadvisor.com/Hotel_Review-d27183814.html"]},
+      {"t": "Pools and beach rated very highly", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d27183814.html"]},
+      {"t": "Very clean property", "n": 1, "src": ["https://www.zenhotels.com/rooms/jaz_asteria_beach"]}
+    ],
+    "downsides": [
+      {"t": "Guestrooms have no balconies", "n": 1, "src": ["https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/"]},
+      {"t": "No airport shuttle offered", "n": 1, "src": ["https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/"]}
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/327114918": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.hotels.com/ho487969/"]},
+      "dining": {"v": {"restaurants": {"n": 6, "ai": "n/a"}, "bars": {"n": 3, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.hotels.com/ho487969/", "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information"], "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed"},
+      "kids_club": {"v": true, "lvl": "C", "src": ["https://www.hotels.com/ho487969/"]}
+    },
+    "upsides": [
+      {"t": "Friendly, attentive service", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d602139"]},
+      {"t": "Food described as excellent", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d602139"]},
+      {"t": "Short walk to the beach", "n": 1, "src": ["https://www.kayak.com/Hurghada-Hotels-Grand-Makadi---Couples-and-Families-Only.7973196.ksp"]}
+    ],
+    "downsides": [
+      {"t": "Occasional slow bar service", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d602139"]},
+      {"t": "Occasional housekeeping lapses", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d602139"]},
+      {"t": "Room decor seen as dated", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d602139"]}
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99751364": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {"v": 334, "lvl": "C", "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt", "https://www.expedia.com/Hurghada-Hotels-Prima-Life-Makadi-Hotel.h2933586.Hotel-Information"], "note": "one Travelocity listing says 333; Expedia-group listings share one feed"},
+      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"], "note": "extra charges for some restaurants and drinks"},
+      "dining": {"v": {"restaurants": {"n": 4, "ai": "n/a"}, "bars": {"n": 6, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt", "https://www.expedia.com/Hurghada-Hotels-Prima-Life-Makadi-Hotel.h2933586.Hotel-Information"], "note": "bars: 2 beach, 2 poolside, 2 lounge bars"},
+      "aqua_park": {"v": true, "lvl": "C", "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"], "note": "free water park per listing"},
+      "gym": {"v": true, "lvl": "C", "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"]}
+    },
+    "upsides": [
+      {"t": "Spacious, clean rooms with good views", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d657800"]},
+      {"t": "Rooms and grounds described as spotless", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d657800"]},
+      {"t": "Friendly, active entertainment team", "n": 1, "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"]}
+    ],
+    "downsides": [
+      {"t": "Desserts below the quality of main dishes", "n": 1, "src": ["https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"]},
+      {"t": "Furnishings seen as dated", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d657800"]}
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/164688608": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {"v": 456, "lvl": "C", "src": ["https://www.hotels.com/es/ho3893865632/", "https://www.expedia.com/Makadi-Bay-Hotels-Xanadu-Club-Makadi-Bay.h121652051.Hotel-Information"], "note": "Expedia-group listings share one feed"},
+      "board": {"v": "All Inclusive", "lvl": "C", "src": ["https://www.hotels.com/es/ho3893865632/"], "note": "listed as High Class All Inclusive"},
+      "dining": {"v": {"restaurants": {"n": 6, "ai": "n/a"}, "bars": {"n": 6, "ai": "n/a"}}, "lvl": "C", "src": ["https://www.hotels.com/es/ho3893865632/", "https://www.expedia.com/Makadi-Bay-Hotels-Xanadu-Club-Makadi-Bay.h121652051.Hotel-Information"], "note": "sister property Xanadu Makadi Bay has different counts and was excluded; guests ask about a la carte cost"},
+      "kids_club": {"v": true, "lvl": "C", "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/xanadu-club-makadi-bay"]},
+      "spa": {"v": true, "lvl": "C", "src": ["https://www.hotels.com/es/ho3893865632/"]}
+    },
+    "upsides": [
+      {"t": "Attentive, quick, unobtrusive service", "n": 3, "src": ["https://www.tripadvisor.com/Hotel_Review-d23940505.html", "https://www.wakacje.pl/opinie/hotele/xanadu-club-makadi-bay-h266069.html", "https://tophotels.ru/hotel/al343745"]},
+      {"t": "Distinctive architecture, a world of its own", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d23940505.html"]},
+      {"t": "Strong family offer with kids' area and animation", "n": 1, "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/xanadu-club-makadi-bay"]}
+    ],
+    "downsides": [
+      {"t": "Occasional inconsistency in service", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d23940505.html"]},
+      {"t": "Guests query extra cost of a la carte dining", "n": 1, "src": ["https://tophotels.ru/hotel/al343745"]}
+    ],
+    "period": "undated (current listings)"
+  }
+}
