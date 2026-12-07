@@ -8,9 +8,15 @@ Live: https://kivoou.github.io/Hurghada_Resorts_v1/ · Data/method: in-app **Abo
 ```bash
 npm install
 npm run dev          # http://localhost:5173
-npm run test:unit    # data pipeline tests (Node)
-npx playwright test  # UI + PWA tests (iPhone profile, Chromium)
+npm run guard        # architecture guard: layer boundaries, colour tokens, contrast
+npm run test:unit    # data pipeline + domain tests (Node)
+npx playwright test  # UI + redesign + PWA tests (iPhone profile, Chromium)
 ```
+
+## Architecture
+
+`src/domain` (pure logic, Node-tested) → `src/data` + `src/adapters` (dataset, storage, URL) → `src/store` (zustand) → `src/design` (OKLCH tokens, generated `tokens.css`) → `src/ui` (primitives) → `src/features` (map, browse, search, detail, decide, insights, about).
+Design decisions: `docs/adr/`. Redesign summary, gates and deviations: `REDESIGN_LOG.md`.
 
 ## Data flow
 

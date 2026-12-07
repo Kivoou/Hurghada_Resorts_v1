@@ -1,55 +1,171 @@
+@import './design/tokens.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-html,body{overflow-x:hidden;overscroll-behavior-y:none;width:100vw}
+/* ------------------------------------------------------------ Base + type */
+@layer base {
+  html {
+    /* 17 px root = iOS Body at the default text size; rem scales the whole UI. */
+    font-size: 106.25%;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    background: oklch(var(--bg-0));
+    scroll-padding-top: calc(env(safe-area-inset-top) + 64px); /* WCAG 2.4.11: focus never under the map strip */
+    overscroll-behavior-y: none;
+  }
+  /* Touch Apple devices: follow the user's Dynamic Type setting. */
+  @supports (font: -apple-system-body) {
+    @media (pointer: coarse) {
+      html { font: -apple-system-body; }
+    }
+  }
+  /* clip (not hidden) so <body> never becomes a scroll container — sticky headers keep working. */
+  body { overflow-x: clip; width: 100%; }
+  body {
+    @apply m-0 min-h-[100dvh] bg-canvas font-sans text-base text-ink antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  :focus-visible { outline: 2px solid oklch(var(--accent)); outline-offset: 2px; border-radius: 6px; }
+  button, [role='button'] { -webkit-touch-callout: none; touch-action: manipulation; }
+  .num { font-variant-numeric: tabular-nums; }
+}
 
 @layer utilities {
   .pt-safe { padding-top: env(safe-area-inset-top); }
   .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+  .scrollbar-none { scrollbar-width: none; }
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  .contain-row { contain: layout paint style; }
 }
 
-@layer base {
-  html {
-    height: 100%;
-    color-scheme: light dark;
-    -webkit-text-size-adjust: 100%;
-    -webkit-tap-highlight-color: transparent;
-  }
-  body {
-    @apply m-0 h-full bg-[#f4f1ec] font-sans text-zinc-900 antialiased dark:bg-black dark:text-zinc-100;
-  }
-  #root { height: 100%; }
+/* ------------------------------------------------------------ Materials (spec §4.2) */
+/* Blur radius is fixed per tier and never animated (C2). */
+/* :where() keeps specificity 0 so utilities like `absolute`/`fixed` still win. */
+:where(.material) { position: relative; }
+.material { isolation: isolate; }
+.material::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit;
+  background: oklch(var(--bg-1) / var(--tint, 0.65));
+  -webkit-backdrop-filter: blur(var(--blur, 28px)) saturate(var(--sat, 180%));
+  backdrop-filter: blur(var(--blur, 28px)) saturate(var(--sat, 180%));
+  box-shadow: inset 0 1px 0 0 oklch(1 0 0 / 0.12), inset 0 0 0 0.5px oklch(1 0 0 / 0.08);
+}
+.material-ultrathin { --blur: 12px; --sat: 160%; --tint: 0.4; }
+.material-thin { --blur: 20px; --sat: 170%; --tint: 0.55; }
+.material-regular { --blur: 28px; --sat: 180%; --tint: 0.68; }
+.material-thick { --blur: 36px; --sat: 180%; --tint: 0.8; }
+[data-theme='sand'] .material::before { box-shadow: inset 0 1px 0 0 oklch(1 0 0 / 0.7), inset 0 0 0 0.5px oklch(0 0 0 / 0.08); }
+/* Reduce Transparency / Increase Contrast → solid surfaces. */
+@media (prefers-reduced-transparency: reduce) { .material::before { -webkit-backdrop-filter: none; backdrop-filter: none; background: oklch(var(--bg-1)); } }
+@media (prefers-contrast: more) {
+  .material::before { -webkit-backdrop-filter: none; backdrop-filter: none; background: oklch(var(--bg-1)); box-shadow: inset 0 0 0 1.5px oklch(var(--fg-3)); }
+  :root { --fg-2: var(--fg-1); --fg-3: var(--fg-2); }
 }
 
-/* ---------------------------------------------------------------- Leaflet */
-/* Vertical swipes over the map must scroll, never get captured by Leaflet. */
-.leaflet-container {
-  touch-action: pan-y !important;
-  font: inherit;
-  background: #dbe7ea;
+/* Plane P2/P3 depth: rim light + ambient shadow. */
+.depth-2 { box-shadow: 0 10px 30px -12px oklch(0.1 0.02 268 / 0.55), 0 2px 6px -2px oklch(0.1 0.02 268 / 0.35); }
+.depth-3 { box-shadow: 0 24px 60px -18px oklch(0.08 0.02 268 / 0.7), 0 4px 12px -4px oklch(0.08 0.02 268 / 0.4); }
+
+/* ------------------------------------------------------------ Mesh emphasis (spec §4.3, C8) */
+@property --mesh-a { syntax: '<percentage>'; inherits: false; initial-value: 20%; }
+@property --mesh-b { syntax: '<percentage>'; inherits: false; initial-value: 80%; }
+:where(.mesh) { position: relative; }
+.mesh { isolation: isolate; }
+.mesh::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background:
+    radial-gradient(60% 90% at var(--mesh-a) 0%, oklch(var(--m1) / 0.14), transparent 70%),
+    radial-gradient(60% 90% at var(--mesh-b) 100%, oklch(var(--m2) / 0.12), transparent 70%);
+  animation: mesh-drift 8s ease-in-out infinite alternate;
 }
-/* Lift bottom controls above the overlapping list sheet. */
-.leaflet-bottom { bottom: 1.5rem; }
+.mesh-selected { --m1: var(--aqua); --m2: var(--sky); }
+.mesh-best { --m1: var(--mint); --m2: var(--butter); }
+.mesh-decide { --m1: var(--lavender); --m2: var(--aqua); }
+.mesh-empty { --m1: var(--bg-3); --m2: var(--lavender); }
+@keyframes mesh-drift { to { --mesh-a: 75%; --mesh-b: 25%; } }
+
+/* ------------------------------------------------------------ Skeleton (C11) */
+.skeleton-block { background: oklch(var(--fg-1) / 0.07); border-radius: 6px; }
+.shimmer .skeleton-block {
+  background-image: linear-gradient(100deg, oklch(var(--fg-1) / 0.06) 30%, oklch(var(--fg-1) / 0.13) 50%, oklch(var(--fg-1) / 0.06) 70%);
+  background-size: 300% 100%; background-attachment: fixed; animation: shimmer 1.4s linear infinite;
+}
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
+/* Hatched "unrated" ring fill. */
+.hatch { background-image: repeating-linear-gradient(135deg, oklch(var(--fg-3) / 0.35) 0 2px, transparent 2px 5px); }
+
+/* Evidence underline (spec §2.2): A/B solid, C dotted, E dashed, X wavy. */
+.ev { text-decoration-thickness: 1.5px; text-underline-offset: 3px; text-decoration-line: underline; }
+.ev-A { text-decoration-color: oklch(var(--mint-ink)); text-decoration-style: solid; }
+.ev-B { text-decoration-color: oklch(var(--sky-ink)); text-decoration-style: solid; }
+.ev-C { text-decoration-color: oklch(var(--fg-3)); text-decoration-style: dotted; }
+.ev-E { text-decoration-color: oklch(var(--lavender-ink)); text-decoration-style: dashed; }
+.ev-X { text-decoration-color: oklch(var(--butter-ink)); text-decoration-style: wavy; }
+
+/* Feedback grammar (spec §8): success bounce / warning wiggle. */
+@keyframes fb-bounce { 0%,100% { transform: scale(1); } 40% { transform: scale(1.22); } 70% { transform: scale(0.94); } }
+@keyframes fb-wiggle { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+.fb-success { animation: fb-bounce 420ms cubic-bezier(.2,.8,.2,1); }
+.fb-warning { animation: fb-wiggle 300ms ease-in-out 2; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mesh::after, .shimmer .skeleton-block, .fb-success, .fb-warning { animation: none !important; }
+  html { scroll-behavior: auto !important; }
+}
+
+/* ------------------------------------------------------------ Leaflet */
+.leaflet-container { touch-action: pan-y !important; font: inherit; background: oklch(var(--map-bg)); }
+/* Dusk: dim + desaturate the OSM tiles toward the palette (one GPU filter on the tile pane; no invert). */
+.tiles-dark { filter: brightness(0.62) saturate(0.5) contrast(1.08) hue-rotate(-8deg); }
+.tiles-light { filter: saturate(0.75); }
+.leaflet-container.is-exploring { touch-action: none !important; }
 .leaflet-control-attribution {
-  font-size: 10px;
-  border-radius: 8px 0 0 0;
-  background: rgb(255 255 255 / 0.7) !important;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  font-size: 10px; border-radius: 8px 0 0 0;
+  background: oklch(var(--bg-1) / 0.7) !important; color: oklch(var(--fg-2)) !important;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
-.leaflet-touch .leaflet-bar {
-  border: none;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px -4px rgb(0 0 0 / 0.25);
-}
-.leaflet-interactive.resort-marker { transition: r 0.2s ease; filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.35)); }
+.leaflet-control-attribution a { color: oklch(var(--fg-1)) !important; }
+.leaflet-bar { border: none !important; border-radius: 12px !important; overflow: hidden; box-shadow: 0 6px 18px -6px oklch(0 0 0 / 0.4) !important; }
+.leaflet-bar a { background: oklch(var(--bg-1) / 0.92) !important; color: oklch(var(--fg-1)) !important; border-color: oklch(var(--fg-1) / 0.1) !important; }
 
-@media (prefers-color-scheme: dark) {
-  .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6); }
-  .leaflet-container { background: #0b1418; }
-  .leaflet-control-attribution { background: rgb(0 0 0 / 0.55) !important; color: #a1a1aa; }
-  .leaflet-control-attribution a { color: #d4d4d8; }
-  .leaflet-bar a { background: #18181b; color: #e4e4e7; border-color: #27272a; }
+/* Markers: the fill comes from CSS so colour modes follow the theme (CSS beats SVG attributes). */
+.leaflet-interactive.resort-marker { stroke: oklch(var(--bg-0)); stroke-width: 2; fill-opacity: 1; transition: fill 0.25s ease; }
+.resort-marker.t-none { fill: oklch(var(--bg-2)); stroke: oklch(var(--fg-3)); stroke-dasharray: 2 2; }
+.resort-marker.t-mint { fill: oklch(var(--mint)); } .resort-marker.t-aqua { fill: oklch(var(--aqua)); }
+.resort-marker.t-sky { fill: oklch(var(--sky)); } .resort-marker.t-butter { fill: oklch(var(--butter)); }
+.resort-marker.t-coral { fill: oklch(var(--coral)); } .resort-marker.t-lavender { fill: oklch(var(--lavender)); }
+.resort-marker.t-sand { fill: oklch(var(--sand)); } .resort-marker.t-peach { fill: oklch(var(--peach)); }
+.marker-halo { fill: none; stroke: oklch(var(--accent)); stroke-width: 3; }
+.marker-halo.is-hover { stroke: oklch(var(--fg-1) / 0.8); stroke-width: 2; }
+@media (prefers-reduced-motion: no-preference) {
+  .marker-halo.is-hover { animation: halo-pulse 1.2s ease-out infinite; }
 }
+@keyframes halo-pulse { from { stroke-opacity: 1; } to { stroke-opacity: 0.2; } }
+.airport-ring { fill: none; stroke: oklch(var(--sky) / 0.55); stroke-width: 1.5; stroke-dasharray: 5 6; }
+.coastline { stroke: oklch(var(--aqua) / 0.8); stroke-width: 1.5; fill: none; }
+.resort-label {
+  background: oklch(var(--bg-1) / 0.88) !important; color: oklch(var(--fg-1)) !important; border: 0 !important;
+  border-radius: 8px !important; padding: 1px 6px !important; font-size: 11px !important; font-weight: 600;
+  box-shadow: 0 4px 10px -4px oklch(0 0 0 / 0.5) !important; white-space: nowrap;
+}
+.resort-label::before { display: none; }
+
+/* Compact: lift Leaflet's bottom controls above the overlapping sheet edge. */
+@media (max-width: 1023px) { .leaflet-bottom { bottom: 24px; } }
+
+/* ------------------------------------------------------------ Boot skeleton (same geometry as rows, C11) */
+/* Reserves the sticky header (safe-area top + 80.75 px at the default text size; guarded by the skeleton e2e test) and the insights strip (4.4rem widgets + 8 px) so the first row lands where the real one will. */
+.boot-sheet { position: relative; margin-top: -22px; border-radius: 28px 28px 0 0; background: oklch(var(--bg-0)); padding: calc(max(8px, env(safe-area-inset-top)) + 80.75px) 10px 0; }
+.sk-insights { display: flex; gap: 8px; height: calc(4.4rem + 8px); padding-bottom: 8px; box-sizing: border-box; overflow: hidden; }
+.sk-widget { width: 13.5rem; flex: none; border-radius: 14px; }
+/* One row-height token shared by real rows, the boot skeleton and the virtualiser estimate (C11). */
+:root { --row-h: 4.75rem; }
+.row-geom { min-height: var(--row-h); }
+.skeleton-row { height: var(--row-h); box-sizing: border-box; }
+.skeleton-row { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; padding: 8px 10px 8px 12px; border-radius: 14px; background: oklch(var(--bg-1)); }
+.sk-pill { width: 40px; height: 40px; border-radius: 999px; flex: none; }
+.sk-lines { display: flex; flex: 1; flex-direction: column; gap: 6px; }
+.sk-l1 { height: 0.9rem; width: 62%; } .sk-l2 { height: 0.7rem; width: 44%; } .sk-l3 { height: 1.1rem; width: 52%; border-radius: 999px; }

@@ -62,14 +62,15 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     const touchAction = await page.locator('.leaflet-container').evaluate((el) => getComputedStyle(el).touchAction);
     expect(touchAction).toBe('pan-y');
 
-    // 40 / 60 split (±2px rounding).
-    const { mapH, listH, vh } = await page.evaluate(() => ({
-      mapH: document.querySelector('.leaflet-container').getBoundingClientRect().height,
-      listH: document.querySelector('main').getBoundingClientRect().height,
+    // Layout contract (redesign, ADR-0001): the map plane takes 46 % of the
+    // viewport and the list sheet overlaps its bottom edge by 22 px.
+    const { mapH, sheetTop, vh } = await page.evaluate(() => ({
+      mapH: document.querySelector('section[aria-label="Resort map"]').getBoundingClientRect().height,
+      sheetTop: document.querySelector('main').getBoundingClientRect().top,
       vh: window.innerHeight,
     }));
-    expect(Math.abs(mapH - 0.4 * vh - 24)).toBeLessThan(2); // +24px hidden under the sheet overlap
-    expect(Math.abs(listH - 0.6 * vh)).toBeLessThan(2);
+    expect(Math.abs(mapH - 0.46 * vh)).toBeLessThan(2);
+    expect(Math.abs(sheetTop - (mapH - 22))).toBeLessThan(2);
 
     await expectNoHorizontalScroll(page);
   });
@@ -167,7 +168,7 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     const detail = page.getByTestId('resort-detail');
     await expect(detail).toBeVisible();
 
-    // Overlay must not live inside react-window's clipping scroll container.
+    // Overlay must not live inside the virtualised list's positioned container.
     const insideList = await detail.evaluate((el) => Boolean(el.closest('[data-testid="resort-list"]')));
     expect(insideList).toBe(false);
     expect(await page.evaluate(() => window.__filterStore.getState().selectedId)).toBe(id);
