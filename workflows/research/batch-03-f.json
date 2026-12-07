@@ -8,7 +8,9 @@
         "src": [
           "https://www.wakacje.pl/opinie/hotele/reemyvera-resort-marina-h2186.html"
         ],
-        "note": "Polish listing: all inclusive, breakfast and dinner"
+        "note": "Polish listing: all inclusive, breakfast and dinner",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [],
@@ -24,7 +26,9 @@
         "src": [
           "https://www.oyster.com/egypt/hotels/titanic-palace/"
         ],
-        "note": "some food and drinks not covered"
+        "note": "some food and drinks not covered",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -78,7 +82,9 @@
           "https://www.tripadvisor.com/Hotel_Review-d583951.html",
           "https://wanderlog.com/place/details/1745187/titanic-beach-spa-and-aqua-park"
         ],
-        "note": "named in hotel title; reviews mention aquapark and wave pool"
+        "note": "named in hotel title; reviews mention aquapark and wave pool",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -150,7 +156,9 @@
           "https://www.hotels.com/ho2842544192",
           "https://www.trip.com/hotels/hurghada-hotel-detail-6260844/pharaoh-azur-resort/review.html"
         ],
-        "note": "Tripadvisor and Hotels.com give 360; Trip.com gives 43"
+        "note": "Tripadvisor and Hotels.com give 360; Trip.com gives 43",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -164,7 +172,9 @@
           "https://www.expedia.com/Hurghada-Hotels-Pharaoh-Azur-Resort.h22699695.Hotel-Information",
           "https://www.travelocity.com/es/Hurghada-Hoteles-Pharaoh-Azur-Resort.h22699695.Opiniones-Hotel"
         ],
-        "note": "two listings state 3 restaurants; all-inclusive terms vary by rate plan"
+        "note": "two listings state 3 restaurants; all-inclusive terms vary by rate plan",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -201,7 +211,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Jasmine-Palace-Resort-Spa.h9714158.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -214,7 +226,9 @@
         "src": [
           "https://www.tripadvisor.com/Hotel_Review-d6495343"
         ],
-        "note": "Tripadvisor says 5 restaurants and 7 bars; Travelocity says 6 restaurants; restaurant count omitted"
+        "note": "Tripadvisor says 5 restaurants and 7 bars; Travelocity says 6 restaurants; restaurant count omitted",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -286,7 +300,9 @@
           "https://www.travelocity.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews",
           "https://www.orbitz.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews"
         ],
-        "note": "Expedia-group feed"
+        "note": "Expedia-group feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -299,7 +315,9 @@
         "src": [
           "https://www.hotels.com/ho772992256/sunrise-romance-resort-grand-select-adults-only-sahl-hasheeh-egypt/"
         ],
-        "note": "also pool bar, lounge bar and cafe mentioned"
+        "note": "also pool bar, lounge bar and cafe mentioned",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "gym": {
         "v": true,
@@ -329,7 +347,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -342,7 +362,9 @@
         "src": [
           "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
         ],
-        "note": "listed consistently across listings; now renamed SRNTY Sahl Hasheesh"
+        "note": "listed consistently across listings; now renamed SRNTY Sahl Hasheesh",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -372,7 +394,9 @@
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/Sahl-Hasheeh-Hotels-Old-Palace-Resort-Sahl-Hasheesh.h5648551.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -386,7 +410,9 @@
           "https://www.expedia.com/Sahl-Hasheeh-Hotels-Old-Palace.h5648551.Hotel-Information",
           "https://in.hotels.com/ho424979/old-palace-resort-sahl-hasheesh-sahl-hasheeh-egypt"
         ],
-        "note": "EasyJet instead describes 2 a la carte restaurants and 5 bars with extra charges for some facilities"
+        "note": "EasyJet instead describes 2 a la carte restaurants and 5 bars with extra charges for some facilities",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,

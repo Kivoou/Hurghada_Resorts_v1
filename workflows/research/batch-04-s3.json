@@ -12,7 +12,9 @@
           "https://www.oyster.com/egypt/hotels/makadi-palace/",
           "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
         ],
-        "note": "listings differ: 511 vs 512 rooms"
+        "note": "listings differ: 511 vs 512 rooms",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -21,7 +23,9 @@
           "https://www.oyster.com/egypt/hotels/makadi-palace/",
           "https://nz.trip.com/hotels/hurghada-hotel-detail-22872727/makadi-palace-all-inclusive"
         ],
-        "note": "guests report not all food and drink is covered"
+        "note": "guests report not all food and drink is covered",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -34,7 +38,9 @@
         "src": [
           "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
         ],
-        "note": "one Booking.com listing gives 11; Thai and Mediterranean a la carte mentioned, counts not found"
+        "note": "one Booking.com listing gives 11; Thai and Mediterranean a la carte mentioned, counts not found",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -93,7 +99,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -101,7 +109,9 @@
         "src": [
           "https://redseahotels.com/resorts/makadi-bay/family-star-makadi",
           "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     }
   },
@@ -114,7 +124,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
         ],
-        "note": "listed as JAZ Soma Beach (formerly Solymar Soma Beach), Soma Bay"
+        "note": "listed as JAZ Soma Beach (formerly Solymar Soma Beach), Soma Bay",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,

@@ -15,7 +15,9 @@
         "lvl": "C",
         "src": [
           "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -24,7 +26,9 @@
           "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
           "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
         ],
-        "note": "a guest review mentions limited time windows"
+        "note": "a guest review mentions limited time windows",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -42,7 +46,9 @@
           "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
           "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
         ],
-        "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found"
+        "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -111,7 +117,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
         ],
-        "note": "other listings give no count"
+        "note": "other listings give no count",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -128,7 +136,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
         ],
-        "note": "board plan (half board) not confirmed"
+        "note": "board plan (half board) not confirmed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kite_centre": {
         "v": true,
@@ -222,7 +232,9 @@
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -240,7 +252,9 @@
           "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
           "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
         ],
-        "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed"
+        "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -248,7 +262,9 @@
         "src": [
           "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
           "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dive_centre": {
         "v": true,
@@ -332,7 +348,7 @@
           "https://www.tripadvisor.com/Hotel_Review-d638104"
         ],
         "note": "listings give 671 and 700 units",
-        "audit": "agree",
+        "audit": "unclear",
         "audited_at": "2026-12-07"
       },
       "board": {
@@ -378,7 +394,7 @@
           "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt",
           "https://holidays.eurowings.com/en-de/hotel/all-destinations/egypt/hurghada/mirage-bay-resort-and-aquapark-16351"
         ],
-        "audit": "agree",
+        "audit": "unclear",
         "audited_at": "2026-12-07"
       },
       "aqua_park": {
@@ -442,7 +458,9 @@
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/es/Sahl-Hasheeh-Hoteles-Pickalbatros-Citadel-Resort-Sahl-Hasheesh.h2173600.Opiniones-Hotel"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "Ultra All Inclusive",
@@ -453,7 +471,9 @@
         ],
         "note": "Ultra All Inclusive not confirmed; official page says \"Ultra All Inclusive\"; earlier listing said \"All Inclusive\"",
         "official": true,
-        "official_at": "2026-12-07"
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -478,7 +498,9 @@
         ],
         "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"a_la_carte\":{\"n\":2,\"ai\":\"n/a\"},\"bars\":{\"n\":11,\"ai\":\"n/a\"}})",
         "official": true,
-        "official_at": "2026-12-07"
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -490,7 +512,9 @@
         ],
         "note": "Booking.com lists an additional charge",
         "official": true,
-        "official_at": "2026-12-07"
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": false,
