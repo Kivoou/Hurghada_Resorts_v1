@@ -614,6 +614,66 @@
           "https://www.lastminute.com/hotels/egypt/makadi-bay/siva-golden-bay-makadi_hid-101113118"
         ],
         "note": "also 3 bars/lounges and 3 beach bars per listings"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -671,6 +731,46 @@
           "https://www.aldiana.com/en/reise-finden/reiseland/aegypten"
         ],
         "note": "Coraya Divers on the lagoon, house reef access"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
+      },
+      "kite_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [

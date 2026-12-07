@@ -445,12 +445,15 @@
         ]
       },
       "board": {
-        "v": "All Inclusive",
-        "lvl": "C",
+        "v": "Ultra All Inclusive",
+        "lvl": "A",
         "src": [
-          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
+          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
         ],
-        "note": "Ultra All Inclusive not confirmed"
+        "note": "Ultra All Inclusive not confirmed; official page says \"Ultra All Inclusive\"; earlier listing said \"All Inclusive\"",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -463,33 +466,63 @@
             "ai": "n/a"
           },
           "bars": {
-            "n": 11,
+            "n": 12,
             "ai": "n/a"
           }
         },
-        "lvl": "C",
-        "src": [
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
-        ],
-        "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars"
-      },
-      "kids_club": {
-        "v": true,
         "lvl": "B",
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-          "https://booking.com/hotel/eg/citadel-azur-resort.html"
+          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
         ],
-        "note": "Booking.com lists an additional charge"
+        "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"a_la_carte\":{\"n\":2,\"ai\":\"n/a\"},\"bars\":{\"n\":11,\"ai\":\"n/a\"}})",
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+          "https://booking.com/hotel/eg/citadel-azur-resort.html",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+        ],
+        "note": "Booking.com lists an additional charge",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "aqua_park": {
         "v": false,
-        "lvl": "C",
+        "lvl": "X",
         "src": [
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh"
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
         ],
-        "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park"
+        "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park; official page mentions it (may be a shared or nearby facility); official page mentions it (may be a shared or nearby facility)",
+        "alt": [
+          true
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [],

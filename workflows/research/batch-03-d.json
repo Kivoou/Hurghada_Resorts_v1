@@ -99,39 +99,68 @@
       },
       "board": {
         "v": "Ultra All Inclusive",
-        "lvl": "B",
+        "lvl": "A",
         "src": [
           "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
           "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html",
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/",
-          "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642"
+          "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642",
+          "https://www.pickalbatros.com/"
         ],
         "audit": "agree",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
           "restaurants": {
-            "n": 4,
+            "n": 30,
             "ai": "n/a"
           }
         },
-        "lvl": "B",
+        "lvl": "A",
         "src": [
           "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
-          "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort"
+          "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort",
+          "https://www.pickalbatros.com/"
         ],
-        "note": "bar count unclear in listing",
+        "note": "bar count unclear in listing; official page counts override earlier listings ({\"restaurants\":{\"n\":4,\"ai\":\"n/a\"}})",
         "audit": "agree",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada",
+          "https://www.pickalbatros.com/"
         ],
-        "note": "modern spa mentioned in review summary"
+        "note": "modern spa mentioned in review summary",
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/"
+        ],
+        "note": "official hotel page"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [

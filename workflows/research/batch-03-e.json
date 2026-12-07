@@ -18,31 +18,50 @@
             "ai": "included"
           },
           "bars": {
-            "n": 8,
+            "n": 10,
             "ai": "included"
           }
         },
-        "lvl": "C",
+        "lvl": "A",
         "src": [
           "https://www.oyster.com/?p=89368",
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+          "https://www.pickalbatros.com/destinations/hurghada"
         ],
-        "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated"
+        "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"included\"},\"bars\":{\"n\":8,\"ai\":\"included\"}})",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
-        ]
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+          "https://www.pickalbatros.com/destinations/hurghada"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+          "https://www.pickalbatros.com/destinations/hurghada"
         ],
-        "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort"
+        "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort",
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/destinations/hurghada"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [

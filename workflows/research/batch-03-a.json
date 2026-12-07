@@ -256,18 +256,48 @@
       },
       "spa": {
         "v": true,
-        "lvl": "B",
+        "lvl": "A",
         "src": [
           "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
-          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
-        ]
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "gym": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
         ]
+      },
+      "kite_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [

@@ -456,12 +456,15 @@
     "facts": {
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/ho487969/"
+          "https://www.hotels.com/ho487969/",
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
         ],
         "audit": "unclear",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -470,28 +473,74 @@
             "ai": "n/a"
           },
           "bars": {
-            "n": 3,
+            "n": 1,
             "ai": "n/a"
           }
         },
-        "lvl": "C",
+        "lvl": "B",
         "src": [
           "https://www.hotels.com/ho487969/",
-          "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information"
+          "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information",
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
         ],
-        "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed",
+        "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"bars\":{\"n\":3,\"ai\":\"n/a\"}})",
         "audit": "unclear",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
           "https://www.hotels.com/ho487969/",
-          "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661"
+          "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661",
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
         ],
         "audit": "agree",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -556,11 +605,15 @@
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"
+          "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
+          "https://primalife-egypt.com/",
+          "https://primalife-egypt.com/"
         ],
-        "note": "extra charges for some restaurants and drinks"
+        "note": "extra charges for some restaurants and drinks",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -653,13 +706,16 @@
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/es/ho3893865632/"
+          "https://www.hotels.com/es/ho3893865632/",
+          "https://www.xanaduhotels.com.tr/tr"
         ],
         "note": "listed as High Class All Inclusive",
         "audit": "unclear",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -693,10 +749,13 @@
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/es/ho3893865632/"
-        ]
+          "https://www.hotels.com/es/ho3893865632/",
+          "https://www.xanaduhotels.com.tr/tr"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
       }
     },
     "upsides": [

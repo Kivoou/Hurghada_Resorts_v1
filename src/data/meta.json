@@ -1,16 +1,16 @@
 {
-  "data_version": "2026-12-07.838393",
+  "data_version": "2026-12-07.70ce8e",
   "total": 100,
   "researched": 93,
   "done": 0,
   "coverage": {
-    "dining": 65,
+    "dining": 66,
     "sea_entry": 0,
     "renovation": 7,
-    "aqua_park": 33,
-    "kids_club": 38,
-    "dive_centre": 4,
-    "kite_centre": 2,
+    "aqua_park": 38,
+    "kids_club": 41,
+    "dive_centre": 7,
+    "kite_centre": 4,
     "ratings": 0
   }
 }

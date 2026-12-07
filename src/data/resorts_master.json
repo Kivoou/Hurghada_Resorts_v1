@@ -655,18 +655,48 @@
         },
         "spa": {
           "v": true,
-          "lvl": "B",
+          "lvl": "A",
           "src": [
             "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
-            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
-          ]
+            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "gym": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "dining": {
+          "v": {
+            "restaurants": {
+              "n": 5,
+              "ai": "n/a"
+            }
+          },
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
           ]
+        },
+        "kite_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -2702,11 +2732,11 @@
     },
     "levels": {
       "price_tier": "E",
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -2738,11 +2768,14 @@
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt"
+            "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt",
+            "https://www.azurhospitality.com/"
           ],
-          "note": "listing name says all inclusive"
+          "note": "listing name says all inclusive",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -2759,17 +2792,43 @@
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-          ]
+            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+            "https://www.azurhospitality.com/"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-          ]
+            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+            "https://www.azurhospitality.com/"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "dive_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.azurhospitality.com/"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.azurhospitality.com/"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -3633,10 +3692,33 @@
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://preferredhotels.com/hotels/egypt/serry-beach-resort"
-          ]
+            "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
+            "https://www.theserry.com/en"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.theserry.com/en"
+          ],
+          "note": "official hotel page"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.theserry.com/en"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -3966,7 +4048,7 @@
     },
     "levels": {
       "price_tier": "C",
-      "food_concept": "B",
+      "food_concept": "A",
       "beach_type": "C",
       "guest_profile": "C"
     },
@@ -3996,39 +4078,68 @@
         },
         "board": {
           "v": "Ultra All Inclusive",
-          "lvl": "B",
+          "lvl": "A",
           "src": [
             "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
             "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html",
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/",
-            "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642"
+            "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642",
+            "https://www.pickalbatros.com/"
           ],
           "audit": "agree",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
             "restaurants": {
-              "n": 4,
+              "n": 30,
               "ai": "n/a"
             }
           },
-          "lvl": "B",
+          "lvl": "A",
           "src": [
             "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
-            "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort"
+            "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort",
+            "https://www.pickalbatros.com/"
           ],
-          "note": "bar count unclear in listing",
+          "note": "bar count unclear in listing; official page counts override earlier listings ({\"restaurants\":{\"n\":4,\"ai\":\"n/a\"}})",
           "audit": "agree",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+            "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada",
+            "https://www.pickalbatros.com/"
           ],
-          "note": "modern spa mentioned in review summary"
+          "note": "modern spa mentioned in review summary",
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/"
+          ],
+          "note": "official hotel page"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -5064,31 +5175,50 @@
               "ai": "included"
             },
             "bars": {
-              "n": 8,
+              "n": 10,
               "ai": "included"
             }
           },
-          "lvl": "C",
+          "lvl": "A",
           "src": [
             "https://www.oyster.com/?p=89368",
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+            "https://www.pickalbatros.com/destinations/hurghada"
           ],
-          "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated"
+          "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"included\"},\"bars\":{\"n\":8,\"ai\":\"included\"}})",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
-          ]
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+            "https://www.pickalbatros.com/destinations/hurghada"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+            "https://www.pickalbatros.com/destinations/hurghada"
           ],
-          "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort"
+          "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort",
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/destinations/hurghada"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -7440,18 +7570,18 @@
     "ratings_status": "pending",
     "ratings_updated": null,
     "price_tier": 3,
-    "food_concept": "All Inclusive",
+    "food_concept": "Ultra All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
       "price_tier": "E",
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -7465,12 +7595,15 @@
           ]
         },
         "board": {
-          "v": "All Inclusive",
-          "lvl": "C",
+          "v": "Ultra All Inclusive",
+          "lvl": "A",
           "src": [
-            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
+            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
           ],
-          "note": "Ultra All Inclusive not confirmed"
+          "note": "Ultra All Inclusive not confirmed; official page says \"Ultra All Inclusive\"; earlier listing said \"All Inclusive\"",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7483,33 +7616,63 @@
               "ai": "n/a"
             },
             "bars": {
-              "n": 11,
+              "n": 12,
               "ai": "n/a"
             }
           },
-          "lvl": "C",
-          "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
-          ],
-          "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars"
-        },
-        "kids_club": {
-          "v": true,
           "lvl": "B",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-            "https://booking.com/hotel/eg/citadel-azur-resort.html"
+            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
           ],
-          "note": "Booking.com lists an additional charge"
+          "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"a_la_carte\":{\"n\":2,\"ai\":\"n/a\"},\"bars\":{\"n\":11,\"ai\":\"n/a\"}})",
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "src": [
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+            "https://booking.com/hotel/eg/citadel-azur-resort.html",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+          ],
+          "note": "Booking.com lists an additional charge",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "aqua_park": {
           "v": false,
-          "lvl": "C",
+          "lvl": "X",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh"
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
           ],
-          "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park"
+          "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park; official page mentions it (may be a shared or nearby facility); official page mentions it (may be a shared or nearby facility)",
+          "alt": [
+            true
+          ]
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [],
@@ -8695,11 +8858,11 @@
     },
     "levels": {
       "price_tier": "E",
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -8707,12 +8870,15 @@
       "facts": {
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/ho487969/"
+            "https://www.hotels.com/ho487969/",
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
           ],
           "audit": "unclear",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -8721,28 +8887,74 @@
               "ai": "n/a"
             },
             "bars": {
-              "n": 3,
+              "n": 1,
               "ai": "n/a"
             }
           },
-          "lvl": "C",
+          "lvl": "B",
           "src": [
             "https://www.hotels.com/ho487969/",
-            "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information"
+            "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information",
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
           ],
-          "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed",
+          "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"bars\":{\"n\":3,\"ai\":\"n/a\"}})",
           "audit": "unclear",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
             "https://www.hotels.com/ho487969/",
-            "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661"
+            "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661",
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
           ],
           "audit": "agree",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "dive_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -9056,11 +9268,11 @@
     },
     "levels": {
       "price_tier": "C",
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": "C",
       "guest_profile": "C"
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -9077,11 +9289,15 @@
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"
+            "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
+            "https://primalife-egypt.com/",
+            "https://primalife-egypt.com/"
           ],
-          "note": "extra charges for some restaurants and drinks"
+          "note": "extra charges for some restaurants and drinks",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9359,11 +9575,11 @@
     },
     "levels": {
       "price_tier": null,
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -9382,13 +9598,16 @@
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/es/ho3893865632/"
+            "https://www.hotels.com/es/ho3893865632/",
+            "https://www.xanaduhotels.com.tr/tr"
           ],
           "note": "listed as High Class All Inclusive",
           "audit": "unclear",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9422,10 +9641,13 @@
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/es/ho3893865632/"
-          ]
+            "https://www.hotels.com/es/ho3893865632/",
+            "https://www.xanaduhotels.com.tr/tr"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -10626,18 +10848,18 @@
     "ratings_status": "pending",
     "ratings_updated": null,
     "price_tier": 2,
-    "food_concept": null,
+    "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
       "price_tier": "E",
-      "food_concept": null,
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -10663,6 +10885,66 @@
             "https://www.lastminute.com/hotels/egypt/makadi-bay/siva-golden-bay-makadi_hid-101113118"
           ],
           "note": "also 3 bars/lounges and 3 beach bars per listings"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "dive_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -10723,18 +11005,18 @@
     "ratings_status": "pending",
     "ratings_updated": null,
     "price_tier": null,
-    "food_concept": null,
+    "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
       "price_tier": null,
-      "food_concept": null,
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -10772,6 +11054,46 @@
             "https://www.aldiana.com/en/reise-finden/reiseland/aegypten"
           ],
           "note": "Coraya Divers on the lagoon, house reef access"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
+        },
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
+        },
+        "kite_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [

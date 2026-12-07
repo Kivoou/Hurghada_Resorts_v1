@@ -28,11 +28,14 @@
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt"
+          "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt",
+          "https://www.azurhospitality.com/"
         ],
-        "note": "listing name says all inclusive"
+        "note": "listing name says all inclusive",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -49,17 +52,43 @@
       },
       "kids_club": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-        ]
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+          "https://www.azurhospitality.com/"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-        ]
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+          "https://www.azurhospitality.com/"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.azurhospitality.com/"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.azurhospitality.com/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -556,10 +585,33 @@
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://preferredhotels.com/hotels/egypt/serry-beach-resort"
-        ]
+          "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
+          "https://www.theserry.com/en"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.theserry.com/en"
+        ],
+        "note": "official hotel page"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.theserry.com/en"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [

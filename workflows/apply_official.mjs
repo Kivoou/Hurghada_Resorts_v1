@@ -7,6 +7,14 @@ import { applyOfficial } from './lib/official.mjs';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), 'research');
 const report = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+// Sources must be https. An http page is only usable if its https twin answers; otherwise it cannot be cited.
+for (const [ref, entry] of Object.entries(report)) {
+  if (!entry.page?.startsWith('http://')) continue;
+  const secure = entry.page.replace(/^http:/, 'https:');
+  const ok = await fetch(secure, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'Mozilla/5.0' } }).then((r) => r.ok).catch(() => false);
+  if (ok) entry.page = secure;
+  else { console.error(`skip ${entry.name}: ${entry.page} has no working https version`); delete entry.facts; }
+}
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
 const batches = Object.fromEntries(files.map((f) => [f, JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))]));
 const NEW = 'batch-05-official.json';
