@@ -56,7 +56,7 @@ export function displayName(tags) {
   const name = tags.name?.trim();
   return name && /[A-Za-z]/.test(name) && !ARABIC.test(name) ? name : null;
 }
-const normaliseName = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+export const normaliseName = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
 /**
  * @param {{hotels: object[], coastline: number[][][]}} snapshot

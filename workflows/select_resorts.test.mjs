@@ -1,7 +1,7 @@
 // Offline tests for the selection rules with a synthetic snapshot.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { RULES, displayName, selectResorts, zoneFor } from './select_resorts.mjs';
+import { RULES, displayName, normaliseName, selectResorts, zoneFor } from './select_resorts.mjs';
 
 // Straight north–south coastline along lng 33.90.
 const coastline = [[[26.7, 33.9], [27.45, 33.9]]];
@@ -79,4 +79,9 @@ test('result exposes every hotel (enriched) so pinned resorts can be kept even i
   assert.deepEqual(selected.map((s) => s.name), ['Good Resort']);
   const inland = all.find((h) => h.name === 'Inland Resort');
   assert.ok(inland.coastDistanceM > 1000 && inland.center.lat);
+});
+
+test('normaliseName ignores case, accents and punctuation (used to follow re-mapped resorts)', () => {
+  assert.equal(normaliseName('La Pacha Resort'), normaliseName('LA PACHA  resort'));
+  assert.equal(normaliseName('Mövenpick Resort & Spa'), normaliseName('Movenpick Resort Spa'));
 });
