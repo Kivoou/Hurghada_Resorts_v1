@@ -35,7 +35,12 @@ export function haversineMetres(a, b) {
 
 async function getJson(fetchImpl, url, init) {
   const res = await fetchImpl(url, init);
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${new URL(url).host}${new URL(url).pathname}`);
+  if (!res.ok) {
+    // Include the API's own explanation (never the URL query, which can hold a key).
+    let detail = '';
+    try { const body = await res.json(); detail = body?.error?.message ?? body?.error?.status ?? ''; } catch { /* body not JSON */ }
+    throw new Error(`HTTP ${res.status} for ${new URL(url).host}${new URL(url).pathname}${detail ? `: ${String(detail).slice(0, 200)}` : ''}`);
+  }
   return res.json();
 }
 
@@ -158,7 +163,8 @@ if (isCli) {
   const dryRun = process.argv.includes('--dry-run');
   const only = arg('only');
   const limit = arg('limit') ? Number(arg('limit')) : undefined;
-  const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]]));
+  // trim: a secret pasted with a trailing newline/space is a common cause of "API key not valid"
+  const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]?.trim()]));
   const seed = JSON.parse(fs.readFileSync(RESORTS_PATH, 'utf8'));
   const existing = fs.existsSync(RATINGS_PATH) ? JSON.parse(fs.readFileSync(RATINGS_PATH, 'utf8')) : {};
 
