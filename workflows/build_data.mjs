@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /**
- * Build src/data/resorts_master.json from curated inputs:
- *   workflows/resorts_seed.json        real resorts: OSM location + curated tags + sources
- *   workflows/ratings.json             platform ratings written by fetch_ratings.mjs (may be {})
- *   workflows/holidaycheck_manual.json HolidayCheck values entered by hand (no public API)
+ * Build src/data/resorts_master.json and SELECTION.md.
  *
- * Zone is derived from latitude, never hand-assigned. Ratings stay null until
- * fetched: real hotel names are never paired with invented numbers.
- * Output is validated against schema/resort.schema.json; any violation → exit 1.
+ *   1. Select resorts by fixed rules from the OSM snapshot      (select_resorts.mjs)
+ *   2. Overlay curated tags + sources where a resort matches     (workflows/curated_tags.json)
+ *   3. Merge platform ratings keyed by OSM element               (workflows/ratings.json,
+ *                                                                  workflows/holidaycheck_manual.json)
+ *   4. Validate against schema/resort.schema.json — any violation → exit 1
  *
+ * Unknown values stay null: no invented tags or ratings.
  * Usage: node workflows/build_data.mjs
  */
 import fs from 'node:fs';
@@ -16,6 +16,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { computeCompositeScore } from '../src/scoring.js';
 import { validate } from './lib/validate.mjs';
+import { RULES, loadSnapshot, selectResorts } from './select_resorts.mjs';
+import { sharesDistinctiveWord } from './lib/names.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (rel, fallback) => {
@@ -24,35 +26,44 @@ const readJson = (rel, fallback) => {
 };
 
 const schema = readJson('schema/resort.schema.json');
-const seed = readJson('workflows/resorts_seed.json');
+const curated = readJson('workflows/curated_tags.json', []);
 const fetched = readJson('workflows/ratings.json', {});
 const holidayCheck = readJson('workflows/holidaycheck_manual.json', {});
 const OUT_PATH = path.join(ROOT, 'src/data/resorts_master.json');
+const REPORT_PATH = path.join(ROOT, 'SELECTION.md');
 
-/** Latitude bands (north → south) along the Red Sea coast. */
-const ZONE_BANDS = [
-  { minLat: 27.33, zone: 'El Gouna' },
-  { minLat: 27.235, zone: 'Hurghada North' },
-  { minLat: 27.17, zone: 'Hurghada Downtown' },
-  { minLat: 27.08, zone: 'Hurghada South' },
-  { minLat: 27.005, zone: 'Sahl Hasheesh' },
-  { minLat: 26.95, zone: 'Makadi Bay' },
-  { minLat: 26.82, zone: 'Soma Bay' },
-  { minLat: -90, zone: 'Safaga' },
-];
-const zoneFor = ({ lat }) => ZONE_BANDS.find((b) => lat >= b.minLat).zone;
+const CURATED_MATCH_M = 150;
+const metres = (a, b) => Math.hypot((a.lat - b.lat) * 111_320, (a.lng - b.lng) * 111_320 * Math.cos((27 * Math.PI) / 180));
+const insideBounds = (pt, b, padDeg = 0.0005) =>
+  b && pt.lat >= b.south - padDeg && pt.lat <= b.north + padDeg && pt.lng >= b.west - padDeg && pt.lng <= b.east + padDeg;
+
+
+/**
+ * Curated entry for a selected resort: the same OSM element, or — nearby
+ * (inside its site or ≤ 150 m) AND sharing a distinctive name word. Location
+ * alone is not enough: large sites contain their neighbours' points.
+ */
+function matchCurated(resort, used) {
+  const candidates = curated
+    .filter((c) => !used.has(c))
+    .filter((c) => c.osm_ref === resort.osm_ref
+      || ((insideBounds(c.geo, resort.bounds) || metres(c.geo, resort.center) <= CURATED_MATCH_M) && sharesDistinctiveWord(c.name, resort.name)))
+    .sort((a, b) => (b.osm_ref === resort.osm_ref) - (a.osm_ref === resort.osm_ref) || metres(a.geo, resort.center) - metres(b.geo, resort.center));
+  return candidates[0] ?? null;
+}
 
 const TAG_FIELDS = ['price_tier', 'food_concept', 'beach_type', 'guest_profile'];
-function tagsConfidence(sources) {
-  const covered = new Set(sources.map((s) => s.field)).size;
+function tagsConfidence(entry) {
+  if (!entry) return 'untagged';
+  const covered = new Set(entry.sources.map((s) => s.field)).size;
   if (covered === 0) return 'estimated';
   return covered === TAG_FIELDS.length ? 'sourced' : 'partly_sourced';
 }
 
-function buildRatings(id) {
-  const g = fetched[id]?.google;
-  const t = fetched[id]?.ta;
-  const h = holidayCheck[id];
+function buildRatings(osmRef) {
+  const g = fetched[osmRef]?.google;
+  const t = fetched[osmRef]?.ta;
+  const h = holidayCheck[osmRef];
   const ratings = {
     google_rating: g?.rating ?? null, google_count: g?.count ?? null,
     hc_rating: h?.rating ?? null, hc_count: h?.count ?? null,
@@ -68,27 +79,42 @@ function buildRatings(id) {
   };
 }
 
-const resorts = seed.map((entry) => ({
-  id: entry.id,
-  name: entry.name,
-  zone: zoneFor(entry.geo),
-  osm_ref: entry.osm_ref,
-  geo: entry.geo,
-  ...buildRatings(entry.id),
-  price_tier: entry.price_tier,
-  food_concept: entry.food_concept,
-  decision_tags: entry.decision_tags,
-  tags_confidence: tagsConfidence(entry.sources),
-  sources: entry.sources,
-}));
+// ------------------------------------------------------------------ build
+const snapshot = loadSnapshot();
+const { selected, steps, zoneCandidates } = selectResorts(snapshot);
+const used = new Set();
 
-const ids = new Set();
-const violations = resorts.flatMap((r) => {
-  const errs = validate(r, schema).map((e) => `${r.id} ${e}`);
-  if (ids.has(r.id)) errs.push(`${r.id} duplicate id`);
-  ids.add(r.id);
-  return errs;
+const matches = [];
+const resorts = selected.map((s, i) => {
+  const tags = matchCurated(s, used);
+  if (tags) {
+    used.add(tags);
+    matches.push({ curated: tags.name, selected: s.name, how: tags.osm_ref === s.osm_ref ? 'same OSM element' : 'nearby + name' });
+  }
+  return {
+    id: `hrg-${String(i + 1).padStart(3, '0')}`,
+    name: s.name,
+    zone: s.zone,
+    osm_ref: s.osm_ref,
+    geo: { lat: s.center.lat, lng: s.center.lng },
+    stars: s.stars,
+    selection: {
+      coast_distance_m: Math.round(s.coastDistanceM),
+      footprint_ha: s.footprintHa == null ? null : Math.round(s.footprintHa * 10) / 10,
+      zone_rank: s.zoneRank,
+      zone_candidates: zoneCandidates[s.zone],
+    },
+    ...buildRatings(s.osm_ref),
+    price_tier: tags?.price_tier ?? null,
+    food_concept: tags?.food_concept ?? null,
+    decision_tags: tags?.decision_tags ?? { beach_type: null, guest_profile: [] },
+    tags_confidence: tagsConfidence(tags),
+    sources: tags?.sources ?? [],
+  };
 });
+
+const violations = resorts.flatMap((r) => validate(r, schema).map((e) => `${r.id} ${e}`));
+if (new Set(resorts.map((r) => r.osm_ref)).size !== resorts.length) violations.push('duplicate osm_ref');
 if (violations.length) {
   console.error(`✗ ${violations.length} schema violation(s):\n  ${violations.join('\n  ')}`);
   process.exit(1);
@@ -97,8 +123,54 @@ if (violations.length) {
 fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
 fs.writeFileSync(OUT_PATH, `${JSON.stringify(resorts, null, 2)}\n`);
 
+// ------------------------------------------------------------ SELECTION.md
+const unusedCurated = curated.filter((c) => !used.has(c)).map((c) => c.name);
+const byZone = Object.groupBy(resorts, (r) => r.zone);
+const report = `# Resort selection
+
+_Generated by \`npm run data\` from the OpenStreetMap snapshot of ${snapshot.meta.fetched_at} (${snapshot.meta.source}). Do not edit by hand._
+
+Every resort in the app passes the same rules. Nothing is hand-picked.
+Rules live in \`workflows/select_resorts.mjs\` (\`RULES\`).
+
+## Rules and how many entries remain after each
+
+| Step | Rule | Remaining | Removed |
+|---|---|---:|---:|
+${steps.map((s, i) => `| ${i} | ${s.rule} | ${s.remaining} | ${s.removed.length} |`).join('\n')}
+
+Ranking (R7) uses the size of the resort's site from its OSM outline (bounding box) as a stand-in
+for resort size until review counts are available. Point-only entries without an outline rank
+after outlined ones, by star rating.
+
+## Selected resorts (${resorts.length})
+
+${Object.entries(byZone).map(([zone, list]) => `### ${zone} — ${list.length} of ${zoneCandidates[zone]} candidates
+
+| # | Resort | Site | To coast | Stars | Tags |
+|---:|---|---:|---:|---:|---|
+${[...list].sort((a, b) => a.selection.zone_rank - b.selection.zone_rank).map((r) => `| ${r.selection.zone_rank} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${r.tags_confidence} |`).join('\n')}`).join('\n\n')}
+
+## Curated tags applied (${matches.length})
+
+| Curated entry | Applied to | Match |
+|---|---|---|
+${matches.map((m) => `| ${m.curated} | ${m.selected} | ${m.how} |`).join('\n')}
+
+## Curated tags not used (${unusedCurated.length})
+
+These resorts have curated tags in \`workflows/curated_tags.json\` but did not pass the rules
+(or are not tagged as a hotel in OSM). Their tags are kept for when the rules change.
+
+${unusedCurated.map((n) => `- ${n}`).join('\n')}
+
+Data © OpenStreetMap contributors, ODbL.
+`;
+fs.writeFileSync(REPORT_PATH, report);
+
 const countBy = (fn) => resorts.reduce((acc, r) => ((acc[fn(r)] = (acc[fn(r)] ?? 0) + 1), acc), {});
-console.log(`✓ ${resorts.length} resorts → ${path.relative(ROOT, OUT_PATH)} (schema-valid)`);
+console.log(`✓ ${resorts.length} resorts → ${path.relative(ROOT, OUT_PATH)} (schema-valid) · rules: ${RULES.perZone}/zone`);
 console.log('  zones  :', countBy((r) => r.zone));
-console.log('  ratings:', countBy((r) => r.ratings_status));
 console.log('  tags   :', countBy((r) => r.tags_confidence));
+console.log('  ratings:', countBy((r) => r.ratings_status));
+console.log(`  report : SELECTION.md (${unusedCurated.length} curated entries unused)`);

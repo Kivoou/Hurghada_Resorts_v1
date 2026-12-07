@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { motion, useDragControls } from 'framer-motion';
-import { Clock, ExternalLink, MapPin, Utensils, Wallet, Waves, X } from 'lucide-react';
+import { Clock, ExternalLink, ListChecks, MapPin, Utensils, Wallet, Waves, X } from 'lucide-react';
 import { ScoreBadge } from './ScoreBadge';
 import { Chip } from './Chip';
 import { RESORTS_BY_ID, useFilterStore } from '../store/useFilterStore';
@@ -15,6 +15,7 @@ const CONFIDENCE_COPY = {
   sourced: 'All tags backed by sources',
   partly_sourced: 'Some tags backed by sources; others estimated',
   estimated: 'Tags are editorial estimates, not yet sourced',
+  untagged: 'No curated tags yet: price, board, beach and guest type are unknown',
 };
 
 const hostOf = (url) => new URL(url).host.replace(/^www\./, '');
@@ -25,7 +26,7 @@ function Fact({ icon: Icon, label, value, estimated }) {
     <div className="min-w-0 rounded-2xl bg-zinc-900/[0.04] p-3 dark:bg-white/[0.06]">
       <dt className="flex items-center gap-1.5 text-[12px] font-medium text-zinc-500">
         <Icon className="size-3.5" aria-hidden="true" /> {label}
-        {estimated && <span className="ml-auto text-[10px] uppercase tracking-wide text-zinc-400" title="Estimate, not yet sourced">est.</span>}
+        {estimated && value !== 'Unknown' && <span className="ml-auto text-[10px] uppercase tracking-wide text-zinc-400" title="Estimate, not yet sourced">est.</span>}
       </dt>
       <dd className="mt-1 truncate text-[15px] font-semibold">{value}</dd>
     </div>
@@ -56,7 +57,8 @@ export function ResortDetail({ resortId }) {
   const tone = scoreTone(resort.composite_score);
   const platforms = platformBreakdown(resort);
   const totalReviews = platforms.reduce((n, p) => n + p.count, 0);
-  const beach = BEACH_TYPES[tags.beach_type];
+  const beach = tags.beach_type ? BEACH_TYPES[tags.beach_type] : null;
+  const { selection } = resort;
   const sourcedFields = new Set(resort.sources.map((s) => s.field));
   const isEstimated = (field) => !sourcedFields.has(field);
 
@@ -170,21 +172,34 @@ export function ResortDetail({ resortId }) {
             </section>
 
             <dl className="mt-6 grid grid-cols-2 gap-2.5">
-              <Fact icon={Wallet} label="Price" value={`${priceLabel(resort.price_tier)} · ${PRICE_WORDS[resort.price_tier]}`} estimated={isEstimated('price_tier')} />
-              <Fact icon={Utensils} label="Board" value={resort.food_concept} estimated={isEstimated('food_concept')} />
-              <Fact icon={beach.icon ?? Waves} label="Beach" value={beach.label} estimated={isEstimated('beach_type')} />
+              <Fact icon={Wallet} label="Price" estimated={isEstimated('price_tier')}
+                value={resort.price_tier != null ? `${priceLabel(resort.price_tier)} · ${PRICE_WORDS[resort.price_tier]}` : 'Unknown'} />
+              <Fact icon={Utensils} label="Board" value={resort.food_concept ?? 'Unknown'} estimated={isEstimated('food_concept')} />
+              <Fact icon={beach?.icon ?? Waves} label="Beach" value={beach?.label ?? 'Unknown'} estimated={isEstimated('beach_type')} />
               <Fact icon={MapPin} label="Area" value={resort.zone} />
             </dl>
 
             <h3 className="mb-2 mt-6 flex items-center text-[12px] font-semibold uppercase tracking-[0.08em] text-zinc-500">
               Ideal for
-              {isEstimated('guest_profile') && <span className="ml-2 text-[10px] font-medium normal-case tracking-normal text-zinc-400">est.</span>}
+              {isEstimated('guest_profile') && tags.guest_profile.length > 0 && <span className="ml-2 text-[10px] font-medium normal-case tracking-normal text-zinc-400">est.</span>}
             </h3>
             <div className="flex flex-wrap gap-1.5">
               {tags.guest_profile.map((p) => (
                 <Chip key={p} icon={GUEST_PROFILES[p].icon} label={GUEST_PROFILES[p].label} className="h-8 px-3 text-[13px]" />
               ))}
+              {tags.guest_profile.length === 0 && <span className="text-[14px] text-zinc-400">Not yet tagged</span>}
             </div>
+
+            <section data-testid="selection-reason" aria-label="Why this resort is listed" className="mt-6">
+              <h3 className="mb-2 flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.08em] text-zinc-500">
+                <ListChecks className="size-3.5" aria-hidden="true" /> Why it’s listed
+              </h3>
+              <ul className="space-y-1 text-[14px] text-zinc-600 dark:text-zinc-300">
+                <li>Beachfront: {selection.coast_distance_m} m from the coastline</li>
+                <li>{selection.footprint_ha != null ? `Site size: ${selection.footprint_ha} ha` : `No site outline; ${resort.stars}★ in OpenStreetMap`}</li>
+                <li>#{selection.zone_rank} by size of {selection.zone_candidates} qualifying resorts in {resort.zone}</li>
+              </ul>
+            </section>
 
             <section data-testid="sources" aria-label="Sources" className="mt-6">
               <h3 className="mb-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-zinc-500">Sources</h3>

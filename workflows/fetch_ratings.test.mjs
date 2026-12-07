@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fetchAll, fetchGoogle, fetchTripadvisor, haversineMetres } from './fetch_ratings.mjs';
 
-const RESORT = { id: 'hrg-001', name: 'Test Resort', geo: { lat: 27.0, lng: 33.9 } };
+const RESORT = { id: 'hrg-001', osm_ref: 'way/1', name: 'Test Resort', geo: { lat: 27.0, lng: 33.9 } };
 const json = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 
 test('haversine: ~111 km per degree of latitude', () => {
@@ -48,12 +48,12 @@ test('tripadvisor: search (miles) then details', async () => {
 });
 
 test('fetchAll: keeps existing data on HTTP failure and reports it', async () => {
-  const existing = { 'hrg-001': { google: { rating: 4.1, count: 10 } } };
+  const existing = { 'way/1': { google: { rating: 4.1, count: 10 } } };
   const { ratings, summary } = await fetchAll({
     seed: [RESORT], existing, keys: { google: 'k' }, gapMs: 0, log: () => {},
     fetchImpl: async () => json({ error: 'quota' }, 429),
   });
-  assert.equal(ratings['hrg-001'].google.rating, 4.1);
+  assert.equal(ratings['way/1'].google.rating, 4.1);
   assert.deepEqual(summary.google, { matched: 0, unmatched: 0, failed: 1 });
 });
 

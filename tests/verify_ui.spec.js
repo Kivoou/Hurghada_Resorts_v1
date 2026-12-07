@@ -84,8 +84,8 @@ test.describe('Hurghada resorts — iPhone verification', () => {
 
     const state = await storeState(page);
     expect(state.filters.beachTypes).toEqual(['house_reef']);
-    expect(state.results.length).toBeGreaterThan(0);
-    expect(state.results.length).toBeLessThan(TOTAL);
+    // Expected count derived from the data, so a data refresh can't break this test.
+    expect(state.results.length).toBe(RESORTS.filter((r) => r.decision_tags.beach_type === 'house_reef').length);
     expect(state.results.every((r) => r.decision_tags.beach_type === 'house_reef')).toBe(true);
 
     await page.getByTestId('show-results').click();
@@ -109,7 +109,9 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     await expect(page.getByTestId('intent-row')).toContainText('House reef');
 
     const state = await storeState(page);
-    expect(state.results.length).toBeGreaterThan(0);
+    const expected = RESORTS.filter((r) => r.decision_tags.beach_type === 'house_reef'
+      && [1, 2].includes(r.price_tier) && r.decision_tags.guest_profile.includes('family'));
+    expect(state.results.map((r) => r.id).sort()).toEqual(expected.map((r) => r.id).sort());
     expect(state.intents).toMatchObject({ guestProfiles: ['family'], beachTypes: ['house_reef'], priceTiers: [1, 2] });
     for (const r of state.results) {
       expect(r.decision_tags.beach_type).toBe('house_reef');
@@ -125,10 +127,14 @@ test.describe('Hurghada resorts — iPhone verification', () => {
 
   test('fuzzy name search tolerates typos', async ({ page }) => {
     await page.getByTestId('island-trigger').click();
-    await page.getByTestId('search-input').fill('kempinsky');
+    // Pick a resort with a long word that appears in no other name, then drop one letter.
+    const word = (r) => r.name.split(/\s+/).filter((w) => /^[A-Za-z]{7,}$/.test(w)).sort((a, b) => b.length - a.length)[0];
+    const target = RESORTS.find((r) => word(r) && RESORTS.filter((o) => o.name.toLowerCase().includes(word(r).toLowerCase())).length === 1);
+    expect(target, 'a resort with a distinctive long word').toBeTruthy();
+    const typo = word(target).slice(0, 3) + word(target).slice(4); // e.g. "Arabesque" → "Araesque"
+    await page.getByTestId('search-input').fill(typo.toLowerCase());
     const { results } = await storeState(page);
-    expect(results.length).toBeGreaterThan(0);
-    expect(results[0].name).toBe('Kempinski Hotel Soma Bay');
+    expect(results.slice(0, 3).map((r) => r.id)).toContain(target.id);
   });
 
   test('impossible filter combo shows empty state and recovers', async ({ page }) => {
@@ -144,8 +150,10 @@ test.describe('Hurghada resorts — iPhone verification', () => {
   test('sort select reorders results', async ({ page }) => {
     await page.getByTestId('sort-select').selectOption('price');
     const { results } = await storeState(page);
+    // Known prices ascending, unknown (null) prices last.
     const tiers = results.map((r) => r.price_tier);
-    expect(tiers).toEqual([...tiers].sort((a, b) => a - b));
+    const known = tiers.filter((t) => t != null);
+    expect(tiers).toEqual([...known.sort((a, b) => a - b), ...tiers.filter((t) => t == null)]);
     const firstCardId = await page.getByTestId('resort-card').first().getAttribute('data-resort-id');
     expect(firstCardId).toBe(results[0].id);
   });
@@ -172,6 +180,9 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     expect(box.x).toBeGreaterThanOrEqual(0);
     expect(box.x + box.width).toBeLessThanOrEqual(vw);
     await expectNoHorizontalScroll(page);
+
+    // Rule-based selection is explained for every resort.
+    await expect(detail.getByTestId('selection-reason')).toContainText('from the coastline');
 
     // Real-data provenance: sources + OSM link always shown.
     await expect(detail.getByTestId('sources')).toBeVisible();
@@ -205,5 +216,19 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     const { results } = await storeState(page);
     const firstNull = results.findIndex((r) => r.composite_score == null);
     if (firstNull >= 0) expect(results.slice(firstNull).every((r) => r.composite_score == null)).toBe(true);
+  });
+
+  test('untagged resorts say so instead of showing invented tags', async ({ page }) => {
+    const untagged = RESORTS.find((r) => r.tags_confidence === 'untagged');
+    test.skip(!untagged, 'every resort is tagged');
+    await page.getByTestId('island-trigger').click();
+    await page.getByTestId('search-input').fill(untagged.name);
+    await page.getByTestId('show-results').click();
+    const card = page.locator(`[data-resort-id="${untagged.id}"]`);
+    await expect(card).toContainText('Not yet tagged');
+    await card.click();
+    const detail = page.getByTestId('resort-detail');
+    await expect(detail).toContainText('Unknown');
+    await expect(detail.getByTestId('sources')).toContainText('No curated tags yet');
   });
 });

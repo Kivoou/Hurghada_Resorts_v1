@@ -71,8 +71,8 @@ export function computeMatchScore(resort, prefs) {
   if (prefs.zones.length) fit.push(prefs.zones.includes(resort.zone) ? 1 : 0);
   if (prefs.foodConcepts.length) fit.push(prefs.foodConcepts.includes(resort.food_concept) ? 1 : 0);
   if (prefs.priceTiers.length) {
-    const distance = Math.min(...prefs.priceTiers.map((tier) => Math.abs(tier - resort.price_tier)));
-    fit.push(1 - distance / 3);
+    if (resort.price_tier == null) fit.push(0);
+    else fit.push(1 - Math.min(...prefs.priceTiers.map((tier) => Math.abs(tier - resort.price_tier))) / 3);
   }
   if (prefs.guestProfiles.length) {
     const hits = prefs.guestProfiles.filter((p) => tags.guest_profile.includes(p)).length;

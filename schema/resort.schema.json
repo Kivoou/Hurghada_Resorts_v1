@@ -2,69 +2,293 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://hurghada-resorts.local/schema/resort.schema.json",
   "title": "Resort",
-  "description": "Real resort. Location from OpenStreetMap; decision tags curated (see sources); ratings null until fetched from platform APIs.",
+  "description": "Resort selected by fixed rules from OpenStreetMap (see SELECTION.md). Tags curated where available (see sources), else null. Ratings null until fetched.",
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "id", "name", "zone", "osm_ref", "geo",
-    "google_rating", "google_count",
-    "hc_rating", "hc_count",
-    "ta_rating", "ta_count",
-    "composite_score", "ratings_status", "ratings_updated",
-    "price_tier", "food_concept",
-    "decision_tags", "tags_confidence", "sources"
+    "id",
+    "name",
+    "zone",
+    "osm_ref",
+    "geo",
+    "selection",
+    "stars",
+    "google_rating",
+    "google_count",
+    "hc_rating",
+    "hc_count",
+    "ta_rating",
+    "ta_count",
+    "composite_score",
+    "ratings_status",
+    "ratings_updated",
+    "price_tier",
+    "food_concept",
+    "decision_tags",
+    "tags_confidence",
+    "sources"
   ],
   "properties": {
-    "id":              { "type": "string", "pattern": "^hrg-[0-9]{3}$" },
-    "name":            { "type": "string", "minLength": 1 },
-    "zone":            { "type": "string", "enum": ["El Gouna", "Hurghada North", "Hurghada Downtown", "Hurghada South", "Sahl Hasheesh", "Makadi Bay", "Soma Bay", "Safaga"] },
-    "osm_ref":         { "type": "string", "pattern": "^(node|way|relation)/[0-9]+$", "description": "OpenStreetMap element the coordinates come from" },
+    "id": {
+      "type": "string",
+      "pattern": "^hrg-[0-9]{3}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "zone": {
+      "type": "string",
+      "enum": [
+        "El Gouna",
+        "Hurghada North",
+        "Hurghada Downtown",
+        "Hurghada South",
+        "Sahl Hasheesh",
+        "Makadi Bay",
+        "Soma Bay",
+        "Safaga"
+      ]
+    },
+    "osm_ref": {
+      "type": "string",
+      "pattern": "^(node|way|relation)/[0-9]+$",
+      "description": "OpenStreetMap element the coordinates come from"
+    },
     "geo": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["lat", "lng"],
+      "required": [
+        "lat",
+        "lng"
+      ],
       "description": "WGS84 position (OpenStreetMap, ODbL)",
       "properties": {
-        "lat": { "type": "number", "minimum": 26.5, "maximum": 27.6 },
-        "lng": { "type": "number", "minimum": 33.5, "maximum": 34.2 }
-      }
-    },
-    "google_rating":   { "type": ["number", "null"], "minimum": 1, "maximum": 5 },
-    "google_count":    { "type": ["integer", "null"], "minimum": 0 },
-    "hc_rating":       { "type": ["number", "null"], "minimum": 1, "maximum": 6, "description": "HolidayCheck scale 1-6" },
-    "hc_count":        { "type": ["integer", "null"], "minimum": 0 },
-    "ta_rating":       { "type": ["number", "null"], "minimum": 1, "maximum": 5, "description": "Tripadvisor scale 1-5" },
-    "ta_count":        { "type": ["integer", "null"], "minimum": 0 },
-    "composite_score": { "type": ["number", "null"], "minimum": 0, "maximum": 100, "description": "null until at least one platform rating exists" },
-    "ratings_status":  { "type": "string", "enum": ["pending", "partial", "complete"] },
-    "ratings_updated": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
-    "price_tier":      { "type": "integer", "minimum": 1, "maximum": 4, "description": "1=budget … 4=luxury" },
-    "food_concept":    { "type": "string", "enum": ["All Inclusive", "Ultra All Inclusive", "Half Board", "Full Board", "Bed & Breakfast"] },
-    "decision_tags": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["beach_type", "guest_profile"],
-      "properties": {
-        "beach_type":    { "type": "string", "enum": ["sandy", "house_reef", "lagoon", "pontoon", "mixed"] },
-        "guest_profile": {
-          "type": "array",
-          "minItems": 1,
-          "uniqueItems": true,
-          "items": { "type": "string", "enum": ["family", "couples", "adults_only", "divers", "kitesurfers", "budget"] }
+        "lat": {
+          "type": "number",
+          "minimum": 26.5,
+          "maximum": 27.6
+        },
+        "lng": {
+          "type": "number",
+          "minimum": 33.5,
+          "maximum": 34.2
         }
       }
     },
-    "tags_confidence": { "type": "string", "enum": ["sourced", "partly_sourced", "estimated"], "description": "How many of price/board/beach/guest tags are backed by a source" },
+    "stars": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 5,
+      "description": "OSM stars tag"
+    },
+    "selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coast_distance_m",
+        "footprint_ha",
+        "zone_rank",
+        "zone_candidates"
+      ],
+      "description": "Why this resort passed the selection rules",
+      "properties": {
+        "coast_distance_m": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "footprint_ha": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "zone_rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "zone_candidates": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "google_rating": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 5
+    },
+    "google_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "hc_rating": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 6,
+      "description": "HolidayCheck scale 1-6"
+    },
+    "hc_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "ta_rating": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 5,
+      "description": "Tripadvisor scale 1-5"
+    },
+    "ta_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "composite_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "null until at least one platform rating exists"
+    },
+    "ratings_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "partial",
+        "complete"
+      ]
+    },
+    "ratings_updated": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "price_tier": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 4,
+      "description": "1=budget … 4=luxury"
+    },
+    "food_concept": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "All Inclusive",
+        "Ultra All Inclusive",
+        "Half Board",
+        "Full Board",
+        "Bed & Breakfast",
+        null
+      ]
+    },
+    "decision_tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "beach_type",
+        "guest_profile"
+      ],
+      "properties": {
+        "beach_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "sandy",
+            "house_reef",
+            "lagoon",
+            "pontoon",
+            "mixed",
+            null
+          ]
+        },
+        "guest_profile": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "family",
+              "couples",
+              "adults_only",
+              "divers",
+              "kitesurfers",
+              "budget"
+            ]
+          }
+        }
+      }
+    },
+    "tags_confidence": {
+      "type": "string",
+      "enum": [
+        "sourced",
+        "partly_sourced",
+        "estimated",
+        "untagged"
+      ],
+      "description": "How many of price/board/beach/guest tags are backed by a source"
+    },
     "sources": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["url", "field", "claim"],
+        "required": [
+          "url",
+          "field",
+          "claim"
+        ],
         "properties": {
-          "url":   { "type": "string", "pattern": "^https://" },
-          "field": { "type": "string", "enum": ["price_tier", "food_concept", "beach_type", "guest_profile"] },
-          "claim": { "type": "string", "minLength": 1 }
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "field": {
+            "type": "string",
+            "enum": [
+              "price_tier",
+              "food_concept",
+              "beach_type",
+              "guest_profile"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     }
