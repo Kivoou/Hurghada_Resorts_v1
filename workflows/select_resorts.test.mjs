@@ -53,12 +53,21 @@ test('each rule removes what it should', () => {
   assert.deepEqual(removed.R5, ['Good Resort Annex']);
 });
 
-test('R7 keeps the largest N per zone, ranked', () => {
-  const hotels = Array.from({ length: RULES.perZone + 3 }, (_, i) =>
-    site(100 + i, `Makadi ${i}`, 26.96 + i * 0.003, { sizeM: 150 + i * 10 }));
-  const { selected, zoneCandidates } = selectResorts({ hotels, coastline });
-  assert.equal(zoneCandidates['Makadi Bay'], RULES.perZone + 3);
-  assert.equal(selected.length, RULES.perZone);
-  const top = selected.find((s) => s.zoneRank === 1);
-  assert.equal(top.name, `Makadi ${RULES.perZone + 2}`); // largest site
+test('R7: zone minimum guaranteed, rest filled by overall size, exact total', () => {
+  const rules = { ...RULES, total: 5, minPerZone: 2 };
+  const hotels = [
+    // Makadi Bay: 4 big sites
+    ...[0, 1, 2, 3].map((i) => site(100 + i, `Makadi ${i}`, 26.96 + i * 0.004, { sizeM: 300 + i * 20 })),
+    // Safaga: 2 small sites — would lose on size alone
+    site(200, 'Safaga A', 26.75, { sizeM: 130 }),
+    site(201, 'Safaga B', 26.76, { sizeM: 140 }),
+  ];
+  const { selected, zoneCandidates } = selectResorts({ hotels, coastline }, rules);
+  assert.equal(selected.length, 5);
+  assert.equal(zoneCandidates['Makadi Bay'], 4);
+  const names = selected.map((s) => s.name).sort();
+  assert.deepEqual(names, ['Makadi 1', 'Makadi 2', 'Makadi 3', 'Safaga A', 'Safaga B']);
+  assert.equal(selected.find((s) => s.name === 'Safaga A').selectedBy, 'area_minimum');
+  assert.equal(selected.find((s) => s.name === 'Makadi 1').selectedBy, 'overall_size');
+  assert.equal(selected.find((s) => s.name === 'Makadi 3').overallRank, 1);
 });

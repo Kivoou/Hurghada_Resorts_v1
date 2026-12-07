@@ -13,7 +13,9 @@
       "coast_distance_m": 93,
       "footprint_ha": 15.6,
       "zone_rank": 2,
-      "zone_candidates": 6
+      "zone_candidates": 6,
+      "overall_rank": 53,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -62,7 +64,9 @@
       "coast_distance_m": 272,
       "footprint_ha": null,
       "zone_rank": 4,
-      "zone_candidates": 6
+      "zone_candidates": 6,
+      "overall_rank": 135,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -96,7 +100,9 @@
       "coast_distance_m": 22,
       "footprint_ha": 3.4,
       "zone_rank": 3,
-      "zone_candidates": 6
+      "zone_candidates": 6,
+      "overall_rank": 114,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -139,7 +145,9 @@
       "coast_distance_m": 272,
       "footprint_ha": null,
       "zone_rank": 5,
-      "zone_candidates": 6
+      "zone_candidates": 6,
+      "overall_rank": 138,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -176,7 +184,9 @@
       "coast_distance_m": 58,
       "footprint_ha": 35,
       "zone_rank": 1,
-      "zone_candidates": 6
+      "zone_candidates": 6,
+      "overall_rank": 20,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -213,7 +223,9 @@
       "coast_distance_m": 196,
       "footprint_ha": null,
       "zone_rank": 6,
-      "zone_candidates": 6
+      "zone_candidates": 6,
+      "overall_rank": 142,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -247,7 +259,9 @@
       "coast_distance_m": 12,
       "footprint_ha": 27,
       "zone_rank": 2,
-      "zone_candidates": 35
+      "zone_candidates": 35,
+      "overall_rank": 27,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -281,7 +295,9 @@
       "coast_distance_m": 46,
       "footprint_ha": 23.4,
       "zone_rank": 4,
-      "zone_candidates": 35
+      "zone_candidates": 35,
+      "overall_rank": 33,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -315,7 +331,9 @@
       "coast_distance_m": 110,
       "footprint_ha": 19.7,
       "zone_rank": 6,
-      "zone_candidates": 35
+      "zone_candidates": 35,
+      "overall_rank": 37,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -337,19 +355,21 @@
   },
   {
     "id": "hrg-010",
-    "name": "Golden Beach Resort",
+    "name": "Rewaya Majestic Resort",
     "zone": "Hurghada North",
-    "osm_ref": "way/99905056",
+    "osm_ref": "way/99905048",
     "geo": {
-      "lat": 27.31184,
-      "lng": 33.71813
+      "lat": 27.31282,
+      "lng": 33.71523
     },
-    "stars": null,
+    "stars": 5,
     "selection": {
-      "coast_distance_m": 33,
-      "footprint_ha": 27,
-      "zone_rank": 1,
-      "zone_candidates": 35
+      "coast_distance_m": 17,
+      "footprint_ha": 10.2,
+      "zone_rank": 11,
+      "zone_candidates": 35,
+      "overall_rank": 71,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -371,19 +391,21 @@
   },
   {
     "id": "hrg-011",
-    "name": "Bellagio Beach Resort and Spa",
+    "name": "Golden Beach Resort",
     "zone": "Hurghada North",
-    "osm_ref": "way/171504392",
+    "osm_ref": "way/99905056",
     "geo": {
-      "lat": 27.30964,
-      "lng": 33.72217
+      "lat": 27.31184,
+      "lng": 33.71813
     },
     "stars": null,
     "selection": {
-      "coast_distance_m": 4,
-      "footprint_ha": 19.7,
-      "zone_rank": 5,
-      "zone_candidates": 35
+      "coast_distance_m": 33,
+      "footprint_ha": 27,
+      "zone_rank": 1,
+      "zone_candidates": 35,
+      "overall_rank": 26,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -405,6 +427,224 @@
   },
   {
     "id": "hrg-012",
+    "name": "Bellagio Beach Resort and Spa",
+    "zone": "Hurghada North",
+    "osm_ref": "way/171504392",
+    "geo": {
+      "lat": 27.30964,
+      "lng": 33.72217
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 4,
+      "footprint_ha": 19.7,
+      "zone_rank": 5,
+      "zone_candidates": 35,
+      "overall_rank": 36,
+      "selected_by": "area_minimum"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-013",
+    "name": "SUNRISE Alora Aqua Park Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/666242436",
+    "geo": {
+      "lat": 27.30731,
+      "lng": 33.72467
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 24,
+      "footprint_ha": 12.1,
+      "zone_rank": 10,
+      "zone_candidates": 35,
+      "overall_rank": 64,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-014",
+    "name": "SUNRISE Azalea Aqua Park Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/171504380",
+    "geo": {
+      "lat": 27.30646,
+      "lng": 33.72764
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 9,
+      "footprint_ha": 10,
+      "zone_rank": 12,
+      "zone_candidates": 35,
+      "overall_rank": 73,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 2,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-015",
+    "name": "Nefertiti Aqua Park Beach Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870845",
+    "geo": {
+      "lat": 27.27168,
+      "lng": 33.78858
+    },
+    "stars": 3,
+    "selection": {
+      "coast_distance_m": 21,
+      "footprint_ha": 6.4,
+      "zone_rank": 19,
+      "zone_candidates": 35,
+      "overall_rank": 94,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-016",
+    "name": "Sea Star Beau Rivage Hotel",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870856",
+    "geo": {
+      "lat": 27.26623,
+      "lng": 33.80568
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 24,
+      "footprint_ha": 7,
+      "zone_rank": 16,
+      "zone_candidates": 35,
+      "overall_rank": 90,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-017",
+    "name": "Shedwan Golden Beach Hotel",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870842",
+    "geo": {
+      "lat": 27.26115,
+      "lng": 33.81654
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 5,
+      "footprint_ha": 8.2,
+      "zone_rank": 13,
+      "zone_candidates": 35,
+      "overall_rank": 79,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-018",
     "name": "Hilton Hurghada Plaza",
     "zone": "Hurghada North",
     "osm_ref": "way/99870854",
@@ -417,7 +657,9 @@
       "coast_distance_m": 24,
       "footprint_ha": 17.9,
       "zone_rank": 8,
-      "zone_candidates": 35
+      "zone_candidates": 35,
+      "overall_rank": 47,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -441,7 +683,151 @@
     "sources": []
   },
   {
-    "id": "hrg-013",
+    "id": "hrg-019",
+    "name": "Ananea Hurghada",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870848",
+    "geo": {
+      "lat": 27.25771,
+      "lng": 33.83237
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 33,
+      "footprint_ha": 7.9,
+      "zone_rank": 14,
+      "zone_candidates": 35,
+      "overall_rank": 82,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-020",
+    "name": "Sunny Days El Palacio Resort & Spa",
+    "zone": "Hurghada North",
+    "osm_ref": "way/146215119",
+    "geo": {
+      "lat": 27.24674,
+      "lng": 33.84645
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 14,
+      "footprint_ha": 16.3,
+      "zone_rank": 9,
+      "zone_candidates": 35,
+      "overall_rank": 51,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-021",
+    "name": "Sunny Days Mirette Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870838",
+    "geo": {
+      "lat": 27.24449,
+      "lng": 33.8403
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 98,
+      "footprint_ha": 7,
+      "zone_rank": 17,
+      "zone_candidates": 35,
+      "overall_rank": 91,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-022",
+    "name": "Zahbia Beach Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870835",
+    "geo": {
+      "lat": 27.24338,
+      "lng": 33.84056
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 165,
+      "footprint_ha": 7.2,
+      "zone_rank": 15,
+      "zone_candidates": 35,
+      "overall_rank": 89,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-023",
     "name": "Arabia Azur",
     "zone": "Hurghada North",
     "osm_ref": "way/30685556",
@@ -454,7 +840,9 @@
       "coast_distance_m": 14,
       "footprint_ha": 24.7,
       "zone_rank": 3,
-      "zone_candidates": 35
+      "zone_candidates": 35,
+      "overall_rank": 31,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -475,7 +863,7 @@
     "sources": []
   },
   {
-    "id": "hrg-014",
+    "id": "hrg-024",
     "name": "Arabella Azur",
     "zone": "Hurghada North",
     "osm_ref": "way/30685555",
@@ -488,7 +876,9 @@
       "coast_distance_m": 31,
       "footprint_ha": 19.2,
       "zone_rank": 7,
-      "zone_candidates": 35
+      "zone_candidates": 35,
+      "overall_rank": 41,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -509,7 +899,43 @@
     "sources": []
   },
   {
-    "id": "hrg-015",
+    "id": "hrg-025",
+    "name": "Moreno Horizon Spa & Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99872508",
+    "geo": {
+      "lat": 27.23646,
+      "lng": 33.84789
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 0,
+      "footprint_ha": 6.5,
+      "zone_rank": 18,
+      "zone_candidates": 35,
+      "overall_rank": 93,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-026",
     "name": "Regina Resort",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99799883",
@@ -522,7 +948,9 @@
       "coast_distance_m": 31,
       "footprint_ha": 7.5,
       "zone_rank": 8,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 85,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -543,7 +971,43 @@
     "sources": []
   },
   {
-    "id": "hrg-016",
+    "id": "hrg-027",
+    "name": "La Pacha Resort",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99799888",
+    "geo": {
+      "lat": 27.21872,
+      "lng": 33.84008
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 2,
+      "footprint_ha": 5.7,
+      "zone_rank": 9,
+      "zone_candidates": 20,
+      "overall_rank": 96,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-028",
     "name": "Seagull Beach Resort",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99799889",
@@ -556,7 +1020,9 @@
       "coast_distance_m": 0,
       "footprint_ha": 8.5,
       "zone_rank": 7,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 77,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -580,7 +1046,7 @@
     "sources": []
   },
   {
-    "id": "hrg-017",
+    "id": "hrg-029",
     "name": "Old Vic Village Hotel",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/171375107",
@@ -593,7 +1059,9 @@
       "coast_distance_m": 39,
       "footprint_ha": 13.7,
       "zone_rank": 4,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 60,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -614,7 +1082,7 @@
     "sources": []
   },
   {
-    "id": "hrg-018",
+    "id": "hrg-030",
     "name": "Serry Beach Resort",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99771290",
@@ -627,7 +1095,9 @@
       "coast_distance_m": 41,
       "footprint_ha": 18.6,
       "zone_rank": 1,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 42,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -648,7 +1118,7 @@
     "sources": []
   },
   {
-    "id": "hrg-019",
+    "id": "hrg-031",
     "name": "Siva Grand Beach",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99771315",
@@ -661,7 +1131,9 @@
       "coast_distance_m": 54,
       "footprint_ha": 18.2,
       "zone_rank": 2,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 45,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -682,7 +1154,7 @@
     "sources": []
   },
   {
-    "id": "hrg-020",
+    "id": "hrg-032",
     "name": "Giftun Azur Resort",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99771311",
@@ -695,7 +1167,9 @@
       "coast_distance_m": 148,
       "footprint_ha": 18,
       "zone_rank": 3,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 46,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -716,7 +1190,7 @@
     "sources": []
   },
   {
-    "id": "hrg-021",
+    "id": "hrg-033",
     "name": "Pickalbatros Blu Spa Resort",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99771306",
@@ -729,7 +1203,9 @@
       "coast_distance_m": 18,
       "footprint_ha": 10,
       "zone_rank": 5,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 72,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -759,7 +1235,7 @@
     ]
   },
   {
-    "id": "hrg-022",
+    "id": "hrg-034",
     "name": "The Grand Hotel",
     "zone": "Hurghada Downtown",
     "osm_ref": "way/99756104",
@@ -772,7 +1248,9 @@
       "coast_distance_m": 1,
       "footprint_ha": 9.4,
       "zone_rank": 6,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 74,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -793,7 +1271,195 @@
     "sources": []
   },
   {
-    "id": "hrg-023",
+    "id": "hrg-035",
+    "name": "Steigenberger Al Dau Beach",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756110",
+    "geo": {
+      "lat": 27.16405,
+      "lng": 33.8258
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 59,
+      "footprint_ha": 24.9,
+      "zone_rank": 15,
+      "zone_candidates": 34,
+      "overall_rank": 30,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-036",
+    "name": "Steigenberger Aqua Magic",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756099",
+    "geo": {
+      "lat": 27.16283,
+      "lng": 33.82311
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 197,
+      "footprint_ha": 12.8,
+      "zone_rank": 23,
+      "zone_candidates": 34,
+      "overall_rank": 63,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "partly_sourced",
+    "sources": [
+      {
+        "url": "https://blog.tui-blue.com/en/best-hotels-with-aquapark-egypt/",
+        "field": "guest_profile",
+        "claim": "All-inclusive, two water parks, lazy river"
+      }
+    ]
+  },
+  {
+    "id": "hrg-037",
+    "name": "Swiss Inn Resort Hurghada",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756107",
+    "geo": {
+      "lat": 27.1596,
+      "lng": 33.82831
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 7,
+      "footprint_ha": 16.6,
+      "zone_rank": 22,
+      "zone_candidates": 34,
+      "overall_rank": 50,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-038",
+    "name": "JAZ Elite Casa Del Mar Beach",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756101",
+    "geo": {
+      "lat": 27.1584,
+      "lng": 33.82765
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 1,
+      "footprint_ha": 7.7,
+      "zone_rank": 26,
+      "zone_candidates": 34,
+      "overall_rank": 83,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-039",
+    "name": "Gravity Hotel & Aqua Park Hurghada",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756105",
+    "geo": {
+      "lat": 27.15744,
+      "lng": 33.82909
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 4,
+      "footprint_ha": 22.1,
+      "zone_rank": 17,
+      "zone_candidates": 34,
+      "overall_rank": 34,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-040",
     "name": "Mercure",
     "zone": "Hurghada South",
     "osm_ref": "way/99750730",
@@ -806,7 +1472,9 @@
       "coast_distance_m": 57,
       "footprint_ha": 48.9,
       "zone_rank": 8,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 11,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -827,7 +1495,408 @@
     "sources": []
   },
   {
-    "id": "hrg-024",
+    "id": "hrg-041",
+    "name": "Beach Albatros Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/95099260",
+    "geo": {
+      "lat": 27.12228,
+      "lng": 33.82796
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 13,
+      "footprint_ha": 18.6,
+      "zone_rank": 20,
+      "zone_candidates": 34,
+      "overall_rank": 43,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-042",
+    "name": "Pickalbatros Palace Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/171496460",
+    "geo": {
+      "lat": 27.12041,
+      "lng": 33.82694
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 19,
+      "footprint_ha": 10.5,
+      "zone_rank": 25,
+      "zone_candidates": 34,
+      "overall_rank": 70,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-043",
+    "name": "SUNRISE Alma Bay Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750710",
+    "geo": {
+      "lat": 27.11643,
+      "lng": 33.82614
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 12,
+      "footprint_ha": 7.3,
+      "zone_rank": 27,
+      "zone_candidates": 34,
+      "overall_rank": 87,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-044",
+    "name": "Titanic Royal",
+    "zone": "Hurghada South",
+    "osm_ref": "way/171496463",
+    "geo": {
+      "lat": 27.11008,
+      "lng": 33.82698
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 28,
+      "footprint_ha": 5.7,
+      "zone_rank": 28,
+      "zone_candidates": 34,
+      "overall_rank": 95,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-045",
+    "name": "Jasmin Village Hotel",
+    "zone": "Hurghada South",
+    "osm_ref": "way/151935797",
+    "geo": {
+      "lat": 27.10788,
+      "lng": 33.82916
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 25,
+      "footprint_ha": 16.9,
+      "zone_rank": 21,
+      "zone_candidates": 34,
+      "overall_rank": 49,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-046",
+    "name": "Aladdin Beach Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750708",
+    "geo": {
+      "lat": 27.10626,
+      "lng": 33.82927
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 17,
+      "footprint_ha": 12,
+      "zone_rank": 24,
+      "zone_candidates": 34,
+      "overall_rank": 66,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-047",
+    "name": "Ali Baba Palace",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750726",
+    "geo": {
+      "lat": 27.10473,
+      "lng": 33.82919
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 29,
+      "footprint_ha": 19.5,
+      "zone_rank": 19,
+      "zone_candidates": 34,
+      "overall_rank": 39,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-048",
+    "name": "Sunrise Crystal Bay Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750702",
+    "geo": {
+      "lat": 27.10227,
+      "lng": 33.82914
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 3,
+      "footprint_ha": 24.7,
+      "zone_rank": 16,
+      "zone_candidates": 34,
+      "overall_rank": 32,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 2,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-049",
+    "name": "Sentido Mamlouk Palace",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750727",
+    "geo": {
+      "lat": 27.10112,
+      "lng": 33.82951
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 17,
+      "footprint_ha": 19.6,
+      "zone_rank": 18,
+      "zone_candidates": 34,
+      "overall_rank": 38,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-050",
+    "name": "Sunrise Select Garden Beach Resort & Spa",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750717",
+    "geo": {
+      "lat": 27.09983,
+      "lng": 33.8307
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 15,
+      "footprint_ha": 28,
+      "zone_rank": 14,
+      "zone_candidates": 34,
+      "overall_rank": 25,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family",
+        "couples"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-051",
+    "name": "Dana Beach Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "relation/19134244",
+    "geo": {
+      "lat": 27.09882,
+      "lng": 33.83331
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 23,
+      "footprint_ha": 39.5,
+      "zone_rank": 10,
+      "zone_candidates": 34,
+      "overall_rank": 16,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-052",
     "name": "Desert Rose Resort",
     "zone": "Hurghada South",
     "osm_ref": "way/754598079",
@@ -840,7 +1909,9 @@
       "coast_distance_m": 67,
       "footprint_ha": 86.4,
       "zone_rank": 3,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 4,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -861,7 +1932,7 @@
     "sources": []
   },
   {
-    "id": "hrg-025",
+    "id": "hrg-053",
     "name": "Golden 5 City",
     "zone": "Hurghada South",
     "osm_ref": "way/99750732",
@@ -874,7 +1945,9 @@
       "coast_distance_m": 112,
       "footprint_ha": 131.5,
       "zone_rank": 1,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 1,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -895,7 +1968,7 @@
     "sources": []
   },
   {
-    "id": "hrg-026",
+    "id": "hrg-054",
     "name": "Mirage Bay Resort & Aqua Park",
     "zone": "Hurghada South",
     "osm_ref": "way/99750723",
@@ -908,7 +1981,9 @@
       "coast_distance_m": 71,
       "footprint_ha": 83.7,
       "zone_rank": 4,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 5,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -938,7 +2013,7 @@
     ]
   },
   {
-    "id": "hrg-027",
+    "id": "hrg-055",
     "name": "Reemyvera Resort",
     "zone": "Hurghada South",
     "osm_ref": "way/99750703",
@@ -951,7 +2026,9 @@
       "coast_distance_m": 17,
       "footprint_ha": 60.8,
       "zone_rank": 5,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 6,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -972,7 +2049,7 @@
     "sources": []
   },
   {
-    "id": "hrg-028",
+    "id": "hrg-056",
     "name": "Jaz Aquamarine",
     "zone": "Hurghada South",
     "osm_ref": "way/171247656",
@@ -985,7 +2062,9 @@
       "coast_distance_m": 107,
       "footprint_ha": 58.8,
       "zone_rank": 6,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 7,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1006,7 +2085,88 @@
     "sources": []
   },
   {
-    "id": "hrg-029",
+    "id": "hrg-057",
+    "name": "Titanic Palace",
+    "zone": "Hurghada South",
+    "osm_ref": "way/171497285",
+    "geo": {
+      "lat": 27.09125,
+      "lng": 33.84942
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 85,
+      "footprint_ha": 32.3,
+      "zone_rank": 12,
+      "zone_candidates": 34,
+      "overall_rank": 22,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 2,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family",
+        "divers"
+      ]
+    },
+    "tags_confidence": "partly_sourced",
+    "sources": [
+      {
+        "url": "https://www.broadwaytravel.com/blog/the-10-best-family-hotels-in-hurghada/",
+        "field": "guest_profile",
+        "claim": "Family resort with own dive centre"
+      }
+    ]
+  },
+  {
+    "id": "hrg-058",
+    "name": "Titanic Beach Hotel Spa and Aquapark",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750705",
+    "geo": {
+      "lat": 27.09014,
+      "lng": 33.85013
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 61,
+      "footprint_ha": 39.5,
+      "zone_rank": 11,
+      "zone_candidates": 34,
+      "overall_rank": 17,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-059",
     "name": "Pharaoh Azur Beach Resort",
     "zone": "Hurghada South",
     "osm_ref": "way/99750697",
@@ -1019,7 +2179,9 @@
       "coast_distance_m": 67,
       "footprint_ha": 52.4,
       "zone_rank": 7,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 8,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -1040,7 +2202,43 @@
     "sources": []
   },
   {
-    "id": "hrg-030",
+    "id": "hrg-060",
+    "name": "Jasmine Palace Resort & Spa",
+    "zone": "Hurghada South",
+    "osm_ref": "way/171497288",
+    "geo": {
+      "lat": 27.08533,
+      "lng": 33.85196
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 136,
+      "footprint_ha": 45.5,
+      "zone_rank": 9,
+      "zone_candidates": 34,
+      "overall_rank": 14,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-061",
     "name": "Hurghada Long Beach Resort",
     "zone": "Hurghada South",
     "osm_ref": "relation/19894180",
@@ -1053,7 +2251,9 @@
       "coast_distance_m": 42,
       "footprint_ha": 90.1,
       "zone_rank": 2,
-      "zone_candidates": 34
+      "zone_candidates": 34,
+      "overall_rank": 3,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1074,7 +2274,43 @@
     "sources": []
   },
   {
-    "id": "hrg-031",
+    "id": "hrg-062",
+    "name": "Coral Beach Hotel Hurghada",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750704",
+    "geo": {
+      "lat": 27.08208,
+      "lng": 33.86783
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 23,
+      "footprint_ha": 30.8,
+      "zone_rank": 13,
+      "zone_candidates": 34,
+      "overall_rank": 24,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-063",
     "name": "Pickalbatros Citadel Resort",
     "zone": "Sahl Hasheesh",
     "osm_ref": "relation/12758433",
@@ -1087,7 +2323,9 @@
       "coast_distance_m": 3,
       "footprint_ha": 108.7,
       "zone_rank": 1,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 2,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1108,7 +2346,52 @@
     "sources": []
   },
   {
-    "id": "hrg-032",
+    "id": "hrg-064",
+    "name": "KaiSol Romance Resort",
+    "zone": "Sahl Hasheesh",
+    "osm_ref": "way/99750728",
+    "geo": {
+      "lat": 27.04831,
+      "lng": 33.89365
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 69,
+      "footprint_ha": 8.4,
+      "zone_rank": 10,
+      "zone_candidates": 13,
+      "overall_rank": 78,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "adults_only",
+        "couples"
+      ]
+    },
+    "tags_confidence": "partly_sourced",
+    "sources": [
+      {
+        "url": "https://www.expedia.com/Sahl-Hasheeh-Hotels-Adults-Only-Resorts.0-0-d6131363-tAdultsOnlyResorts.Travel-Guide-Filter-Hotels",
+        "field": "guest_profile",
+        "claim": "Adults only"
+      }
+    ]
+  },
+  {
+    "id": "hrg-065",
     "name": "Serenity Sky Arc Sahl Hasheesh",
     "zone": "Sahl Hasheesh",
     "osm_ref": "way/902067823",
@@ -1121,7 +2404,9 @@
       "coast_distance_m": 1,
       "footprint_ha": 9.4,
       "zone_rank": 8,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 75,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -1142,7 +2427,7 @@
     "sources": []
   },
   {
-    "id": "hrg-033",
+    "id": "hrg-066",
     "name": "Old Palace Resort Sahl Hashesh",
     "zone": "Sahl Hasheesh",
     "osm_ref": "relation/12767287",
@@ -1155,7 +2440,9 @@
       "coast_distance_m": 106,
       "footprint_ha": 14.8,
       "zone_rank": 4,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 55,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1176,7 +2463,43 @@
     "sources": []
   },
   {
-    "id": "hrg-034",
+    "id": "hrg-067",
+    "name": "Pyramisa Beach Resort Sahl Hasheesh",
+    "zone": "Sahl Hasheesh",
+    "osm_ref": "way/1412981715",
+    "geo": {
+      "lat": 27.04708,
+      "lng": 33.89994
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 14,
+      "footprint_ha": 9.1,
+      "zone_rank": 9,
+      "zone_candidates": 13,
+      "overall_rank": 76,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-068",
     "name": "Al Kasr",
     "zone": "Sahl Hasheesh",
     "osm_ref": "way/99750731",
@@ -1189,7 +2512,9 @@
       "coast_distance_m": 200,
       "footprint_ha": 34.2,
       "zone_rank": 2,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 21,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1219,7 +2544,7 @@
     ]
   },
   {
-    "id": "hrg-035",
+    "id": "hrg-069",
     "name": "Baron Palace Sahl Hasheesh",
     "zone": "Sahl Hasheesh",
     "osm_ref": "way/99756095",
@@ -1232,7 +2557,9 @@
       "coast_distance_m": 98,
       "footprint_ha": 13.9,
       "zone_rank": 7,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 59,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -1262,7 +2589,7 @@
     ]
   },
   {
-    "id": "hrg-036",
+    "id": "hrg-070",
     "name": "Tropitel Sahl Hasheesh",
     "zone": "Sahl Hasheesh",
     "osm_ref": "way/99751367",
@@ -1275,7 +2602,9 @@
       "coast_distance_m": 27,
       "footprint_ha": 14.6,
       "zone_rank": 5,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 56,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1305,7 +2634,7 @@
     ]
   },
   {
-    "id": "hrg-037",
+    "id": "hrg-071",
     "name": "Gravity Sahl Hasheesh",
     "zone": "Sahl Hasheesh",
     "osm_ref": "way/99751363",
@@ -1318,7 +2647,9 @@
       "coast_distance_m": 58,
       "footprint_ha": 14.5,
       "zone_rank": 6,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 58,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1339,7 +2670,7 @@
     "sources": []
   },
   {
-    "id": "hrg-038",
+    "id": "hrg-072",
     "name": "JAZ Elite Asteria",
     "zone": "Sahl Hasheesh",
     "osm_ref": "way/673422372",
@@ -1352,7 +2683,9 @@
       "coast_distance_m": 27,
       "footprint_ha": 18.5,
       "zone_rank": 3,
-      "zone_candidates": 13
+      "zone_candidates": 13,
+      "overall_rank": 44,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1373,7 +2706,79 @@
     "sources": []
   },
   {
-    "id": "hrg-039",
+    "id": "hrg-073",
+    "name": "The Grand Makadi",
+    "zone": "Makadi Bay",
+    "osm_ref": "way/327114918",
+    "geo": {
+      "lat": 27.00285,
+      "lng": 33.9101
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 65,
+      "footprint_ha": 14.6,
+      "zone_rank": 12,
+      "zone_candidates": 20,
+      "overall_rank": 57,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-074",
+    "name": "The Makadi Palace",
+    "zone": "Makadi Bay",
+    "osm_ref": "way/327114916",
+    "geo": {
+      "lat": 27.00196,
+      "lng": 33.90898
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 19,
+      "footprint_ha": 12,
+      "zone_rank": 14,
+      "zone_candidates": 20,
+      "overall_rank": 65,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-075",
     "name": "Makadi Palace Family Star",
     "zone": "Makadi Bay",
     "osm_ref": "way/327116904",
@@ -1386,7 +2791,9 @@
       "coast_distance_m": 8,
       "footprint_ha": 25.1,
       "zone_rank": 8,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 29,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -1410,7 +2817,45 @@
     "sources": []
   },
   {
-    "id": "hrg-040",
+    "id": "hrg-076",
+    "name": "Prima Life Makadi Resort",
+    "zone": "Makadi Bay",
+    "osm_ref": "way/99751364",
+    "geo": {
+      "lat": 27.00019,
+      "lng": 33.90463
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 16,
+      "footprint_ha": 19.2,
+      "zone_rank": 10,
+      "zone_candidates": 20,
+      "overall_rank": 40,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-077",
     "name": "Fort Arabesque",
     "zone": "Makadi Bay",
     "osm_ref": "relation/5311593",
@@ -1423,7 +2868,9 @@
       "coast_distance_m": 85,
       "footprint_ha": 51.2,
       "zone_rank": 1,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 9,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1453,7 +2900,155 @@
     ]
   },
   {
-    "id": "hrg-041",
+    "id": "hrg-078",
+    "name": "Xanadu Club Makadi Bay",
+    "zone": "Makadi Bay",
+    "osm_ref": "way/164688608",
+    "geo": {
+      "lat": 26.99244,
+      "lng": 33.89676
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 65,
+      "footprint_ha": 6.7,
+      "zone_rank": 16,
+      "zone_candidates": 20,
+      "overall_rank": 92,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-079",
+    "name": "Iberotel Makadi Beach",
+    "zone": "Makadi Bay",
+    "osm_ref": "relation/5312134",
+    "geo": {
+      "lat": 26.98914,
+      "lng": 33.90123
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 98,
+      "footprint_ha": 15.6,
+      "zone_rank": 11,
+      "zone_candidates": 20,
+      "overall_rank": 52,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 2,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "mixed",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-080",
+    "name": "Jaz Makadi Saraya Resort",
+    "zone": "Makadi Bay",
+    "osm_ref": "relation/5313832",
+    "geo": {
+      "lat": 26.98799,
+      "lng": 33.89693
+    },
+    "stars": null,
+    "selection": {
+      "coast_distance_m": 237,
+      "footprint_ha": 11.5,
+      "zone_rank": 15,
+      "zone_candidates": 20,
+      "overall_rank": 68,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-081",
+    "name": "Jaz Makadi Oasis",
+    "zone": "Makadi Bay",
+    "osm_ref": "relation/5312140",
+    "geo": {
+      "lat": 26.98728,
+      "lng": 33.89888
+    },
+    "stars": 4,
+    "selection": {
+      "coast_distance_m": 160,
+      "footprint_ha": 13.6,
+      "zone_rank": 13,
+      "zone_candidates": 20,
+      "overall_rank": 61,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "tags_confidence": "untagged",
+    "sources": []
+  },
+  {
+    "id": "hrg-082",
     "name": "Cleopatra Luxury Resort Makadi Bay",
     "zone": "Makadi Bay",
     "osm_ref": "way/99751800",
@@ -1466,7 +3061,9 @@
       "coast_distance_m": 139,
       "footprint_ha": 45.9,
       "zone_rank": 4,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 13,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1487,7 +3084,7 @@
     "sources": []
   },
   {
-    "id": "hrg-042",
+    "id": "hrg-083",
     "name": "Stella Beach Resort & Spa",
     "zone": "Makadi Bay",
     "osm_ref": "way/216979489",
@@ -1500,7 +3097,9 @@
       "coast_distance_m": 23,
       "footprint_ha": 48.5,
       "zone_rank": 3,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 12,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1521,7 +3120,7 @@
     "sources": []
   },
   {
-    "id": "hrg-043",
+    "id": "hrg-084",
     "name": "JAZ Palmariva Beach",
     "zone": "Makadi Bay",
     "osm_ref": "way/99751798",
@@ -1534,7 +3133,9 @@
       "coast_distance_m": 45,
       "footprint_ha": 30.8,
       "zone_rank": 7,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 23,
+      "selected_by": "overall_size"
     },
     "google_rating": null,
     "google_count": null,
@@ -1555,7 +3156,7 @@
     "sources": []
   },
   {
-    "id": "hrg-044",
+    "id": "hrg-085",
     "name": "Albatros Makadi Resort",
     "zone": "Makadi Bay",
     "osm_ref": "way/99751804",
@@ -1568,7 +3169,9 @@
       "coast_distance_m": 164,
       "footprint_ha": 49,
       "zone_rank": 2,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 10,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1589,7 +3192,45 @@
     "sources": []
   },
   {
-    "id": "hrg-045",
+    "id": "hrg-086",
+    "name": "Serenity Alpha Beach",
+    "zone": "Makadi Bay",
+    "osm_ref": "way/99751805",
+    "geo": {
+      "lat": 26.9723,
+      "lng": 33.91984
+    },
+    "stars": 5,
+    "selection": {
+      "coast_distance_m": 22,
+      "footprint_ha": 20.9,
+      "zone_rank": 9,
+      "zone_candidates": 20,
+      "overall_rank": 35,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family"
+      ]
+    },
+    "tags_confidence": "estimated",
+    "sources": []
+  },
+  {
+    "id": "hrg-087",
     "name": "Serenity Alma Heights",
     "zone": "Makadi Bay",
     "osm_ref": "way/216979474",
@@ -1602,7 +3243,9 @@
       "coast_distance_m": 276,
       "footprint_ha": 37.6,
       "zone_rank": 6,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 19,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1623,7 +3266,7 @@
     "sources": []
   },
   {
-    "id": "hrg-046",
+    "id": "hrg-088",
     "name": "Siva Golden Bay Makadi",
     "zone": "Makadi Bay",
     "osm_ref": "way/777125436",
@@ -1636,7 +3279,9 @@
       "coast_distance_m": 78,
       "footprint_ha": 37.7,
       "zone_rank": 5,
-      "zone_candidates": 20
+      "zone_candidates": 20,
+      "overall_rank": 18,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1657,41 +3302,7 @@
     "sources": []
   },
   {
-    "id": "hrg-047",
-    "name": "Sharm El Naga Resort Bungalows",
-    "zone": "Soma Bay",
-    "osm_ref": "way/103697116",
-    "geo": {
-      "lat": 26.90096,
-      "lng": 33.9621
-    },
-    "stars": null,
-    "selection": {
-      "coast_distance_m": 67,
-      "footprint_ha": 1.5,
-      "zone_rank": 8,
-      "zone_candidates": 8
-    },
-    "google_rating": null,
-    "google_count": null,
-    "hc_rating": null,
-    "hc_count": null,
-    "ta_rating": null,
-    "ta_count": null,
-    "composite_score": null,
-    "ratings_status": "pending",
-    "ratings_updated": null,
-    "price_tier": null,
-    "food_concept": null,
-    "decision_tags": {
-      "beach_type": null,
-      "guest_profile": []
-    },
-    "tags_confidence": "untagged",
-    "sources": []
-  },
-  {
-    "id": "hrg-048",
+    "id": "hrg-089",
     "name": "Aldiana Club Naga Bay",
     "zone": "Soma Bay",
     "osm_ref": "way/1446669589",
@@ -1704,7 +3315,9 @@
       "coast_distance_m": 83,
       "footprint_ha": 11.7,
       "zone_rank": 5,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 67,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1725,41 +3338,7 @@
     "sources": []
   },
   {
-    "id": "hrg-049",
-    "name": "Sentido Naga Bay",
-    "zone": "Soma Bay",
-    "osm_ref": "way/1446667926",
-    "geo": {
-      "lat": 26.89597,
-      "lng": 33.96216
-    },
-    "stars": null,
-    "selection": {
-      "coast_distance_m": 20,
-      "footprint_ha": 5.6,
-      "zone_rank": 7,
-      "zone_candidates": 8
-    },
-    "google_rating": null,
-    "google_count": null,
-    "hc_rating": null,
-    "hc_count": null,
-    "ta_rating": null,
-    "ta_count": null,
-    "composite_score": null,
-    "ratings_status": "pending",
-    "ratings_updated": null,
-    "price_tier": null,
-    "food_concept": null,
-    "decision_tags": {
-      "beach_type": null,
-      "guest_profile": []
-    },
-    "tags_confidence": "untagged",
-    "sources": []
-  },
-  {
-    "id": "hrg-050",
+    "id": "hrg-090",
     "name": "Robinson Club Soma Bay",
     "zone": "Soma Bay",
     "osm_ref": "way/99861829",
@@ -1772,7 +3351,9 @@
       "coast_distance_m": 34,
       "footprint_ha": 27,
       "zone_rank": 2,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 28,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1797,7 +3378,7 @@
     "sources": []
   },
   {
-    "id": "hrg-051",
+    "id": "hrg-091",
     "name": "Palm Royale Resort Soma Bay",
     "zone": "Soma Bay",
     "osm_ref": "way/99861808",
@@ -1810,7 +3391,9 @@
       "coast_distance_m": 28,
       "footprint_ha": 42.6,
       "zone_rank": 1,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 15,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1831,7 +3414,7 @@
     "sources": []
   },
   {
-    "id": "hrg-052",
+    "id": "hrg-092",
     "name": "Jaz Soma Bay",
     "zone": "Soma Bay",
     "osm_ref": "way/633514933",
@@ -1844,7 +3427,9 @@
       "coast_distance_m": 3,
       "footprint_ha": 7.3,
       "zone_rank": 6,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 88,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1865,7 +3450,7 @@
     "sources": []
   },
   {
-    "id": "hrg-053",
+    "id": "hrg-093",
     "name": "Caribbean World Resort",
     "zone": "Soma Bay",
     "osm_ref": "way/99861820",
@@ -1878,7 +3463,9 @@
       "coast_distance_m": 78,
       "footprint_ha": 17.8,
       "zone_rank": 3,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 48,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1899,7 +3486,7 @@
     "sources": []
   },
   {
-    "id": "hrg-054",
+    "id": "hrg-094",
     "name": "Mövenpick Waterpark Resort & Spa Soma Bay",
     "zone": "Soma Bay",
     "osm_ref": "way/633514934",
@@ -1912,7 +3499,9 @@
       "coast_distance_m": 6,
       "footprint_ha": 15.5,
       "zone_rank": 4,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 54,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1933,7 +3522,7 @@
     "sources": []
   },
   {
-    "id": "hrg-055",
+    "id": "hrg-095",
     "name": "Amwaj Beach Club Abu Soma",
     "zone": "Safaga",
     "osm_ref": "way/633514935",
@@ -1946,7 +3535,9 @@
       "coast_distance_m": 17,
       "footprint_ha": 7.4,
       "zone_rank": 6,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 86,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -1967,75 +3558,7 @@
     "sources": []
   },
   {
-    "id": "hrg-056",
-    "name": "Shams Prestige Abu Soma",
-    "zone": "Safaga",
-    "osm_ref": "way/99861812",
-    "geo": {
-      "lat": 26.80302,
-      "lng": 33.94628
-    },
-    "stars": null,
-    "selection": {
-      "coast_distance_m": 47,
-      "footprint_ha": 4,
-      "zone_rank": 7,
-      "zone_candidates": 8
-    },
-    "google_rating": null,
-    "google_count": null,
-    "hc_rating": null,
-    "hc_count": null,
-    "ta_rating": null,
-    "ta_count": null,
-    "composite_score": null,
-    "ratings_status": "pending",
-    "ratings_updated": null,
-    "price_tier": null,
-    "food_concept": null,
-    "decision_tags": {
-      "beach_type": null,
-      "guest_profile": []
-    },
-    "tags_confidence": "untagged",
-    "sources": []
-  },
-  {
-    "id": "hrg-057",
-    "name": "Imperial Shams Abu Soma",
-    "zone": "Safaga",
-    "osm_ref": "way/148332396",
-    "geo": {
-      "lat": 26.80196,
-      "lng": 33.94497
-    },
-    "stars": null,
-    "selection": {
-      "coast_distance_m": 25,
-      "footprint_ha": 3.3,
-      "zone_rank": 8,
-      "zone_candidates": 8
-    },
-    "google_rating": null,
-    "google_count": null,
-    "hc_rating": null,
-    "hc_count": null,
-    "ta_rating": null,
-    "ta_count": null,
-    "composite_score": null,
-    "ratings_status": "pending",
-    "ratings_updated": null,
-    "price_tier": null,
-    "food_concept": null,
-    "decision_tags": {
-      "beach_type": null,
-      "guest_profile": []
-    },
-    "tags_confidence": "untagged",
-    "sources": []
-  },
-  {
-    "id": "hrg-058",
+    "id": "hrg-096",
     "name": "Shams Safaga Resort",
     "zone": "Safaga",
     "osm_ref": "way/99861776",
@@ -2048,7 +3571,9 @@
       "coast_distance_m": 3,
       "footprint_ha": 8,
       "zone_rank": 3,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 80,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -2072,7 +3597,7 @@
     "sources": []
   },
   {
-    "id": "hrg-059",
+    "id": "hrg-097",
     "name": "Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort",
     "zone": "Safaga",
     "osm_ref": "way/99861827",
@@ -2085,7 +3610,9 @@
       "coast_distance_m": 76,
       "footprint_ha": 8,
       "zone_rank": 4,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 81,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -2106,7 +3633,7 @@
     "sources": []
   },
   {
-    "id": "hrg-060",
+    "id": "hrg-098",
     "name": "Amarina Abu Soma Resort & Aquapark",
     "zone": "Safaga",
     "osm_ref": "way/99861803",
@@ -2119,7 +3646,9 @@
       "coast_distance_m": 67,
       "footprint_ha": 10.9,
       "zone_rank": 2,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 69,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -2140,7 +3669,7 @@
     "sources": []
   },
   {
-    "id": "hrg-061",
+    "id": "hrg-099",
     "name": "Eagle Paradise Abu Soma",
     "zone": "Safaga",
     "osm_ref": "way/99861813",
@@ -2153,7 +3682,9 @@
       "coast_distance_m": 34,
       "footprint_ha": 12.9,
       "zone_rank": 1,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 62,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
@@ -2174,7 +3705,7 @@
     "sources": []
   },
   {
-    "id": "hrg-062",
+    "id": "hrg-100",
     "name": "Lotus Bay Hotel",
     "zone": "Safaga",
     "osm_ref": "way/99861785",
@@ -2187,7 +3718,9 @@
       "coast_distance_m": 12,
       "footprint_ha": 7.5,
       "zone_rank": 5,
-      "zone_candidates": 8
+      "zone_candidates": 8,
+      "overall_rank": 84,
+      "selected_by": "area_minimum"
     },
     "google_rating": null,
     "google_count": null,
