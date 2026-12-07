@@ -26,7 +26,7 @@ npx playwright test  # UI + PWA tests (iPhone profile, Chromium)
 - Refreshing is **manual only** (no schedules). Google ratings need the `GOOGLE_PLACES_API_KEY` repository secret and disappear from the app 30 days after fetch (`src/lib/freshness.js`; verify against Google's terms).
 - **Saved results are never fetched again.** A resort already checked (match or "no match") costs no API call. To ask Google again, use the **recheck** input of the workflow: `all` or ids such as `hrg-012,hrg-019`. A first full run costs about 100 calls; later runs only cost calls for resorts never checked or explicitly re-checked.
 - After a run, download the `ratings` artifact, commit it as `workflows/ratings.json` and merge; until then a normal merge republishes without ratings.
-- **Terms caveat:** Google's Places terms may not allow keeping ratings and review counts for long (place ids may be kept). The app hides a Google rating 30 days after it was fetched (`src/lib/freshness.js`); lifting that limit is a decision about Google's terms, not a technical one.
+- **Terms caveat:** Google's Places terms may not allow keeping ratings and review counts for long (place ids may be kept). The 30-day display limit has been **lifted** at the owner's request (`GOOGLE_MAX_AGE_DAYS = null` in `src/lib/freshness.js`; set a number to bring it back). Each Google rating shows the date it was fetched.
 
 ## Deploy / rollback
 

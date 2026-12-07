@@ -46,7 +46,7 @@ _2026-12-07 · data version in `src/data/meta.json` · automated checks re-run o
 2. **Evidence is weak.** No level A values; most review points rest on one source. Both are visible in the app (badges, "1×").
 3. **Search-only access:** Tripadvisor and HolidayCheck cannot be read, so their ratings are absent. Only Google (API) can fill the score.
 4. **Google results are now saved, not re-fetched.** Checked resorts (match or no match) are skipped on later runs; only the workflow's `recheck` input asks Google again. The refresh run keeps `ratings.json` as an artifact, which has to be committed. Open question: Google's terms on keeping ratings (the app still hides them after 30 days).
-5. **30-day Google expiry is an assumption.** Verify Google's terms and adjust `GOOGLE_MAX_AGE_DAYS`.
+5. **Google display limit lifted** at the owner's request: ratings stay visible with their fetch date. Whether Google's terms allow keeping ratings and review counts this long is **not verified** and is the owner's risk.
 6. **Unit-level only** for the research second-source check: the pilot values were not independently re-researched.
 7. **Language:** English only. German UI and an operator/legal notice are not included.
 8. **Golden 5 City** could not be researched reliably (search returned other properties).
