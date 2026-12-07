@@ -48,9 +48,10 @@ export const DINING_LABELS = { restaurants: 'Restaurants (type not stated)', buf
 
 /** Evidence levels (R2). */
 export const LEVELS = {
-  A: { label: 'Verified', hint: 'Official source or two independent sources', cls: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' },
-  B: { label: 'Sourced', hint: 'One cited source', cls: 'bg-sky-500/15 text-sky-700 dark:text-sky-300' },
-  C: { label: 'Est.', hint: 'Estimate: search summaries only, not in the score', cls: 'bg-zinc-500/15 text-zinc-600 dark:text-zinc-300' },
+  A: { label: 'Verified', hint: 'Read on the hotel\'s own page, or confirmed by two independent sources', cls: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' },
+  B: { label: 'Sourced', hint: 'Backed by an official page named in the source, or two independent providers', cls: 'bg-sky-500/15 text-sky-700 dark:text-sky-300' },
+  C: { label: 'Single source', hint: 'One listing or summary, not confirmed elsewhere; not in the score', cls: 'bg-zinc-500/15 text-zinc-600 dark:text-zinc-300' },
+  E: { label: 'Estimate', hint: 'Worked out by a rule, e.g. price tier from the star rating; not researched', cls: 'bg-violet-500/15 text-violet-700 dark:text-violet-300' },
   X: { label: 'Conflict', hint: 'Sources disagree', cls: 'bg-amber-500/15 text-amber-700 dark:text-amber-300' },
 };
 

@@ -21,7 +21,7 @@
           "https://www.booking.com/hotel/eg/dessole-pyramisa-sahl-hasheesh.html"
         ],
         "note": "Booking.com says a soft version without alcohol",
-        "audit": "agree",
+        "audit": "unclear",
         "audited_at": "2026-12-07"
       },
       "dining": {
@@ -114,7 +114,9 @@
           "https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh",
           "https://www.expedia.com/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information"
         ],
-        "note": "Expedia-group listings share one feed"
+        "note": "Expedia-group listings share one feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "Ultra All Inclusive",
@@ -123,7 +125,9 @@
           "https://www.expedia.com.au/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information",
           "https://www.trip.com/hotels/hurghada-hotel-detail-132687525/al-kasr-sahl-hasheesh-ultra-all-inclusive/"
         ],
-        "note": "listing names say Ultra All-Inclusive"
+        "note": "listing names say Ultra All-Inclusive",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -141,14 +145,18 @@
           "https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh",
           "https://www.expedia.com/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information"
         ],
-        "note": "per most listings; bars include a beach bar"
+        "note": "per most listings; bars include a beach bar",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -202,7 +210,9 @@
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -210,7 +220,9 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/baron-palace-sahl-hasheesh",
           "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -218,7 +230,9 @@
         "src": [
           "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"
         ],
-        "note": "free water park with a slide"
+        "note": "free water park with a slide",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -300,7 +314,9 @@
           "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt",
           "https://www.expedia.com/es/Hurghada-Hoteles-Gravity-Sahl-Hasheesh.h35269729.Informacion-Hotel"
         ],
-        "note": "Expedia-group listings share one feed"
+        "note": "Expedia-group listings share one feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -308,7 +324,9 @@
         "src": [
           "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"
         ],
-        "note": "some listings show breakfast only"
+        "note": "some listings show breakfast only",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -326,14 +344,18 @@
           "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt",
           "https://www.expedia.com/es/Hurghada-Hoteles-Gravity-Sahl-Hasheesh.h35269729.Informacion-Hotel"
         ],
-        "note": "several restaurants are dinner-only themed venues; also a nightclub and beach bar"
+        "note": "several restaurants are dinner-only themed venues; also a nightclub and beach bar",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -341,7 +363,9 @@
         "src": [
           "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"
         ],
-        "note": "named Gravity Hotel & Aqua Park"
+        "note": "named Gravity Hotel & Aqua Park",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -385,7 +409,9 @@
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -399,7 +425,9 @@
           "https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/jaz-elite-asteria"
         ],
-        "note": "easyJet describes 1 buffet plus 5 a la carte; bar counts differ (3 vs 5) so not recorded"
+        "note": "easyJet describes 1 buffet plus 5 a la carte; bar counts differ (3 vs 5) so not recorded",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -456,12 +484,15 @@
     "facts": {
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/ho487969/"
+          "https://www.hotels.com/ho487969/",
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
         ],
         "audit": "unclear",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -470,28 +501,74 @@
             "ai": "n/a"
           },
           "bars": {
-            "n": 3,
+            "n": 1,
             "ai": "n/a"
           }
         },
-        "lvl": "C",
+        "lvl": "B",
         "src": [
           "https://www.hotels.com/ho487969/",
-          "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information"
+          "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information",
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
         ],
-        "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed",
+        "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"bars\":{\"n\":3,\"ai\":\"n/a\"}})",
         "audit": "unclear",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
           "https://www.hotels.com/ho487969/",
-          "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661"
+          "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661",
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
         ],
-        "audit": "agree",
-        "audited_at": "2026-12-07"
+        "audit": "unclear",
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -552,15 +629,23 @@
           "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
           "https://www.expedia.com/Hurghada-Hotels-Prima-Life-Makadi-Hotel.h2933586.Hotel-Information"
         ],
-        "note": "one Travelocity listing says 333; Expedia-group listings share one feed"
+        "note": "one Travelocity listing says 333; Expedia-group listings share one feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"
+          "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
+          "https://primalife-egypt.com/",
+          "https://primalife-egypt.com/"
         ],
-        "note": "extra charges for some restaurants and drinks"
+        "note": "extra charges for some restaurants and drinks",
+        "official": true,
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -578,7 +663,9 @@
           "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
           "https://www.expedia.com/Hurghada-Hotels-Prima-Life-Makadi-Hotel.h2933586.Hotel-Information"
         ],
-        "note": "bars: 2 beach, 2 poolside, 2 lounge bars"
+        "note": "bars: 2 beach, 2 poolside, 2 lounge bars",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -586,7 +673,9 @@
         "src": [
           "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"
         ],
-        "note": "free water park per listing"
+        "note": "free water park per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "gym": {
         "v": true,
@@ -653,13 +742,16 @@
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/es/ho3893865632/"
+          "https://www.hotels.com/es/ho3893865632/",
+          "https://www.xanaduhotels.com.tr/tr"
         ],
         "note": "listed as High Class All Inclusive",
         "audit": "unclear",
-        "audited_at": "2026-12-07"
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -688,15 +780,18 @@
           "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/xanadu-club-makadi-bay",
           "https://au.hotels.com/ho3893865632/xanadu-club-makadi-bay"
         ],
-        "audit": "agree",
+        "audit": "unclear",
         "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.hotels.com/es/ho3893865632/"
-        ]
+          "https://www.hotels.com/es/ho3893865632/",
+          "https://www.xanaduhotels.com.tr/tr"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
       }
     },
     "upsides": [

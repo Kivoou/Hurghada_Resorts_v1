@@ -142,8 +142,8 @@ const resorts = pinned.flatMap((p) => {
   const record = research[p.osm_ref] ?? null;
   const facts = record?.facts ?? {};
   const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
-  // No sourced price tier: estimate from OSM stars (level C = shown as "est.", never in a score).
-  if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'C' };
+  // No sourced price tier: estimate from OSM stars (level E = shown as "Estimate", never in a score).
+  if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'E' };
   const levels = Object.fromEntries(TAG_KEYS.map((k) => [k, t[k].lvl]));
   const known = TAG_KEYS.filter((k) => t[k].lvl);
   const verified = known.filter((k) => ['A', 'B'].includes(t[k].lvl));
