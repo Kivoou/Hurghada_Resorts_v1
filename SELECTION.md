@@ -166,6 +166,12 @@ Kept because the list is frozen; review whether they should stay.
 
 None.
 
+## Re-mapped in OpenStreetMap — 0
+
+The resort's OSM element was replaced (same name, within 300 m); the pinned id and research follow it.
+
+None.
+
 ## New candidates (qualify by the rules, not pinned) — 0
 
 None.

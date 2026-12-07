@@ -20,7 +20,7 @@ import { computeCompositeScore } from '../src/scoring.js';
 import { validate } from './lib/validate.mjs';
 import { distancesFor, isDone, validateRecord } from './lib/research.mjs';
 import { sharesDistinctiveWord } from './lib/names.mjs';
-import { RULES, loadSnapshot, selectResorts, zoneFor } from './select_resorts.mjs';
+import { RULES, loadSnapshot, normaliseName, selectResorts, zoneFor } from './select_resorts.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rel = (p) => path.join(ROOT, p);
@@ -54,26 +54,46 @@ const nearbyCurated = (resort, used) => curated
 const snapshot = loadSnapshot();
 const { selected, steps, zoneCandidates, all } = selectResorts(snapshot);
 const selectedByRef = new Map(selected.map((s) => [s.osm_ref, s]));
-// Frozen list: a pinned resort that no longer passes the rules is KEPT and flagged for review.
-// Only a resort that vanished from the OSM snapshot entirely needs a manual decision.
 const allByRef = new Map(all.map((h) => [h.osm_ref, h]));
+
+// Frozen list. Each pinned resort resolves, in order, to:
+//  1. the same OSM element, selected by the rules;
+//  2. the same element, no longer passing the rules: kept and flagged for review;
+//  3. a RE-MAPPED element (OSM ids change when mappers redraw a site): same name within 300 m;
+//  4. nothing: error, a person decides whether to remove it.
+// Research is keyed by the pinned (original) ref, so it survives re-mapping.
 const keptPinned = [];
-for (const p of pinned.filter((x) => !selectedByRef.has(x.osm_ref))) {
-  const h = allByRef.get(p.osm_ref);
-  if (!h) { problems.push(`pinned resort ${p.id} ${p.name} (${p.osm_ref}) is no longer in the OSM snapshot: decide whether to remove it from pinned.json`); continue; }
-  selectedByRef.set(p.osm_ref, { ...h, name: h.name ?? p.name, zone: zoneFor(h.center.lat), zoneRank: null, overallRank: null, selectedBy: 'pinned' });
-  zoneCandidates[zoneFor(h.center.lat)] ??= 1;
-  keptPinned.push(`${p.id} ${p.name}`);
+const remapped = [];
+const entryFor = new Map(); // pinned osm_ref → selection entry
+for (const p of pinned) {
+  let s = selectedByRef.get(p.osm_ref);
+  if (!s) {
+    let h = allByRef.get(p.osm_ref);
+    if (!h && p.geo) {
+      h = all.find((c) => c.name && normaliseName(c.name) === normaliseName(p.name) && metres(c.center, p.geo) <= 300) ?? null;
+      if (h) remapped.push(`${p.id} ${p.name}: ${p.osm_ref} → ${h.osm_ref}`);
+    }
+    if (!h) { problems.push(`pinned resort ${p.id} ${p.name} (${p.osm_ref}) is no longer in the OSM snapshot: decide whether to remove it from pinned.json`); continue; }
+    s = selectedByRef.get(h.osm_ref);
+    if (!s) {
+      s = { ...h, name: h.name ?? p.name, zone: zoneFor(h.center.lat), zoneRank: null, overallRank: null, selectedBy: 'pinned' };
+      zoneCandidates[s.zone] ??= 1;
+      keptPinned.push(`${p.id} ${p.name}`);
+    }
+  }
+  entryFor.set(p.osm_ref, s);
 }
-const newCandidates = selected.filter((s) => !pinned.some((p) => p.osm_ref === s.osm_ref));
+const finalEntries = [...entryFor.values()];
+const resolvedRefs = new Set(finalEntries.map((s) => s.osm_ref));
+const newCandidates = selected.filter((s) => !resolvedRefs.has(s.osm_ref));
 
 const used = new Set();
 const tagsFor = new Map();
-for (const s of selected) {
+for (const s of finalEntries) {
   const exact = curated.find((c) => !used.has(c) && c.osm_ref === s.osm_ref);
   if (exact) { used.add(exact); tagsFor.set(s.osm_ref, exact); }
 }
-for (const s of selected) {
+for (const s of finalEntries) {
   if (tagsFor.has(s.osm_ref)) continue;
   const near = nearbyCurated(s, used);
   if (near) { used.add(near); tagsFor.set(s.osm_ref, near); }
@@ -116,10 +136,10 @@ function ratingsFor(ref, record) {
 }
 
 const resorts = pinned.flatMap((p) => {
-  const s = selectedByRef.get(p.osm_ref);
+  const s = entryFor.get(p.osm_ref);
   if (!s) return [];
   const cur = tagsFor.get(s.osm_ref) ?? null;
-  const record = research[s.osm_ref] ?? null;
+  const record = research[p.osm_ref] ?? null;
   const facts = record?.facts ?? {};
   const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
   const levels = Object.fromEntries(TAG_KEYS.map((k) => [k, t[k].lvl]));
@@ -264,6 +284,12 @@ Kept because the list is frozen; review whether they should stay.
 
 ${keptPinned.length ? keptPinned.map((k) => `- ${k}`).join('\n') : 'None.'}
 
+## Re-mapped in OpenStreetMap — ${remapped.length}
+
+The resort's OSM element was replaced (same name, within 300 m); the pinned id and research follow it.
+
+${remapped.length ? remapped.map((r) => `- ${r}`).join('\n') : 'None.'}
+
 ## New candidates (qualify by the rules, not pinned) — ${newCandidates.length}
 
 ${newCandidates.length ? newCandidates.map((c) => `- ${c.name} (${c.osm_ref}, ${c.zone})`).join('\n') : 'None.'}
@@ -297,5 +323,6 @@ ${warnings.map((w) => `- ${w}`).join('\n') || 'None.'}
 `);
 
 console.log(`✓ ${n} resorts · v${meta.data_version} · researched ${researched.length} (complete ${done.length}) · warnings ${warnings.length}`);
+if (remapped.length) console.log(`  ↻ ${remapped.length} resort(s) re-mapped in OSM and followed: ${remapped.join('; ')}`);
 if (keptPinned.length) console.log(`  ⚠ ${keptPinned.length} pinned resort(s) no longer match the rules and were kept: ${keptPinned.join('; ')}`);
 if (newCandidates.length) console.log(`  ${newCandidates.length} new candidate(s) qualify but are not pinned (see SELECTION.md)`);
