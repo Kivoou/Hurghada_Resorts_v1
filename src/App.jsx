@@ -4,6 +4,7 @@ import { DynamicIsland } from './components/DynamicIsland';
 import { ListHeader } from './components/ListHeader';
 import { ResortList } from './components/ResortList';
 import { ResortDetail } from './components/ResortDetail';
+import { AboutSheet } from './components/AboutSheet';
 import { useFilterStore } from './store/useFilterStore';
 import { SPRING } from './lib/constants';
 
@@ -14,6 +15,7 @@ import { SPRING } from './lib/constants';
  */
 export default function App() {
   const selectedId = useFilterStore((s) => s.selectedId);
+  const aboutOpen = useFilterStore((s) => s.aboutOpen);
 
   return (
     <MotionConfig reducedMotion="user" transition={SPRING}>
@@ -36,6 +38,7 @@ export default function App() {
 
         <AnimatePresence>
           {selectedId && <ResortDetail key={selectedId} resortId={selectedId} />}
+          {aboutOpen && <AboutSheet key="about" />}
         </AnimatePresence>
       </LayoutGroup>
     </MotionConfig>

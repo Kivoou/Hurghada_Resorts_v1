@@ -17,8 +17,8 @@ test('google: picks nearest rated place within range, sends key in header', asyn
     seenInit = init;
     return json({
       places: [
-        { id: 'far', displayName: { text: 'Far' }, location: { latitude: 27.2, longitude: 33.9 }, rating: 4.9, userRatingCount: 9 },
-        { id: 'near', displayName: { text: 'Near' }, location: { latitude: 27.001, longitude: 33.9 }, rating: 4.4, userRatingCount: 1234 },
+        { id: 'far', displayName: { text: 'Test Resort Far' }, location: { latitude: 27.2, longitude: 33.9 }, rating: 4.9, userRatingCount: 9 },
+        { id: 'near', displayName: { text: 'Test Resort & Spa' }, location: { latitude: 27.001, longitude: 33.9 }, rating: 4.4, userRatingCount: 1234 },
       ],
     });
   };
@@ -30,9 +30,11 @@ test('google: picks nearest rated place within range, sends key in header', asyn
   assert.match(seenInit.headers['X-Goog-FieldMask'], /places\.rating/);
 });
 
-test('google: rejects same-named hotel outside 1.5 km', async () => {
-  const fetchImpl = async () => json({ places: [{ id: 'x', location: { latitude: 27.05, longitude: 33.9 }, rating: 4 }] });
-  assert.equal(await fetchGoogle(RESORT, { apiKey: 'k', fetchImpl }), null);
+test('google: rejects a same-named hotel more than 300 m away', async () => {
+  const fetchImpl = async () => json({ places: [{ id: 'x', displayName: { text: 'Test Resort' }, location: { latitude: 27.05, longitude: 33.9 }, rating: 4 }] });
+  const r = await fetchGoogle(RESORT, { apiKey: 'k', fetchImpl });
+  assert.match(r.rejected, /Test Resort/);
+  assert.equal(r.rating, undefined);
 });
 
 test('tripadvisor: search (miles) then details', async () => {
@@ -64,4 +66,18 @@ test('fetchAll: skips providers without a key', async () => {
   });
   assert.equal(calls, 0);
   assert.deepEqual(summary, {});
+});
+
+test('google: rejects a close place with an unrelated name', async () => {
+  const fetchImpl = async () => json({ places: [{ id: 'y', displayName: { text: 'Completely Different Hostel' }, location: { latitude: 27.0005, longitude: 33.9 }, rating: 4.9 }] });
+  const r = await fetchGoogle(RESORT, { apiKey: 'k', fetchImpl });
+  assert.ok(r.rejected);
+});
+
+test('google: returns website, maps link and fetch time', async () => {
+  const fetchImpl = async () => json({ places: [{ id: 'z', displayName: { text: 'Test Resort' }, location: { latitude: 27.0, longitude: 33.9 }, rating: 4.2, userRatingCount: 50, websiteUri: 'https://t.example', googleMapsUri: 'https://maps.example/z' }] });
+  const r = await fetchGoogle(RESORT, { apiKey: 'k', fetchImpl });
+  assert.equal(r.website, 'https://t.example');
+  assert.equal(r.maps_url, 'https://maps.example/z');
+  assert.match(r.fetched_at, /^\d{4}-\d{2}-\d{2}T/);
 });

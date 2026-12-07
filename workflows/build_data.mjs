@@ -1,90 +1,64 @@
 #!/usr/bin/env node
 /**
- * Build src/data/resorts_master.json and SELECTION.md.
+ * Build src/data/resorts_master.json, src/data/meta.json, SELECTION.md, COVERAGE.md.
  *
- *   1. Select resorts by fixed rules from the OSM snapshot      (select_resorts.mjs)
- *   2. Overlay curated tags + sources where a resort matches     (workflows/curated_tags.json)
- *   3. Merge platform ratings keyed by OSM element               (workflows/ratings.json,
- *                                                                  workflows/holidaycheck_manual.json)
- *   4. Validate against schema/resort.schema.json — any violation → exit 1
+ *   1. Rule-based selection from the OSM snapshot            (select_resorts.mjs)
+ *   2. List is FROZEN by workflows/pinned.json: ids are stable, removals need an edit
+ *   3. Curated tags overlay                                  (workflows/curated_tags.json)
+ *   4. Research records (evidence-levelled facts)            (workflows/research/*.json)
+ *   5. Ratings: Google fetch (workflows/ratings.json), researched TA/HC at level A/B
+ *   6. Schema + research validation — any error → exit 1
  *
- * Unknown values stay null: no invented tags or ratings.
+ * Unknown values stay null. Level C/X facts never enter the score.
  * Usage: node workflows/build_data.mjs
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { computeCompositeScore } from '../src/scoring.js';
 import { validate } from './lib/validate.mjs';
-import { RULES, loadSnapshot, selectResorts } from './select_resorts.mjs';
+import { distancesFor, isDone, validateRecord } from './lib/research.mjs';
 import { sharesDistinctiveWord } from './lib/names.mjs';
+import { RULES, loadSnapshot, selectResorts } from './select_resorts.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const readJson = (rel, fallback) => {
-  const file = path.join(ROOT, rel);
-  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : fallback;
-};
+const rel = (p) => path.join(ROOT, p);
+const readJson = (p, fallback) => (fs.existsSync(rel(p)) ? JSON.parse(fs.readFileSync(rel(p), 'utf8')) : fallback);
 
 const schema = readJson('schema/resort.schema.json');
+const pinned = readJson('workflows/pinned.json', []);
 const curated = readJson('workflows/curated_tags.json', []);
 const fetched = readJson('workflows/ratings.json', {});
 const holidayCheck = readJson('workflows/holidaycheck_manual.json', {});
-const OUT_PATH = path.join(ROOT, 'src/data/resorts_master.json');
-const REPORT_PATH = path.join(ROOT, 'SELECTION.md');
 
-const CURATED_MATCH_M = 150;
+// ---- research records (all workflows/research/*.json, keyed by OSM element)
+const researchDir = rel('workflows/research');
+const research = {};
+const problems = [];
+for (const file of fs.existsSync(researchDir) ? fs.readdirSync(researchDir).filter((f) => f.endsWith('.json')).sort() : []) {
+  for (const [ref, record] of Object.entries(JSON.parse(fs.readFileSync(path.join(researchDir, file), 'utf8')))) {
+    if (research[ref]) problems.push(`${ref}: present in more than one research file (${file})`);
+    research[ref] = record;
+  }
+}
+
+// ---- curated overlay (exact OSM match first, then nearby + shared name word)
 const metres = (a, b) => Math.hypot((a.lat - b.lat) * 111_320, (a.lng - b.lng) * 111_320 * Math.cos((27 * Math.PI) / 180));
-const insideBounds = (pt, b, padDeg = 0.0005) =>
-  b && pt.lat >= b.south - padDeg && pt.lat <= b.north + padDeg && pt.lng >= b.west - padDeg && pt.lng <= b.east + padDeg;
+const insideBounds = (pt, b, pad = 0.0005) => b && pt.lat >= b.south - pad && pt.lat <= b.north + pad && pt.lng >= b.west - pad && pt.lng <= b.east + pad;
+const nearbyCurated = (resort, used) => curated
+  .filter((c) => !used.has(c) && ((insideBounds(c.geo, resort.bounds) || metres(c.geo, resort.center) <= 150) && sharesDistinctiveWord(c.name, resort.name)))
+  .sort((a, b) => metres(a.geo, resort.center) - metres(b.geo, resort.center))[0] ?? null;
 
-
-/**
- * Curated entry for a selected resort: the same OSM element, or — nearby
- * (inside its site or ≤ 150 m) AND sharing a distinctive name word. Location
- * alone is not enough: large sites contain their neighbours' points.
- */
-function matchCurated(resort, used) {
-  const candidates = curated
-    .filter((c) => !used.has(c))
-    .filter((c) => c.osm_ref === resort.osm_ref
-      || ((insideBounds(c.geo, resort.bounds) || metres(c.geo, resort.center) <= CURATED_MATCH_M) && sharesDistinctiveWord(c.name, resort.name)))
-    .sort((a, b) => (b.osm_ref === resort.osm_ref) - (a.osm_ref === resort.osm_ref) || metres(a.geo, resort.center) - metres(b.geo, resort.center));
-  return candidates[0] ?? null;
-}
-
-const TAG_FIELDS = ['price_tier', 'food_concept', 'beach_type', 'guest_profile'];
-function tagsConfidence(entry) {
-  if (!entry) return 'untagged';
-  const covered = new Set(entry.sources.map((s) => s.field)).size;
-  if (covered === 0) return 'estimated';
-  return covered === TAG_FIELDS.length ? 'sourced' : 'partly_sourced';
-}
-
-function buildRatings(osmRef) {
-  const g = fetched[osmRef]?.google;
-  const t = fetched[osmRef]?.ta;
-  const h = holidayCheck[osmRef];
-  const ratings = {
-    google_rating: g?.rating ?? null, google_count: g?.count ?? null,
-    hc_rating: h?.rating ?? null, hc_count: h?.count ?? null,
-    ta_rating: t?.rating ?? null, ta_count: t?.count ?? null,
-  };
-  const present = [g, h, t].filter((p) => p?.rating != null);
-  const dates = [g?.fetched_at, t?.fetched_at, h?.checked_at].filter(Boolean).sort();
-  return {
-    ...ratings,
-    composite_score: computeCompositeScore(ratings),
-    ratings_status: present.length === 0 ? 'pending' : present.length === 3 ? 'complete' : 'partial',
-    ratings_updated: dates.length ? dates.at(-1).slice(0, 10) : null,
-  };
-}
-
-// ------------------------------------------------------------------ build
+// ---- build
 const snapshot = loadSnapshot();
 const { selected, steps, zoneCandidates } = selectResorts(snapshot);
-const used = new Set();
+const selectedByRef = new Map(selected.map((s) => [s.osm_ref, s]));
+const missing = pinned.filter((p) => !selectedByRef.has(p.osm_ref));
+if (missing.length) problems.push(`pinned resorts no longer selected by the rules (remove from pinned.json only with approval): ${missing.map((m) => `${m.id} ${m.name}`).join('; ')}`);
+const newCandidates = selected.filter((s) => !pinned.some((p) => p.osm_ref === s.osm_ref));
 
-// Two passes so an exact OSM match can never be claimed first by a similarly named neighbour.
+const used = new Set();
 const tagsFor = new Map();
 for (const s of selected) {
   const exact = curated.find((c) => !used.has(c) && c.osm_ref === s.osm_ref);
@@ -92,23 +66,66 @@ for (const s of selected) {
 }
 for (const s of selected) {
   if (tagsFor.has(s.osm_ref)) continue;
-  const near = matchCurated(s, used);
+  const near = nearbyCurated(s, used);
   if (near) { used.add(near); tagsFor.set(s.osm_ref, near); }
 }
-const matches = selected.filter((s) => tagsFor.has(s.osm_ref)).map((s) => {
-  const t = tagsFor.get(s.osm_ref);
-  return { curated: t.name, selected: s.name, how: t.osm_ref === s.osm_ref ? 'same OSM element' : 'nearby + name' };
-});
 
-const resorts = selected.map((s, i) => {
-  const tags = tagsFor.get(s.osm_ref) ?? null;
+const TAG_KEYS = ['price_tier', 'food_concept', 'beach_type', 'guest_profile'];
+const RESEARCH_KEY = { price_tier: 'price_tier', food_concept: 'board', beach_type: 'beach_type', guest_profile: 'guest_profile' };
+
+/** Effective tag value + evidence level: research wins; curated is B if cited, else C. */
+function tag(key, cur, fact) {
+  if (fact && fact.lvl !== undefined) return { v: fact.v, lvl: fact.lvl };
+  const value = key === 'guest_profile' ? cur?.decision_tags?.guest_profile : key === 'beach_type' ? cur?.decision_tags?.beach_type : cur?.[key];
+  const has = key === 'guest_profile' ? value?.length : value != null;
+  if (!has) return { v: key === 'guest_profile' ? [] : null, lvl: null };
+  return { v: value, lvl: cur.sources.some((s) => s.field === key) ? 'B' : 'C' };
+}
+
+function ratingsFor(ref, record) {
+  const g = fetched[ref]?.google;
+  const h = holidayCheck[ref];
+  const f = record?.facts ?? {};
+  const scored = (k) => (f[k] && ['A', 'B'].includes(f[k].lvl) ? f[k] : null);
+  const ta = scored('ta');
+  const hc = scored('hc') ?? (h ? { v: h, at: h.checked_at } : null);
+  const ratings = {
+    google_rating: g?.rating ?? null, google_count: g?.count ?? null,
+    hc_rating: hc?.v.rating ?? null, hc_count: hc?.v.count ?? null,
+    ta_rating: ta?.v.rating ?? null, ta_count: ta?.v.count ?? null,
+  };
+  const present = [g, ta, hc].filter(Boolean).length;
+  const dates = [g?.fetched_at, ta && (ta.at ?? record.checked_at), hc && (hc.at ?? record?.checked_at ?? h?.checked_at)].filter(Boolean).sort();
   return {
-    id: `hrg-${String(i + 1).padStart(3, '0')}`,
+    ...ratings,
+    google_fetched_at: g?.fetched_at ?? null,
+    google_url: g?.maps_url ?? null,
+    composite_score: computeCompositeScore(ratings),
+    ratings_status: present === 0 ? 'pending' : present === 3 ? 'complete' : 'partial',
+    ratings_updated: dates.length ? dates.at(-1).slice(0, 10) : null,
+  };
+}
+
+const resorts = pinned.flatMap((p) => {
+  const s = selectedByRef.get(p.osm_ref);
+  if (!s) return [];
+  const cur = tagsFor.get(s.osm_ref) ?? null;
+  const record = research[s.osm_ref] ?? null;
+  const facts = record?.facts ?? {};
+  const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
+  const levels = Object.fromEntries(TAG_KEYS.map((k) => [k, t[k].lvl]));
+  const known = TAG_KEYS.filter((k) => t[k].lvl);
+  const verified = known.filter((k) => ['A', 'B'].includes(t[k].lvl));
+  return [{
+    id: p.id,
     name: s.name,
     zone: s.zone,
     osm_ref: s.osm_ref,
     geo: { lat: s.center.lat, lng: s.center.lng },
     stars: s.stars,
+    status: record?.status ?? 'operating',
+    website: facts.website?.v ?? s.tags?.website ?? null,
+    distances: distancesFor(s.center),
     selection: {
       coast_distance_m: Math.round(s.coastDistanceM),
       footprint_ha: s.footprintHa == null ? null : Math.round(s.footprintHa * 10) / 10,
@@ -117,75 +134,152 @@ const resorts = selected.map((s, i) => {
       overall_rank: s.overallRank,
       selected_by: s.selectedBy,
     },
-    ...buildRatings(s.osm_ref),
-    price_tier: tags?.price_tier ?? null,
-    food_concept: tags?.food_concept ?? null,
-    decision_tags: tags?.decision_tags ?? { beach_type: null, guest_profile: [] },
-    tags_confidence: tagsConfidence(tags),
-    sources: tags?.sources ?? [],
-  };
+    ...ratingsFor(s.osm_ref, record),
+    price_tier: t.price_tier.v,
+    food_concept: t.food_concept.v,
+    decision_tags: { beach_type: t.beach_type.v, guest_profile: t.guest_profile.v },
+    levels,
+    tags_confidence: !known.length ? 'untagged' : verified.length === TAG_KEYS.length ? 'sourced' : verified.length ? 'partly_sourced' : 'estimated',
+    sources: cur?.sources ?? [],
+    research: record
+      ? { checked_at: record.checked_at, done: isDone(record), facts, upsides: record.upsides ?? [], downsides: record.downsides ?? [], period: record.period ?? null }
+      : null,
+  }];
 });
 
-const violations = resorts.flatMap((r) => validate(r, schema).map((e) => `${r.id} ${e}`));
-if (new Set(resorts.map((r) => r.osm_ref)).size !== resorts.length) violations.push('duplicate osm_ref');
-if (violations.length) {
-  console.error(`✗ ${violations.length} schema violation(s):\n  ${violations.join('\n  ')}`);
+// ---- validation
+const refsKnown = new Set(pinned.map((p) => p.osm_ref));
+const warnings = [];
+for (const [ref, record] of Object.entries(research)) {
+  if (!refsKnown.has(ref)) { problems.push(`${ref}: research record for a resort that is not pinned`); continue; }
+  const result = validateRecord(ref, record);
+  problems.push(...result.errors);
+  warnings.push(...result.warnings);
+}
+problems.push(...resorts.flatMap((r) => validate(r, schema).map((e) => `${r.id} ${e}`)));
+if (new Set(resorts.map((r) => r.osm_ref)).size !== resorts.length) problems.push('duplicate osm_ref');
+if (problems.length) {
+  console.error(`✗ ${problems.length} problem(s) (showing 15):\n  ${problems.slice(0, 15).join('\n  ')}`);
   process.exit(1);
 }
 
-fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
-fs.writeFileSync(OUT_PATH, `${JSON.stringify(resorts, null, 2)}\n`);
+// ---- coverage
+const AB = ['A', 'B'];
+const FIELDS = [
+  ['P1', 'Google rating', (r) => r.google_rating != null, null],
+  ['P1', 'Tripadvisor rating', (r) => r.research?.facts.ta != null, (r) => AB.includes(r.research?.facts.ta?.lvl)],
+  ['P1', 'HolidayCheck rating', (r) => r.research?.facts.hc != null, (r) => AB.includes(r.research?.facts.hc?.lvl)],
+  ['P1', 'Board', (r) => r.levels.food_concept, (r) => AB.includes(r.levels.food_concept)],
+  ['P1', 'Price tier', (r) => r.levels.price_tier, (r) => AB.includes(r.levels.price_tier)],
+  ['P1', 'Beach type', (r) => r.levels.beach_type, (r) => AB.includes(r.levels.beach_type)],
+  ['P1', 'Sea entry', (r) => r.research?.facts.sea_entry, (r) => AB.includes(r.research?.facts.sea_entry?.lvl)],
+  ['P1', 'Guest type', (r) => r.levels.guest_profile, (r) => AB.includes(r.levels.guest_profile)],
+  ['P1', 'Dining counts + all-inclusive', (r) => r.research?.facts.dining, (r) => AB.includes(r.research?.facts.dining?.lvl)],
+  ['P1', 'Upsides ≥ 3', (r) => (r.research?.upsides.length ?? 0) >= 3, null],
+  ['P1', 'Downsides ≥ 3', (r) => (r.research?.downsides.length ?? 0) >= 3, null],
+  ['P1', 'Year built', (r) => r.research?.facts.year_built, (r) => AB.includes(r.research?.facts.year_built?.lvl)],
+  ['P1', 'Last renovation', (r) => r.research?.facts.renovation, (r) => AB.includes(r.research?.facts.renovation?.lvl)],
+  ['P1', 'Website', (r) => r.website, null],
+  ['P2', 'Stars', (r) => r.stars, null],
+  ['P2', 'Rooms', (r) => r.research?.facts.rooms, null],
+  ['P2', 'Aqua park', (r) => r.research?.facts.aqua_park, null],
+  ['P2', "Kids' club", (r) => r.research?.facts.kids_club, null],
+  ['P2', 'Dive centre', (r) => r.research?.facts.dive_centre, null],
+  ['P2', 'Kite centre', (r) => r.research?.facts.kite_centre, null],
+  ['P2', 'Distances', (r) => r.distances, null],
+  ['P3', 'Spa', (r) => r.research?.facts.spa, null],
+  ['P3', 'Gym', (r) => r.research?.facts.gym, null],
+  ['P3', 'Accessibility', (r) => r.research?.facts.accessible, null],
+];
+const n = resorts.length;
+const pct = (c) => Math.round((c / n) * 100);
+const coverageRows = FIELDS.map(([prio, label, has, ok]) => ({
+  prio, label, filled: resorts.filter((r) => has(r)).length, verified: ok ? resorts.filter((r) => ok(r)).length : null,
+}));
+const filledOf = (label) => coverageRows.find((c) => c.label === label).filled;
+const researched = resorts.filter((r) => r.research);
+const done = researched.filter((r) => r.research.done);
 
-// ------------------------------------------------------------ SELECTION.md
-const unusedCurated = curated.filter((c) => !used.has(c)).map((c) => c.name);
+// deterministic data version: date of the newest input + short content hash
+const newest = [snapshot.meta.fetched_at, ...researched.map((r) => r.research.checked_at), ...resorts.map((r) => r.ratings_updated)].filter(Boolean).sort().at(-1);
+const hash = crypto.createHash('sha1').update(JSON.stringify(resorts)).digest('hex').slice(0, 6);
+const meta = {
+  data_version: `${newest}.${hash}`,
+  total: n,
+  researched: researched.length,
+  done: done.length,
+  coverage: {
+    dining: filledOf('Dining counts + all-inclusive'),
+    sea_entry: filledOf('Sea entry'),
+    renovation: filledOf('Last renovation'),
+    aqua_park: filledOf('Aqua park'),
+    kids_club: filledOf("Kids' club"),
+    dive_centre: filledOf('Dive centre'),
+    kite_centre: filledOf('Kite centre'),
+    ratings: resorts.filter((r) => r.composite_score != null).length,
+  },
+};
+
+fs.mkdirSync(path.dirname(rel('src/data/resorts_master.json')), { recursive: true });
+fs.writeFileSync(rel('src/data/resorts_master.json'), `${JSON.stringify(resorts, null, 2)}\n`);
+fs.writeFileSync(rel('src/data/meta.json'), `${JSON.stringify(meta, null, 2)}\n`);
+
+// ---- reports
 const byZone = Object.groupBy(resorts, (r) => r.zone);
-const report = `# Resort selection
+const unusedCurated = curated.filter((c) => !used.has(c)).map((c) => c.name);
+fs.writeFileSync(rel('SELECTION.md'), `# Resort selection
 
 _Generated by \`npm run data\` from the OpenStreetMap snapshot of ${snapshot.meta.fetched_at} (${snapshot.meta.source}). Do not edit by hand._
 
-Every resort in the app passes the same rules. Nothing is hand-picked.
-Rules live in \`workflows/select_resorts.mjs\` (\`RULES\`).
-
-## Rules and how many entries remain after each
+Every resort passes the same rules (\`workflows/select_resorts.mjs\`). The list is **frozen** in \`workflows/pinned.json\`
+so ids and research stay stable; removing a resort needs an explicit edit.
 
 | Step | Rule | Remaining | Removed |
 |---|---|---:|---:|
 ${steps.map((s, i) => `| ${i} | ${s.rule} | ${s.remaining} | ${s.removed.length} |`).join('\n')}
 
-R7 keeps each zone's ${RULES.minPerZone} largest resorts (all, if fewer qualify) so every area is represented,
-then fills the remaining places up to ${RULES.total} with the largest sites overall.
-Ranking uses the size of the resort's site from its OSM outline (bounding box) as a stand-in
-for resort size until review counts are available. Point-only entries without an outline rank
-after outlined ones, by star rating.
+R7 keeps each zone's ${RULES.minPerZone} largest resorts (all, if fewer qualify), then fills up to ${RULES.total} with the largest sites overall.
+Site size (OSM outline) stands in for resort size until review counts exist.
 
-## Selected resorts (${resorts.length})
+## Selected resorts (${n})
 
 ${Object.entries(byZone).map(([zone, list]) => `### ${zone} — ${list.length} of ${zoneCandidates[zone]} candidates
 
-| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
-|---:|---:|---|---:|---:|---:|---|---|
-${[...list].sort((a, b) => a.selection.zone_rank - b.selection.zone_rank).map((r) => `| ${r.selection.zone_rank} | ${r.selection.overall_rank} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${r.selection.selected_by === 'area_minimum' ? 'area minimum' : 'size overall'} | ${r.tags_confidence} |`).join('\n')}`).join('\n\n')}
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
+|---:|---:|---|---:|---:|---:|---|
+${[...list].sort((a, b) => a.selection.zone_rank - b.selection.zone_rank).map((r) => `| ${r.selection.zone_rank} | ${r.selection.overall_rank} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${r.selection.selected_by === 'area_minimum' ? 'area minimum' : 'size overall'} |`).join('\n')}`).join('\n\n')}
 
-## Curated tags applied (${matches.length})
+## New candidates (qualify by the rules, not pinned) — ${newCandidates.length}
 
-| Curated entry | Applied to | Match |
-|---|---|---|
-${matches.map((m) => `| ${m.curated} | ${m.selected} | ${m.how} |`).join('\n')}
+${newCandidates.length ? newCandidates.map((c) => `- ${c.name} (${c.osm_ref}, ${c.zone})`).join('\n') : 'None.'}
 
 ## Curated tags not used (${unusedCurated.length})
 
-These resorts have curated tags in \`workflows/curated_tags.json\` but did not pass the rules
-(or are not tagged as a hotel in OSM). Their tags are kept for when the rules change.
-
-${unusedCurated.map((n) => `- ${n}`).join('\n')}
+${unusedCurated.map((c) => `- ${c}`).join('\n')}
 
 Data © OpenStreetMap contributors, ODbL.
-`;
-fs.writeFileSync(REPORT_PATH, report);
+`);
 
-const countBy = (fn) => resorts.reduce((acc, r) => ((acc[fn(r)] = (acc[fn(r)] ?? 0) + 1), acc), {});
-console.log(`✓ ${resorts.length} resorts → ${path.relative(ROOT, OUT_PATH)} (schema-valid) · rules: top ${RULES.total}, ≥${RULES.minPerZone}/zone`);
-console.log('  zones  :', countBy((r) => r.zone));
-console.log('  tags   :', countBy((r) => r.tags_confidence));
-console.log('  ratings:', countBy((r) => r.ratings_status));
-console.log(`  report : SELECTION.md (${unusedCurated.length} curated entries unused)`);
+fs.writeFileSync(rel('COVERAGE.md'), `# Research coverage
+
+_Generated by \`npm run data\`. Data version \`${meta.data_version}\`. Do not edit by hand._
+
+**${researched.length} of ${n} resorts researched · ${done.length} complete (R4).** "Verified" = evidence level A or B.
+
+| Prio | Field | Filled | Verified (A/B) |
+|---|---|---:|---:|
+${coverageRows.map((c) => `| ${c.prio} | ${c.label} | ${c.filled}/${n} (${pct(c.filled)} %) | ${c.verified == null ? '–' : `${c.verified}/${n}`} |`).join('\n')}
+
+## Researched resorts
+
+| Resort | Checked | Complete | Upsides | Downsides | Facts |
+|---|---|:-:|---:|---:|---:|
+${researched.map((r) => `| ${r.name} | ${r.research.checked_at} | ${r.research.done ? '✓' : '–'} | ${r.research.upsides.length} | ${r.research.downsides.length} | ${Object.keys(r.research.facts).length} |`).join('\n') || '| – | | | | | |'}
+
+## Validator warnings (${warnings.length})
+
+${warnings.map((w) => `- ${w}`).join('\n') || 'None.'}
+`);
+
+console.log(`✓ ${n} resorts · v${meta.data_version} · researched ${researched.length} (complete ${done.length}) · warnings ${warnings.length}`);
+if (newCandidates.length) console.log(`  ${newCandidates.length} new candidate(s) qualify but are not pinned (see SELECTION.md)`);

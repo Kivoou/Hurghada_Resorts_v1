@@ -1,0 +1,502 @@
+[
+ {
+  "id": "hrg-001",
+  "osm_ref": "way/752990050",
+  "name": "Casa Cook El Gouna"
+ },
+ {
+  "id": "hrg-002",
+  "osm_ref": "node/13260209996",
+  "name": "DoubleTree by Hilton Mangroovy El Gouna Resort"
+ },
+ {
+  "id": "hrg-003",
+  "osm_ref": "way/258689867",
+  "name": "Three Corners Ocean View"
+ },
+ {
+  "id": "hrg-004",
+  "osm_ref": "node/493161457",
+  "name": "Sheraton Miramar Resort El Gouna"
+ },
+ {
+  "id": "hrg-005",
+  "osm_ref": "way/1381240491",
+  "name": "Mövenpick Resort & Spa"
+ },
+ {
+  "id": "hrg-006",
+  "osm_ref": "node/493160294",
+  "name": "Labranda Club Paradisio"
+ },
+ {
+  "id": "hrg-007",
+  "osm_ref": "way/171504386",
+  "name": "Three Corners Sunny Beach"
+ },
+ {
+  "id": "hrg-008",
+  "osm_ref": "way/761701735",
+  "name": "Selena Bay beach resort"
+ },
+ {
+  "id": "hrg-009",
+  "osm_ref": "way/99905044",
+  "name": "Rewaya Inn Resort"
+ },
+ {
+  "id": "hrg-010",
+  "osm_ref": "way/99905048",
+  "name": "Rewaya Majestic Resort"
+ },
+ {
+  "id": "hrg-011",
+  "osm_ref": "way/99905056",
+  "name": "Golden Beach Resort"
+ },
+ {
+  "id": "hrg-012",
+  "osm_ref": "way/171504392",
+  "name": "Bellagio Beach Resort and Spa"
+ },
+ {
+  "id": "hrg-013",
+  "osm_ref": "way/666242436",
+  "name": "SUNRISE Alora Aqua Park Resort"
+ },
+ {
+  "id": "hrg-014",
+  "osm_ref": "way/171504380",
+  "name": "SUNRISE Azalea Aqua Park Resort"
+ },
+ {
+  "id": "hrg-015",
+  "osm_ref": "way/99870845",
+  "name": "Nefertiti Aqua Park Beach Resort"
+ },
+ {
+  "id": "hrg-016",
+  "osm_ref": "way/99870856",
+  "name": "Sea Star Beau Rivage Hotel"
+ },
+ {
+  "id": "hrg-017",
+  "osm_ref": "way/99870842",
+  "name": "Shedwan Golden Beach Hotel"
+ },
+ {
+  "id": "hrg-018",
+  "osm_ref": "way/99870854",
+  "name": "Hilton Hurghada Plaza"
+ },
+ {
+  "id": "hrg-019",
+  "osm_ref": "way/99870848",
+  "name": "Ananea Hurghada"
+ },
+ {
+  "id": "hrg-020",
+  "osm_ref": "way/146215119",
+  "name": "Sunny Days El Palacio Resort & Spa"
+ },
+ {
+  "id": "hrg-021",
+  "osm_ref": "way/99870838",
+  "name": "Sunny Days Mirette Resort"
+ },
+ {
+  "id": "hrg-022",
+  "osm_ref": "way/99870835",
+  "name": "Zahbia Beach Resort"
+ },
+ {
+  "id": "hrg-023",
+  "osm_ref": "way/30685556",
+  "name": "Arabia Azur"
+ },
+ {
+  "id": "hrg-024",
+  "osm_ref": "way/30685555",
+  "name": "Arabella Azur"
+ },
+ {
+  "id": "hrg-025",
+  "osm_ref": "way/99872508",
+  "name": "Moreno Horizon Spa & Resort"
+ },
+ {
+  "id": "hrg-026",
+  "osm_ref": "way/99799883",
+  "name": "Regina Resort"
+ },
+ {
+  "id": "hrg-027",
+  "osm_ref": "way/99799888",
+  "name": "La Pacha Resort"
+ },
+ {
+  "id": "hrg-028",
+  "osm_ref": "way/99799889",
+  "name": "Seagull Beach Resort"
+ },
+ {
+  "id": "hrg-029",
+  "osm_ref": "way/171375107",
+  "name": "Old Vic Village Hotel"
+ },
+ {
+  "id": "hrg-030",
+  "osm_ref": "way/99771290",
+  "name": "Serry Beach Resort"
+ },
+ {
+  "id": "hrg-031",
+  "osm_ref": "way/99771315",
+  "name": "Siva Grand Beach"
+ },
+ {
+  "id": "hrg-032",
+  "osm_ref": "way/99771311",
+  "name": "Giftun Azur Resort"
+ },
+ {
+  "id": "hrg-033",
+  "osm_ref": "way/99771306",
+  "name": "Pickalbatros Blu Spa Resort"
+ },
+ {
+  "id": "hrg-034",
+  "osm_ref": "way/99756104",
+  "name": "The Grand Hotel"
+ },
+ {
+  "id": "hrg-035",
+  "osm_ref": "way/99756110",
+  "name": "Steigenberger Al Dau Beach"
+ },
+ {
+  "id": "hrg-036",
+  "osm_ref": "way/99756099",
+  "name": "Steigenberger Aqua Magic"
+ },
+ {
+  "id": "hrg-037",
+  "osm_ref": "way/99756107",
+  "name": "Swiss Inn Resort Hurghada"
+ },
+ {
+  "id": "hrg-038",
+  "osm_ref": "way/99756101",
+  "name": "JAZ Elite Casa Del Mar Beach"
+ },
+ {
+  "id": "hrg-039",
+  "osm_ref": "way/99756105",
+  "name": "Gravity Hotel & Aqua Park Hurghada"
+ },
+ {
+  "id": "hrg-040",
+  "osm_ref": "way/99750730",
+  "name": "Mercure"
+ },
+ {
+  "id": "hrg-041",
+  "osm_ref": "way/95099260",
+  "name": "Beach Albatros Resort"
+ },
+ {
+  "id": "hrg-042",
+  "osm_ref": "way/171496460",
+  "name": "Pickalbatros Palace Resort"
+ },
+ {
+  "id": "hrg-043",
+  "osm_ref": "way/99750710",
+  "name": "SUNRISE Alma Bay Resort"
+ },
+ {
+  "id": "hrg-044",
+  "osm_ref": "way/171496463",
+  "name": "Titanic Royal"
+ },
+ {
+  "id": "hrg-045",
+  "osm_ref": "way/151935797",
+  "name": "Jasmin Village Hotel"
+ },
+ {
+  "id": "hrg-046",
+  "osm_ref": "way/99750708",
+  "name": "Aladdin Beach Resort"
+ },
+ {
+  "id": "hrg-047",
+  "osm_ref": "way/99750726",
+  "name": "Ali Baba Palace"
+ },
+ {
+  "id": "hrg-048",
+  "osm_ref": "way/99750702",
+  "name": "Sunrise Crystal Bay Resort"
+ },
+ {
+  "id": "hrg-049",
+  "osm_ref": "way/99750727",
+  "name": "Sentido Mamlouk Palace"
+ },
+ {
+  "id": "hrg-050",
+  "osm_ref": "way/99750717",
+  "name": "Sunrise Select Garden Beach Resort & Spa"
+ },
+ {
+  "id": "hrg-051",
+  "osm_ref": "relation/19134244",
+  "name": "Dana Beach Resort"
+ },
+ {
+  "id": "hrg-052",
+  "osm_ref": "way/754598079",
+  "name": "Desert Rose Resort"
+ },
+ {
+  "id": "hrg-053",
+  "osm_ref": "way/99750732",
+  "name": "Golden 5 City"
+ },
+ {
+  "id": "hrg-054",
+  "osm_ref": "way/99750723",
+  "name": "Mirage Bay Resort & Aqua Park"
+ },
+ {
+  "id": "hrg-055",
+  "osm_ref": "way/99750703",
+  "name": "Reemyvera Resort"
+ },
+ {
+  "id": "hrg-056",
+  "osm_ref": "way/171247656",
+  "name": "Jaz Aquamarine"
+ },
+ {
+  "id": "hrg-057",
+  "osm_ref": "way/171497285",
+  "name": "Titanic Palace"
+ },
+ {
+  "id": "hrg-058",
+  "osm_ref": "way/99750705",
+  "name": "Titanic Beach Hotel Spa and Aquapark"
+ },
+ {
+  "id": "hrg-059",
+  "osm_ref": "way/99750697",
+  "name": "Pharaoh Azur Beach Resort"
+ },
+ {
+  "id": "hrg-060",
+  "osm_ref": "way/171497288",
+  "name": "Jasmine Palace Resort & Spa"
+ },
+ {
+  "id": "hrg-061",
+  "osm_ref": "relation/19894180",
+  "name": "Hurghada Long Beach Resort"
+ },
+ {
+  "id": "hrg-062",
+  "osm_ref": "way/99750704",
+  "name": "Coral Beach Hotel Hurghada"
+ },
+ {
+  "id": "hrg-063",
+  "osm_ref": "relation/12758433",
+  "name": "Pickalbatros Citadel Resort"
+ },
+ {
+  "id": "hrg-064",
+  "osm_ref": "way/99750728",
+  "name": "KaiSol Romance Resort"
+ },
+ {
+  "id": "hrg-065",
+  "osm_ref": "way/902067823",
+  "name": "Serenity Sky Arc Sahl Hasheesh"
+ },
+ {
+  "id": "hrg-066",
+  "osm_ref": "relation/12767287",
+  "name": "Old Palace Resort Sahl Hashesh"
+ },
+ {
+  "id": "hrg-067",
+  "osm_ref": "way/1412981715",
+  "name": "Pyramisa Beach Resort Sahl Hasheesh"
+ },
+ {
+  "id": "hrg-068",
+  "osm_ref": "way/99750731",
+  "name": "Al Kasr"
+ },
+ {
+  "id": "hrg-069",
+  "osm_ref": "way/99756095",
+  "name": "Baron Palace Sahl Hasheesh"
+ },
+ {
+  "id": "hrg-070",
+  "osm_ref": "way/99751367",
+  "name": "Tropitel Sahl Hasheesh"
+ },
+ {
+  "id": "hrg-071",
+  "osm_ref": "way/99751363",
+  "name": "Gravity Sahl Hasheesh"
+ },
+ {
+  "id": "hrg-072",
+  "osm_ref": "way/673422372",
+  "name": "JAZ Elite Asteria"
+ },
+ {
+  "id": "hrg-073",
+  "osm_ref": "way/327114918",
+  "name": "The Grand Makadi"
+ },
+ {
+  "id": "hrg-074",
+  "osm_ref": "way/327114916",
+  "name": "The Makadi Palace"
+ },
+ {
+  "id": "hrg-075",
+  "osm_ref": "way/327116904",
+  "name": "Makadi Palace Family Star"
+ },
+ {
+  "id": "hrg-076",
+  "osm_ref": "way/99751364",
+  "name": "Prima Life Makadi Resort"
+ },
+ {
+  "id": "hrg-077",
+  "osm_ref": "relation/5311593",
+  "name": "Fort Arabesque"
+ },
+ {
+  "id": "hrg-078",
+  "osm_ref": "way/164688608",
+  "name": "Xanadu Club Makadi Bay"
+ },
+ {
+  "id": "hrg-079",
+  "osm_ref": "relation/5312134",
+  "name": "Iberotel Makadi Beach"
+ },
+ {
+  "id": "hrg-080",
+  "osm_ref": "relation/5313832",
+  "name": "Jaz Makadi Saraya Resort"
+ },
+ {
+  "id": "hrg-081",
+  "osm_ref": "relation/5312140",
+  "name": "Jaz Makadi Oasis"
+ },
+ {
+  "id": "hrg-082",
+  "osm_ref": "way/99751800",
+  "name": "Cleopatra Luxury Resort Makadi Bay"
+ },
+ {
+  "id": "hrg-083",
+  "osm_ref": "way/216979489",
+  "name": "Stella Beach Resort & Spa"
+ },
+ {
+  "id": "hrg-084",
+  "osm_ref": "way/99751798",
+  "name": "JAZ Palmariva Beach"
+ },
+ {
+  "id": "hrg-085",
+  "osm_ref": "way/99751804",
+  "name": "Albatros Makadi Resort"
+ },
+ {
+  "id": "hrg-086",
+  "osm_ref": "way/99751805",
+  "name": "Serenity Alpha Beach"
+ },
+ {
+  "id": "hrg-087",
+  "osm_ref": "way/216979474",
+  "name": "Serenity Alma Heights"
+ },
+ {
+  "id": "hrg-088",
+  "osm_ref": "way/777125436",
+  "name": "Siva Golden Bay Makadi"
+ },
+ {
+  "id": "hrg-089",
+  "osm_ref": "way/1446669589",
+  "name": "Aldiana Club Naga Bay"
+ },
+ {
+  "id": "hrg-090",
+  "osm_ref": "way/99861829",
+  "name": "Robinson Club Soma Bay"
+ },
+ {
+  "id": "hrg-091",
+  "osm_ref": "way/99861808",
+  "name": "Palm Royale Resort Soma Bay"
+ },
+ {
+  "id": "hrg-092",
+  "osm_ref": "way/633514933",
+  "name": "Jaz Soma Bay"
+ },
+ {
+  "id": "hrg-093",
+  "osm_ref": "way/99861820",
+  "name": "Caribbean World Resort"
+ },
+ {
+  "id": "hrg-094",
+  "osm_ref": "way/633514934",
+  "name": "Mövenpick Waterpark Resort & Spa Soma Bay"
+ },
+ {
+  "id": "hrg-095",
+  "osm_ref": "way/633514935",
+  "name": "Amwaj Beach Club Abu Soma"
+ },
+ {
+  "id": "hrg-096",
+  "osm_ref": "way/99861776",
+  "name": "Shams Safaga Resort"
+ },
+ {
+  "id": "hrg-097",
+  "osm_ref": "way/99861827",
+  "name": "Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort"
+ },
+ {
+  "id": "hrg-098",
+  "osm_ref": "way/99861803",
+  "name": "Amarina Abu Soma Resort & Aquapark"
+ },
+ {
+  "id": "hrg-099",
+  "osm_ref": "way/99861813",
+  "name": "Eagle Paradise Abu Soma"
+ },
+ {
+  "id": "hrg-100",
+  "osm_ref": "way/99861785",
+  "name": "Lotus Bay Hotel"
+ }
+]

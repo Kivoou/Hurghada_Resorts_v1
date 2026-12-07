@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { RotateCcw, Search, SlidersHorizontal, Sparkles, X } from 'lucide-react';
 import { Chip } from './Chip';
-import { selectActiveFilterCount, useFilterStore } from '../store/useFilterStore';
+import { META, selectActiveFilterCount, useFilterStore } from '../store/useFilterStore';
 import { BEACH_TYPES, FILTER_GROUPS, GUEST_PROFILES, SPRING, priceLabel } from '../lib/constants';
 import { cn } from '../lib/cn';
 
@@ -21,6 +21,13 @@ function describeIntents(intents) {
     ...(intents.priceTiers.length ? [intents.priceTiers.map(priceLabel).join(' / ')] : []),
     ...intents.foodConcepts,
   ];
+}
+
+/** Below 80 % coverage a filter only knows part of the list; say so (plan W14). */
+function coverageHint(group) {
+  if (!group.needs) return null;
+  const count = META.coverage[group.needs] ?? 0;
+  return count / META.total >= 0.8 ? null : <span className="ml-1 normal-case tracking-normal text-white/35">· {group.unit} {count}/{META.total}</span>;
 }
 
 function IslandCollapsed() {
@@ -112,7 +119,7 @@ function IslandExpanded() {
       <div className="max-h-[calc(100dvh-env(safe-area-inset-top)-210px)] overflow-y-auto overscroll-contain px-4 pb-2">
         {FILTER_GROUPS.map((group) => (
           <fieldset key={group.key} className="mb-3.5 min-w-0">
-            <legend className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-white/45">{group.title}</legend>
+            <legend className="mb-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-white/45">{group.title}{coverageHint(group)}</legend>
             <div className="flex flex-wrap gap-2">
               {group.options.map((option) => (
                 <Chip

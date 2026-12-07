@@ -13,13 +13,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { sharesDistinctiveWord } from './lib/names.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Resorts come from the rule-based selection; ratings are keyed by OSM element (stable across rebuilds).
 const RESORTS_PATH = path.join(ROOT, 'src/data/resorts_master.json');
 const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
 
-export const MAX_MATCH_METRES = 1500;
+export const MAX_MATCH_METRES = 1500; // Tripadvisor search radius
+export const GOOGLE_MAX_MATCH_METRES = 300; // Google: tight radius + name check (plan step 2.4)
 const REQUEST_GAP_MS = 250;
 
 /** Great-circle distance in metres. */
@@ -37,7 +39,13 @@ async function getJson(fetchImpl, url, init) {
   return res.json();
 }
 
-/** Google Places API (New): closest text-search hit within range, or null. */
+/** A Google place is accepted only if it is close AND its name shares a distinctive word with ours. */
+export function acceptGoogleMatch(resort, place, distanceM) {
+  const name = place.displayName?.text ?? '';
+  return distanceM <= GOOGLE_MAX_MATCH_METRES && typeof place.rating === 'number' && sharesDistinctiveWord(resort.name, name);
+}
+
+/** Google Places API (New): best text-search hit that passes the match rule, or null (with the rejected candidate). */
 export async function fetchGoogle(resort, { apiKey, fetchImpl = fetch }) {
   const body = {
     textQuery: `${resort.name}, Red Sea, Egypt`,
@@ -49,21 +57,26 @@ export async function fetchGoogle(resort, { apiKey, fetchImpl = fetch }) {
     headers: {
       'Content-Type': 'application/json',
       'X-Goog-Api-Key': apiKey,
-      'X-Goog-FieldMask': 'places.id,places.displayName,places.location,places.rating,places.userRatingCount',
+      'X-Goog-FieldMask': 'places.id,places.displayName,places.location,places.rating,places.userRatingCount,places.websiteUri,places.googleMapsUri',
     },
     body: JSON.stringify(body),
   });
-  const hit = (data.places ?? [])
+  const ranked = (data.places ?? [])
     .map((p) => ({ p, d: haversineMetres(resort.geo, { lat: p.location?.latitude, lng: p.location?.longitude }) }))
-    .filter(({ p, d }) => d <= MAX_MATCH_METRES && typeof p.rating === 'number')
-    .sort((a, b) => a.d - b.d)[0];
-  if (!hit) return null;
+    .sort((a, b) => a.d - b.d);
+  const hit = ranked.find(({ p, d }) => acceptGoogleMatch(resort, p, d));
+  if (!hit) {
+    const nearest = ranked[0];
+    return nearest ? { rejected: `"${nearest.p.displayName?.text}" at ${Math.round(nearest.d)} m` } : null;
+  }
   return {
     rating: hit.p.rating,
     count: hit.p.userRatingCount ?? 0,
     matched_name: hit.p.displayName?.text ?? null,
     distance_m: Math.round(hit.d),
     place_id: hit.p.id,
+    website: hit.p.websiteUri ?? null,
+    maps_url: hit.p.googleMapsUri ?? null,
     fetched_at: new Date().toISOString(),
   };
 }
@@ -117,7 +130,10 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, fetchIm
     for (const [name, provider] of providers) {
       try {
         const result = await provider.fetch(resort, { apiKey: keys[name], fetchImpl });
-        if (result) {
+        if (result?.rejected) {
+          summary[name].unmatched += 1;
+          log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: rejected ${result.rejected} (distance/name rule)`);
+        } else if (result) {
           ratings[resort.osm_ref] = { ...ratings[resort.osm_ref], [name]: result };
           summary[name].matched += 1;
           log(`  ✓ ${name.padEnd(6)} ${resort.id} ${resort.name} → ${result.rating} (${result.count}) "${result.matched_name}" ${result.distance_m} m`);

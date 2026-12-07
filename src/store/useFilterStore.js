@@ -1,13 +1,18 @@
 import { create } from 'zustand';
 import Fuse from 'fuse.js';
 import resortsMaster from '../data/resorts_master.json';
+import meta from '../data/meta.json';
 import { computeMatchScore } from '../scoring';
+import { applyFreshness } from '../lib/freshness';
+import { RENOVATED_FROM } from '../lib/constants';
 import { emptyIntents, parseQuery } from './queryParser';
 
-export const RESORTS = resortsMaster;
-export const RESORTS_BY_ID = new Map(resortsMaster.map((r) => [r.id, r]));
+export const META = meta;
+// Expired Google ratings are hidden at load time (see lib/freshness.js).
+export const RESORTS = resortsMaster.map((r) => applyFreshness(r));
+export const RESORTS_BY_ID = new Map(RESORTS.map((r) => [r.id, r]));
 
-const fuse = new Fuse(resortsMaster, {
+const fuse = new Fuse(RESORTS, {
   keys: [
     { name: 'name', weight: 0.6 },
     { name: 'zone', weight: 0.25 },
@@ -24,9 +29,25 @@ const FILTER_KEYS = Object.keys(emptyIntents());
 const mergeFilters = (explicit, inferred) =>
   Object.fromEntries(FILTER_KEYS.map((key) => [key, [...new Set([...explicit[key], ...inferred[key]])]]));
 
-/** OR within a group, AND across groups. */
+const fact = (r, key) => r.research?.facts?.[key];
+export const lastRenovationYear = (r) => fact(r, 'renovation')?.v ?? fact(r, 'year_built')?.v ?? null;
+const QUALITY = {
+  researched: (r) => r.research != null,
+  renovated: (r) => (lastRenovationYear(r) ?? 0) >= RENOVATED_FROM,
+};
+
+/**
+ * OR within a group, AND across groups. Exceptions: facilities and quality are
+ * AND (each is a requirement); airport = "within the largest selected km";
+ * minRating = "at least the smallest selected threshold".
+ */
 function matchesFilters(resort, f) {
   const tags = resort.decision_tags;
+  if (f.facilities.length && !f.facilities.every((k) => fact(resort, k)?.v === true)) return false;
+  if (f.seaEntry.length && !f.seaEntry.includes(fact(resort, 'sea_entry')?.v)) return false;
+  if (f.airport.length && !(resort.distances.airport_km <= Math.max(...f.airport))) return false;
+  if (f.minRating.length && !(resort.composite_score != null && resort.composite_score >= Math.min(...f.minRating))) return false;
+  if (f.quality.length && !f.quality.every((q) => QUALITY[q](resort))) return false;
   if (f.zones.length && !f.zones.includes(resort.zone)) return false;
   if (f.priceTiers.length && !f.priceTiers.includes(resort.price_tier)) return false;
   if (f.foodConcepts.length && !f.foodConcepts.includes(resort.food_concept)) return false;
@@ -43,6 +64,8 @@ const SORTERS = {
   score: (a, b) => descNullsLast(a.composite_score, b.composite_score),
   price: (a, b) => (a.price_tier == null) - (b.price_tier == null) || (a.price_tier ?? 0) - (b.price_tier ?? 0) || descNullsLast(a.composite_score, b.composite_score),
   popular: (a, b) => totalReviews(b) - totalReviews(a),
+  airport: (a, b) => a.distances.airport_km - b.distances.airport_km,
+  renovated: (a, b) => descNullsLast(lastRenovationYear(a), lastRenovationYear(b)),
 };
 
 /** Pure derivation: (query, filters, sortBy) → ranked results. Exported for tests. */
@@ -54,7 +77,7 @@ export function deriveResults({ query, filters, sortBy }) {
   const relevance = new Map(
     freeText ? fuse.search(freeText).map((hit) => [hit.item.id, hit.score ?? 0]) : [],
   );
-  const pool = freeText ? resortsMaster.filter((r) => relevance.has(r.id)) : resortsMaster;
+  const pool = freeText ? RESORTS.filter((r) => relevance.has(r.id)) : RESORTS;
 
   const results = pool
     .filter((r) => matchesFilters(r, active))
@@ -82,6 +105,7 @@ export const useFilterStore = create((set, get) => {
     ...deriveResults(INITIAL),
     selectedId: null,
     islandOpen: false,
+    aboutOpen: false,
 
     setQuery: (query) => update({ query }),
     setSortBy: (sortBy) => update({ sortBy }),
@@ -95,6 +119,8 @@ export const useFilterStore = create((set, get) => {
     selectResort: (id) => set({ selectedId: id, islandOpen: false }),
     closeResort: () => set({ selectedId: null }),
     setIslandOpen: (islandOpen) => set({ islandOpen }),
+    openAbout: () => set({ aboutOpen: true, islandOpen: false }),
+    closeAbout: () => set({ aboutOpen: false }),
   };
 });
 

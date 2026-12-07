@@ -26,7 +26,14 @@
     "food_concept",
     "decision_tags",
     "tags_confidence",
-    "sources"
+    "sources",
+    "status",
+    "website",
+    "distances",
+    "google_fetched_at",
+    "google_url",
+    "levels",
+    "research"
   ],
   "properties": {
     "id": {
@@ -272,7 +279,7 @@
         "estimated",
         "untagged"
       ],
-      "description": "How many of price/board/beach/guest tags are backed by a source"
+      "description": "Derived from levels: sourced = all four tags A/B"
     },
     "sources": {
       "type": "array",
@@ -304,6 +311,67 @@
           }
         }
       }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "operating",
+        "renamed",
+        "closed"
+      ]
+    },
+    "website": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "distances": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "airport_km",
+        "town_km",
+        "town"
+      ],
+      "description": "Straight-line distances (reference points from OpenStreetMap)",
+      "properties": {
+        "airport_km": {
+          "type": "number",
+          "minimum": 0
+        },
+        "town_km": {
+          "type": "number",
+          "minimum": 0
+        },
+        "town": {
+          "type": "string"
+        }
+      }
+    },
+    "google_fetched_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}"
+    },
+    "google_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "levels": {
+      "type": "object",
+      "description": "Evidence level per tag: A verified, B sourced, C estimate, X conflict, null unknown"
+    },
+    "research": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Researched facts, upsides and downsides (see workflows/lib/research.mjs)"
     }
   }
 }

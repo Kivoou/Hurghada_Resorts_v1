@@ -24,6 +24,16 @@ const LEXICON = [
   [['diving', 'divers', 'diver', 'dive', 'snorkel', 'snorkeling', 'snorkelling', 'scuba'], 'guestProfiles', 'divers'],
   [['kitesurf', 'kitesurfing', 'kitesurfers', 'kite', 'kiting', 'windsurf'], 'guestProfiles', 'kitesurfers'],
 
+  [['aqua park', 'aquapark', 'water park', 'waterpark', 'water slides', 'slides'], 'facilities', 'aqua_park'],
+  [['kids club', "kids' club", 'kidsclub', "children's club", 'mini club'], 'facilities', 'kids_club'],
+  [['dive center', 'dive centre', 'diving center', 'diving centre'], 'facilities', 'dive_centre'],
+  [['kite center', 'kite centre', 'kite school'], 'facilities', 'kite_centre'],
+  [['no water shoes', 'sandy entry', 'sand entry', 'easy sea entry'], 'seaEntry', 'sand'],
+  [['reef plateau'], 'seaEntry', 'reef_plateau'],
+  [['near airport', 'close to airport', 'near the airport'], 'airport', 20],
+  [['top rated', 'highly rated', 'excellent'], 'minRating', 80],
+  [['renovated', 'newly renovated', 'refurbished'], 'quality', 'renovated'],
+
   [['cheap', 'budget', 'affordable', 'low cost', 'inexpensive'], 'priceTiers', [1, 2]],
   [['mid range', 'mid-range', 'midrange', 'moderate'], 'priceTiers', [2, 3]],
   [['luxury', 'luxurious', 'premium', '5 star', '5-star', 'five star', 'upscale'], 'priceTiers', [4]],
@@ -54,7 +64,10 @@ const PATTERNS = ENTRIES.map((entry) => ({
   regex: new RegExp(`(^|[^a-z0-9&])${escapeRegExp(entry.phrase)}(?=$|[^a-z0-9&])`, 'g'),
 }));
 
-export const emptyIntents = () => ({ zones: [], priceTiers: [], foodConcepts: [], beachTypes: [], guestProfiles: [] });
+export const emptyIntents = () => ({
+  zones: [], priceTiers: [], foodConcepts: [], beachTypes: [], guestProfiles: [],
+  facilities: [], seaEntry: [], airport: [], minRating: [], quality: [],
+});
 
 /**
  * @param {string} query

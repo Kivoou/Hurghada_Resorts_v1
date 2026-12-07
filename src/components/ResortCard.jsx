@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { MapPin, Star } from 'lucide-react';
 import { ScoreBadge } from './ScoreBadge';
 import { Chip } from './Chip';
-import { BEACH_TYPES, GUEST_PROFILES, formatCount, priceLabel } from '../lib/constants';
+import { BEACH_TYPES, FACILITIES, GUEST_PROFILES, formatCount, priceLabel } from '../lib/constants';
 
 /**
  * Compact list card. Its `layoutId`s are shared with <ResortDetail>, which is
@@ -13,6 +13,9 @@ export const ResortCard = memo(function ResortCard({ resort, onSelect }) {
   const { id, decision_tags: tags } = resort;
   const beach = tags.beach_type ? BEACH_TYPES[tags.beach_type] : null;
   const profile = GUEST_PROFILES[tags.guest_profile[0]];
+  const facts = resort.research?.facts ?? {};
+  const facilityIcons = ['aqua_park', 'kids_club', 'dive_centre', 'kite_centre', 'spa'].filter((k) => facts[k]?.v === true).slice(0, 3);
+  const topUpside = resort.research?.upsides[0]?.t;
   const subtitle = [resort.zone, resort.food_concept].filter(Boolean).join(' · ');
 
   return (
@@ -40,6 +43,7 @@ export const ResortCard = memo(function ResortCard({ resort, onSelect }) {
           {profile && <Chip icon={profile.icon} label={profile.label} className="min-w-0 shrink" />}
           {!beach && !profile && <Chip label="Not yet tagged" className="text-zinc-400" />}
         </div>
+        {topUpside && <p data-testid="card-upside" className="mt-1.5 truncate text-[12px] text-emerald-700 dark:text-emerald-400">✓ {topUpside}</p>}
       </div>
 
       <div className="flex shrink-0 flex-col items-end gap-1.5 self-stretch py-0.5">
@@ -51,6 +55,14 @@ export const ResortCard = memo(function ResortCard({ resort, onSelect }) {
         ) : resort.stars ? (
           <span className="text-[13px] font-semibold text-zinc-500" aria-label={`${resort.stars} stars`}>{resort.stars}★</span>
         ) : null}
+        {facilityIcons.length > 0 && (
+          <span data-testid="card-facilities" className="flex gap-1 text-zinc-400">
+            {facilityIcons.map((k) => {
+              const Icon = FACILITIES[k].icon;
+              return <Icon key={k} className="size-3.5" aria-label={FACILITIES[k].label} />;
+            })}
+          </span>
+        )}
         {resort.google_rating != null ? (
           <>
             <span className="mt-auto flex items-center gap-1 text-[13px] font-medium tabular-nums">
