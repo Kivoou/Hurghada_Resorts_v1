@@ -89,3 +89,28 @@ test('HTTP errors carry the API explanation but never the key', async () => {
     (error) => /HTTP 400/.test(error.message) && /API key not valid/.test(error.message) && !error.message.includes('SECRET123'),
   );
 });
+
+import { acceptGoogleMatch } from './fetch_ratings.mjs';
+
+const place = (name, extra = {}) => ({ displayName: { text: name }, rating: 4.5, types: ['lodging', 'hotel'], ...extra });
+
+test('acceptGoogleMatch: same name accepted up to 600 m, weak name only up to 300 m', () => {
+  assert.equal(acceptGoogleMatch({ name: 'Mirage Bay Resort & Aqua Park' }, place('Mirage Bay Resort & Aqua Park'), 504), true);
+  assert.equal(acceptGoogleMatch({ name: 'Mirage Bay Resort & Aqua Park' }, place('Mirage Bay Resort & Aqua Park'), 650), false);
+  assert.equal(acceptGoogleMatch({ name: 'Zeta Palace Beach' }, place('Zeta Sunset Club'), 250), true); // shared distinctive word
+  assert.equal(acceptGoogleMatch({ name: 'Zeta Palace Beach' }, place('Zeta Sunset Club'), 350), false);
+});
+
+test('acceptGoogleMatch: a spa/beauty business or attraction is not a hotel', () => {
+  assert.equal(acceptGoogleMatch({ name: 'Ananea Hurghada' }, place('Ananea Hurghada', { types: ['spa', 'beauty_salon'] }), 80), false);
+  assert.equal(acceptGoogleMatch({ name: 'Golden Beach Resort' }, place('Golden Beach Resort', { types: ['water_park', 'tourist_attraction'] }), 100), false);
+});
+
+test('fetchAll: one Google place is never given to two resorts (closest wins)', async () => {
+  const A = { id: 'hrg-001', osm_ref: 'way/1', name: 'Test Resort', geo: { lat: 27.0, lng: 33.9 } };
+  const B = { id: 'hrg-002', osm_ref: 'way/2', name: 'Test Resort Annex', geo: { lat: 27.0016, lng: 33.9 } };
+  const fetchImpl = async () => json({ places: [{ id: 'same', displayName: { text: 'Test Resort' }, location: { latitude: 27.0003, longitude: 33.9 }, rating: 4.2, userRatingCount: 10, types: ['lodging'] }] });
+  const { ratings } = await fetchAll({ seed: [A, B], keys: { google: 'k' }, gapMs: 0, log: () => {}, fetchImpl });
+  assert.equal(ratings['way/1']?.google?.place_id, 'same'); // 33 m away
+  assert.equal(ratings['way/2']?.google, undefined); // 142 m away: not used
+});

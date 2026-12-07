@@ -13,7 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { sharesDistinctiveWord } from './lib/names.mjs';
+import { namesEquivalent, sharesDistinctiveWord } from './lib/names.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Resorts come from the rule-based selection; ratings are keyed by OSM element (stable across rebuilds).
@@ -21,7 +21,9 @@ const RESORTS_PATH = path.join(ROOT, 'src/data/resorts_master.json');
 const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
 
 export const MAX_MATCH_METRES = 1500; // Tripadvisor search radius
-export const GOOGLE_MAX_MATCH_METRES = 300; // Google: tight radius + name check (plan step 2.4)
+export const GOOGLE_MAX_MATCH_METRES = 300; // Google: weak name evidence (shared distinctive word)
+export const GOOGLE_STRONG_MATCH_METRES = 600; // Google: same name; big sites have a centre far from Google's pin
+const LODGING_TYPES = new Set(['lodging', 'hotel', 'resort_hotel']);
 const REQUEST_GAP_MS = 250;
 
 /** Great-circle distance in metres. */
@@ -44,10 +46,18 @@ async function getJson(fetchImpl, url, init) {
   return res.json();
 }
 
-/** A Google place is accepted only if it is close AND its name shares a distinctive word with ours. */
+/**
+ * A Google place is accepted only if it is a lodging, has a rating, and either
+ *  - has the same name as ours (any spelling/filler differences) within 600 m, or
+ *  - shares a distinctive name word within 300 m.
+ * (A "spa and beauty" salon with the hotel's name is not the hotel.)
+ */
 export function acceptGoogleMatch(resort, place, distanceM) {
+  if (typeof place.rating !== 'number') return false;
+  if (Array.isArray(place.types) && !place.types.some((t) => LODGING_TYPES.has(t))) return false;
   const name = place.displayName?.text ?? '';
-  return distanceM <= GOOGLE_MAX_MATCH_METRES && typeof place.rating === 'number' && sharesDistinctiveWord(resort.name, name);
+  if (namesEquivalent(resort.name, name)) return distanceM <= GOOGLE_STRONG_MATCH_METRES;
+  return distanceM <= GOOGLE_MAX_MATCH_METRES && sharesDistinctiveWord(resort.name, name);
 }
 
 /** Google Places API (New): best text-search hit that passes the match rule, or null (with the rejected candidate). */
@@ -62,7 +72,7 @@ export async function fetchGoogle(resort, { apiKey, fetchImpl = fetch }) {
     headers: {
       'Content-Type': 'application/json',
       'X-Goog-Api-Key': apiKey,
-      'X-Goog-FieldMask': 'places.id,places.displayName,places.location,places.rating,places.userRatingCount,places.websiteUri,places.googleMapsUri',
+      'X-Goog-FieldMask': 'places.id,places.displayName,places.location,places.rating,places.userRatingCount,places.websiteUri,places.googleMapsUri,places.types',
     },
     body: JSON.stringify(body),
   });
@@ -128,6 +138,7 @@ const PROVIDERS = {
  */
 export async function fetchAll({ seed, existing = {}, keys, only, limit, fetchImpl = fetch, log = console.log, gapMs = REQUEST_GAP_MS }) {
   const ratings = structuredClone(existing);
+  const claimed = new Map(); // google place_id → resort that owns it
   const providers = Object.entries(PROVIDERS).filter(([name]) => (!only || only === name) && keys[name]);
   const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0 }]));
 
@@ -138,7 +149,18 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, fetchIm
         if (result?.rejected) {
           summary[name].unmatched += 1;
           log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: rejected ${result.rejected} (distance/name rule)`);
+        } else if (result && claimed.has(result.place_id) && claimed.get(result.place_id).distance <= result.distance_m) {
+          summary[name].unmatched += 1;
+          log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: same Google place as ${claimed.get(result.place_id).id} (closer there), not used`);
         } else if (result) {
+          if (claimed.has(result.place_id)) {
+            const prev = claimed.get(result.place_id);
+            delete ratings[prev.ref].google;
+            summary[name].matched -= 1;
+            summary[name].unmatched += 1;
+            log(`  ⚠ ${name.padEnd(6)} ${prev.id} ${prev.name}: same Google place as ${resort.id} (closer there), removed`);
+          }
+          claimed.set(result.place_id, { id: resort.id, name: resort.name, ref: resort.osm_ref, distance: result.distance_m });
           ratings[resort.osm_ref] = { ...ratings[resort.osm_ref], [name]: result };
           summary[name].matched += 1;
           log(`  ✓ ${name.padEnd(6)} ${resort.id} ${resort.name} → ${result.rating} (${result.count}) "${result.matched_name}" ${result.distance_m} m`);
