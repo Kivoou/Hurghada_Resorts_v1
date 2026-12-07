@@ -97,11 +97,12 @@
 /* Hatched "unrated" ring fill. */
 .hatch { background-image: repeating-linear-gradient(135deg, oklch(var(--fg-3) / 0.35) 0 2px, transparent 2px 5px); }
 
-/* Evidence underline (spec §2.2): A/B solid, C dotted, X striped. */
+/* Evidence underline (spec §2.2): A/B solid, C dotted, E dashed, X wavy. */
 .ev { text-decoration-thickness: 1.5px; text-underline-offset: 3px; text-decoration-line: underline; }
 .ev-A { text-decoration-color: oklch(var(--mint-ink)); text-decoration-style: solid; }
 .ev-B { text-decoration-color: oklch(var(--sky-ink)); text-decoration-style: solid; }
 .ev-C { text-decoration-color: oklch(var(--fg-3)); text-decoration-style: dotted; }
+.ev-E { text-decoration-color: oklch(var(--lavender-ink)); text-decoration-style: dashed; }
 .ev-X { text-decoration-color: oklch(var(--butter-ink)); text-decoration-style: wavy; }
 
 /* Feedback grammar (spec §8): success bounce / warning wiggle. */

@@ -5,10 +5,11 @@ const LEVEL_CLS = {
   A: 'bg-mint text-fillink',
   B: 'bg-sky text-fillink',
   C: 'bg-transparent text-ink-3 ring-1 ring-inset ring-ink-3/60 [border-style:dotted]',
+  E: 'bg-transparent text-lavender-ink ring-1 ring-inset ring-lavender [border-style:dashed]',
   X: 'bg-butter text-fillink [background-image:repeating-linear-gradient(135deg,transparent_0_4px,oklch(0_0_0/0.12)_4px_6px)]',
 };
 
-/** Evidence level badge: letter + word, distinct without colour (solid / dotted / striped). */
+/** Evidence level badge: letter + word, distinct without colour (solid / dotted / dashed / striped). */
 export function LevelBadge({ lvl, label, className }) {
   if (!lvl || !LEVELS[lvl]) return null;
   return (
@@ -31,10 +32,10 @@ export function LevelLegend() {
   );
 }
 
-/** Stacked A/B/C/X distribution bar with a text twin for screen readers. */
+/** Stacked A/B/C/E/X distribution bar with a text twin for screen readers. */
 export function EvidenceBar({ dist, className }) {
   const total = Object.values(dist).reduce((a, b) => a + b, 0);
-  const parts = [['A', 'bg-mint'], ['B', 'bg-sky'], ['C', 'bg-track'], ['X', 'bg-butter']];
+  const parts = [['A', 'bg-mint'], ['B', 'bg-sky'], ['C', 'bg-track'], ['E', 'bg-lavender'], ['X', 'bg-butter']];
   const words = parts.map(([k]) => `${LEVELS[k].label} ${dist[k]}`).join(', ');
   if (!total) return <p className={cn('text-xs text-ink-3', className)}>No evidence recorded yet.</p>;
   return (

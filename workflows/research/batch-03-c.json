@@ -24,15 +24,22 @@
         "src": [
           "https://bh.trip.com/hotels/hurghada-hotel-detail-3153645/arabia-azur-resort",
           "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt"
+          "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt",
+          "https://www.azurhospitality.com/"
         ],
-        "note": "listing name says all inclusive"
+        "note": "listing name says all inclusive",
+        "official": true,
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -45,21 +52,51 @@
         "src": [
           "https://www.frommers.com/destinations/hurghada/hotels/arabia-azur-resort"
         ],
-        "note": "bar counts differ across listings, not recorded"
+        "note": "bar counts differ across listings, not recorded",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-        ]
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+          "https://www.azurhospitality.com/"
+        ],
+        "official": true,
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-        ]
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+          "https://www.azurhospitality.com/"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.azurhospitality.com/"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.azurhospitality.com/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -120,15 +157,21 @@
         "lvl": "C",
         "src": [
           "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
+          "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/",
+          "https://www.tripadvisor.com/Hotel_Review-d652945",
+          "https://www.lastminute.com/hotels/egypt/hurghada/arabella-azur-resort-all-inclusive_hid-396265"
         ],
-        "note": "listing name says all inclusive"
+        "note": "listing name says all inclusive",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -142,7 +185,9 @@
           "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort",
           "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
         ],
-        "note": "Booking.com names only one grill restaurant; bar counts differ"
+        "note": "Booking.com names only one grill restaurant; bar counts differ",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -216,14 +261,18 @@
         "src": [
           "https://www.booking.com/hotel/eg/moreno-horizon-spa-and-resort.html"
         ],
-        "note": "all-inclusive status not confirmed"
+        "note": "all-inclusive status not confirmed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://www.tripadvisor.com/Hotel_Review-d27425616"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -290,14 +339,18 @@
         "src": [
           "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
         ],
-        "note": "an older listing gives 336"
+        "note": "an older listing gives 336",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
         "src": [
           "https://www.wotif.com/Hurghada-Hotels-Regina-Swiss-Inn-Resort-And-Aqua-Park.h1683749.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -315,21 +368,27 @@
           "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt",
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/regina-resort-aqua-park-hurghada-100291/"
         ],
-        "note": "bar counts differ (3 to 4)"
+        "note": "bar counts differ (3 to 4)",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/regina-resort-aqua-park-hurghada-100291/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -388,7 +447,9 @@
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho560057/le-pacha-resort-hurghada-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -405,7 +466,9 @@
         "src": [
           "https://uk.hotels.com/ho560057/le-pacha-resort-hurghada-egypt"
         ],
-        "note": "listing name is Le Pacha Resort; 2 bars/lounges plus beach bar and pool bar; counts vary by site; all-inclusive only on some rates"
+        "note": "listing name is Le Pacha Resort; 2 bars/lounges plus beach bar and pool bar; counts vary by site; all-inclusive only on some rates",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -458,14 +521,18 @@
         "src": [
           "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
         ],
-        "note": "listing 'Families & Couples Only - All Inclusive'"
+        "note": "listing 'Families & Couples Only - All Inclusive'",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
         "src": [
           "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -473,14 +540,18 @@
         "src": [
           "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
         ],
-        "note": "free water park per listing"
+        "note": "free water park per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -526,7 +597,9 @@
         "src": [
           "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
           "https://www.travelocity.com/Hurghada-Hotels-Serry-Beach-Resort.h94616534.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -548,10 +621,33 @@
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://preferredhotels.com/hotels/egypt/serry-beach-resort"
-        ]
+          "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
+          "https://www.theserry.com/en"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.theserry.com/en"
+        ],
+        "note": "official hotel page"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.theserry.com/en"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -588,14 +684,18 @@
         "lvl": "C",
         "src": [
           "https://www.hotels.com/ho2854164704/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
         "src": [
           "https://www.hotels.com/ho2854164704/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "gym": {
         "v": true,

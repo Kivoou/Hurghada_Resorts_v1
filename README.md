@@ -25,6 +25,8 @@ Design decisions: `docs/adr/`. Redesign summary, gates and deviations: `REDESIGN
 | OSM snapshot (manual) | `npm run osm` | `workflows/osm/` |
 | Selection + build | `npm run data` | `src/data/resorts_master.json`, `meta.json`, `SELECTION.md`, `COVERAGE.md` |
 | Research check | `npm run research:check` | errors/warnings for `workflows/research/*.json` |
+| Official pages | `npm run official` → `node workflows/apply_official.mjs <report>` | level-A facts from each hotel's own site |
+| Second-source check | `npm run second-source` → `node workflows/apply_audit.mjs <file>` | agree / disagree / unclear per fact |
 | Google ratings | Actions → **Pipeline** → *Run workflow* → tick **refresh_data** | `workflows/ratings.json`, kept as a downloadable artifact of the run, then committed |
 
 - The 100 resorts are frozen in `workflows/pinned.json`; new candidates are only listed in `SELECTION.md`.

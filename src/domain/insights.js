@@ -23,7 +23,7 @@ export function evidenceLevels(resort) {
 }
 
 export function evidenceDistribution(resorts) {
-  const dist = { A: 0, B: 0, C: 0, X: 0 };
+  const dist = { A: 0, B: 0, C: 0, E: 0, X: 0 };
   for (const r of resorts) for (const lvl of evidenceLevels(r)) if (lvl in dist) dist[lvl] += 1;
   return dist;
 }

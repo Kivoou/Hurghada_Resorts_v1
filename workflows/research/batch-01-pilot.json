@@ -15,7 +15,9 @@
         "lvl": "C",
         "src": [
           "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -24,7 +26,9 @@
           "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
           "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
         ],
-        "note": "a guest review mentions limited time windows"
+        "note": "a guest review mentions limited time windows",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -42,7 +46,9 @@
           "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
           "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
         ],
-        "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found"
+        "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -111,7 +117,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
         ],
-        "note": "other listings give no count"
+        "note": "other listings give no count",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -128,7 +136,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
         ],
-        "note": "board plan (half board) not confirmed"
+        "note": "board plan (half board) not confirmed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kite_centre": {
         "v": true,
@@ -222,7 +232,9 @@
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -240,7 +252,9 @@
           "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
           "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
         ],
-        "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed"
+        "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -248,7 +262,9 @@
         "src": [
           "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
           "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dive_centre": {
         "v": true,
@@ -328,9 +344,12 @@
         ],
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
-          "https://www.lastminute.com/hotels/egypt/hurghada/mirage-bay-resort-aqua-park-lilly-land_hid-437417"
+          "https://www.lastminute.com/hotels/egypt/hurghada/mirage-bay-resort-aqua-park-lilly-land_hid-437417",
+          "https://www.tripadvisor.com/Hotel_Review-d638104"
         ],
-        "note": "listings give 671 and 700 units"
+        "note": "listings give 671 and 700 units",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -339,7 +358,9 @@
           "https://www.travelocity.com/es/Hurghada-Hoteles-Mirage-Bay-Resort-Aqua-Park-Lilly-Land.h4884477.Informacion-Hotel",
           "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
         ],
-        "note": "Expedia-group listings (Travelocity, Hotels.com) share one data feed"
+        "note": "Expedia-group listings (Travelocity, Hotels.com) share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -361,15 +382,20 @@
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
           "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
         ],
-        "note": "buffet vs à la carte not stated; listings feed may be shared"
+        "note": "buffet vs à la carte not stated; listings feed may be shared",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "B",
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
-          "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
-        ]
+          "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt",
+          "https://holidays.eurowings.com/en-de/hotel/all-destinations/egypt/hurghada/mirage-bay-resort-and-aquapark-16351"
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -377,7 +403,9 @@
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
           "https://www.broadwaytravel.com/blog/the-10-best-family-hotels-in-hurghada/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -430,15 +458,22 @@
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/es/Sahl-Hasheeh-Hoteles-Pickalbatros-Citadel-Resort-Sahl-Hasheesh.h2173600.Opiniones-Hotel"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
-        "v": "All Inclusive",
-        "lvl": "C",
+        "v": "Ultra All Inclusive",
+        "lvl": "A",
         "src": [
-          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
+          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
         ],
-        "note": "Ultra All Inclusive not confirmed"
+        "note": "Ultra All Inclusive not confirmed; official page says \"Ultra All Inclusive\"; earlier listing said \"All Inclusive\"",
+        "official": true,
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -451,33 +486,67 @@
             "ai": "n/a"
           },
           "bars": {
-            "n": 11,
+            "n": 12,
             "ai": "n/a"
           }
         },
-        "lvl": "C",
-        "src": [
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
-        ],
-        "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars"
-      },
-      "kids_club": {
-        "v": true,
         "lvl": "B",
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-          "https://booking.com/hotel/eg/citadel-azur-resort.html"
+          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
         ],
-        "note": "Booking.com lists an additional charge"
+        "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"a_la_carte\":{\"n\":2,\"ai\":\"n/a\"},\"bars\":{\"n\":11,\"ai\":\"n/a\"}})",
+        "official": true,
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+          "https://booking.com/hotel/eg/citadel-azur-resort.html",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+        ],
+        "note": "Booking.com lists an additional charge",
+        "official": true,
+        "official_at": "2026-12-07",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": false,
-        "lvl": "C",
+        "lvl": "X",
         "src": [
-          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh"
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
         ],
-        "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park"
+        "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park; official page mentions it (may be a shared or nearby facility); official page mentions it (may be a shared or nearby facility)",
+        "alt": [
+          true
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [],

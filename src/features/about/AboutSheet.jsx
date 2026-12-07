@@ -39,7 +39,7 @@ export function AboutSheet() {
         <div>
           <h3 className="mb-2 font-semibold text-ink">Evidence levels</h3>
           <LevelLegend />
-          <p className="mt-2 text-sm text-ink-3">Only verified and sourced ratings count towards the score. Underlines repeat the level: solid = sourced or verified, dotted = estimate, wavy = conflict.</p>
+          <p className="mt-2 text-sm text-ink-3">Only verified and sourced ratings count towards the score. Underlines repeat the level: solid = verified or sourced, dotted = single source, dashed = rule-based estimate, wavy = conflict.</p>
         </div>
         <div>
           <h3 className="mb-1 font-semibold text-ink">Colours</h3>

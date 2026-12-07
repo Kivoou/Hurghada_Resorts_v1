@@ -246,6 +246,7 @@ test.describe('Dashboard sections, filters and data transparency', () => {
     await expect(sheet).toBeVisible();
     const meta = JSON.parse(fs.readFileSync(new URL('../src/data/meta.json', import.meta.url), 'utf8'));
     await expect(sheet.getByTestId('data-version')).toContainText(meta.data_version);
+    await expect(sheet.getByTestId('level-legend')).toContainText('Single source');
     await expect(sheet.getByTestId('level-legend')).toContainText('Estimate');
     await expect(sheet).toContainText('OpenStreetMap');
     const { scrollWidth, innerWidth } = await page.evaluate(() => ({ scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth }));
@@ -279,7 +280,7 @@ test.describe('Dashboard sections, filters and data transparency', () => {
     await expect(detail.getByTestId('dining').locator('tbody tr')).toHaveCount(rows);
     await expect(detail.getByTestId('fact-built')).not.toContainText('Unknown');
     // Every evidence badge in the legend is explained.
-    await expect(detail.getByTestId('level-legend').locator('[data-level]')).toHaveCount(4);
+    await expect(detail.getByTestId('level-legend').locator('[data-level]')).toHaveCount(5);
     await page.keyboard.press('Escape');
     await expect(detail).toHaveCount(0);
   });

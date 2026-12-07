@@ -6,20 +6,21 @@ How values are defined, sourced and checked. The validator (`npm run research:ch
 
 | Level | Meaning | In the score? | Shown as |
 |---|---|---|---|
-| **A** Verified | Official page opened and read, **or** ≥ 2 independent sources confirmed on the pages | yes | green badge |
-| **B** Sourced | An official page is named in a search result, **or** ≥ 2 *independent* providers agree | yes | blue badge |
-| **C** Estimate | One listing, or only a search summary | no | grey "Est." |
+| **A** Verified | Read on the hotel's **own page**, or ≥ 2 independent sources confirmed | yes | green "Verified" |
+| **B** Sourced | An official page is named in a search result, **or** ≥ 2 *independent* providers agree | yes | blue "Sourced" |
+| **C** Single source | One listing or search summary, not confirmed elsewhere | no | grey "Single source" |
+| **E** Estimate | Derived by a rule (price tier from OSM stars), not researched | no | violet "Estimate" |
 | **X** Conflict | Sources disagree; the other values are kept in `alt` | no | amber "Conflict" |
 
 **Independence:** Expedia, Hotels.com, Travelocity, Orbitz and Wotif share one data feed and count as **one** source.
-**Current limit:** no value has reached level A, because Tripadvisor/HolidayCheck block automated access and hotel pages were only seen through search summaries.
+**Official pages:** `npm run official` reads each resort's own website (found by search) and records only unambiguous numbers and keywords (level A). A page may not flip a recorded "no" to "yes": that becomes a conflict.
 
 ## Fields
 
 | Field | Definition | Range |
 |---|---|---|
 | `board` | Main board plan | All Inclusive · Ultra All Inclusive · Half Board · Full Board · Bed & Breakfast |
-| `price_tier` | 1–4 from stars, brand positioning and tour-operator category (no live prices) | 1–4 |
+| `price_tier` | 1–4 from stars, brand positioning and tour-operator category (no live prices). **When no source exists it is estimated from OSM stars (3★→1, 4★→2, 5★→3, level E "Estimate"); tier 4 needs a source** | 1–4 |
 | `beach_type` | sandy · house_reef (reef reachable from the beach) · lagoon · pontoon (jetty to reef) · mixed | enum |
 | `sea_entry` | sand · partly_coral · reef_plateau (water shoes advised) | enum |
 | `guest_profile` | family (kids' club or kids' pool or family-marketed), couples, adults_only, divers, kitesurfers, budget | set |

@@ -42,9 +42,10 @@ export const DINING_LABELS = {
 
 /** Evidence levels (RUBRICS.md). */
 export const LEVELS = {
-  A: { label: 'Verified', hint: 'Official source or two independent sources' },
-  B: { label: 'Sourced', hint: 'One cited source' },
-  C: { label: 'Est.', hint: 'Estimate: search summaries only, not in the score' },
+  A: { label: 'Verified', hint: 'Read on the hotel\'s own page, or confirmed by two independent sources' },
+  B: { label: 'Sourced', hint: 'Backed by an official page named in the source, or two independent providers' },
+  C: { label: 'Single source', hint: 'One listing or summary, not confirmed elsewhere; not in the score' },
+  E: { label: 'Estimate', hint: 'Worked out by a rule, e.g. price tier from the star rating; not researched' },
   X: { label: 'Conflict', hint: 'Sources disagree' },
 };
 

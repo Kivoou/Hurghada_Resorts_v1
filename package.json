@@ -15,7 +15,9 @@
     "osm": "node workflows/fetch_osm.mjs",
     "research:check": "node workflows/validate_research.mjs",
     "guard": "node scripts/guard.mjs",
-    "tokens": "node scripts/tokens.mjs"
+    "tokens": "node scripts/tokens.mjs",
+    "official": "node workflows/read_official.mjs",
+    "second-source": "node workflows/second_source.mjs"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.14.32",

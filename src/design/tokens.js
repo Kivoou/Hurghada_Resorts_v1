@@ -65,5 +65,5 @@ export const CONTRAST_PAIRS = [
 export const BEACH_TONE = { sandy: 'sand', house_reef: 'coral', lagoon: 'aqua', pontoon: 'lavender', mixed: 'peach' };
 export const SCORE_TONE = { emerald: 'mint', teal: 'aqua', sky: 'sky', amber: 'butter', rose: 'coral' };
 export const AI_TONE = { included: 'mint', limited: 'butter', extra: 'coral', 'n/a': null };
-export const LEVEL_TONE = { A: 'mint', B: 'sky', C: null, X: 'butter' };
+export const LEVEL_TONE = { A: 'mint', B: 'sky', C: null, E: 'lavender', X: 'butter' };
 export const ZONE_TONE = ['aqua', 'sky', 'lavender', 'peach', 'mint', 'butter', 'coral', 'sand'];
