@@ -7,3 +7,19 @@ const GENERIC_WORDS = new Set(('resort resorts hotel hotels beach club spa aqua 
 const nameTokens = (name) => new Set(name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !GENERIC_WORDS.has(w)));
 export const sharesDistinctiveWord = (a, b) => [...nameTokens(a)].some((w) => nameTokens(b).has(w));
+
+// ---- whole-name comparison (Google place names vs ours)
+const FILLER = new Set(['hotel', 'hotels', 'resort', 'resorts', 'spa', 'the', 'and', 'by', 'hurghada', 'egypt']);
+/** Lower-case, no accents, filler words removed, everything else glued: "Al Dau" == "ALDAU". */
+export const compactName = (name) => name.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .split(/[^a-z0-9]+/).filter((w) => w && !FILLER.has(w)).join('');
+
+/** Same hotel written differently: equal, or one contains the other (≥ 6 characters and ≥ 60 % of the longer). */
+export function namesEquivalent(a, b) {
+  const ca = compactName(a);
+  const cb = compactName(b);
+  if (!ca || !cb) return false;
+  if (ca === cb) return true;
+  const [short, long] = ca.length <= cb.length ? [ca, cb] : [cb, ca];
+  return short.length >= 6 && short.length / long.length >= 0.6 && long.includes(short);
+}
