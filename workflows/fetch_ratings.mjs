@@ -2,13 +2,14 @@
 /**
  * Fetch real platform ratings into workflows/ratings.json, then run build_data.mjs.
  *
- *   GOOGLE_PLACES_API_KEY=… TRIPADVISOR_API_KEY=… node workflows/fetch_ratings.mjs [--only=google|ta] [--limit=N] [--dry-run]
+ *   GOOGLE_PLACES_API_KEY=… TRIPADVISOR_API_KEY=… node workflows/fetch_ratings.mjs [--only=google|ta] [--limit=N] [--recheck=all|ids] [--dry-run]
  *
  * - Google: Places API (New) Text Search, biased to the resort's OSM position.
  * - Tripadvisor: Content API location search (lat/long) + location details.
  * - HolidayCheck has no public API → enter values in workflows/holidaycheck_manual.json.
- * A match is accepted only if it lies within MAX_MATCH_METRES of the OSM point,
- * so a same-named hotel elsewhere can never be attached to the wrong resort.
+ * A match is accepted only if the name matches AND it lies close to the OSM point, so a
+ * same-named hotel elsewhere (or a neighbour 200 m away) is never attached to the wrong resort.
+ * Rejected / unmatched resorts are recorded as `<provider>_miss` with the reason, for manual review.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,7 +21,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RESORTS_PATH = path.join(ROOT, 'src/data/resorts_master.json');
 const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
 
-export const MAX_MATCH_METRES = 1500; // Tripadvisor search radius
+export const MAX_MATCH_METRES = 1500; // Tripadvisor: same name; TA's pin can sit far from the OSM centre of a big site
+export const TA_WEAK_MATCH_METRES = 300; // Tripadvisor: weak name evidence (shared distinctive word)
 export const GOOGLE_MAX_MATCH_METRES = 300; // Google: weak name evidence (shared distinctive word)
 export const GOOGLE_STRONG_MATCH_METRES = 600; // Google: same name; big sites have a centre far from Google's pin
 const LODGING_TYPES = new Set(['lodging', 'hotel', 'resort_hotel']);
@@ -96,7 +98,23 @@ export async function fetchGoogle(resort, { apiKey, fetchImpl = fetch }) {
   };
 }
 
-/** Tripadvisor Content API: nearest hotel by name + lat/long, then its details. */
+/**
+ * A Tripadvisor listing is accepted only if its name matches ours and it is close enough:
+ *  - same name (any spelling/filler differences): up to MAX_MATCH_METRES, or
+ *  - a shared distinctive name word: up to TA_WEAK_MATCH_METRES.
+ * Distance never decides alone: resorts sit 200–300 m apart, so "nearest hotel" is often a neighbour.
+ */
+export function acceptTripadvisorMatch(resort, name, distanceM) {
+  if (!name || !Number.isFinite(distanceM)) return false;
+  if (namesEquivalent(resort.name, name)) return distanceM <= MAX_MATCH_METRES;
+  return distanceM <= TA_WEAK_MATCH_METRES && sharesDistinctiveWord(resort.name, name);
+}
+
+/**
+ * Tripadvisor Content API: search near the resort, take the best NAME match, read its details
+ * and verify name + distance (computed from the listing's own coordinates, not the search
+ * `distance` field). Returns a result, `{ rejected }` (kept for review) or null (nothing found).
+ */
 export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
   const base = 'https://api.content.tripadvisor.com/api/v1/location';
   const params = new URLSearchParams({
@@ -104,25 +122,41 @@ export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
     latLong: `${resort.geo.lat},${resort.geo.lng}`, radius: '2', radiusUnit: 'km', language: 'en',
   });
   const search = await getJson(fetchImpl, `${base}/search?${params}`, { headers: { accept: 'application/json' } });
-  const candidate = (search.data ?? [])
-    .map((loc) => ({ loc, d: Number(loc.distance) * 1609.34 })) // TA reports miles
-    .filter(({ d }) => Number.isFinite(d) && d <= MAX_MATCH_METRES)
-    .sort((a, b) => a.d - b.d)[0];
-  if (!candidate) return null;
+  const hits = search.data ?? [];
+  if (!hits.length) return null;
+
+  // Best name evidence first; among equals the one Tripadvisor reports closest (same unit for all).
+  const strength = (loc) => (namesEquivalent(resort.name, loc.name ?? '') ? 0 : sharesDistinctiveWord(resort.name, loc.name ?? '') ? 1 : 2);
+  const candidate = hits
+    .map((loc) => ({ loc, strength: strength(loc), d: Number(loc.distance) }))
+    .filter((c) => c.strength < 2)
+    .sort((a, b) => a.strength - b.strength || (a.d || 0) - (b.d || 0))[0];
+  if (!candidate) return { rejected: `no similar name among ${hits.length} results (first: "${hits[0].name}")` };
 
   const details = await getJson(
     fetchImpl,
     `${base}/${candidate.loc.location_id}/details?${new URLSearchParams({ key: apiKey, language: 'en' })}`,
     { headers: { accept: 'application/json' } },
   );
+  const name = details.name ?? candidate.loc.name;
+  const lat = Number(details.latitude);
+  const lng = Number(details.longitude);
+  // Own coordinates when present; otherwise the search distance, which we requested in km.
+  const distanceM = Number.isFinite(lat) && Number.isFinite(lng) && details.latitude != null && details.longitude != null
+    ? haversineMetres(resort.geo, { lat, lng })
+    : Number(candidate.loc.distance) * 1000;
+  if (!acceptTripadvisorMatch(resort, name, distanceM)) {
+    return { rejected: `"${name}" at ${Number.isFinite(distanceM) ? Math.round(distanceM) : '?'} m` };
+  }
   const rating = Number(details.rating);
-  if (!Number.isFinite(rating)) return null;
+  if (!Number.isFinite(rating)) return { rejected: `"${name}": no rating published` };
   return {
     rating,
-    count: Number.parseInt(details.num_reviews ?? '0', 10),
-    matched_name: details.name ?? candidate.loc.name,
-    distance_m: Math.round(candidate.d),
-    location_id: candidate.loc.location_id,
+    count: Number.parseInt(details.num_reviews ?? '0', 10) || 0,
+    matched_name: name,
+    distance_m: Math.round(distanceM),
+    location_id: String(candidate.loc.location_id),
+    url: details.web_url ?? null,
     fetched_at: new Date().toISOString(),
   };
 }
@@ -144,10 +178,15 @@ const PROVIDERS = {
 export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck = [], fetchImpl = fetch, log = console.log, gapMs = REQUEST_GAP_MS }) {
   const ratings = structuredClone(existing);
   const forced = recheck === 'all' ? () => true : ((ids) => (r) => ids.has(r.id))(new Set(recheck));
-  const claimed = new Map(); // google place_id → resort that owns it
+  // one listing belongs to one resort: google place_id / tripadvisor location_id → the resort that owns it
+  const claimKey = { google: (x) => x?.place_id, ta: (x) => x?.location_id };
+  const claimed = { google: new Map(), ta: new Map() };
   for (const r of seed) {
-    const g = ratings[r.id]?.google;
-    if (g?.place_id) claimed.set(g.place_id, { id: r.id, name: r.name, ref: r.id, distance: g.distance_m ?? 0 });
+    for (const name of Object.keys(claimKey)) {
+      const saved = ratings[r.id]?.[name];
+      const key = claimKey[name](saved);
+      if (key) claimed[name].set(key, { id: r.id, name: r.name, distance: saved.distance_m ?? 0 });
+    }
   }
   const providers = Object.entries(PROVIDERS).filter(([name]) => (!only || only === name) && keys[name]);
   const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0, skipped: 0 }]));
@@ -162,26 +201,28 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck
       const saved = ratings[resort.id];
       const isForced = forced(resort);
       if (!isForced && (saved?.[name] || saved?.[`${name}_miss`])) { summary[name].skipped += 1; continue; }
-      if (isForced) for (const [placeId, c] of claimed) if (c.id === resort.id) claimed.delete(placeId);
+      const owners = claimed[name];
+      if (isForced) for (const [listingId, c] of owners) if (c.id === resort.id) owners.delete(listingId);
       try {
         const result = await provider.fetch(resort, { apiKey: keys[name], fetchImpl });
+        const listingId = claimKey[name](result);
         if (result?.rejected) {
           summary[name].unmatched += 1;
           markMiss(resort, name, `rejected ${result.rejected}`);
-          log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: rejected ${result.rejected} (distance/name rule)`);
-        } else if (result && claimed.has(result.place_id) && claimed.get(result.place_id).distance <= result.distance_m) {
+          log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: rejected ${result.rejected} (name/distance rule)`);
+        } else if (result && owners.has(listingId) && owners.get(listingId).distance <= result.distance_m) {
           summary[name].unmatched += 1;
-          markMiss(resort, name, `same place as ${claimed.get(result.place_id).id}`);
-          log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: same Google place as ${claimed.get(result.place_id).id} (closer there), not used`);
+          markMiss(resort, name, `same place as ${owners.get(listingId).id}`);
+          log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: same ${name} listing as ${owners.get(listingId).id} (closer there), not used`);
         } else if (result) {
-          if (claimed.has(result.place_id)) {
-            const prev = claimed.get(result.place_id);
+          if (owners.has(listingId)) {
+            const prev = owners.get(listingId);
             markMiss({ id: prev.id }, name, `same place as ${resort.id}`);
             summary[name].matched -= 1;
             summary[name].unmatched += 1;
-            log(`  ⚠ ${name.padEnd(6)} ${prev.id} ${prev.name}: same Google place as ${resort.id} (closer there), removed`);
+            log(`  ⚠ ${name.padEnd(6)} ${prev.id} ${prev.name}: same ${name} listing as ${resort.id} (closer there), removed`);
           }
-          claimed.set(result.place_id, { id: resort.id, name: resort.name, ref: resort.id, distance: result.distance_m });
+          owners.set(listingId, { id: resort.id, name: resort.name, distance: result.distance_m });
           const entry = { ...ratings[resort.id], [name]: result };
           delete entry[`${name}_miss`];
           ratings[resort.id] = entry;
@@ -190,7 +231,7 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck
         } else {
           summary[name].unmatched += 1;
           markMiss(resort, name, 'no result nearby');
-          log(`  · ${name.padEnd(6)} ${resort.id} ${resort.name}: no match within ${MAX_MATCH_METRES} m`);
+          log(`  · ${name.padEnd(6)} ${resort.id} ${resort.name}: nothing found nearby`);
         }
       } catch (error) {
         summary[name].failed += 1;
@@ -207,7 +248,8 @@ const isCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath
 if (isCli) {
   const arg = (name) => process.argv.find((a) => a.startsWith(`--${name}`))?.split('=')[1];
   const dryRun = process.argv.includes('--dry-run');
-  const only = arg('only');
+  const only = (arg('only') ?? process.env.ONLY ?? '').trim() || undefined; // workflow input "only": google | ta | empty = all
+  if (only && !PROVIDERS[only]) { console.error(`--only must be one of: ${Object.keys(PROVIDERS).join(', ')} (got "${only}")`); process.exit(2); }
   const limit = arg('limit') ? Number(arg('limit')) : undefined;
   // Re-check only on explicit request: --recheck=all | --recheck=hrg-012,hrg-019 (or env RECHECK)
   const recheckRaw = (arg('recheck') ?? process.env.RECHECK ?? '').trim();

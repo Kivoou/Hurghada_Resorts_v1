@@ -52,7 +52,7 @@ export function AboutSheet() {
               <li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-accent">{name}</a> <span className="text-ink-3">· {what}</span></li>
             ))}
           </ul>
-          <p className="mt-1 text-sm text-ink-3">Tripadvisor and HolidayCheck figures are researched estimates and not affiliated with the app.</p>
+          <p className="mt-1 text-sm text-ink-3">Tripadvisor ratings are read from the Tripadvisor Content API; HolidayCheck figures are researched estimates. The app is not affiliated with either.</p>
         </div>
         <div>
           <h3 className="mb-1 font-semibold text-ink">Privacy</h3>

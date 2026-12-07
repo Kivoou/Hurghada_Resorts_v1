@@ -33,7 +33,7 @@ export function RatingsSection({ resort, id }) {
   const facts = resort.research?.facts ?? {};
   const rows = [['google', 'Google'], ['hc', 'HolidayCheck'], ['ta', 'Tripadvisor']].map(([key, label]) => {
     const platform = scored.find((p) => p.key === key);
-    const est = key !== 'google' && facts[key] && !isScored(facts[key].lvl) ? facts[key] : null;
+    const est = key === 'hc' && facts[key] && !isScored(facts[key].lvl) ? facts[key] : null;
     return { key, label, platform, est };
   });
   const any = rows.some((r) => r.platform || r.est);
@@ -52,7 +52,7 @@ export function RatingsSection({ resort, id }) {
       <div className="space-y-3">
         {rows.map(({ key, label, platform, est }) => {
           if (!platform && !est) return null;
-          const lvl = key === 'google' ? null : facts[key]?.lvl;
+          const lvl = key === 'hc' ? facts[key]?.lvl : null; // Google + Tripadvisor come straight from their APIs
           const whisker = platform ? Math.min(25, 100 / Math.sqrt(platform.count + 1)) : 0;
           return (
             <div key={key} data-testid={`rating-${key}`}>

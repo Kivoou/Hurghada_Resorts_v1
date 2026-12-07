@@ -37,7 +37,7 @@ A second attempt (batch 04) found nothing safe for them: results mix each hotel 
 
 ## Known gaps in the research method
 
-- Tripadvisor and HolidayCheck block automated access: their ratings are not collected. Google ratings come from the API (manual workflow run).
+- HolidayCheck blocks automated access: its ratings are entered manually (`holidaycheck_manual.json`). Google and Tripadvisor ratings come from their APIs (manual workflow run; Tripadvisor needs the `TRIPADVISOR_API_KEY` secret).
 - Hotel pages were seen through search summaries only, except for the 11 resorts read directly (see the update below).
 - Renovation years were found for none of the 10 resorts.
 - Review points mostly rest on one source each.

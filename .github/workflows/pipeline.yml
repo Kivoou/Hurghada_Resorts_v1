@@ -18,6 +18,10 @@ on:
         description: Fetch fresh OpenStreetMap data (and ratings, if API keys are set) before publishing
         type: boolean
         default: false
+      only:
+        description: 'Fetch ratings from one provider only: "ta" (Tripadvisor) or "google". Empty = every provider that has a key'
+        type: string
+        default: ''
       recheck:
         description: 'Ask Google again for these resorts even if already saved: "all" or ids like hrg-012,hrg-019. Empty = only resorts never checked'
         type: string
@@ -62,6 +66,7 @@ jobs:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
           TRIPADVISOR_API_KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
           RECHECK: ${{ inputs.recheck }}
+          ONLY: ${{ inputs.only }}
         run: npm run data && npm run ratings
 
       - name: Keep the ratings file (download it to save it in the repository)
