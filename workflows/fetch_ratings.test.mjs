@@ -37,67 +37,99 @@ test('google: rejects a same-named hotel more than 300 m away', async () => {
   assert.equal(r.rating, undefined);
 });
 
-// Tripadvisor fake: one search result list + a details table keyed by location_id.
-const taFake = (results, details) => async (url) => {
-  if (url.includes('/search?')) return json({ data: results });
-  const id = url.match(/\/location\/(\d+)\/details/)[1];
-  return json(details[id]);
+// ---- Tripadvisor (Terra API) fakes. 0.0009° of latitude ≈ 100 m.
+const loc = (id, name, metresNorth, extra = {}) => ({
+  id, names: [{ language: 'en', value: name, primary: true }],
+  coordinates: { latitude: 27.0 + metresNorth / 111_195, longitude: 33.9 },
+  status: { value: 'OPEN' },
+  traveler_ratings: { overall: { rating: 4.5, count: 2100 } },
+  urls: { tripadvisor: { main: `https://ta.example/${id}` } },
+  ...extra,
+});
+const searchOf = (...locs) => ({ data: locs.map((l) => ({ location: l, matched_value: { language: 'en', value: l.names[0].value } })), pagination: { page: 1, size: 20, total_elements: locs.length, total_pages: 1 } });
+/** Fake Terra: `search` is the body of /locations/search, `details` maps id → body of /locations/{id}. Records every request. */
+const terraFake = (search, details = {}) => {
+  const sent = [];
+  const fetchImpl = async (url, init) => {
+    sent.push({ url, init });
+    if (url.includes('/locations/search')) return json(search);
+    const id = url.match(/\/locations\/(\d+)/)[1];
+    return json(details[id] ?? {}, details[id] ? 200 : 404);
+  };
+  return { fetchImpl, sent };
 };
-// 0.0009° of latitude ≈ 100 m
-const at = (metresNorth) => ({ latitude: String(27.0 + metresNorth / 111_195), longitude: '33.9' });
 
-test('tripadvisor: best name match, then details; distance from the listing own coordinates', async () => {
-  const urls = [];
-  const fake = taFake(
-    [{ location_id: '7', name: 'Neighbour Palace', distance: '0.1' }, { location_id: '42', name: 'Test Resort & Spa', distance: '0.4' }],
-    { 42: { name: 'Test Resort & Spa', rating: '4.5', num_reviews: '2100', web_url: 'https://ta.example/42', ...at(250) } },
-  );
-  const fetchImpl = async (url, init) => { urls.push(url); return fake(url, init); };
-  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
-  assert.deepEqual([r.rating, r.count, r.location_id], [4.5, 2100, '42']); // the closer "Neighbour Palace" is NOT taken
+test('tripadvisor: ONE search call, key in the X-API-Key header only, hotels in Egypt', async () => {
+  const { fetchImpl, sent } = terraFake(searchOf(loc(42, 'Test Resort & Spa', 250)));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'SECRET123', fetchImpl });
+  assert.deepEqual([r.rating, r.count, r.location_id], [4.5, 2100, '42']);
   assert.ok(Math.abs(r.distance_m - 250) < 5);
   assert.equal(r.url, 'https://ta.example/42');
   assert.match(r.fetched_at, /^\d{4}-\d{2}-\d{2}T/);
-  assert.equal(urls.length, 2, 'one search + one details call per resort');
-  assert.ok(urls[1].includes('/location/42/details'));
+  assert.equal(sent.length, 1);
+  assert.equal(sent[0].init.headers['X-API-Key'], 'SECRET123');
+  assert.ok(!sent[0].url.includes('SECRET123'), 'the key is never in the URL');
+  assert.match(sent[0].url, /^https:\/\/terra\.tripadvisor\.com\/api\/locations\/search\?/);
+  const q = new URL(sent[0].url).searchParams;
+  assert.deepEqual([q.get('query'), q.get('country_code'), q.get('category'), q.get('search_type'), q.get('size')], ['Test Resort', 'EG', 'HOTEL', 'NAME', '20']);
 });
 
-test('tripadvisor: a nearby hotel with an unrelated name is rejected, not attached', async () => {
-  const fetchImpl = taFake([{ location_id: '9', name: 'Completely Different Hostel', distance: '0.05' }], {});
-  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+test('tripadvisor: the best NAME match wins, not the closest hotel', async () => {
+  const { fetchImpl } = terraFake(searchOf(loc(7, 'Neighbour Palace', 100), loc(42, 'Test Resort', 400)));
+  assert.equal((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl })).location_id, '42');
+});
+
+test('tripadvisor: the primary entry of names[] is the name', async () => {
+  const l = loc(5, 'ignored', 50, { names: [{ language: 'de', value: 'Anderer Name', primary: false }, { language: 'en', value: 'Test Resort', primary: true }] });
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: terraFake(searchOf(l)).fetchImpl });
+  assert.equal(r.matched_name, 'Test Resort');
+});
+
+test('tripadvisor: an unrelated name nearby is rejected, not attached', async () => {
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: terraFake(searchOf(loc(9, 'Completely Different Hostel', 20))).fetchImpl });
   assert.match(r.rejected, /no similar name/);
   assert.equal(r.rating, undefined);
 });
 
-test('tripadvisor: same name but too far, or a weak name match beyond 300 m, is rejected', async () => {
-  const far = taFake([{ location_id: '1', name: 'Test Resort', distance: '1.9' }], { 1: { name: 'Test Resort', rating: '4.0', num_reviews: '10', ...at(1800) } });
+test('tripadvisor: same name too far, or a weak name match beyond 300 m, is rejected', async () => {
+  const far = terraFake(searchOf(loc(1, 'Test Resort', 1800))).fetchImpl;
   assert.match((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: far })).rejected, /Test Resort.* 1800 m/);
   const zeta = { ...RESORT, name: 'Zeta Palace Beach' };
-  const weak = (m) => taFake([{ location_id: '2', name: 'Zeta Sunset Club', distance: '0.3' }], { 2: { name: 'Zeta Sunset Club', rating: '4.0', num_reviews: '10', ...at(m) } });
+  const weak = (m) => terraFake(searchOf(loc(2, 'Zeta Sunset Club', m))).fetchImpl;
   assert.equal((await fetchTripadvisor(zeta, { apiKey: 'k', fetchImpl: weak(250) })).location_id, '2');
   assert.ok((await fetchTripadvisor(zeta, { apiKey: 'k', fetchImpl: weak(400) })).rejected);
 });
 
-test('tripadvisor: no results → null; unrated listing → rejected; search distance (km) is the fallback without coordinates', async () => {
-  assert.equal(await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: taFake([], {}) }), null);
-  const unrated = taFake([{ location_id: '3', name: 'Test Resort', distance: '0.2' }], { 3: { name: 'Test Resort', ...at(100) } });
+test('tripadvisor: no results → null; a closed hotel is rejected; an unrated one is rejected', async () => {
+  assert.equal(await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: terraFake(searchOf()).fetchImpl }), null);
+  const closed = terraFake(searchOf(loc(3, 'Test Resort', 10, { status: { value: 'CLOSED' } }))).fetchImpl;
+  assert.match((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: closed })).rejected, /permanently closed/);
+  const bare = loc(4, 'Test Resort', 10, { traveler_ratings: undefined });
+  const unrated = terraFake(searchOf(bare), { 4: bare }).fetchImpl;
   assert.match((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: unrated })).rejected, /no rating/);
-  const noCoords = taFake([{ location_id: '4', name: 'Test Resort', distance: '0.2' }], { 4: { name: 'Test Resort', rating: '4.1', num_reviews: '5' } });
-  assert.equal((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: noCoords })).distance_m, 200);
 });
 
-test('tripadvisor: an HTTP error carries the status but never the key', async () => {
-  const fetchImpl = async () => ({ ok: false, status: 403, json: async () => ({ Message: 'denied' }) });
+test('tripadvisor: a search hit without a rating triggers ONE details call', async () => {
+  const bare = loc(6, 'Test Resort', 10, { traveler_ratings: undefined });
+  const { fetchImpl, sent } = terraFake(searchOf(bare), { 6: loc(6, 'Test Resort', 10, { traveler_ratings: { overall: { rating: 4.1, count: 88 } } }) });
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.rating, r.count], [4.1, 88]);
+  assert.equal(sent.length, 2);
+  assert.match(sent[1].url, /\/locations\/6\?/);
+});
+
+test("tripadvisor: an HTTP error shows Terra's own explanation but never the key", async () => {
+  const fetchImpl = async () => ({ ok: false, status: 401, json: async () => ({ title: 'Unauthorized', detail: 'API key has not been found' }) });
   await assert.rejects(
     () => fetchTripadvisor(RESORT, { apiKey: 'SECRET123', fetchImpl }),
-    (error) => /HTTP 403/.test(error.message) && !error.message.includes('SECRET123'),
+    (error) => /HTTP 401/.test(error.message) && /API key has not been found/.test(error.message) && !error.message.includes('SECRET123'),
   );
 });
 
 test('fetchAll: one Tripadvisor listing is never given to two resorts (closest wins); misses keep their reason', async () => {
   const A = { id: 'hrg-001', osm_ref: 'way/1', name: 'Test Resort', geo: { lat: 27.0, lng: 33.9 } };
   const B = { id: 'hrg-002', osm_ref: 'way/2', name: 'Test Resort Annex', geo: { lat: 27.0016, lng: 33.9 } };
-  const fetchImpl = taFake([{ location_id: '5', name: 'Test Resort', distance: '0.1' }], { 5: { name: 'Test Resort', rating: '4.2', num_reviews: '10', ...at(30) } });
+  const { fetchImpl } = terraFake(searchOf(loc(5, 'Test Resort', 30)));
   const { ratings, summary } = await fetchAll({ seed: [A, B], keys: { ta: 'k' }, gapMs: 0, log: () => {}, fetchImpl });
   assert.equal(ratings['hrg-001'].ta.location_id, '5'); // 30 m away
   assert.equal(ratings['hrg-002'].ta, undefined);

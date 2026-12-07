@@ -18,7 +18,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const TA_HOST = 'api.content.tripadvisor.com';
+// Terra is current; the legacy Content API host stays metered too, so no Tripadvisor request can escape the count.
+export const TA_HOSTS = new Set(['terra.tripadvisor.com', 'api.content.tripadvisor.com']);
 export const TA_WEEKLY_LIMIT = 300;
 export const WINDOW_MS = 7 * 24 * 3600 * 1000;
 export const LEDGER_PATH = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../ta_usage.json');
@@ -68,17 +69,17 @@ export function createBudget({ file = LEDGER_PATH, limit = TA_WEEKLY_LIMIT, now 
 
 /**
  * Wrap a fetch so every Tripadvisor request is counted first. Other hosts pass through untouched.
- * Only the endpoint shape, the location id and the search text are recorded: never the URL or key.
+ * Only the endpoint shape, the location id and the search text are recorded: never the URL, headers or key.
  */
 export function meteredFetch(budget, fetchImpl = fetch) {
   return async (url, init) => {
     const u = new URL(url);
-    if (u.host !== TA_HOST) return fetchImpl(url, init);
-    const rest = u.pathname.replace('/api/v1/location', '');
-    const id = rest.match(/^\/(\d+)\//)?.[1];
+    if (!TA_HOSTS.has(u.host)) return fetchImpl(url, init);
+    const rest = u.pathname.replace(/^\/api(\/v1\/location)?/, ''); // Terra: /locations/search, /locations/{id}
+    const id = rest.match(/^\/locations\/(\d+)(?:\/|$)/)?.[1] ?? rest.match(/^\/(\d+)\//)?.[1];
     budget.spend({
-      endpoint: id ? rest.replace(`/${id}/`, '/{id}/') : rest,
-      ...(id ? { location_id: id } : { query: u.searchParams.get('searchQuery') }),
+      endpoint: id ? rest.replace(id, '{id}') : rest,
+      ...(id ? { location_id: id } : { query: u.searchParams.get('query') ?? u.searchParams.get('searchQuery') }),
     });
     return fetchImpl(url, init);
   };

@@ -5,7 +5,8 @@
  *   GOOGLE_PLACES_API_KEY=… TRIPADVISOR_API_KEY=… node workflows/fetch_ratings.mjs [--only=google|ta] [--limit=N] [--recheck=all|ids] [--dry-run]
  *
  * - Google: Places API (New) Text Search, biased to the resort's OSM position.
- * - Tripadvisor: Content API location search (lat/long) + location details.
+ * - Tripadvisor: Terra API (terra.tripadvisor.com, key in the X-API-Key header): name search in Egypt, hotels only.
+ *   The legacy Content API (api.content.tripadvisor.com, ?key=) is deprecated and not used.
  * - HolidayCheck has no public API → enter values in workflows/holidaycheck_manual.json.
  * A match is accepted only if the name matches AND it lies close to the OSM point, so a
  * same-named hotel elsewhere (or a neighbour 200 m away) is never attached to the wrong resort.
@@ -43,7 +44,11 @@ async function getJson(fetchImpl, url, init) {
   if (!res.ok) {
     // Include the API's own explanation (never the URL query, which can hold a key).
     let detail = '';
-    try { const body = await res.json(); detail = body?.error?.message ?? body?.error?.status ?? ''; } catch { /* body not JSON */ }
+    try {
+      const body = await res.json();
+      // Google: {error:{message}} · Terra (problem+json): {detail|message|title} · legacy gateway: {Message}
+      detail = body?.error?.message ?? body?.error?.status ?? body?.detail ?? body?.message ?? body?.title ?? body?.Message ?? '';
+    } catch { /* body not JSON */ }
     throw new Error(`HTTP ${res.status} for ${new URL(url).host}${new URL(url).pathname}${detail ? `: ${String(detail).slice(0, 200)}` : ''}`);
   }
   return res.json();
@@ -111,53 +116,59 @@ export function acceptTripadvisorMatch(resort, name, distanceM) {
   return distanceM <= TA_WEAK_MATCH_METRES && sharesDistinctiveWord(resort.name, name);
 }
 
+export const TERRA_BASE = 'https://terra.tripadvisor.com/api';
+/** Terra Location object: the display name is the entry of names[] marked primary (there is no top-level name). */
+const terraName = (loc) => loc?.names?.find((n) => n.primary)?.value ?? loc?.names?.[0]?.value ?? '';
+const terraRating = (loc) => {
+  const o = loc?.traveler_ratings?.overall;
+  return Number.isFinite(Number(o?.rating)) && o?.rating != null ? { rating: Number(o.rating), count: Number.parseInt(o.count ?? 0, 10) || 0 } : null;
+};
+
 /**
- * Tripadvisor Content API: search near the resort, take the best NAME match, read its details
- * and verify name + distance (computed from the listing's own coordinates, not the search
- * `distance` field). Returns a result, `{ rejected }` (kept for review) or null (nothing found).
+ * Tripadvisor Terra API: search hotels by name in Egypt, take the best NAME match whose own
+ * coordinates are close enough, and read rating + review count from it. Search results carry the
+ * full Location object, so this normally costs ONE call; if the accepted hit has no rating a
+ * second call (Location Details) is made. Returns a result, `{ rejected }` (kept for review) or null.
  */
 export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
-  const base = 'https://api.content.tripadvisor.com/api/v1/location';
-  const params = new URLSearchParams({
-    key: apiKey, searchQuery: resort.name, category: 'hotels',
-    latLong: `${resort.geo.lat},${resort.geo.lng}`, radius: '2', radiusUnit: 'km', language: 'en',
-  });
-  const search = await getJson(fetchImpl, `${base}/search?${params}`, { headers: { accept: 'application/json' } });
-  const hits = search.data ?? [];
+  const headers = { 'X-API-Key': apiKey, accept: 'application/json' };
+  const params = new URLSearchParams({ query: resort.name, search_type: 'NAME', country_code: 'EG', category: 'HOTEL', size: '20', version: '1' });
+  const search = await getJson(fetchImpl, `${TERRA_BASE}/locations/search?${params}`, { headers });
+  const hits = (search.data ?? []).map((h) => h.location).filter(Boolean);
   if (!hits.length) return null;
 
-  // Best name evidence first; among equals the one Tripadvisor reports closest (same unit for all).
-  const strength = (loc) => (namesEquivalent(resort.name, loc.name ?? '') ? 0 : sharesDistinctiveWord(resort.name, loc.name ?? '') ? 1 : 2);
-  const candidate = hits
-    .map((loc) => ({ loc, strength: strength(loc), d: Number(loc.distance) }))
-    .filter((c) => c.strength < 2)
-    .sort((a, b) => a.strength - b.strength || (a.d || 0) - (b.d || 0))[0];
-  if (!candidate) return { rejected: `no similar name among ${hits.length} results (first: "${hits[0].name}")` };
-
-  const details = await getJson(
-    fetchImpl,
-    `${base}/${candidate.loc.location_id}/details?${new URLSearchParams({ key: apiKey, language: 'en' })}`,
-    { headers: { accept: 'application/json' } },
-  );
-  const name = details.name ?? candidate.loc.name;
-  const lat = Number(details.latitude);
-  const lng = Number(details.longitude);
-  // Own coordinates when present; otherwise the search distance, which we requested in km.
-  const distanceM = Number.isFinite(lat) && Number.isFinite(lng) && details.latitude != null && details.longitude != null
-    ? haversineMetres(resort.geo, { lat, lng })
-    : Number(candidate.loc.distance) * 1000;
-  if (!acceptTripadvisorMatch(resort, name, distanceM)) {
-    return { rejected: `"${name}" at ${Number.isFinite(distanceM) ? Math.round(distanceM) : '?'} m` };
+  const scored = hits.map((loc) => {
+    const name = terraName(loc);
+    const lat = Number(loc.coordinates?.latitude);
+    const lng = Number(loc.coordinates?.longitude);
+    const distanceM = loc.coordinates && Number.isFinite(lat) && Number.isFinite(lng) ? haversineMetres(resort.geo, { lat, lng }) : NaN;
+    const strength = namesEquivalent(resort.name, name) ? 0 : sharesDistinctiveWord(resort.name, name) ? 1 : 2;
+    return { loc, name, distanceM, strength, ok: acceptTripadvisorMatch(resort, name, distanceM) };
+  });
+  const best = scored.filter((c) => c.ok).sort((a, b) => a.strength - b.strength || a.distanceM - b.distanceM)[0];
+  if (!best) {
+    const near = scored.filter((c) => c.strength < 2).sort((a, b) => (a.distanceM || 1e9) - (b.distanceM || 1e9))[0];
+    return { rejected: near
+      ? `"${near.name}" at ${Number.isFinite(near.distanceM) ? Math.round(near.distanceM) : '?'} m`
+      : `no similar name among ${hits.length} results (first: "${scored[0].name}")` };
   }
-  const rating = Number(details.rating);
-  if (!Number.isFinite(rating)) return { rejected: `"${name}": no rating published` };
+
+  let loc = best.loc;
+  if (!terraRating(loc)) { // search hit without a rating: ask for the details (second call)
+    loc = await getJson(fetchImpl, `${TERRA_BASE}/locations/${best.loc.id}?version=1`, { headers });
+  }
+  const status = loc.status?.value ?? best.loc.status?.value ?? null;
+  if (status === 'CLOSED') return { rejected: `"${best.name}": permanently closed on Tripadvisor` };
+  const r = terraRating(loc);
+  if (!r) return { rejected: `"${best.name}": no rating published` };
   return {
-    rating,
-    count: Number.parseInt(details.num_reviews ?? '0', 10) || 0,
-    matched_name: name,
-    distance_m: Math.round(distanceM),
-    location_id: String(candidate.loc.location_id),
-    url: details.web_url ?? null,
+    rating: r.rating,
+    count: r.count,
+    matched_name: best.name,
+    distance_m: Math.round(best.distanceM),
+    location_id: String(best.loc.id),
+    url: loc.urls?.tripadvisor?.main ?? null, // field name per the Terra schema; not confirmed as the page link
+    status,
     fetched_at: new Date().toISOString(),
   };
 }
