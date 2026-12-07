@@ -1,0 +1,31 @@
+# Manual only. Sends ONE request to the Places API to check the repository secret.
+# Prints status and Google's message; the key itself is never printed (GitHub also masks it).
+name: Test Google key
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test GOOGLE_PLACES_API_KEY
+        env:
+          KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "secret present: NO (empty or not a repository Actions secret with this exact name)"; exit 1; fi
+          K=$(printf %s "$KEY" | tr -d '[:space:]')
+          echo "secret present: yes"
+          echo "length: ${#KEY} | after removing whitespace: ${#K} (Google API keys are normally 39)"
+          case "$K" in AIza*) echo "starts with AIza: yes";; *) echo "starts with AIza: NO (not a Google API key format)";; esac
+          resp=$(curl -sS -w '\n%{http_code}' -X POST "https://places.googleapis.com/v1/places:searchText" \
+            -H "Content-Type: application/json" -H "X-Goog-Api-Key: $K" -H "X-Goog-FieldMask: places.displayName" \
+            -d '{"textQuery":"Fort Arabesque Makadi Bay","maxResultCount":1}')
+          code=${resp##*$'\n'}
+          body=${resp%$'\n'*}
+          echo "HTTP status: $code"
+          echo "$body" | jq -r '.error.message // .error.status // (.places[0].displayName.text // "no place returned")'
+          [ "$code" = "200" ]
