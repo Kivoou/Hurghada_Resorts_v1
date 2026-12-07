@@ -16,6 +16,16 @@
     "id":              { "type": "string", "pattern": "^hrg-[0-9]{3}$" },
     "name":            { "type": "string", "minLength": 1 },
     "zone":            { "type": "string", "enum": ["El Gouna", "Hurghada North", "Hurghada Downtown", "Sahl Hasheesh", "Makadi Bay", "Soma Bay", "Safaga"] },
+    "geo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lat", "lng"],
+      "description": "WGS84 position for the Leaflet map",
+      "properties": {
+        "lat": { "type": "number", "minimum": 26.5, "maximum": 27.6 },
+        "lng": { "type": "number", "minimum": 33.5, "maximum": 34.2 }
+      }
+    },
     "google_rating":   { "type": "number", "minimum": 1, "maximum": 5 },
     "google_count":    { "type": "integer", "minimum": 0 },
     "hc_rating":       { "type": "number", "minimum": 1, "maximum": 6, "description": "HolidayCheck scale 1-6" },
