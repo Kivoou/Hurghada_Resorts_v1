@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applyOfficial, distinctiveWord, extractFacts, htmlToText, isOfficialCandidate, looksLikeHotelPage, unwrapBing, urlMatchesResort } from './lib/official.mjs';
+import { applyOfficial, distinctiveWord, extractFacts, htmlToText, isOfficialCandidate, looksLikeHotelPage, mentionsNamePhrase, unwrapBing, urlMatchesResort } from './lib/official.mjs';
 
 const pad = ' lorem ipsum dolor sit amet '.repeat(40);
 
@@ -72,4 +72,16 @@ test('looksLikeHotelPage rejects unrelated sites that share a name word', () => 
   assert.equal(looksLikeHotelPage(garden, 'SUNRISE Azalea Aqua Park Resort'), false);
   const hotel = `${pad} sunrise azalea aqua park resort is a hotel in hurghada, egypt on the red sea ${pad}`.toLowerCase();
   assert.equal(looksLikeHotelPage(hotel, 'SUNRISE Azalea Aqua Park Resort'), true);
+});
+
+test('extractFacts ignores chain-wide and stray counts (30 restaurants, 1 bar)', () => {
+  const f = extractFacts(`${pad} dine around 30 restaurants across our resorts, 1 bar by the beach. ${pad}`.toLowerCase());
+  assert.equal(f.dining, undefined);
+});
+
+test('mentionsNamePhrase needs the name itself on the page', () => {
+  assert.equal(mentionsNamePhrase(`${pad} welcome to fort arabesque resort in makadi bay`, 'Fort Arabesque'), true);
+  assert.equal(mentionsNamePhrase(`${pad} fort knox and arabesque patterns`, 'Fort Arabesque'), false);
+  assert.equal(mentionsNamePhrase('mercure hotel mentioned once', 'Mercure'), false, 'single-word names must appear twice');
+  assert.equal(mentionsNamePhrase('mercure hotel, mercure rooms', 'Mercure'), true);
 });

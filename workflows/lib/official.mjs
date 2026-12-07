@@ -74,6 +74,15 @@ export function looksLikeHotelPage(text, resortName) {
     && (!word || text.includes(word));
 }
 
+/** The page names the resort: its first two name words (fillers removed) appear together. */
+const FILLER = new Set(['resort', 'resorts', 'hotel', 'hotels', 'spa', 'the', 'and', 'by', 'hurghada', 'egypt']);
+export function mentionsNamePhrase(text, name) {
+  const words = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter((w) => w && !FILLER.has(w));
+  if (!words.length) return false;
+  if (words.length === 1) return words[0].length >= 6 && text.split(words[0]).length > 2; // single word: at least twice
+  return text.includes(words.slice(0, 2).join(' '));
+}
+
 /** The longest distinctive word of a resort name (used to find its page on a chain's site). */
 export const distinctiveWord = (name) => [...tokens(name)].sort((a, b) => b.length - a.length)[0] ?? null;
 
@@ -108,11 +117,11 @@ export function extractFacts(text) {
   if (rooms) f.rooms = rooms;
 
   const dining = {};
-  const alc = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+)?(?:à|a)\s*la\s*carte(?:\s+restaurants?)?/g), (v) => v >= 1 && v <= 30);
-  const buf = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+)?buffet(?:\s+restaurants?)?/g), (v) => v >= 1 && v <= 30);
-  const rest = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+){0,2}restaurants?\b/g), (v) => v >= 1 && v <= 30);
-  const bars = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+){0,2}bars?\b/g), (v) => v >= 1 && v <= 30);
-  const cafes = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+)?caf[eé]s?\b/g), (v) => v >= 1 && v <= 30);
+  const alc = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+)?(?:à|a)\s*la\s*carte(?:\s+restaurants?)?/g), (v) => v >= 1 && v <= 15);
+  const buf = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+)?buffet(?:\s+restaurants?)?/g), (v) => v >= 1 && v <= 6);
+  const rest = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+){0,2}restaurants?\b/g), (v) => v >= 2 && v <= 15);
+  const bars = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+){0,2}bars?\b/g), (v) => v >= 2 && v <= 20);
+  const cafes = only(nums(text, /\b(\d{1,2})\s+(?:[a-z-]+\s+)?caf[eé]s?\b/g), (v) => v >= 1 && v <= 8);
   if (alc) dining.a_la_carte = { n: alc, ai: 'n/a' };
   if (buf) dining.buffet = { n: buf, ai: 'n/a' };
   if (rest && !alc && !buf) dining.restaurants = { n: rest, ai: 'n/a' };

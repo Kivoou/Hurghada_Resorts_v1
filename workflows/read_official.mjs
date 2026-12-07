@@ -8,12 +8,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { bingUrls, distinctiveWord, extractFacts, fetchText, htmlToText, isOfficialCandidate, looksLikeHotelPage, urlMatchesResort, usefulLinks } from './lib/official.mjs';
+import { bingUrls, distinctiveWord, extractFacts, fetchText, htmlToText, isOfficialCandidate, looksLikeHotelPage, mentionsNamePhrase, urlMatchesResort, usefulLinks } from './lib/official.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
 const out = arg('out') ?? path.join(ROOT, 'official-report.json');
 const only = arg('only')?.split(',');
+const loose = process.argv.includes('--loose'); // second pass: accept a site by what its page says, not by its URL
 const resorts = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/resorts_master.json'), 'utf8'));
 const report = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')) : {};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -26,6 +27,16 @@ async function findOfficial(resort) {
     await sleep(1500);
     const hit = urls.find((u) => isOfficialCandidate(u) && urlMatchesResort(u, resort.name));
     if (hit) return { url: hit, how: 'search' };
+    if (loose) {
+      for (const u of urls.filter(isOfficialCandidate).slice(0, 5)) {
+        try {
+          const page = await fetchText(u);
+          const text = page.html ? htmlToText(page.html) : '';
+          if (looksLikeHotelPage(text, resort.name) && mentionsNamePhrase(text, resort.name)) return { url: u, how: 'search, verified by page content' };
+        } catch { /* next */ }
+        await sleep(500);
+      }
+    }
     // a chain's own site (e.g. pickalbatros.com) lists resorts on deeper pages: look for a link containing the resort's word
     const word = distinctiveWord(resort.name);
     const nameWords = resort.name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9]+/).filter((w) => w.length >= 4);
@@ -44,7 +55,8 @@ async function findOfficial(resort) {
 let done = 0;
 for (const resort of resorts) {
   if (only && !only.includes(resort.id)) continue;
-  if (report[resort.osm_ref]?.checked) continue; // resume support
+  const prev = report[resort.osm_ref];
+  if (loose ? !(!prev || (!prev.page && prev.result === 'no official page found')) : prev?.checked) continue; // resume support
   const entry = { id: resort.id, name: resort.name, checked: true };
   try {
     const found = await findOfficial(resort);
