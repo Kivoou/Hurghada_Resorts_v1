@@ -268,7 +268,7 @@ test.describe('Dashboard sections, filters and data transparency', () => {
   });
 
   test('researched resort shows dining table, facilities, upsides and downsides', async ({ page }) => {
-    const researched = RESORTS.find((r) => r.research?.upsides.length && r.research.facts.dining);
+    const researched = RESORTS.find((r) => r.research?.upsides.length && r.research.facts.dining && r.research.facts.year_built);
     test.skip(!researched, 'no researched resort yet');
     await page.evaluate((id) => window.__filterStore.getState().selectResort(id), researched.id);
     const detail = page.getByTestId('resort-detail');
@@ -279,7 +279,8 @@ test.describe('Dashboard sections, filters and data transparency', () => {
     await expect(detail.getByTestId('fact-built')).not.toContainText('Unknown');
     // Every evidence badge in the legend is explained.
     await expect(detail.getByTestId('level-legend').locator('[data-level]')).toHaveCount(4);
-    await page.getByTestId('detail-close').click();
+    await page.keyboard.press('Escape');
+    await expect(detail).toHaveCount(0);
   });
 
   test('airport sort is ascending and airport filter respects its limit', async ({ page }) => {
@@ -321,5 +322,36 @@ test.describe('Dashboard sections, filters and data transparency', () => {
     await page.getByTestId('show-results').click();
     const card = page.locator(`[data-resort-id="${target.id}"]`);
     await expect(card.getByTestId('card-upside')).toContainText(target.research.upsides[0].t);
+  });
+
+  test('missing facts read "Unknown", never an invented value', async ({ page }) => {
+    const r = RESORTS.find((x) => x.research && !x.research.facts.year_built);
+    test.skip(!r, 'every researched resort has a build year');
+    await page.evaluate((id) => window.__filterStore.getState().selectResort(id), r.id);
+    await expect(page.getByTestId('fact-built')).toContainText('Unknown');
+  });
+
+  test('conflicting values are flagged, not hidden', async ({ page }) => {
+    const r = RESORTS.find((x) => Object.values(x.research?.facts ?? {}).some((f) => f.lvl === 'X'));
+    test.skip(!r, 'no conflicts recorded');
+    await page.evaluate((id) => window.__filterStore.getState().selectResort(id), r.id);
+    await expect(page.getByTestId('resort-detail').locator('[data-level="X"]').first()).toBeVisible();
+  });
+
+  test('all buttons, links and inputs have an accessible name (list, filters, detail, about)', async ({ page }) => {
+    const unnamed = () => page.evaluate(() => [...document.querySelectorAll('button, a[href], input, select')]
+      .filter((el) => el.offsetParent !== null || el.getClientRects().length)
+      .filter((el) => !(el.getAttribute('aria-label') || el.getAttribute('aria-labelledby') || el.textContent.trim() || el.closest('label')?.textContent.trim() || el.getAttribute('title')))
+      .map((el) => el.outerHTML.slice(0, 90)));
+    expect(await unnamed()).toEqual([]);
+    await page.getByTestId('island-trigger').click();
+    expect(await unnamed()).toEqual([]);
+    await page.getByTestId('island-done').click();
+    await page.getByTestId('about-open').click();
+    expect(await unnamed()).toEqual([]);
+    await page.getByTestId('about-close').click();
+    await page.getByTestId('resort-card').first().click();
+    await page.getByTestId('resort-detail').waitFor();
+    expect(await unnamed()).toEqual([]);
   });
 });

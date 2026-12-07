@@ -14,7 +14,7 @@ export const BEACHES = ['sandy', 'house_reef', 'lagoon', 'pontoon', 'mixed'];
 export const PROFILES = ['family', 'couples', 'adults_only', 'divers', 'kitesurfers', 'budget'];
 export const SEA_ENTRY = ['sand', 'partly_coral', 'reef_plateau'];
 export const AI_STATUS = ['included', 'limited', 'extra', 'n/a'];
-export const DINING_TYPES = ['buffet', 'a_la_carte', 'bars', 'cafes'];
+export const DINING_TYPES = ['restaurants', 'buffet', 'a_la_carte', 'bars', 'cafes']; // 'restaurants' = total, type not stated
 export const FACILITIES = ['aqua_park', 'kids_club', 'dive_centre', 'kite_centre', 'spa', 'gym', 'accessible'];
 
 const RULES = {

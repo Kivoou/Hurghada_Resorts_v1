@@ -43,8 +43,8 @@ export const SEA_ENTRY = {
   reef_plateau: 'Reef plateau, water shoes advised',
 };
 
-export const AI_STATUS = { included: 'Included', limited: 'Limited visits', extra: 'Extra charge', 'n/a': 'n/a' };
-export const DINING_LABELS = { buffet: 'Buffet restaurants', a_la_carte: 'À la carte restaurants', bars: 'Bars', cafes: 'Cafés' };
+export const AI_STATUS = { included: 'Included', limited: 'Limited visits', extra: 'Extra charge', 'n/a': 'Not stated' };
+export const DINING_LABELS = { restaurants: 'Restaurants (type not stated)', buffet: 'Buffet restaurants', a_la_carte: 'À la carte restaurants', bars: 'Bars', cafes: 'Cafés' };
 
 /** Evidence levels (R2). */
 export const LEVELS = {
