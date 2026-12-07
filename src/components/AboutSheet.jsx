@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { X } from 'lucide-react';
 import { META, useFilterStore } from '../store/useFilterStore';
 import { LevelLegend } from './detail/Sections';
-import { GOOGLE_MAX_AGE_DAYS } from '../lib/freshness';
 
 const SOURCES = [
   ['OpenStreetMap contributors (ODbL)', 'https://www.openstreetmap.org/copyright', 'Resort locations, outlines, stars'],
@@ -51,7 +50,7 @@ export function AboutSheet() {
             <div>
               <h3 className="mb-2 font-semibold">Evidence levels</h3>
               <LevelLegend />
-              <p className="mt-2 text-[13px] text-zinc-500">Only verified and sourced ratings count towards the score. Google ratings are hidden {GOOGLE_MAX_AGE_DAYS} days after they were fetched.</p>
+              <p className="mt-2 text-[13px] text-zinc-500">Only verified and sourced ratings count towards the score. Google ratings show the date they were fetched.</p>
             </div>
             <div>
               <h3 className="mb-1 font-semibold">Attribution</h3>

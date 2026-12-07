@@ -82,14 +82,16 @@ test('distances: airport and nearest town', () => {
   assert.ok(d.airport_km > 25 && d.airport_km < 40);
 });
 
-test('freshness hides Google data older than the limit and recomputes the score', async () => {
+test('freshness: no limit by default; an explicit limit hides old Google data and recomputes the score', async () => {
   const { applyFreshness, GOOGLE_MAX_AGE_DAYS } = await import('../src/lib/freshness.js');
+  assert.equal(GOOGLE_MAX_AGE_DAYS, null, 'limit is lifted');
   const base = { google_rating: 4.5, google_count: 500, hc_rating: null, hc_count: null, ta_rating: null, ta_count: null, composite_score: 80 };
   const now = Date.parse('2026-12-07T00:00:00Z');
-  const fresh = applyFreshness({ ...base, google_fetched_at: '2026-12-01T00:00:00Z' }, now);
-  assert.equal(fresh.google_rating, 4.5);
-  const stale = applyFreshness({ ...base, google_fetched_at: new Date(now - (GOOGLE_MAX_AGE_DAYS + 1) * 864e5).toISOString() }, now);
+  const old = { ...base, google_fetched_at: '2025-01-01T00:00:00Z' };
+  assert.equal(applyFreshness(old, now).google_rating, 4.5, 'default: never hidden');
+  const stale = applyFreshness(old, now, 30);
   assert.equal(stale.google_rating, null);
   assert.equal(stale.composite_score, null);
   assert.equal(stale.google_expired, true);
+  assert.equal(applyFreshness({ ...base, google_fetched_at: '2026-12-01T00:00:00Z' }, now, 30).google_rating, 4.5);
 });

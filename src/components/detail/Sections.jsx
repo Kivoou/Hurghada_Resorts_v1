@@ -52,7 +52,7 @@ export function RatingsSection({ resort }) {
       )}
       {resort.google_expired && (
         <p data-testid="google-expired" className="mb-2 text-[13px] text-zinc-500">
-          Google rating hidden: older than {GOOGLE_MAX_AGE_DAYS} days. Update due.
+          Google rating hidden: older than {GOOGLE_MAX_AGE_DAYS} days.
         </p>
       )}
       <div className="space-y-3">
