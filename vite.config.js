@@ -1,8 +1,10 @@
 import react from '@vitejs/plugin-react';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { precompute } from './build/precompute.mjs';
 
-const THEME = '#f4f1ec';
+const THEME = '#2e3443'; // Dusk canvas (oklch 0.325 0.028 268)
 // GitHub Pages serves the app under /<repo>/; CI sets BASE_PATH. Local dev stays at '/'.
 const BASE = process.env.BASE_PATH || '/';
 
@@ -11,9 +13,10 @@ export default defineConfig({
   base: BASE,
   plugins: [
     react(),
+    precompute({ coastlinePath: fileURLToPath(new URL('./workflows/osm/coastline.json', import.meta.url)) }),
     VitePWA({
-      // Plain registration script: a new version activates in the background and
-      // is picked up on the next launch, never by reloading mid-session.
+      // A new version activates in the background and is picked up on the next
+      // launch, never by reloading mid-session (degradation rows D5/D6).
       registerType: 'autoUpdate',
       injectRegister: 'script',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
@@ -25,7 +28,7 @@ export default defineConfig({
         start_url: BASE,
         scope: BASE,
         display: 'standalone',
-        orientation: 'portrait',
+        orientation: 'any', // iPad landscape + split view (spec B12)
         background_color: THEME,
         theme_color: THEME,
         icons: [
@@ -35,8 +38,8 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // App shell + data are precached → list, search and details work offline.
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        // App shell + hashed data file + lazy chunks are precached → everything works offline.
+        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest,json}'],
         navigateFallback: 'index.html',
         clientsClaim: true,
         skipWaiting: true,
@@ -44,11 +47,11 @@ export default defineConfig({
         runtimeCaching: [
           {
             // Map tiles you have already viewed stay available offline (bounded).
-            urlPattern: ({ url }) => url.hostname.endsWith('basemaps.cartocdn.com'),
+            urlPattern: ({ url }) => url.hostname === 'tile.openstreetmap.org',
             handler: 'CacheFirst',
             options: {
               cacheName: 'map-tiles',
-              expiration: { maxEntries: 400, maxAgeSeconds: 14 * 24 * 60 * 60 },
+              expiration: { maxEntries: 500, maxAgeSeconds: 7 * 24 * 60 * 60 },
               cacheableResponse: { statuses: [0, 200] },
             },
           },

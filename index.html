@@ -1,21 +1,48 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dusk">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=0">
-    <meta name="theme-color" content="#f4f1ec" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#2e3443" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Hurghada" />
-    <meta name="description" content="Compare Hurghada resorts by blended Google, HolidayCheck and Tripadvisor scores." />
+    <meta name="description" content="Compare 100 Hurghada beach resorts by area, beach, board, guest type and data quality." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <title>Hurghada Resorts</title>
+    <script>
+      // Apply the saved appearance before first paint (no flash).
+      try {
+        var p = JSON.parse(localStorage.getItem('hr:v1:prefs') || '{}');
+        if (p.theme === 'sand' || p.theme === 'system') document.documentElement.dataset.theme = p.theme;
+      } catch (e) {}
+    </script>
+    <style>
+      /* First-paint shell: same geometry as the real header + rows (skeleton protocol, C11). */
+      html { background: #2e3443; }
+      html[data-theme='sand'] { background: #f5f2ed; }
+      #boot { position: fixed; inset: 0; overflow: hidden; }
+      #boot .map { height: 46svh; background: #2a3647; }
+      html[data-theme='sand'] #boot .map { background: #e3ebef; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div id="boot" class="shimmer" aria-busy="true" aria-label="Loading resorts">
+        <div class="map"></div>
+        <div class="boot-sheet" data-skeleton-list>
+          <div class="sk-insights"><span class="skeleton-block sk-widget"></span><span class="skeleton-block sk-widget"></span></div>
+          <div class="skeleton-row"><span class="skeleton-block sk-pill"></span><span class="sk-lines"><span class="skeleton-block sk-l1"></span><span class="skeleton-block sk-l2"></span><span class="skeleton-block sk-l3"></span></span></div>
+          <div class="skeleton-row"><span class="skeleton-block sk-pill"></span><span class="sk-lines"><span class="skeleton-block sk-l1"></span><span class="skeleton-block sk-l2"></span><span class="skeleton-block sk-l3"></span></span></div>
+          <div class="skeleton-row"><span class="skeleton-block sk-pill"></span><span class="sk-lines"><span class="skeleton-block sk-l1"></span><span class="skeleton-block sk-l2"></span><span class="skeleton-block sk-l3"></span></span></div>
+          <div class="skeleton-row"><span class="skeleton-block sk-pill"></span><span class="sk-lines"><span class="skeleton-block sk-l1"></span><span class="skeleton-block sk-l2"></span><span class="skeleton-block sk-l3"></span></span></div>
+          <div class="skeleton-row"><span class="skeleton-block sk-pill"></span><span class="sk-lines"><span class="skeleton-block sk-l1"></span><span class="skeleton-block sk-l2"></span><span class="skeleton-block sk-l3"></span></span></div>
+          <div class="skeleton-row"><span class="skeleton-block sk-pill"></span><span class="sk-lines"><span class="skeleton-block sk-l1"></span><span class="skeleton-block sk-l2"></span><span class="skeleton-block sk-l3"></span></span></div>
+        </div>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
