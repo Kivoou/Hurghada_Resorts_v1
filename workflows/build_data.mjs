@@ -111,8 +111,8 @@ function tag(key, cur, fact) {
   return { v: value, lvl: cur.sources.some((s) => s.field === key) ? 'B' : 'C' };
 }
 
-function ratingsFor(ref, record) {
-  const g = fetched[ref]?.google;
+function ratingsFor(id, ref, record) {
+  const g = fetched[id]?.google;
   const h = holidayCheck[ref];
   const f = record?.facts ?? {};
   const scored = (k) => (f[k] && ['A', 'B'].includes(f[k].lvl) ? f[k] : null);
@@ -163,7 +163,7 @@ const resorts = pinned.flatMap((p) => {
       overall_rank: s.overallRank,
       selected_by: s.selectedBy,
     },
-    ...ratingsFor(s.osm_ref, record),
+    ...ratingsFor(p.id, s.osm_ref, record),
     price_tier: t.price_tier.v,
     food_concept: t.food_concept.v,
     decision_tags: { beach_type: t.beach_type.v, guest_profile: t.guest_profile.v },

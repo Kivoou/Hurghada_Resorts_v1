@@ -18,6 +18,10 @@ on:
         description: Fetch fresh OpenStreetMap data (and ratings, if API keys are set) before publishing
         type: boolean
         default: false
+      recheck:
+        description: 'Ask Google again for these resorts even if already saved: "all" or ids like hrg-012,hrg-019. Empty = only resorts never checked'
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -57,7 +61,16 @@ jobs:
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
           TRIPADVISOR_API_KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
+          RECHECK: ${{ inputs.recheck }}
         run: npm run data && npm run ratings
+
+      - name: Keep the ratings file (download it to save it in the repository)
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_data
+        uses: actions/upload-artifact@v4
+        with:
+          name: ratings
+          path: workflows/ratings.json
+          if-no-files-found: ignore
 
       - name: Build data (rules + schema validation)
         run: npm run data
