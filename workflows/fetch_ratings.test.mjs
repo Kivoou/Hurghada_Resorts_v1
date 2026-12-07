@@ -92,8 +92,11 @@ test('tripadvisor: an unrelated name nearby is rejected, not attached', async ()
 });
 
 test('tripadvisor: same name too far, or a weak name match beyond 300 m, is rejected', async () => {
-  const far = terraFake(searchOf(loc(1, 'Test Resort', 1800))).fetchImpl;
-  assert.match((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: far })).rejected, /Test Resort.* 1800 m/);
+  const far = terraFake(searchOf(loc(1, 'Test Resort', 3500))).fetchImpl;
+  assert.match((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: far })).rejected, /Test Resort.* 3500 m/);
+  const edge = (m) => terraFake(searchOf(loc(1, 'Test Resort', m))).fetchImpl;
+  assert.equal((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: edge(2900) })).location_id, '1'); // same name up to 3000 m (was 1500 m)
+  assert.ok((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: edge(3100) })).rejected);
   const zeta = { ...RESORT, name: 'Zeta Palace Beach' };
   const weak = (m) => terraFake(searchOf(loc(2, 'Zeta Sunset Club', m))).fetchImpl;
   assert.equal((await fetchTripadvisor(zeta, { apiKey: 'k', fetchImpl: weak(250) })).location_id, '2');
