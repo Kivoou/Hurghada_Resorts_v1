@@ -45,7 +45,7 @@ _2026-12-07 · data version in `src/data/meta.json` · automated checks re-run o
 1. **Research is wide but shallow.** 89 of 100 resorts have records, mostly from one or two searches each. Level C is 276 of 334 facts; no value is verified (level A).
 2. **Evidence is weak.** No level A values; most review points rest on one source. Both are visible in the app (badges, "1×").
 3. **Search-only access:** Tripadvisor and HolidayCheck cannot be read, so their ratings are absent. Only Google (API) can fill the score.
-4. **Google ratings are not persisted.** A normal merge republishes without them; re-run the workflow after merges until a storage decision is made.
+4. **Google results are now saved, not re-fetched.** Checked resorts (match or no match) are skipped on later runs; only the workflow's `recheck` input asks Google again. The refresh run keeps `ratings.json` as an artifact, which has to be committed. Open question: Google's terms on keeping ratings (the app still hides them after 30 days).
 5. **30-day Google expiry is an assumption.** Verify Google's terms and adjust `GOOGLE_MAX_AGE_DAYS`.
 6. **Unit-level only** for the research second-source check: the pilot values were not independently re-researched.
 7. **Language:** English only. German UI and an operator/legal notice are not included.

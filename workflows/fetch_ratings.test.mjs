@@ -50,13 +50,15 @@ test('tripadvisor: search (miles) then details', async () => {
 });
 
 test('fetchAll: keeps existing data on HTTP failure and reports it', async () => {
-  const existing = { 'way/1': { google: { rating: 4.1, count: 10 } } };
+  const existing = { 'hrg-001': { google: { rating: 4.1, count: 10 } } };
+  // forced, so the failing request is actually sent
+  const recheck = ['hrg-001'];
   const { ratings, summary } = await fetchAll({
-    seed: [RESORT], existing, keys: { google: 'k' }, gapMs: 0, log: () => {},
+    seed: [RESORT], existing, recheck, keys: { google: 'k' }, gapMs: 0, log: () => {},
     fetchImpl: async () => json({ error: 'quota' }, 429),
   });
-  assert.equal(ratings['way/1'].google.rating, 4.1);
-  assert.deepEqual(summary.google, { matched: 0, unmatched: 0, failed: 1 });
+  assert.equal(ratings['hrg-001'].google.rating, 4.1);
+  assert.deepEqual(summary.google, { matched: 0, unmatched: 0, failed: 1, skipped: 0 });
 });
 
 test('fetchAll: skips providers without a key', async () => {
@@ -111,6 +113,41 @@ test('fetchAll: one Google place is never given to two resorts (closest wins)', 
   const B = { id: 'hrg-002', osm_ref: 'way/2', name: 'Test Resort Annex', geo: { lat: 27.0016, lng: 33.9 } };
   const fetchImpl = async () => json({ places: [{ id: 'same', displayName: { text: 'Test Resort' }, location: { latitude: 27.0003, longitude: 33.9 }, rating: 4.2, userRatingCount: 10, types: ['lodging'] }] });
   const { ratings } = await fetchAll({ seed: [A, B], keys: { google: 'k' }, gapMs: 0, log: () => {}, fetchImpl });
-  assert.equal(ratings['way/1']?.google?.place_id, 'same'); // 33 m away
-  assert.equal(ratings['way/2']?.google, undefined); // 142 m away: not used
+  assert.equal(ratings['hrg-001']?.google?.place_id, 'same'); // 33 m away
+  assert.equal(ratings['hrg-002']?.google, undefined); // 142 m away: not used
+});
+
+
+test('saved results are never fetched again unless a re-check is requested', async () => {
+  let calls = 0;
+  const fetchImpl = async () => { calls += 1; return json({ places: [{ id: 'p1', displayName: { text: 'Test Resort' }, location: { latitude: 27.0, longitude: 33.9 }, rating: 4.4, userRatingCount: 7, types: ['lodging'] }] }); };
+  const base = { seed: [RESORT], keys: { google: 'k' }, gapMs: 0, log: () => {}, fetchImpl };
+
+  const first = await fetchAll({ ...base });
+  assert.equal(calls, 1);
+  assert.equal(first.ratings['hrg-001'].google.rating, 4.4);
+
+  const second = await fetchAll({ ...base, existing: first.ratings }); // normal run: nothing to do
+  assert.equal(calls, 1, 'no new request for a saved resort');
+  assert.deepEqual(second.summary.google, { matched: 0, unmatched: 0, failed: 0, skipped: 1 });
+
+  await fetchAll({ ...base, existing: first.ratings, recheck: ['hrg-099'] }); // other id: still skipped
+  assert.equal(calls, 1);
+
+  const forced = await fetchAll({ ...base, existing: first.ratings, recheck: ['hrg-001'] });
+  assert.equal(calls, 2, 'explicit re-check sends a request');
+  assert.equal(forced.ratings['hrg-001'].google.place_id, 'p1'); // own place is not blocked by its own earlier claim
+
+  await fetchAll({ ...base, existing: first.ratings, recheck: 'all' });
+  assert.equal(calls, 3);
+});
+
+test('a "no match" is saved too, so it is not asked again', async () => {
+  let calls = 0;
+  const fetchImpl = async () => { calls += 1; return json({ places: [] }); };
+  const base = { seed: [RESORT], keys: { google: 'k' }, gapMs: 0, log: () => {}, fetchImpl };
+  const first = await fetchAll({ ...base });
+  assert.ok(first.ratings['hrg-001'].google_miss.at);
+  await fetchAll({ ...base, existing: first.ratings });
+  assert.equal(calls, 1);
 });

@@ -134,38 +134,62 @@ const PROVIDERS = {
 
 /**
  * Fetch ratings for every resort and provider that has a key.
- * Existing entries are kept when a fetch fails or finds no match.
+ *
+ * SAVED RESULTS ARE NOT FETCHED AGAIN. A resort that already has a result (or a recorded
+ * "no match") for a provider is skipped, so a normal run only spends API calls on resorts
+ * never checked. Only `recheck` forces a new request: 'all' or a list of resort ids.
+ * Results are keyed by the pinned resort id (stable even if OSM redraws the site).
+ * Existing entries are kept when a request fails.
  */
-export async function fetchAll({ seed, existing = {}, keys, only, limit, fetchImpl = fetch, log = console.log, gapMs = REQUEST_GAP_MS }) {
+export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck = [], fetchImpl = fetch, log = console.log, gapMs = REQUEST_GAP_MS }) {
   const ratings = structuredClone(existing);
+  const forced = recheck === 'all' ? () => true : ((ids) => (r) => ids.has(r.id))(new Set(recheck));
   const claimed = new Map(); // google place_id → resort that owns it
+  for (const r of seed) {
+    const g = ratings[r.id]?.google;
+    if (g?.place_id) claimed.set(g.place_id, { id: r.id, name: r.name, ref: r.id, distance: g.distance_m ?? 0 });
+  }
   const providers = Object.entries(PROVIDERS).filter(([name]) => (!only || only === name) && keys[name]);
-  const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0 }]));
+  const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0, skipped: 0 }]));
+  const markMiss = (resort, name, reason) => {
+    const entry = { ...ratings[resort.id], [`${name}_miss`]: { at: new Date().toISOString(), reason } };
+    delete entry[name];
+    ratings[resort.id] = entry;
+  };
 
   for (const resort of seed.slice(0, limit ?? seed.length)) {
     for (const [name, provider] of providers) {
+      const saved = ratings[resort.id];
+      const isForced = forced(resort);
+      if (!isForced && (saved?.[name] || saved?.[`${name}_miss`])) { summary[name].skipped += 1; continue; }
+      if (isForced) for (const [placeId, c] of claimed) if (c.id === resort.id) claimed.delete(placeId);
       try {
         const result = await provider.fetch(resort, { apiKey: keys[name], fetchImpl });
         if (result?.rejected) {
           summary[name].unmatched += 1;
+          markMiss(resort, name, `rejected ${result.rejected}`);
           log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: rejected ${result.rejected} (distance/name rule)`);
         } else if (result && claimed.has(result.place_id) && claimed.get(result.place_id).distance <= result.distance_m) {
           summary[name].unmatched += 1;
+          markMiss(resort, name, `same place as ${claimed.get(result.place_id).id}`);
           log(`  ⚠ ${name.padEnd(6)} ${resort.id} ${resort.name}: same Google place as ${claimed.get(result.place_id).id} (closer there), not used`);
         } else if (result) {
           if (claimed.has(result.place_id)) {
             const prev = claimed.get(result.place_id);
-            delete ratings[prev.ref].google;
+            markMiss({ id: prev.id }, name, `same place as ${resort.id}`);
             summary[name].matched -= 1;
             summary[name].unmatched += 1;
             log(`  ⚠ ${name.padEnd(6)} ${prev.id} ${prev.name}: same Google place as ${resort.id} (closer there), removed`);
           }
-          claimed.set(result.place_id, { id: resort.id, name: resort.name, ref: resort.osm_ref, distance: result.distance_m });
-          ratings[resort.osm_ref] = { ...ratings[resort.osm_ref], [name]: result };
+          claimed.set(result.place_id, { id: resort.id, name: resort.name, ref: resort.id, distance: result.distance_m });
+          const entry = { ...ratings[resort.id], [name]: result };
+          delete entry[`${name}_miss`];
+          ratings[resort.id] = entry;
           summary[name].matched += 1;
           log(`  ✓ ${name.padEnd(6)} ${resort.id} ${resort.name} → ${result.rating} (${result.count}) "${result.matched_name}" ${result.distance_m} m`);
         } else {
           summary[name].unmatched += 1;
+          markMiss(resort, name, 'no result nearby');
           log(`  · ${name.padEnd(6)} ${resort.id} ${resort.name}: no match within ${MAX_MATCH_METRES} m`);
         }
       } catch (error) {
@@ -185,6 +209,9 @@ if (isCli) {
   const dryRun = process.argv.includes('--dry-run');
   const only = arg('only');
   const limit = arg('limit') ? Number(arg('limit')) : undefined;
+  // Re-check only on explicit request: --recheck=all | --recheck=hrg-012,hrg-019 (or env RECHECK)
+  const recheckRaw = (arg('recheck') ?? process.env.RECHECK ?? '').trim();
+  const recheck = recheckRaw === 'all' ? 'all' : recheckRaw.split(/[,\s]+/).filter(Boolean);
   // trim: a secret pasted with a trailing newline/space is a common cause of "API key not valid"
   const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]?.trim()]));
   const seed = JSON.parse(fs.readFileSync(RESORTS_PATH, 'utf8'));
@@ -198,7 +225,7 @@ if (isCli) {
     process.exit(0);
   }
 
-  const { ratings, summary } = await fetchAll({ seed, existing, keys, only, limit });
+  const { ratings, summary } = await fetchAll({ seed, existing, keys, only, limit, recheck });
   fs.writeFileSync(RATINGS_PATH, `${JSON.stringify(ratings, null, 2)}\n`);
   console.log('Summary:', JSON.stringify(summary));
   console.log(`Wrote ${path.relative(ROOT, RATINGS_PATH)}. Rebuilding data…`);

@@ -19,12 +19,14 @@ npx playwright test  # UI + PWA tests (iPhone profile, Chromium)
 | OSM snapshot (manual) | `npm run osm` | `workflows/osm/` |
 | Selection + build | `npm run data` | `src/data/resorts_master.json`, `meta.json`, `SELECTION.md`, `COVERAGE.md` |
 | Research check | `npm run research:check` | errors/warnings for `workflows/research/*.json` |
-| Google ratings | Actions → **Pipeline** → *Run workflow* → tick **refresh_data** | published live, **not committed** |
+| Google ratings | Actions → **Pipeline** → *Run workflow* → tick **refresh_data** | `workflows/ratings.json`, kept as a downloadable artifact of the run, then committed |
 
 - The 100 resorts are frozen in `workflows/pinned.json`; new candidates are only listed in `SELECTION.md`.
 - If a run logs `providers with keys: none`, the secret is missing or misnamed (Settings → Secrets and variables → Actions → **Repository secrets**).
 - Refreshing is **manual only** (no schedules). Google ratings need the `GOOGLE_PLACES_API_KEY` repository secret and disappear from the app 30 days after fetch (`src/lib/freshness.js`; verify against Google's terms).
-- A normal merge to `main` republishes **without** ratings: re-run the workflow with refresh_data to show them again.
+- **Saved results are never fetched again.** A resort already checked (match or "no match") costs no API call. To ask Google again, use the **recheck** input of the workflow: `all` or ids such as `hrg-012,hrg-019`. A first full run costs about 100 calls; later runs only cost calls for resorts never checked or explicitly re-checked.
+- After a run, download the `ratings` artifact, commit it as `workflows/ratings.json` and merge; until then a normal merge republishes without ratings.
+- **Terms caveat:** Google's Places terms may not allow keeping ratings and review counts for long (place ids may be kept). The app hides a Google rating 30 days after it was fetched (`src/lib/freshness.js`); lifting that limit is a decision about Google's terms, not a technical one.
 
 ## Deploy / rollback
 
