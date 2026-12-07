@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createBudget, meteredFetch, BudgetExceeded, TA_WEEKLY_LIMIT, WINDOW_MS } from './lib/ta_budget.mjs';
 import { fetchAll, plannedTaCalls } from './fetch_ratings.mjs';
-import { probe, redact } from './probe_tripadvisor.mjs';
+import { probe, redact, fieldInventory } from './probe_tripadvisor.mjs';
 
 const tmpLedger = () => path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'ta-ledger-')), 'ta_usage.json');
 const json = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
@@ -166,4 +166,16 @@ test('probe: a rejected match is reported with its reason; a rejected key (HTTP 
   assert.match(denied.error, /HTTP 401.*API key has not been found/);
   assert.equal(denied.calls[0].status, 401);
   assert.equal(budget.used(), 2, 'a failed call is still counted');
+});
+
+test('probe: response headers are recorded; fieldInventory lists every path with its type', async () => {
+  const budget = createBudget({ file: tmpLedger() });
+  const body = { data: [{ location: loc(42, 'Test Resort', metresNorth(50)) }] };
+  const fetchImpl = async () => ({ ok: true, status: 200, headers: new Map([['x-ratelimit-remaining', '9']]), json: async () => body });
+  const r = await probe({ resort: RESORT, apiKey: 'k', budget, fetchImpl });
+  assert.equal(r.calls[0].headers['x-ratelimit-remaining'], '9');
+  const inv = fieldInventory(body.data[0].location);
+  assert.equal(inv['traveler_ratings.overall.rating'], 'number');
+  assert.equal(inv['names'], 'array(1)');
+  assert.equal(inv['names[].primary'], 'boolean');
 });

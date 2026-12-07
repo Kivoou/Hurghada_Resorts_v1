@@ -37,7 +37,9 @@ export async function probe({ resort, apiKey, budget, fetchImpl = fetch }) {
     const res = await metered(url, init); // counts first; throws if the budget is gone
     let body = null;
     try { body = await (res.clone ? res.clone() : res).json(); } catch { /* not JSON */ }
-    calls.push({ request: redact(url), status: res.status, body });
+    // headers are kept too (rate-limit / quota information, if Tripadvisor sends any)
+    const headers = res.headers?.entries ? Object.fromEntries([...res.headers.entries()]) : {};
+    calls.push({ request: redact(url), status: res.status, headers, body });
     return res;
   };
 
@@ -49,6 +51,17 @@ export async function probe({ resort, apiKey, budget, fetchImpl = fetch }) {
   }
 
   return { decision, error, calls };
+}
+
+/** Every field path in an object with its type, e.g. "traveler_ratings.overall.rating: number" (arrays: first element, as "[]"). */
+export function fieldInventory(value, prefix = '', out = {}) {
+  if (Array.isArray(value)) {
+    out[prefix || '(root)'] = `array(${value.length})`;
+    if (value.length) fieldInventory(value[0], `${prefix}[]`, out);
+  } else if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) fieldInventory(v, prefix ? `${prefix}.${k}` : k, out);
+  } else out[prefix] = value === null ? 'null' : typeof value;
+  return out;
 }
 
 /** "Known Tripadvisor page" the owner's lookup brief lists for a resort, if any (a cross-check, not a source). */
@@ -83,7 +96,13 @@ if (isCli) {
   }
   for (const [i, c] of result.calls.entries()) {
     console.log(`\n── call ${i + 1}: GET ${c.request}  → HTTP ${c.status}${c.error ? ` (${c.error})` : ''}`);
+    console.log(`-- response headers: ${JSON.stringify(c.headers)}`);
     console.log(JSON.stringify(c.body, null, 2));
+  }
+  const firstHit = result.calls[0]?.body?.data?.[0]?.location;
+  if (firstHit) {
+    console.log('\n── FIELD INVENTORY of the first search hit (what the API delivers per hotel)');
+    for (const [path_, type] of Object.entries(fieldInventory(firstHit))) console.log(`  ${path_}: ${type}`);
   }
   const d = result.decision;
   console.log('\n── our decision');
@@ -103,7 +122,7 @@ if (isCli) {
   const dir = path.join(ROOT, 'workflows/ta_probe');
   fs.mkdirSync(dir, { recursive: true });
   const out = path.join(dir, `${id}.json`);
-  fs.writeFileSync(out, `${JSON.stringify({ resort: { id, name: resort.name, geo: resort.geo }, at: new Date().toISOString(), decision: d, error: result.error, calls: result.calls }, null, 2)}\n`);
+  fs.writeFileSync(out, `${JSON.stringify({ resort: { id, name: resort.name, geo: resort.geo }, at: new Date().toISOString(), decision: d, error: result.error, field_inventory: firstHit ? fieldInventory(firstHit) : null, calls: result.calls }, null, 2)}\n`);
   console.log(`\nSaved raw output → ${path.relative(ROOT, out)} (git-ignored)`);
   console.log(`Budget after: ${describeBudget(budget)}. Commit workflows/ta_usage.json.`);
   console.log('Dataset untouched: workflows/ratings.json was not written.');
