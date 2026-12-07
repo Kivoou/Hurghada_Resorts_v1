@@ -41,7 +41,7 @@ const descNullsLast = (a, b) => (a == null) - (b == null) || (b ?? 0) - (a ?? 0)
 const SORTERS = {
   match: (a, b) => descNullsLast(a.match_score, b.match_score),
   score: (a, b) => descNullsLast(a.composite_score, b.composite_score),
-  price: (a, b) => a.price_tier - b.price_tier || descNullsLast(a.composite_score, b.composite_score),
+  price: (a, b) => (a.price_tier == null) - (b.price_tier == null) || (a.price_tier ?? 0) - (b.price_tier ?? 0) || descNullsLast(a.composite_score, b.composite_score),
   popular: (a, b) => totalReviews(b) - totalReviews(a),
 };
 

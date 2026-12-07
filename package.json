@@ -11,7 +11,8 @@
     "test": "playwright test",
     "data": "node workflows/build_data.mjs",
     "ratings": "node workflows/fetch_ratings.mjs",
-    "test:unit": "node --test workflows/fetch_ratings.test.mjs"
+    "test:unit": "node --test workflows/*.test.mjs",
+    "osm": "node workflows/fetch_osm.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

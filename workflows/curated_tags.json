@@ -1,6 +1,5 @@
 [
   {
-    "id": "hrg-001",
     "name": "Casa Cook El Gouna",
     "osm_ref": "way/752990050",
     "geo": {
@@ -31,7 +30,6 @@
     ]
   },
   {
-    "id": "hrg-002",
     "name": "Fanadir Hotel El Gouna",
     "osm_ref": "way/504399339",
     "geo": {
@@ -56,7 +54,6 @@
     ]
   },
   {
-    "id": "hrg-003",
     "name": "Three Corners Ocean View",
     "osm_ref": "way/258689867",
     "geo": {
@@ -81,7 +78,6 @@
     ]
   },
   {
-    "id": "hrg-004",
     "name": "Sheraton Miramar Resort El Gouna",
     "osm_ref": "way/1381983711",
     "geo": {
@@ -100,7 +96,6 @@
     "sources": []
   },
   {
-    "id": "hrg-005",
     "name": "Mövenpick Resort & Spa El Gouna",
     "osm_ref": "node/4377208163",
     "geo": {
@@ -119,7 +114,6 @@
     "sources": []
   },
   {
-    "id": "hrg-006",
     "name": "Steigenberger Golf Resort El Gouna",
     "osm_ref": "way/258562677",
     "geo": {
@@ -137,7 +131,6 @@
     "sources": []
   },
   {
-    "id": "hrg-007",
     "name": "Creek Hotel & Residences El Gouna",
     "osm_ref": "node/11171358470",
     "geo": {
@@ -156,7 +149,6 @@
     "sources": []
   },
   {
-    "id": "hrg-008",
     "name": "Caves Beach Resort",
     "osm_ref": "way/761700356",
     "geo": {
@@ -175,7 +167,6 @@
     "sources": []
   },
   {
-    "id": "hrg-009",
     "name": "El Karma Aqua Beach Resort",
     "osm_ref": "way/956111904",
     "geo": {
@@ -200,7 +191,6 @@
     ]
   },
   {
-    "id": "hrg-010",
     "name": "SUNRISE Azalea Aqua Park Resort",
     "osm_ref": "way/171504380",
     "geo": {
@@ -218,7 +208,6 @@
     "sources": []
   },
   {
-    "id": "hrg-011",
     "name": "Meraki Resort",
     "osm_ref": "way/99870832",
     "geo": {
@@ -237,7 +226,6 @@
     "sources": []
   },
   {
-    "id": "hrg-012",
     "name": "Hilton Hurghada Plaza",
     "osm_ref": "way/99870854",
     "geo": {
@@ -256,7 +244,6 @@
     "sources": []
   },
   {
-    "id": "hrg-013",
     "name": "Seagull Beach Resort",
     "osm_ref": "way/99799889",
     "geo": {
@@ -275,7 +262,6 @@
     "sources": []
   },
   {
-    "id": "hrg-014",
     "name": "SUNRISE Holidays Resort",
     "osm_ref": "relation/5284497",
     "geo": {
@@ -300,7 +286,6 @@
     ]
   },
   {
-    "id": "hrg-015",
     "name": "Hurghada Marriott Beach Resort",
     "osm_ref": "way/99771307",
     "geo": {
@@ -319,7 +304,6 @@
     "sources": []
   },
   {
-    "id": "hrg-016",
     "name": "Pickalbatros Blu Spa Resort",
     "osm_ref": "way/99771306",
     "geo": {
@@ -344,7 +328,6 @@
     ]
   },
   {
-    "id": "hrg-017",
     "name": "Steigenberger Aqua Magic",
     "osm_ref": "way/99756099",
     "geo": {
@@ -368,7 +351,6 @@
     ]
   },
   {
-    "id": "hrg-018",
     "name": "Rixos Premium Magawish Suites & Villas",
     "osm_ref": "way/99750707",
     "geo": {
@@ -387,7 +369,6 @@
     "sources": []
   },
   {
-    "id": "hrg-019",
     "name": "Pickalbatros Aqua Park Resort",
     "osm_ref": "way/1408556000",
     "geo": {
@@ -411,7 +392,6 @@
     ]
   },
   {
-    "id": "hrg-020",
     "name": "SUNRISE Crystal Bay Resort",
     "osm_ref": "way/99750702",
     "geo": {
@@ -429,7 +409,6 @@
     "sources": []
   },
   {
-    "id": "hrg-021",
     "name": "SUNRISE Select Garden Beach Resort & Spa",
     "osm_ref": "way/99750717",
     "geo": {
@@ -448,7 +427,6 @@
     "sources": []
   },
   {
-    "id": "hrg-022",
     "name": "Al Mas Palace",
     "osm_ref": "way/124455297",
     "geo": {
@@ -466,7 +444,6 @@
     "sources": []
   },
   {
-    "id": "hrg-023",
     "name": "Mirage Bay Resort & Aqua Park",
     "osm_ref": "way/99750723",
     "geo": {
@@ -491,7 +468,6 @@
     ]
   },
   {
-    "id": "hrg-024",
     "name": "Titanic Palace",
     "osm_ref": "way/171497285",
     "geo": {
@@ -516,7 +492,6 @@
     ]
   },
   {
-    "id": "hrg-025",
     "name": "Pickalbatros Jungle Aqua Park – Neverland",
     "osm_ref": "way/1442800284",
     "geo": {
@@ -545,7 +520,6 @@
     ]
   },
   {
-    "id": "hrg-026",
     "name": "The Oberoi Beach Resort Sahl Hasheesh",
     "osm_ref": "relation/12749034",
     "geo": {
@@ -570,7 +544,6 @@
     ]
   },
   {
-    "id": "hrg-027",
     "name": "KaiSol Romance Resort",
     "osm_ref": "way/99750728",
     "geo": {
@@ -595,7 +568,6 @@
     ]
   },
   {
-    "id": "hrg-028",
     "name": "Al Kasr Sahl Hasheesh",
     "osm_ref": "way/99750731",
     "geo": {
@@ -620,7 +592,6 @@
     ]
   },
   {
-    "id": "hrg-029",
     "name": "Baron Palace Sahl Hasheesh",
     "osm_ref": "way/99756095",
     "geo": {
@@ -645,7 +616,6 @@
     ]
   },
   {
-    "id": "hrg-030",
     "name": "Premier Le Rêve Hotel & Spa",
     "osm_ref": "way/123204296",
     "geo": {
@@ -670,7 +640,6 @@
     ]
   },
   {
-    "id": "hrg-031",
     "name": "Tropitel Sahl Hasheesh",
     "osm_ref": "way/99751367",
     "geo": {
@@ -695,7 +664,6 @@
     ]
   },
   {
-    "id": "hrg-032",
     "name": "Makadi Palace",
     "osm_ref": "way/327116904",
     "geo": {
@@ -714,7 +682,6 @@
     "sources": []
   },
   {
-    "id": "hrg-033",
     "name": "Prima Life Makadi Resort",
     "osm_ref": "way/99751364",
     "geo": {
@@ -732,7 +699,6 @@
     "sources": []
   },
   {
-    "id": "hrg-034",
     "name": "The Makadi Spa Hotel",
     "osm_ref": "way/327116905",
     "geo": {
@@ -752,7 +718,6 @@
     "sources": []
   },
   {
-    "id": "hrg-035",
     "name": "Fort Arabesque Resort",
     "osm_ref": "relation/5311593",
     "geo": {
@@ -777,7 +742,6 @@
     ]
   },
   {
-    "id": "hrg-036",
     "name": "TUI BLUE Makadi Gardens",
     "osm_ref": "relation/5312138",
     "geo": {
@@ -808,7 +772,6 @@
     ]
   },
   {
-    "id": "hrg-037",
     "name": "Iberotel Makadi Beach",
     "osm_ref": "relation/5312134",
     "geo": {
@@ -826,7 +789,6 @@
     "sources": []
   },
   {
-    "id": "hrg-038",
     "name": "Jaz Makadi Saraya Resort",
     "osm_ref": "relation/5313832",
     "geo": {
@@ -844,7 +806,6 @@
     "sources": []
   },
   {
-    "id": "hrg-039",
     "name": "Steigenberger Makadi",
     "osm_ref": "node/6107246650",
     "geo": {
@@ -869,7 +830,6 @@
     ]
   },
   {
-    "id": "hrg-040",
     "name": "Stella Gardens Resort & Spa",
     "osm_ref": "way/370212841",
     "geo": {
@@ -887,7 +847,6 @@
     "sources": []
   },
   {
-    "id": "hrg-041",
     "name": "Lemon & Soul Makadi Bay",
     "osm_ref": "way/585927923",
     "geo": {
@@ -906,7 +865,6 @@
     "sources": []
   },
   {
-    "id": "hrg-042",
     "name": "Serenity Alpha Beach",
     "osm_ref": "way/99751805",
     "geo": {
@@ -924,7 +882,6 @@
     "sources": []
   },
   {
-    "id": "hrg-043",
     "name": "Steigenberger Resort Ras Soma",
     "osm_ref": "way/999074512",
     "geo": {
@@ -943,7 +900,6 @@
     "sources": []
   },
   {
-    "id": "hrg-044",
     "name": "Kempinski Hotel Soma Bay",
     "osm_ref": "way/282451179",
     "geo": {
@@ -968,7 +924,6 @@
     ]
   },
   {
-    "id": "hrg-045",
     "name": "Robinson Club Soma Bay",
     "osm_ref": "way/99861829",
     "geo": {
@@ -988,7 +943,6 @@
     "sources": []
   },
   {
-    "id": "hrg-046",
     "name": "The Breakers Diving & Surfing Lodge",
     "osm_ref": "way/155038843",
     "geo": {
@@ -1008,7 +962,6 @@
     "sources": []
   },
   {
-    "id": "hrg-047",
     "name": "Sheraton Soma Bay Resort",
     "osm_ref": "node/7667075259",
     "geo": {
@@ -1027,7 +980,6 @@
     "sources": []
   },
   {
-    "id": "hrg-048",
     "name": "Shams Safaga Resort",
     "osm_ref": "way/99861776",
     "geo": {
@@ -1046,7 +998,6 @@
     "sources": []
   },
   {
-    "id": "hrg-049",
     "name": "Lotus Bay Resort Safaga",
     "osm_ref": "way/99861785",
     "geo": {
@@ -1066,7 +1017,6 @@
     "sources": []
   },
   {
-    "id": "hrg-050",
     "name": "Hotel Menaville Safaga",
     "osm_ref": "way/1002317140",
     "geo": {

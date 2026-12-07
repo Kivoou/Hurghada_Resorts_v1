@@ -15,7 +15,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SEED_PATH = path.join(ROOT, 'workflows/resorts_seed.json');
+// Resorts come from the rule-based selection; ratings are keyed by OSM element (stable across rebuilds).
+const RESORTS_PATH = path.join(ROOT, 'src/data/resorts_master.json');
 const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
 
 export const MAX_MATCH_METRES = 1500;
@@ -117,7 +118,7 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, fetchIm
       try {
         const result = await provider.fetch(resort, { apiKey: keys[name], fetchImpl });
         if (result) {
-          ratings[resort.id] = { ...ratings[resort.id], [name]: result };
+          ratings[resort.osm_ref] = { ...ratings[resort.osm_ref], [name]: result };
           summary[name].matched += 1;
           log(`  ✓ ${name.padEnd(6)} ${resort.id} ${resort.name} → ${result.rating} (${result.count}) "${result.matched_name}" ${result.distance_m} m`);
         } else {
@@ -142,7 +143,7 @@ if (isCli) {
   const only = arg('only');
   const limit = arg('limit') ? Number(arg('limit')) : undefined;
   const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]]));
-  const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf8'));
+  const seed = JSON.parse(fs.readFileSync(RESORTS_PATH, 'utf8'));
   const existing = fs.existsSync(RATINGS_PATH) ? JSON.parse(fs.readFileSync(RATINGS_PATH, 'utf8')) : {};
 
   const active = Object.entries(PROVIDERS).filter(([n]) => (!only || only === n) && keys[n]).map(([n]) => n);

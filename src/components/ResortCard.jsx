@@ -11,8 +11,9 @@ import { BEACH_TYPES, GUEST_PROFILES, formatCount, priceLabel } from '../lib/con
  */
 export const ResortCard = memo(function ResortCard({ resort, onSelect }) {
   const { id, decision_tags: tags } = resort;
-  const beach = BEACH_TYPES[tags.beach_type];
+  const beach = tags.beach_type ? BEACH_TYPES[tags.beach_type] : null;
   const profile = GUEST_PROFILES[tags.guest_profile[0]];
+  const subtitle = [resort.zone, resort.food_concept].filter(Boolean).join(' · ');
 
   return (
     <motion.button
@@ -32,19 +33,24 @@ export const ResortCard = memo(function ResortCard({ resort, onSelect }) {
         </motion.h3>
         <p className="mt-1 flex min-w-0 items-center gap-1 text-[13px] text-zinc-500 dark:text-zinc-400">
           <MapPin className="size-3.5 shrink-0" aria-hidden="true" />
-          <span className="truncate">{resort.zone} · {resort.food_concept}</span>
+          <span className="truncate">{subtitle}</span>
         </p>
         <div className="mt-2 flex min-w-0 gap-1.5 overflow-hidden">
-          <Chip icon={beach.icon} label={beach.label} />
+          {beach && <Chip icon={beach.icon} label={beach.label} />}
           {profile && <Chip icon={profile.icon} label={profile.label} className="min-w-0 shrink" />}
+          {!beach && !profile && <Chip label="Not yet tagged" className="text-zinc-400" />}
         </div>
       </div>
 
       <div className="flex shrink-0 flex-col items-end gap-1.5 self-stretch py-0.5">
-        <span className="text-[13px] font-semibold tracking-wider text-zinc-900 dark:text-zinc-100" aria-label={`Price tier ${resort.price_tier} of 4`}>
-          {priceLabel(resort.price_tier)}
-          <span className="text-zinc-300 dark:text-zinc-700">{priceLabel(4 - resort.price_tier)}</span>
-        </span>
+        {resort.price_tier != null ? (
+          <span className="text-[13px] font-semibold tracking-wider text-zinc-900 dark:text-zinc-100" aria-label={`Price tier ${resort.price_tier} of 4`}>
+            {priceLabel(resort.price_tier)}
+            <span className="text-zinc-300 dark:text-zinc-700">{priceLabel(4 - resort.price_tier)}</span>
+          </span>
+        ) : resort.stars ? (
+          <span className="text-[13px] font-semibold text-zinc-500" aria-label={`${resort.stars} stars`}>{resort.stars}★</span>
+        ) : null}
         {resort.google_rating != null ? (
           <>
             <span className="mt-auto flex items-center gap-1 text-[13px] font-medium tabular-nums">

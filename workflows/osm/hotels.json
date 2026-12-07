@@ -1,0 +1,6473 @@
+{
+ "meta": {
+  "fetched_at": "2026-12-07",
+  "source": "Overpass API (overpass.private.coffee)",
+  "license": "ODbL, © OpenStreetMap contributors",
+  "bbox": {
+   "south": 26.7,
+   "west": 33.6,
+   "north": 27.45,
+   "east": 34.05
+  }
+ },
+ "hotels": [
+  {
+   "osm_ref": "node/10216506608",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:country": "EG",
+    "addr:postcode": "84517",
+    "addr:street": "Old Sheraton Rd Serafy Village",
+    "email": "info@swisswellnessdive.ch",
+    "internet_access": "wlan",
+    "mobile": "+20 10 666 544 63",
+    "name": "Swiss Wellnes Dive Resort",
+    "rooms": "33",
+    "tourism": "hotel",
+    "website": "https://swisswellnessdive.ch/#"
+   },
+   "center": {
+    "lat": 27.20929,
+    "lng": 33.8434
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/10276482644",
+   "tags": {
+    "name": "Ali Baba",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.79194,
+    "lng": 33.93185
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/10722005005",
+   "tags": {
+    "email": "info@xanaduhotels.com.tr",
+    "name": "Xanadu Makadi Bay",
+    "name:en": "Xanadu Makadi Bay",
+    "tourism": "hotel",
+    "website": "https://www.xanaduhotels.com.tr"
+   },
+   "center": {
+    "lat": 26.9954,
+    "lng": 33.89227
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/10857729029",
+   "tags": {
+    "name": "The Three Corners Rihanna Resort",
+    "tourism": "hotel",
+    "website": "https://threecorners.com/de/red-sea/rihana-resort/"
+   },
+   "center": {
+    "lat": 27.39951,
+    "lng": 33.67302
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/11171358470",
+   "tags": {
+    "email": "info@creekelgouna.com",
+    "name": "CREEK HOTEL & RESIDENCES EL GOUNA",
+    "phone": "+201003888850",
+    "tourism": "hotel",
+    "website": "https://www.creekelgouna.com/"
+   },
+   "center": {
+    "lat": 27.37705,
+    "lng": 33.65964
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/11370506369",
+   "tags": {
+    "name": "Zahbia Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24402,
+    "lng": 33.84211
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/11880049867",
+   "tags": {
+    "contact:phone": "+20 15 53594396",
+    "name": "Moon Beach Resort",
+    "survey:date": "2024-05-06",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25195,
+    "lng": 33.83628
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/11891020948",
+   "tags": {
+    "name": "Lamera hotel",
+    "survey:date": "2024-05-09",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2227,
+    "lng": 33.83727
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/12397317701",
+   "tags": {
+    "internet_access": "wlan",
+    "name": "Redcon Suites",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21258,
+    "lng": 33.84104
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/12519517987",
+   "tags": {
+    "leisure": "resort",
+    "name": "SUNRISE Tucana Resort"
+   },
+   "center": {
+    "lat": 26.99682,
+    "lng": 33.90045
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/12696464202",
+   "tags": {
+    "addr:street": "شارع البحر",
+    "leisure": "resort",
+    "name": "سكانديك ريزورت",
+    "name:en": "Scandic Resort",
+    "phone": "+201501504961"
+   },
+   "center": {
+    "lat": 27.24298,
+    "lng": 33.84312
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13260209996",
+   "tags": {
+    "addr:city": "El Gouna",
+    "addr:postcode": "84513",
+    "addr:street": "Amr Khalil Street",
+    "brand": "DoubleTree by Hilton",
+    "contact:facebook": "https://www.facebook.com/Doubletree-by-Hilton-Mangroovy-El-Gouna-Resort-61559735188905/",
+    "contact:instagram": "https://www.instagram.com/doubletreebyhiltonmangroovy/",
+    "contact:linkedin": "https://www.linkedin.com/company/doubletree-by-hilton-mangroovy-elgouna-resort-red-sea-egypt/",
+    "email": "hrgeg_res@hilton.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "DoubleTree by Hilton Mangroovy El Gouna Resort",
+    "operator": "Hilton",
+    "phone": "+20 10 93444468",
+    "rooms": "381",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.hilton.com/en/hotels/hrgegdi-doubletree-mangroovy-el-gouna-resort/"
+   },
+   "center": {
+    "lat": 27.41561,
+    "lng": 33.67217
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13943247837",
+   "tags": {
+    "contact:phone": "+20 65 3502300",
+    "name": "Bellagio",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30797,
+    "lng": 33.72052
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13943247838",
+   "tags": {
+    "contact:phone": "+20 10 24428048",
+    "name": "Blajio",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.3085,
+    "lng": 33.71966
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947301433",
+   "tags": {
+    "contact:phone": "+44 78 58065492",
+    "name": "Arena Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.3192,
+    "lng": 33.71168
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947417439",
+   "tags": {
+    "contact:phone": "+20 65 3502006",
+    "name": "Sweet Home Ägypten",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.31481,
+    "lng": 33.71803
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947532551",
+   "tags": {
+    "name": "Fun&Sun Family",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30791,
+    "lng": 33.7206
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947532552",
+   "tags": {
+    "contact:phone": "+20 10 96760405",
+    "name": "Little Mermaid Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30884,
+    "lng": 33.72015
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947532553",
+   "tags": {
+    "contact:phone": "+20 65 3502300",
+    "name": "Golden Spa",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30853,
+    "lng": 33.71975
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947532554",
+   "tags": {
+    "contact:phone": "+20 10 32116632",
+    "contact:website": "https://elarabia-estate.com",
+    "name": "لافاندا بيتش ريزورت",
+    "name:en": "Lavanda beach resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30897,
+    "lng": 33.7192
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947730518",
+   "tags": {
+    "contact:phone": "+20 12 88219990",
+    "name": "Seashore Homes",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30416,
+    "lng": 33.72926
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947730532",
+   "tags": {
+    "contact:phone": "+20 65 3502600",
+    "contact:website": "https://www.hawaiilejardinaquaresort.com/",
+    "name": "Hawaii Le Jardin Aqua Park",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30488,
+    "lng": 33.72735
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947888275",
+   "tags": {
+    "name": "Summerland",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30182,
+    "lng": 33.73687
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947888284",
+   "tags": {
+    "contact:phone": "+20 10 66584841",
+    "name": "Fanadir Bay",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30256,
+    "lng": 33.73432
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947966124",
+   "tags": {
+    "contact:phone": "+20 10 22446600",
+    "name": "كازابلانكا ريزورت",
+    "name:en": "Casablanca Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30204,
+    "lng": 33.7466
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13947966125",
+   "tags": {
+    "contact:phone": "+20 10 01385145",
+    "name": "Fiesta Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30187,
+    "lng": 33.74664
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13949492058",
+   "tags": {
+    "contact:phone": "+20 10 10102756",
+    "name": "كازابلانكا ستار",
+    "name:en": "Casablanca star",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.29187,
+    "lng": 33.75658
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13949607648",
+   "tags": {
+    "contact:phone": "+20 10 95058903",
+    "name": "Juliana Golden Beach Resort",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.28838,
+    "lng": 33.7635
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13949766798",
+   "tags": {
+    "contact:phone": "+20 10 64193318",
+    "name": "Nefertity vilage",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.27138,
+    "lng": 33.78804
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13950303452",
+   "tags": {
+    "contact:phone": "+20 10 67336556",
+    "name": "Villamar sea view",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26253,
+    "lng": 33.80627
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13950303453",
+   "tags": {
+    "contact:phone": "+20 10 22085005",
+    "contact:website": "https://www.magicbeachhotelhurghada.com/",
+    "name": "Magic Beach",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26391,
+    "lng": 33.80626
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13950303457",
+   "tags": {
+    "contact:phone": "+20 10 95058903",
+    "name": "Davinci Beach Resort",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26592,
+    "lng": 33.80361
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13950303458",
+   "tags": {
+    "name": "Al Dora Residence",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26542,
+    "lng": 33.80262
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13951886273",
+   "tags": {
+    "contact:phone": "+20 11 00074752",
+    "name": "FunSurf",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26246,
+    "lng": 33.81528
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13952328469",
+   "tags": {
+    "contact:phone": "+20 12 28228882",
+    "name": "امبايرثرى",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2614,
+    "lng": 33.82059
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13957568949",
+   "tags": {
+    "contact:phone": "+20 10 01051856",
+    "name": "Tiba Rose",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25846,
+    "lng": 33.82665
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13959653501",
+   "tags": {
+    "contact:phone": "+20 10 63333963",
+    "name": "Blue Beach Club",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.22343,
+    "lng": 33.8415
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13959904824",
+   "tags": {
+    "contact:phone": "+20 12 23277496",
+    "contact:website": "https://minamark.com/",
+    "name": "Minamark",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21784,
+    "lng": 33.83842
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13960250451",
+   "tags": {
+    "contact:phone": "+20 12 07834567",
+    "name": "Hun summer",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21296,
+    "lng": 33.84186
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13962076109",
+   "tags": {
+    "contact:website": "https://ekd.com.eg/",
+    "name": "The View",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.20466,
+    "lng": 33.84858
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13962544584",
+   "tags": {
+    "contact:phone": "+20 11 18864272",
+    "name": "Elysees Dream Beach",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19634,
+    "lng": 33.84233
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13974965804",
+   "tags": {
+    "contact:phone": "+20 65 3443330",
+    "name": "Al Mashrabiya",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19246,
+    "lng": 33.83628
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13974965805",
+   "tags": {
+    "contact:phone": "+20 15 50355575",
+    "name": "Dream Beach",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19619,
+    "lng": 33.84206
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977659421",
+   "tags": {
+    "contact:phone": "+20 12 76640772",
+    "name": "Elaria",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19599,
+    "lng": 33.84043
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977659422",
+   "tags": {
+    "contact:phone": "+20 10 10353668",
+    "name": "Diamond Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19635,
+    "lng": 33.84161
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977659424",
+   "tags": {
+    "contact:phone": "+20 10 07825652",
+    "name": "Shellghada",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.20029,
+    "lng": 33.85056
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977719561",
+   "tags": {
+    "contact:phone": "+20 65 3463650",
+    "contact:website": "https://www.pickalbatros.com/",
+    "name": "Pickalbatros White Beach Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18356,
+    "lng": 33.82568
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977719562",
+   "tags": {
+    "contact:phone": "+20 11 03886444",
+    "contact:website": "https://hurghadaportoview.com/",
+    "name": "Hurghada porto view",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18467,
+    "lng": 33.83001
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977958153",
+   "tags": {
+    "contact:phone": "+20 65 3465960",
+    "name": "Gravity",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.15627,
+    "lng": 33.82692
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977958164",
+   "tags": {
+    "contact:phone": "+20 65 3465100",
+    "name": "Continental",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.16126,
+    "lng": 33.82739
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13977958165",
+   "tags": {
+    "contact:phone": "+20 65 3465400",
+    "name": "Steigenberger Pure Lifestyle",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.16234,
+    "lng": 33.82487
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13978107271",
+   "tags": {
+    "name": "Eagles Resort",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12738,
+    "lng": 33.82994
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13978107292",
+   "tags": {
+    "contact:phone": "+20 12 80333348",
+    "name": "New Eagles Aqua Park Resort",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12797,
+    "lng": 33.82712
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13980194430",
+   "tags": {
+    "contact:phone": "+20 10 98399395",
+    "contact:website": "https://www.eliteseasky.com/",
+    "name": "Elite Sea Sky Resort",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.115,
+    "lng": 33.82598
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13980670521",
+   "tags": {
+    "contact:phone": "+20 11 15565708",
+    "name": "Blend Club Aqua Resort",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09366,
+    "lng": 33.83931
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983169950",
+   "tags": {
+    "contact:phone": "+20 11 11119762",
+    "name": "Amaros",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.05968,
+    "lng": 33.89698
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983169951",
+   "tags": {
+    "contact:phone": "+20 12 81900894",
+    "contact:website": "https://ajirahotels.com/",
+    "name": "Ajira",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.0592,
+    "lng": 33.8951
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983169952",
+   "tags": {
+    "contact:phone": "+20 11 07657422",
+    "name": "Novis",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.05957,
+    "lng": 33.89489
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983275831",
+   "tags": {
+    "contact:phone": "+20 11 03099893",
+    "contact:website": "https://srntyhotels.com/",
+    "name": "Srnty",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.0483,
+    "lng": 33.89881
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983275832",
+   "tags": {
+    "name": "Serenity",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.0488,
+    "lng": 33.90043
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983275839",
+   "tags": {
+    "contact:phone": "+20 10 19112708",
+    "name": "Sunset Boutique",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.05186,
+    "lng": 33.89898
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983375255",
+   "tags": {
+    "contact:phone": "+20 12 78575677",
+    "name": "Flow Spectrum",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.03885,
+    "lng": 33.87983
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13983375272",
+   "tags": {
+    "contact:phone": "+20 12 87180033",
+    "name": "Palm Beach Piazza",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.0477,
+    "lng": 33.88928
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13985550730",
+   "tags": {
+    "contact:website": "https://www.sunrise-resorts.com/",
+    "name": "Sunrise Royal Makadi Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.99675,
+    "lng": 33.89784
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13985948768",
+   "tags": {
+    "contact:phone": "+20 65 3590306",
+    "name": "Labranda Royal Makadi",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98239,
+    "lng": 33.91051
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/13985948769",
+   "tags": {
+    "name": "Makadi waterworld",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98665,
+    "lng": 33.90066
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/1825093407",
+   "tags": {
+    "name": "Paradise Residence",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24064,
+    "lng": 33.84231
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/1825093424",
+   "tags": {
+    "name": "Paradise Hill Appartment Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2404,
+    "lng": 33.84153
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/1825102656",
+   "tags": {
+    "name": "El Arusa Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25833,
+    "lng": 33.82196
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/1827246772",
+   "tags": {
+    "name": "Biba Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21867,
+    "lng": 33.83778
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/2326810629",
+   "tags": {
+    "name": "Macadi Club Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.9907,
+    "lng": 33.89834
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/308178426",
+   "tags": {
+    "air_conditioning": "yes",
+    "alt_name": "آرينا إنّ",
+    "internet_access": "wlan",
+    "name": "آرينا إنّ",
+    "name:ar": "آرينا إنّ",
+    "name:en": "Cook's Club El Gouna",
+    "tourism": "hotel",
+    "website": "https://www.cooksclub.com/en/cooks-club-el-gouna-egypt"
+   },
+   "center": {
+    "lat": 27.39408,
+    "lng": 33.6755
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/3190979880",
+   "tags": {
+    "name": "Orca Village",
+    "rooms": "26",
+    "stars": "2",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.79343,
+    "lng": 33.93658
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/3648496671",
+   "tags": {
+    "addr:city": "Makadi Bay",
+    "brand": "JAZ",
+    "contact:phone": "+20 65 3590025",
+    "name": "Jaz Makadina",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.99139,
+    "lng": 33.89885
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4273043493",
+   "tags": {
+    "internet_access": "wlan",
+    "name": "Dawar El Omdar",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.39667,
+    "lng": 33.67702
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4301195389",
+   "tags": {
+    "addr:housenumber": "296",
+    "addr:street": "Mubarak 7",
+    "name": "villa Ramsis",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2793,
+    "lng": 33.76298
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4377208163",
+   "tags": {
+    "brand": "Mövenpick",
+    "brand:wikidata": "Q691162",
+    "name": "Movenpick",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.39541,
+    "lng": 33.68584
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4377208498",
+   "tags": {
+    "air_conditioning": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "Sultan Bey",
+    "smoking": "isolated",
+    "stars": "4",
+    "tourism": "hotel",
+    "wheelchair": "limited",
+    "wikidata": "Q57651724"
+   },
+   "center": {
+    "lat": 27.39737,
+    "lng": 33.67837
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4485617475",
+   "tags": {
+    "name": "Toubia Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.76604,
+    "lng": 33.94308
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4487345087",
+   "tags": {
+    "name": "Basma Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.75403,
+    "lng": 33.94218
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4487345088",
+   "tags": {
+    "name": "Nile Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.75301,
+    "lng": 33.94179
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4487346289",
+   "tags": {
+    "name": "Palms Palace",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.75281,
+    "lng": 33.94176
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4555972389",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:housenumber": "59",
+    "addr:street": "Moubarak 7",
+    "email": "info@bougainvilleresort.nl",
+    "internet_access": "wlan",
+    "leisure": "resort",
+    "name": "Bougainville Resort",
+    "name:ar": "Bougainville Resort",
+    "opening_hours:covid19": "restricted",
+    "resort": "resort",
+    "website": "http://www.bougainvilleresort.nl"
+   },
+   "center": {
+    "lat": 27.28325,
+    "lng": 33.76463
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/493160294",
+   "tags": {
+    "addr:city": "El Gouna",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Labranda Club Paradisio",
+    "smoking": "separated",
+    "stars": "4",
+    "tourism": "hotel",
+    "wikidata": "Q57623251"
+   },
+   "center": {
+    "lat": 27.38605,
+    "lng": 33.68289
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/493161457",
+   "tags": {
+    "alt_name": "شراتون الجونة",
+    "check_date": "2025-01-03",
+    "contact:phone": "+20 65 3545606",
+    "name": "شراتون الجونة",
+    "name:ar": "شراتون الجونة",
+    "name:en": "Sheraton Miramar Resort El Gouna",
+    "rooms": "339",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.40478,
+    "lng": 33.67802
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/4999155321",
+   "tags": {
+    "addr:city": "الغردقة",
+    "name": "الغردقة",
+    "name:ar": "الغردقة",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24016,
+    "lng": 33.82764
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/5144361821",
+   "tags": {
+    "internet_access": "wlan",
+    "name": "Sunwing Makadi Waterworld",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.00016,
+    "lng": 33.90794
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/5158877725",
+   "tags": {
+    "internet_access": "wlan",
+    "name": "Hotel Luxor",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25843,
+    "lng": 33.81915
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/5784653143",
+   "tags": {
+    "name": "Snafer Hotel",
+    "phone": "+20 653540260",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26005,
+    "lng": 33.81959
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/5784657570",
+   "tags": {
+    "contact:phone": "+20 10 63333565",
+    "description:payment": "Single from LE150",
+    "name": "Golden Rose Hotel",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.22084,
+    "lng": 33.8402
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/5801918453",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:postcode": "84517",
+    "addr:street": "شارع الشيراتون",
+    "check_date": "2024-11-06",
+    "email": "info@theboutiquehotel.net",
+    "internet_access": "yes",
+    "name": "The Boutique Hotel New Marina",
+    "name:en": "Hurghada New Marina",
+    "rooms": "32",
+    "tourism": "hotel",
+    "website": "https://www.theboutiquehotel.net/"
+   },
+   "center": {
+    "lat": 27.22381,
+    "lng": 33.84047
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/6107246650",
+   "tags": {
+    "name": "Steigenberger Makadi Golf Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98412,
+    "lng": 33.88727
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/6385993512",
+   "tags": {
+    "name": "Dolphin Hotel",
+    "name:ar": "فندق الدولفين",
+    "name:en": "Dolphin Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.72734,
+    "lng": 33.93938
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/6416003320",
+   "tags": {
+    "description": "فندق كناري الغردقه البحر الاحمر Canary Hotel Hurghada RED SEA",
+    "name": "Canary Hotel Hurghada",
+    "name:ar": "فندق كناري الغردقه",
+    "name:en": "Canary Hotel Hurghada",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24934,
+    "lng": 33.8276
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7085676288",
+   "tags": {
+    "leisure": "resort",
+    "name": "Tia Heights"
+   },
+   "center": {
+    "lat": 26.9937,
+    "lng": 33.89577
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7091302318",
+   "tags": {
+    "contact:phone": "+20 10 25554901",
+    "contact:website": "https://desertrose.com/",
+    "name": "Desert Rose Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09649,
+    "lng": 33.83522
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7245471485",
+   "tags": {
+    "name": "Makadi Heights Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.96225,
+    "lng": 33.88318
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7245471496",
+   "tags": {
+    "leisure": "resort",
+    "name": "Ostaf Grand Makadi"
+   },
+   "center": {
+    "lat": 26.98945,
+    "lng": 33.85319
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7245471498",
+   "tags": {
+    "leisure": "resort",
+    "name": "Green Village Resort Makadi Bay"
+   },
+   "center": {
+    "lat": 26.99254,
+    "lng": 33.84892
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7283228388",
+   "tags": {
+    "air_conditioning": "yes",
+    "internet_access": "wlan",
+    "name": "Seagull",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.21614,
+    "lng": 33.83968
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/7667075259",
+   "tags": {
+    "name": "Sheraton Soma Bay Resort",
+    "rooms": "326",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.84606,
+    "lng": 33.99681
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/8481260886",
+   "tags": {
+    "contact:phone": "+20 12 20071288",
+    "name": "Tropitel Sahl Hasheesh",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.0198,
+    "lng": 33.8904
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/8796442117",
+   "tags": {
+    "addr:street": "Makadi bay, Hurghada, Red Sea Governorate, Ägypten",
+    "name": "The Makadi Palace Hotel",
+    "opening_hours": "24/7",
+    "tourism": "hotel",
+    "website": "https://www.redseahotels.com/en/resorts/makadi-bay/the-makadi-palace-hotel"
+   },
+   "center": {
+    "lat": 27.00205,
+    "lng": 33.90718
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/8846536653",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:housenumber": "Km. 13",
+    "addr:street": "El Gouna Road",
+    "name": "El Karma Aqua Beach Resort",
+    "name:ar": "EL Karma Aqua Beach Resort (ex. Nubia)",
+    "name:en": "EL Karma Aqua Beach Resort (ex. Nubia)",
+    "tourism": "hotel",
+    "website": "https://www.nubia-resort.com/"
+   },
+   "center": {
+    "lat": 27.31697,
+    "lng": 33.70638
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/8984112787",
+   "tags": {
+    "brand": "Azur",
+    "name": "Giftun Azur Resort Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18497,
+    "lng": 33.82696
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/914817093",
+   "tags": {
+    "int_name": "Hotel Seaview",
+    "name": "Hotel Seaview",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25818,
+    "lng": 33.82551
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/914817094",
+   "tags": {
+    "int_name": "Hotel Cindrella",
+    "name": "Hotel Cindrella",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25871,
+    "lng": 33.82366
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/9182575051",
+   "tags": {
+    "name": "Golf Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.22181,
+    "lng": 33.83743
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "node/9839515842",
+   "tags": {
+    "name": "Sindbad Club",
+    "rooms": "731",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.sindbadclub.com/"
+   },
+   "center": {
+    "lat": 27.18931,
+    "lng": 33.83134
+   },
+   "bounds": null
+  },
+  {
+   "osm_ref": "relation/12758433",
+   "tags": {
+    "contact:phone": "+20 65 3605000",
+    "landuse": "retail",
+    "name": "Pickalbatros Citadel Resort",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "wikidata": "Q67098756"
+   },
+   "center": {
+    "lat": 27.07139,
+    "lng": 33.88981
+   },
+   "bounds": {
+    "south": 27.06638,
+    "west": 33.88489,
+    "north": 27.07641,
+    "east": 33.89473
+   }
+  },
+  {
+   "osm_ref": "relation/12767287",
+   "tags": {
+    "contact:phone": "+20 12 83110400",
+    "name": "Old Palace Resort Sahl Hashesh",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 27.04709,
+    "lng": 33.88804
+   },
+   "bounds": {
+    "south": 27.04533,
+    "west": 33.88612,
+    "north": 27.04884,
+    "east": 33.88996
+   }
+  },
+  {
+   "osm_ref": "relation/19134244",
+   "tags": {
+    "contact:phone": "+20 65 3460401",
+    "contact:website": "https://www.pickalbatros.com/dana-beach-resort-hurghada",
+    "leisure": "resort",
+    "name": "Dana Beach Resort",
+    "operator": "Pickalbatros",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "wheelchair": "yes",
+    "wikidata": "Q111400520"
+   },
+   "center": {
+    "lat": 27.09882,
+    "lng": 33.83331
+   },
+   "bounds": {
+    "south": 27.09593,
+    "west": 33.8302,
+    "north": 27.1017,
+    "east": 33.83642
+   }
+  },
+  {
+   "osm_ref": "relation/19894180",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:postcode": "84511",
+    "addr:street": "Sahl Hashish Road",
+    "contact:email": "hurghada-longbeach.reservations@hilton.com",
+    "contact:facebook": "https://www.facebook.com/Hilton.HRGLB.Resort",
+    "contact:phone": "+20 65 3461500",
+    "leisure": "resort",
+    "name": "منتجع لونج بيتش الغردقه",
+    "name:ar": "منتجع لونج بيتش الغردقه",
+    "name:en": "Hurghada Long Beach Resort",
+    "rooms": "912",
+    "stars": "4",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://longbeachhurghada.com/",
+    "wheelchair": "yes",
+    "wikidata": "Q111400542",
+    "wikimedia_commons": "Category:Hilton Hurghada Long Beach Hotel"
+   },
+   "center": {
+    "lat": 27.08338,
+    "lng": 33.86049
+   },
+   "bounds": {
+    "south": 27.07912,
+    "west": 33.85568,
+    "north": 27.08763,
+    "east": 33.86529
+   }
+  },
+  {
+   "osm_ref": "relation/3919570",
+   "tags": {
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Oasis Resort",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 27.30004,
+    "lng": 33.73656
+   },
+   "bounds": {
+    "south": 27.29962,
+    "west": 33.73609,
+    "north": 27.30047,
+    "east": 33.73704
+   }
+  },
+  {
+   "osm_ref": "relation/4095189",
+   "tags": {
+    "building": "yes",
+    "name": "Cherry Hotel",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 27.22031,
+    "lng": 33.83595
+   },
+   "bounds": {
+    "south": 27.22022,
+    "west": 33.83579,
+    "north": 27.22041,
+    "east": 33.83611
+   }
+  },
+  {
+   "osm_ref": "relation/5284497",
+   "tags": {
+    "building": "yes",
+    "contact:website": "https://www.sunrise-resorts.com/",
+    "name": "Sunrise Holidаys Resort",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 27.20904,
+    "lng": 33.84592
+   },
+   "bounds": {
+    "south": 27.20833,
+    "west": 33.84528,
+    "north": 27.20976,
+    "east": 33.84656
+   }
+  },
+  {
+   "osm_ref": "relation/5311593",
+   "tags": {
+    "contact:phone": "+20 65 3590200",
+    "contact:website": "https://www.fortarabesque.com/",
+    "name": "Fort Arabesque",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "wheelchair": "limited"
+   },
+   "center": {
+    "lat": 26.99867,
+    "lng": 33.90208
+   },
+   "bounds": {
+    "south": 26.99544,
+    "west": 33.89848,
+    "north": 27.0019,
+    "east": 33.90568
+   }
+  },
+  {
+   "osm_ref": "relation/5311790",
+   "tags": {
+    "contact:phone": "+20 65 3590140",
+    "contact:website": "https://www.xanaduhotels.com.tr/",
+    "name": "Xanadu Makadi Bay",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 26.99312,
+    "lng": 33.89316
+   },
+   "bounds": {
+    "south": 26.98729,
+    "west": 33.88668,
+    "north": 26.99894,
+    "east": 33.89964
+   }
+  },
+  {
+   "osm_ref": "relation/5312134",
+   "tags": {
+    "contact:phone": "+20 65 3590000",
+    "name": "Iberotel Makadi Beach",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 26.98914,
+    "lng": 33.90123
+   },
+   "bounds": {
+    "south": 26.98736,
+    "west": 33.89923,
+    "north": 26.99092,
+    "east": 33.90322
+   }
+  },
+  {
+   "osm_ref": "relation/5312135",
+   "tags": {
+    "contact:phone": "+20 65 3590070",
+    "name": "Jaz Makadi Star & Spa",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 26.98931,
+    "lng": 33.89525
+   },
+   "bounds": {
+    "south": 26.98827,
+    "west": 33.8943,
+    "north": 26.99036,
+    "east": 33.8962
+   }
+  },
+  {
+   "osm_ref": "relation/5312138",
+   "tags": {
+    "contact:phone": "+971 4 447 4972",
+    "name": "Tui Blue Makadi Gardens",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 26.98991,
+    "lng": 33.89627
+   },
+   "bounds": {
+    "south": 26.98905,
+    "west": 33.89546,
+    "north": 26.99076,
+    "east": 33.89708
+   }
+  },
+  {
+   "osm_ref": "relation/5312140",
+   "tags": {
+    "contact:phone": "+20 65 3590050",
+    "name": "Jaz Makadi Oasis",
+    "name:en": "Jaz Makadi Oasis",
+    "office": "forestry",
+    "stars": "4",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 26.98728,
+    "lng": 33.89888
+   },
+   "bounds": {
+    "south": 26.98562,
+    "west": 33.89703,
+    "north": 26.98894,
+    "east": 33.90074
+   }
+  },
+  {
+   "osm_ref": "relation/5313832",
+   "tags": {
+    "name": "Jaz Makadi Saraya Resort",
+    "source": "Bing",
+    "tourism": "hotel",
+    "type": "multipolygon"
+   },
+   "center": {
+    "lat": 26.98799,
+    "lng": 33.89693
+   },
+   "bounds": {
+    "south": 26.98663,
+    "west": 33.89502,
+    "north": 26.98935,
+    "east": 33.89885
+   }
+  },
+  {
+   "osm_ref": "way/100017173",
+   "tags": {
+    "contact:phone": "+20 10 02599022",
+    "name": "King Tut Hotel",
+    "source": "Bing",
+    "stars": "4",
+    "survey:date": "2024-05-06",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25387,
+    "lng": 33.83491
+   },
+   "bounds": {
+    "south": 27.25311,
+    "west": 33.8337,
+    "north": 27.25463,
+    "east": 33.83612
+   }
+  },
+  {
+   "osm_ref": "way/100147976",
+   "tags": {
+    "building": "yes",
+    "name": "Triton Empire Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25875,
+    "lng": 33.81819
+   },
+   "bounds": {
+    "south": 27.25826,
+    "west": 33.8178,
+    "north": 27.25924,
+    "east": 33.81859
+   }
+  },
+  {
+   "osm_ref": "way/100154253",
+   "tags": {
+    "contact:phone": "+20 11 23607638",
+    "name": "شاطئ القوات المسلحه بالغردقه",
+    "stars": "2",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25972,
+    "lng": 33.82286
+   },
+   "bounds": {
+    "south": 27.25923,
+    "west": 33.82209,
+    "north": 27.2602,
+    "east": 33.82363
+   }
+  },
+  {
+   "osm_ref": "way/1002317140",
+   "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Hotel Menaville Safaga",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.79115,
+    "lng": 33.93466
+   },
+   "bounds": {
+    "south": 26.79091,
+    "west": 33.9344,
+    "north": 26.79138,
+    "east": 33.93492
+   }
+  },
+  {
+   "osm_ref": "way/103473956",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 65 3444570",
+    "name": "Eiffel Hotel",
+    "stars": "2",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.22133,
+    "lng": 33.84092
+   },
+   "bounds": {
+    "south": 27.22116,
+    "west": 33.84065,
+    "north": 27.22149,
+    "east": 33.84119
+   }
+  },
+  {
+   "osm_ref": "way/103697116",
+   "tags": {
+    "name": "Sharm El Naga Resort Bungalows",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.90096,
+    "lng": 33.9621
+   },
+   "bounds": {
+    "south": 26.90015,
+    "west": 33.96167,
+    "north": 26.90177,
+    "east": 33.96253
+   }
+  },
+  {
+   "osm_ref": "way/1054478798",
+   "tags": {
+    "name": "Luxury Hurghada Self-Catering Apartments & Studios, Al Dau Heights",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19602,
+    "lng": 33.83594
+   },
+   "bounds": {
+    "south": 27.19526,
+    "west": 33.83467,
+    "north": 27.19679,
+    "east": 33.83721
+   }
+  },
+  {
+   "osm_ref": "way/1137601652",
+   "tags": {
+    "brand": "SUNRISE",
+    "building": "hotel",
+    "name": "SUNRISE Solara Aqua Park Resort",
+    "tourism": "hotel",
+    "website": "https://www.sunrise-resorts.com/alora-aqua-park-resort"
+   },
+   "center": {
+    "lat": 27.30597,
+    "lng": 33.72479
+   },
+   "bounds": {
+    "south": 27.30565,
+    "west": 33.72459,
+    "north": 27.30629,
+    "east": 33.72499
+   }
+  },
+  {
+   "osm_ref": "way/114958450",
+   "tags": {
+    "building": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Palm Royale Resort Soma Bay",
+    "tourism": "hotel",
+    "wikidata": "Q64023430",
+    "wikimedia_commons": "Category:Intercontinental Abu Soma Resort"
+   },
+   "center": {
+    "lat": 26.83712,
+    "lng": 33.94935
+   },
+   "bounds": {
+    "south": 26.83623,
+    "west": 33.9482,
+    "north": 26.83802,
+    "east": 33.9505
+   }
+  },
+  {
+   "osm_ref": "way/1149724524",
+   "tags": {
+    "name": "La Rosa waves beach",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21503,
+    "lng": 33.84132
+   },
+   "bounds": {
+    "south": 27.21416,
+    "west": 33.8401,
+    "north": 27.2159,
+    "east": 33.84254
+   }
+  },
+  {
+   "osm_ref": "way/1179956997",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Blu Spa Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18227,
+    "lng": 33.82491
+   },
+   "bounds": {
+    "south": 27.18217,
+    "west": 33.82479,
+    "north": 27.18237,
+    "east": 33.82503
+   }
+  },
+  {
+   "osm_ref": "way/1179956998",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Blu Spa Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18235,
+    "lng": 33.82498
+   },
+   "bounds": {
+    "south": 27.18229,
+    "west": 33.82489,
+    "north": 27.18242,
+    "east": 33.82506
+   }
+  },
+  {
+   "osm_ref": "way/1179957000",
+   "tags": {
+    "building": "yes",
+    "email": "bluspa_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Pickalbatros Blu Spa Resort",
+    "phone": "(+202) 15787",
+    "tourism": "hotel",
+    "website": "https://www.pickalbatros.com/"
+   },
+   "center": {
+    "lat": 27.18207,
+    "lng": 33.82516
+   },
+   "bounds": {
+    "south": 27.1819,
+    "west": 33.82494,
+    "north": 27.18225,
+    "east": 33.82537
+   }
+  },
+  {
+   "osm_ref": "way/1179957001",
+   "tags": {
+    "building": "yes",
+    "email": "bluspa_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Pickalbatros Blu Spa Resort",
+    "phone": "(+202) 15787",
+    "tourism": "hotel",
+    "website": "https://www.pickalbatros.com/"
+   },
+   "center": {
+    "lat": 27.18183,
+    "lng": 33.82552
+   },
+   "bounds": {
+    "south": 27.18165,
+    "west": 33.82531,
+    "north": 27.182,
+    "east": 33.82573
+   }
+  },
+  {
+   "osm_ref": "way/1181428933",
+   "tags": {
+    "brand": "pickalbatros",
+    "building": "yes",
+    "email": "bluspa_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "layer": "-1",
+    "location": "surface",
+    "name": "Pickalbatros Blu Spa Resort",
+    "phone": "(+202) 15787",
+    "tourism": "hotel",
+    "website": "https://www.pickalbatros.com/"
+   },
+   "center": {
+    "lat": 27.18137,
+    "lng": 33.82646
+   },
+   "bounds": {
+    "south": 27.18095,
+    "west": 33.8257,
+    "north": 27.18179,
+    "east": 33.82722
+   }
+  },
+  {
+   "osm_ref": "way/1181430502",
+   "tags": {
+    "building": "yes",
+    "layer": "-1",
+    "location": "surface",
+    "name": "Pickalbatros Blu Spa Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18245,
+    "lng": 33.82572
+   },
+   "bounds": {
+    "south": 27.18223,
+    "west": 33.82544,
+    "north": 27.18267,
+    "east": 33.826
+   }
+  },
+  {
+   "osm_ref": "way/1181430504",
+   "tags": {
+    "building": "yes",
+    "layer": "-1",
+    "name": "Pickalbatros Blu Spa Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18276,
+    "lng": 33.82533
+   },
+   "bounds": {
+    "south": 27.18263,
+    "west": 33.82518,
+    "north": 27.18289,
+    "east": 33.82548
+   }
+  },
+  {
+   "osm_ref": "way/1181430505",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Blu Spa Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18265,
+    "lng": 33.82525
+   },
+   "bounds": {
+    "south": 27.18254,
+    "west": 33.82511,
+    "north": 27.18275,
+    "east": 33.82539
+   }
+  },
+  {
+   "osm_ref": "way/1181430506",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Blu Spa Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18256,
+    "lng": 33.82518
+   },
+   "bounds": {
+    "south": 27.1825,
+    "west": 33.82511,
+    "north": 27.18262,
+    "east": 33.82526
+   }
+  },
+  {
+   "osm_ref": "way/1210578837",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 65 3440351",
+    "image": "https://photos.app.goo.gl/2MmSUBTkgKq8TGmi8",
+    "name": "سيجل بيتش ريزورت",
+    "name:en": "Sea Gull Beach Resort",
+    "stars": "4",
+    "toilets:wheelchair": "yes",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.21496,
+    "lng": 33.84022
+   },
+   "bounds": {
+    "south": 27.21466,
+    "west": 33.83981,
+    "north": 27.21526,
+    "east": 33.84062
+   }
+  },
+  {
+   "osm_ref": "way/1225408019",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Aqua Vista Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12536,
+    "lng": 33.82246
+   },
+   "bounds": {
+    "south": 27.12507,
+    "west": 33.82214,
+    "north": 27.12565,
+    "east": 33.82278
+   }
+  },
+  {
+   "osm_ref": "way/123204296",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 11 10778856",
+    "name": "Premier Le Reve Hotel & Spa",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.02437,
+    "lng": 33.88778
+   },
+   "bounds": {
+    "south": 27.02346,
+    "west": 33.88672,
+    "north": 27.02528,
+    "east": 33.88883
+   }
+  },
+  {
+   "osm_ref": "way/123204333",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 23 3360791",
+    "name": "Sunset Pearl",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.05241,
+    "lng": 33.89807
+   },
+   "bounds": {
+    "south": 27.0522,
+    "west": 33.89776,
+    "north": 27.05263,
+    "east": 33.89839
+   }
+  },
+  {
+   "osm_ref": "way/124455307",
+   "tags": {
+    "building": "yes",
+    "name": "Diamond",
+    "operator": "Golden 5 City",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09777,
+    "lng": 33.84063
+   },
+   "bounds": {
+    "south": 27.09754,
+    "west": 33.84045,
+    "north": 27.09801,
+    "east": 33.84081
+   }
+  },
+  {
+   "osm_ref": "way/124455372",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 11 15565708",
+    "image": "Golden 5",
+    "name": "Calimera Blend Paradise Resort",
+    "operator": "Blend Hotels and Resorts",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09586,
+    "lng": 33.83953
+   },
+   "bounds": {
+    "south": 27.09504,
+    "west": 33.83858,
+    "north": 27.09668,
+    "east": 33.84049
+   }
+  },
+  {
+   "osm_ref": "way/1381240491",
+   "tags": {
+    "leisure": "resort",
+    "name": "Mövenpick Resort & Spa",
+    "operator": "Accor",
+    "resort": "resort"
+   },
+   "center": {
+    "lat": 27.39433,
+    "lng": 33.68475
+   },
+   "bounds": {
+    "south": 27.39131,
+    "west": 33.68212,
+    "north": 27.39736,
+    "east": 33.68737
+   }
+  },
+  {
+   "osm_ref": "way/1381240494",
+   "tags": {
+    "branch": "El Gouna",
+    "brand": "Mövenpick",
+    "brand:wikidata": "Q691162",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Mövenpick Resort & Spa",
+    "phone": "+2065 3544501",
+    "tourism": "hotel",
+    "wikidata": "Q57243653"
+   },
+   "center": {
+    "lat": 27.39537,
+    "lng": 33.68464
+   },
+   "bounds": {
+    "south": 27.39471,
+    "west": 33.68424,
+    "north": 27.39604,
+    "east": 33.68504
+   }
+  },
+  {
+   "osm_ref": "way/1408556000",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Aqua Park Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12266,
+    "lng": 33.82276
+   },
+   "bounds": {
+    "south": 27.1223,
+    "west": 33.82256,
+    "north": 27.12302,
+    "east": 33.82297
+   }
+  },
+  {
+   "osm_ref": "way/1408556001",
+   "tags": {
+    "building": "yes",
+    "name": "Pickalbatros Aqua Blue Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12418,
+    "lng": 33.82257
+   },
+   "bounds": {
+    "south": 27.12384,
+    "west": 33.82234,
+    "north": 27.12451,
+    "east": 33.82281
+   }
+  },
+  {
+   "osm_ref": "way/1412981714",
+   "tags": {
+    "contact:phone": "+20 12 78575677",
+    "name": "The V Luxury Resort Sahl Hasheesh",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://thevhotelsegypt.com/the-v-luxury-resort-sahl-hasheesh/"
+   },
+   "center": {
+    "lat": 27.04628,
+    "lng": 33.90095
+   },
+   "bounds": {
+    "south": 27.04506,
+    "west": 33.8999,
+    "north": 27.0475,
+    "east": 33.90201
+   }
+  },
+  {
+   "osm_ref": "way/1412981715",
+   "tags": {
+    "contact:phone": "+20 12 05777086",
+    "name": "Pyramisa Beach Resort Sahl Hasheesh",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.pyramisahotels.com/"
+   },
+   "center": {
+    "lat": 27.04708,
+    "lng": 33.89994
+   },
+   "bounds": {
+    "south": 27.04563,
+    "west": 33.89852,
+    "north": 27.04853,
+    "east": 33.90137
+   }
+  },
+  {
+   "osm_ref": "way/1418074663",
+   "tags": {
+    "brand": "SUNRISE",
+    "building": "hotel",
+    "name": "SUNRISE Alora Aqua Park Resort",
+    "tourism": "hotel",
+    "website": "https://www.sunrise-resorts.com/solara-aqua-park-resort"
+   },
+   "center": {
+    "lat": 27.30626,
+    "lng": 33.72398
+   },
+   "bounds": {
+    "south": 27.30574,
+    "west": 33.72321,
+    "north": 27.30678,
+    "east": 33.72475
+   }
+  },
+  {
+   "osm_ref": "way/1442800284",
+   "tags": {
+    "brand": "Pickalbatros",
+    "building": "yes",
+    "email": "junglepark_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Jungle Aqua Park Resort",
+    "phone": "+20-65-346 4670",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.08645,
+    "lng": 33.82139
+   },
+   "bounds": {
+    "south": 27.08501,
+    "west": 33.81917,
+    "north": 27.0879,
+    "east": 33.82361
+   }
+  },
+  {
+   "osm_ref": "way/1445236061",
+   "tags": {
+    "building": "hotel",
+    "contact:phone": "+20 10 33990077",
+    "name": "La Boutique",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.29613,
+    "lng": 33.74956
+   },
+   "bounds": {
+    "south": 27.29601,
+    "west": 33.74942,
+    "north": 27.29626,
+    "east": 33.7497
+   }
+  },
+  {
+   "osm_ref": "way/1446667925",
+   "tags": {
+    "landuse": "residential",
+    "name": "Sentido Naga Bay",
+    "tourism": "hotel",
+    "website": "https://www.sentido.com/de/Sentido-Naga-Bay.html"
+   },
+   "center": {
+    "lat": 26.89741,
+    "lng": 33.95892
+   },
+   "bounds": {
+    "south": 26.8964,
+    "west": 33.95812,
+    "north": 26.89841,
+    "east": 33.95972
+   }
+  },
+  {
+   "osm_ref": "way/1446667926",
+   "tags": {
+    "landuse": "residential",
+    "name": "Sentido Naga Bay",
+    "tourism": "hotel",
+    "website": "https://www.sentido.com/de/Sentido-Naga-Bay.html"
+   },
+   "center": {
+    "lat": 26.89597,
+    "lng": 33.96216
+   },
+   "bounds": {
+    "south": 26.89498,
+    "west": 33.96087,
+    "north": 26.89696,
+    "east": 33.96346
+   }
+  },
+  {
+   "osm_ref": "way/1446669589",
+   "tags": {
+    "landuse": "residential",
+    "name": "Aldiana Club Naga Bay",
+    "tourism": "hotel",
+    "website": "https://www.aldiana.com/clubs/naga-bay.html"
+   },
+   "center": {
+    "lat": 26.89742,
+    "lng": 33.96041
+   },
+   "bounds": {
+    "south": 26.89546,
+    "west": 33.95906,
+    "north": 26.89937,
+    "east": 33.96177
+   }
+  },
+  {
+   "osm_ref": "way/1446670455",
+   "tags": {
+    "landuse": "residential",
+    "name": "Sharm El Naga Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.89973,
+    "lng": 33.96206
+   },
+   "bounds": {
+    "south": 26.89941,
+    "west": 33.96164,
+    "north": 26.90005,
+    "east": 33.96247
+   }
+  },
+  {
+   "osm_ref": "way/146214987",
+   "tags": {
+    "name": "Friendship Village",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17009,
+    "lng": 33.82287
+   },
+   "bounds": {
+    "south": 27.16949,
+    "west": 33.8223,
+    "north": 27.17069,
+    "east": 33.82344
+   }
+  },
+  {
+   "osm_ref": "way/146215045",
+   "tags": {
+    "addr:city": "Hurgada",
+    "contact:phone": "+20 65 3616100",
+    "name": "Sunny Days Palma de Mirette Resort",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.sunnydaysegypt.com/"
+   },
+   "center": {
+    "lat": 27.24547,
+    "lng": 33.84307
+   },
+   "bounds": {
+    "south": 27.24448,
+    "west": 33.84188,
+    "north": 27.24646,
+    "east": 33.84425
+   }
+  },
+  {
+   "osm_ref": "way/146215119",
+   "tags": {
+    "check_date": "2025-03-31",
+    "contact:phone": "+20 65 3616100",
+    "contact:website": "https://sunnydaysegypt.com/",
+    "name": "Sunny Days El Palacio Resort & Spa",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24674,
+    "lng": 33.84645
+   },
+   "bounds": {
+    "south": 27.24524,
+    "west": 33.84398,
+    "north": 27.24825,
+    "east": 33.84891
+   }
+  },
+  {
+   "osm_ref": "way/1464948996",
+   "tags": {
+    "addr:city": "Makadi Bay",
+    "addr:street": "Hurgada 1",
+    "brand": "JAZ",
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "JAZ Neo Saraya Palms",
+    "phone": "+20 65 3590697",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98597,
+    "lng": 33.89417
+   },
+   "bounds": {
+    "south": 26.98588,
+    "west": 33.89408,
+    "north": 26.98607,
+    "east": 33.89427
+   }
+  },
+  {
+   "osm_ref": "way/1469188097",
+   "tags": {
+    "building": "yes",
+    "name": "Andrea's Residence",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21127,
+    "lng": 33.84155
+   },
+   "bounds": {
+    "south": 27.21108,
+    "west": 33.84137,
+    "north": 27.21147,
+    "east": 33.84173
+   }
+  },
+  {
+   "osm_ref": "way/148332396",
+   "tags": {
+    "name": "Imperial Shams Abu Soma",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.80196,
+    "lng": 33.94497
+   },
+   "bounds": {
+    "south": 26.80106,
+    "west": 33.94413,
+    "north": 26.80287,
+    "east": 33.94581
+   }
+  },
+  {
+   "osm_ref": "way/151935797",
+   "tags": {
+    "name": "Jasmin Village Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.10788,
+    "lng": 33.82916
+   },
+   "bounds": {
+    "south": 27.10675,
+    "west": 33.82576,
+    "north": 27.10901,
+    "east": 33.83256
+   }
+  },
+  {
+   "osm_ref": "way/1530335724",
+   "tags": {
+    "contact:phone": "+20 10 98907942",
+    "name": "Majra",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30798,
+    "lng": 33.72147
+   },
+   "bounds": {
+    "south": 27.30712,
+    "west": 33.72051,
+    "north": 27.30884,
+    "east": 33.72244
+   }
+  },
+  {
+   "osm_ref": "way/1530584861",
+   "tags": {
+    "name": "Holiday Hurghada Beach",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.27303,
+    "lng": 33.78467
+   },
+   "bounds": {
+    "south": 27.27246,
+    "west": 33.78401,
+    "north": 27.2736,
+    "east": 33.78534
+   }
+  },
+  {
+   "osm_ref": "way/1534583086",
+   "tags": {
+    "contact:phone": "+20 10 22970001",
+    "name": "Azzurra",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.05425,
+    "lng": 33.89657
+   },
+   "bounds": {
+    "south": 27.0532,
+    "west": 33.89544,
+    "north": 27.05529,
+    "east": 33.89771
+   }
+  },
+  {
+   "osm_ref": "way/164688608",
+   "tags": {
+    "email": "info@xanaduclubmakadibay.com",
+    "name": "Xanadu Club Makadi Bay",
+    "phone": "+20 065 359 05 05",
+    "tourism": "hotel",
+    "website": "https://www.xanaduhotels.com.tr"
+   },
+   "center": {
+    "lat": 26.99244,
+    "lng": 33.89676
+   },
+   "bounds": {
+    "south": 26.99134,
+    "west": 33.89538,
+    "north": 26.99353,
+    "east": 33.89814
+   }
+  },
+  {
+   "osm_ref": "way/166993768",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:street": "Safaga Road",
+    "brand": "Pickalbatros",
+    "email": "junglepark_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Neverland City",
+    "operator": "PickAlbatros Hotels",
+    "phone": "+20-65-346 4670",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.08877,
+    "lng": 33.82285
+   },
+   "bounds": {
+    "south": 27.08584,
+    "west": 33.81911,
+    "north": 27.0917,
+    "east": 33.82658
+   }
+  },
+  {
+   "osm_ref": "way/171234578",
+   "tags": {
+    "name": "Elysees Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19703,
+    "lng": 33.84259
+   },
+   "bounds": {
+    "south": 27.19676,
+    "west": 33.84217,
+    "north": 27.19731,
+    "east": 33.84302
+   }
+  },
+  {
+   "osm_ref": "way/171247656",
+   "tags": {
+    "contact:phone": "+20 65 3461100",
+    "internet_access:ssid": "JHG",
+    "landuse": "residential",
+    "leisure": "resort",
+    "name": "Jaz Aquamarine",
+    "resort": "resort",
+    "stars": "5",
+    "wikidata": "Q111400535",
+    "wikimedia_commons": "Category:JAZ Aquamarine"
+   },
+   "center": {
+    "lat": 27.09242,
+    "lng": 33.846
+   },
+   "bounds": {
+    "south": 27.0895,
+    "west": 33.84144,
+    "north": 27.09535,
+    "east": 33.85056
+   }
+  },
+  {
+   "osm_ref": "way/171362517",
+   "tags": {
+    "name": "Sea Horse Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25992,
+    "lng": 33.81278
+   },
+   "bounds": {
+    "south": 27.25952,
+    "west": 33.81243,
+    "north": 27.26032,
+    "east": 33.81314
+   }
+  },
+  {
+   "osm_ref": "way/171371035",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:postcode": "84511",
+    "addr:street": "شارع الشيراتون",
+    "air_conditioning": "yes",
+    "bar": "yes",
+    "brand": "Hotel Accomodation",
+    "contact:facebook": "https://www.facebook.com/Dexonhotel/",
+    "email": "reservation.roma@dexonhotels.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "mobile": "+20 106666812527",
+    "name": "Roma Hotel managed by DEXON Hotel",
+    "nat_name": "Roma Hotel",
+    "opening_hours": "24/7",
+    "phone": "+20 65344814142",
+    "reservation": "recommended",
+    "rooms": "147",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "https://dexonhotels.com/"
+   },
+   "center": {
+    "lat": 27.2118,
+    "lng": 33.84153
+   },
+   "bounds": {
+    "south": 27.21134,
+    "west": 33.84101,
+    "north": 27.21226,
+    "east": 33.84206
+   }
+  },
+  {
+   "osm_ref": "way/171371040",
+   "tags": {
+    "contact:website": "https://royalcityhotel.com-hurghada.com/",
+    "name": "Royal City Hotel",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.22147,
+    "lng": 33.83927
+   },
+   "bounds": {
+    "south": 27.22119,
+    "west": 33.83919,
+    "north": 27.22174,
+    "east": 33.83936
+   }
+  },
+  {
+   "osm_ref": "way/171371044",
+   "tags": {
+    "fixme": "does the hotel really still exist?",
+    "name": "Tabia Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21117,
+    "lng": 33.84189
+   },
+   "bounds": {
+    "south": 27.21048,
+    "west": 33.84123,
+    "north": 27.21186,
+    "east": 33.84254
+   }
+  },
+  {
+   "osm_ref": "way/171371047",
+   "tags": {
+    "name": "Paradiana Lagune Village Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21017,
+    "lng": 33.84282
+   },
+   "bounds": {
+    "south": 27.20954,
+    "west": 33.84229,
+    "north": 27.21081,
+    "east": 33.84335
+   }
+  },
+  {
+   "osm_ref": "way/171371048",
+   "tags": {
+    "name": "New Ramoza Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21066,
+    "lng": 33.84213
+   },
+   "bounds": {
+    "south": 27.21017,
+    "west": 33.84159,
+    "north": 27.21114,
+    "east": 33.84266
+   }
+  },
+  {
+   "osm_ref": "way/171371052",
+   "tags": {
+    "contact:phone": "+20 65 3447493",
+    "name": "Sea Garden Hotel",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.22143,
+    "lng": 33.8398
+   },
+   "bounds": {
+    "south": 27.22118,
+    "west": 33.83957,
+    "north": 27.22168,
+    "east": 33.84003
+   }
+  },
+  {
+   "osm_ref": "way/171375107",
+   "tags": {
+    "name": "Old Vic Village Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19448,
+    "lng": 33.83966
+   },
+   "bounds": {
+    "south": 27.19296,
+    "west": 33.83762,
+    "north": 27.196,
+    "east": 33.8417
+   }
+  },
+  {
+   "osm_ref": "way/171375108",
+   "tags": {
+    "name": "Palma House Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19629,
+    "lng": 33.84305
+   },
+   "bounds": {
+    "south": 27.19579,
+    "west": 33.84258,
+    "north": 27.19679,
+    "east": 33.84353
+   }
+  },
+  {
+   "osm_ref": "way/171485824",
+   "tags": {
+    "name": "Florenza Khamsin Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24258,
+    "lng": 33.84181
+   },
+   "bounds": {
+    "south": 27.24195,
+    "west": 33.84085,
+    "north": 27.24322,
+    "east": 33.84276
+   }
+  },
+  {
+   "osm_ref": "way/171487252",
+   "tags": {
+    "name": "Eliza Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25132,
+    "lng": 33.83786
+   },
+   "bounds": {
+    "south": 27.25092,
+    "west": 33.83737,
+    "north": 27.25172,
+    "east": 33.83835
+   }
+  },
+  {
+   "osm_ref": "way/171487254",
+   "tags": {
+    "building": "yes",
+    "name": "Beirut Appartment",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25049,
+    "lng": 33.83487
+   },
+   "bounds": {
+    "south": 27.25035,
+    "west": 33.83471,
+    "north": 27.25063,
+    "east": 33.83503
+   }
+  },
+  {
+   "osm_ref": "way/171487256",
+   "tags": {
+    "contact:phone": "+20 10 02599022",
+    "name": "Sphinx Resort",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "http://sphinx-resort.hotel-hurghada.com/"
+   },
+   "center": {
+    "lat": 27.25446,
+    "lng": 33.8347
+   },
+   "bounds": {
+    "south": 27.25379,
+    "west": 33.83337,
+    "north": 27.25513,
+    "east": 33.83604
+   }
+  },
+  {
+   "osm_ref": "way/171487259",
+   "tags": {
+    "name": "Hurghada Dreams Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25073,
+    "lng": 33.83609
+   },
+   "bounds": {
+    "south": 27.25033,
+    "west": 33.8355,
+    "north": 27.25114,
+    "east": 33.83668
+   }
+  },
+  {
+   "osm_ref": "way/171487923",
+   "tags": {
+    "name": "Horus Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25954,
+    "lng": 33.82072
+   },
+   "bounds": {
+    "south": 27.25945,
+    "west": 33.82058,
+    "north": 27.25964,
+    "east": 33.82086
+   }
+  },
+  {
+   "osm_ref": "way/171487924",
+   "tags": {
+    "name": "Triton Inn Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25831,
+    "lng": 33.81818
+   },
+   "bounds": {
+    "south": 27.25807,
+    "west": 33.81785,
+    "north": 27.25855,
+    "east": 33.8185
+   }
+  },
+  {
+   "osm_ref": "way/171487926",
+   "tags": {
+    "name": "Sea Breeze Beach Front Studios & Apparments",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25934,
+    "lng": 33.82733
+   },
+   "bounds": {
+    "south": 27.25829,
+    "west": 33.82673,
+    "north": 27.26039,
+    "east": 33.82793
+   }
+  },
+  {
+   "osm_ref": "way/171494886",
+   "tags": {
+    "name": "Desert Pearl",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.19022,
+    "lng": 33.8271
+   },
+   "bounds": {
+    "south": 27.18971,
+    "west": 33.82657,
+    "north": 27.19073,
+    "east": 33.82764
+   }
+  },
+  {
+   "osm_ref": "way/171494887",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 65 3463113",
+    "internet_access": "yes",
+    "name": "The Grand Marina",
+    "rooms": "118",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17632,
+    "lng": 33.82604
+   },
+   "bounds": {
+    "south": 27.17601,
+    "west": 33.8247,
+    "north": 27.17664,
+    "east": 33.82738
+   }
+  },
+  {
+   "osm_ref": "way/171496452",
+   "tags": {
+    "name": "Iberotel Casa Del Mar Resort",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.15739,
+    "lng": 33.82445
+   },
+   "bounds": {
+    "south": 27.1566,
+    "west": 33.8231,
+    "north": 27.15818,
+    "east": 33.8258
+   }
+  },
+  {
+   "osm_ref": "way/171496460",
+   "tags": {
+    "barrier": "fence",
+    "contact:phone": "+20 65 3464168",
+    "name": "Pickalbatros Palace Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12041,
+    "lng": 33.82694
+   },
+   "bounds": {
+    "south": 27.11948,
+    "west": 33.82438,
+    "north": 27.12135,
+    "east": 33.82949
+   }
+  },
+  {
+   "osm_ref": "way/171496463",
+   "tags": {
+    "contact:phone": "+20 65 3461222",
+    "name": "Titanic Royal",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.11008,
+    "lng": 33.82698
+   },
+   "bounds": {
+    "south": 27.1093,
+    "west": 33.82532,
+    "north": 27.11087,
+    "east": 33.82864
+   }
+  },
+  {
+   "osm_ref": "way/171497285",
+   "tags": {
+    "contact:phone": "+20 65 3461220",
+    "name": "Titanic Palace",
+    "stars": "5",
+    "tourism": "hotel",
+    "wikidata": "Q111400537"
+   },
+   "center": {
+    "lat": 27.09125,
+    "lng": 33.84942
+   },
+   "bounds": {
+    "south": 27.08888,
+    "west": 33.84633,
+    "north": 27.09361,
+    "east": 33.85252
+   }
+  },
+  {
+   "osm_ref": "way/171497286",
+   "tags": {
+    "landuse": "residential",
+    "name": "Saphire Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09241,
+    "lng": 33.83586
+   },
+   "bounds": {
+    "south": 27.09087,
+    "west": 33.83375,
+    "north": 27.09395,
+    "east": 33.83798
+   }
+  },
+  {
+   "osm_ref": "way/171497287",
+   "tags": {
+    "name": "Toppaz Golden 5 Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09098,
+    "lng": 33.83772
+   },
+   "bounds": {
+    "south": 27.08963,
+    "west": 33.83616,
+    "north": 27.09233,
+    "east": 33.83928
+   }
+  },
+  {
+   "osm_ref": "way/171497288",
+   "tags": {
+    "addr:city": "Hurghada",
+    "check_date": "2025-03-25",
+    "contact:phone": "+20 65 3461060",
+    "landuse": "residential",
+    "name": "Jasmine Palace Resort & Spa",
+    "stars": "5",
+    "tourism": "hotel",
+    "wikidata": "Q111400540"
+   },
+   "center": {
+    "lat": 27.08533,
+    "lng": 33.85196
+   },
+   "bounds": {
+    "south": 27.08225,
+    "west": 33.8486,
+    "north": 27.08841,
+    "east": 33.85531
+   }
+  },
+  {
+   "osm_ref": "way/171504380",
+   "tags": {
+    "brand": "SUNRISE",
+    "name": "SUNRISE Azalea Aqua Park Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30646,
+    "lng": 33.72764
+   },
+   "bounds": {
+    "south": 27.3044,
+    "west": 33.72654,
+    "north": 27.30853,
+    "east": 33.72874
+   }
+  },
+  {
+   "osm_ref": "way/171504386",
+   "tags": {
+    "check_date": "2024-09-08",
+    "contact:phone": "+20 12 20004571",
+    "contact:website": "https://threecorners.com",
+    "name": "Three Corners Sunny Beach",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.31844,
+    "lng": 33.70883
+   },
+   "bounds": {
+    "south": 27.31573,
+    "west": 33.70656,
+    "north": 27.32114,
+    "east": 33.71109
+   }
+  },
+  {
+   "osm_ref": "way/171504388",
+   "tags": {
+    "brand": "SUNRISE",
+    "name": "SUNRISE Serano Aqua Park Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.3067,
+    "lng": 33.72688
+   },
+   "bounds": {
+    "south": 27.30474,
+    "west": 33.72582,
+    "north": 27.30866,
+    "east": 33.72794
+   }
+  },
+  {
+   "osm_ref": "way/171504389",
+   "tags": {
+    "contact:phone": "+20 12 08480034",
+    "contact:website": "http://royalbeach-hurghada.com/",
+    "leisure": "beach_resort",
+    "name": "Royal Beach",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30262,
+    "lng": 33.74336
+   },
+   "bounds": {
+    "south": 27.30184,
+    "west": 33.7426,
+    "north": 27.3034,
+    "east": 33.74412
+   }
+  },
+  {
+   "osm_ref": "way/171504392",
+   "tags": {
+    "leisure": "resort",
+    "name": "بلاجيو بيتش ريزورت و سبا",
+    "name:ar": "بلاجيو بيتش ريزورت و سبا",
+    "name:en": "Bellagio Beach Resort and Spa"
+   },
+   "center": {
+    "lat": 27.30964,
+    "lng": 33.72217
+   },
+   "bounds": {
+    "south": 27.30756,
+    "west": 33.72002,
+    "north": 27.31171,
+    "east": 33.72432
+   }
+  },
+  {
+   "osm_ref": "way/171754550",
+   "tags": {
+    "name": "Ambassadorf Club",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18952,
+    "lng": 33.8222
+   },
+   "bounds": {
+    "south": 27.18901,
+    "west": 33.82195,
+    "north": 27.19003,
+    "east": 33.82245
+   }
+  },
+  {
+   "osm_ref": "way/196628097",
+   "tags": {
+    "building": "hotel",
+    "name": "Sunrise",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09978,
+    "lng": 33.82759
+   },
+   "bounds": {
+    "south": 27.09935,
+    "west": 33.82727,
+    "north": 27.1002,
+    "east": 33.82791
+   }
+  },
+  {
+   "osm_ref": "way/205734549",
+   "tags": {
+    "building": "yes",
+    "name": "Sunrise Romance Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.04861,
+    "lng": 33.89303
+   },
+   "bounds": {
+    "south": 27.04827,
+    "west": 33.89254,
+    "north": 27.04896,
+    "east": 33.89351
+   }
+  },
+  {
+   "osm_ref": "way/216979474",
+   "tags": {
+    "brand": "Serenity",
+    "contact:phone": "+20 65 3590967",
+    "internet_access": "yes",
+    "name": "Serenity Alma Heights",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://serenitygroupegypt.com/serenity-alma-heights/"
+   },
+   "center": {
+    "lat": 26.96986,
+    "lng": 33.9139
+   },
+   "bounds": {
+    "south": 26.96776,
+    "west": 33.90984,
+    "north": 26.97196,
+    "east": 33.91796
+   }
+  },
+  {
+   "osm_ref": "way/216979489",
+   "tags": {
+    "leisure": "resort",
+    "name": "Stella Beach Resort & Spa",
+    "website": "https://orienthg.com/en/stella-beach-resort-spa"
+   },
+   "center": {
+    "lat": 26.9841,
+    "lng": 33.9084
+   },
+   "bounds": {
+    "south": 26.98086,
+    "west": 33.90501,
+    "north": 26.98735,
+    "east": 33.91179
+   }
+  },
+  {
+   "osm_ref": "way/236225899",
+   "tags": {
+    "addr:city": "Hurghada, Red Sea",
+    "addr:street": "El-Cornich St",
+    "building": "yes",
+    "check_date": "2025-03-31",
+    "internet_access": "yes",
+    "name": "Bel Air Azur",
+    "phone": "+20653615500",
+    "rooms": "215",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.azur.travel/azur_hotels/bel-air-azur-resort-adults-only-18/"
+   },
+   "center": {
+    "lat": 27.24173,
+    "lng": 33.84384
+   },
+   "bounds": {
+    "south": 27.24089,
+    "west": 33.84326,
+    "north": 27.24257,
+    "east": 33.84443
+   }
+  },
+  {
+   "osm_ref": "way/236535425",
+   "tags": {
+    "building": "yes",
+    "name": "Festival riviera low cost",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30386,
+    "lng": 33.72594
+   },
+   "bounds": {
+    "south": 27.30351,
+    "west": 33.72536,
+    "north": 27.30422,
+    "east": 33.72652
+   }
+  },
+  {
+   "osm_ref": "way/244899662",
+   "tags": {
+    "name": "The Grand Resort",
+    "source": "Bing",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.17466,
+    "lng": 33.8231
+   },
+   "bounds": {
+    "south": 27.1733,
+    "west": 33.82189,
+    "north": 27.17602,
+    "east": 33.82431
+   }
+  },
+  {
+   "osm_ref": "way/258562677",
+   "tags": {
+    "name": "Steigenberger Golf Resort",
+    "place": "neighbourhood",
+    "tourism": "hotel",
+    "wheelchair": "limited"
+   },
+   "center": {
+    "lat": 27.39036,
+    "lng": 33.67735
+   },
+   "bounds": {
+    "south": 27.38903,
+    "west": 33.67481,
+    "north": 27.39169,
+    "east": 33.67989
+   }
+  },
+  {
+   "osm_ref": "way/258689867",
+   "tags": {
+    "contact:phone": "+20 12 22431294",
+    "contact:website": "https://threecorners.com",
+    "name": "Three Corners Ocean View",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.40738,
+    "lng": 33.67761
+   },
+   "bounds": {
+    "south": 27.4066,
+    "west": 33.67662,
+    "north": 27.40817,
+    "east": 33.67859
+   }
+  },
+  {
+   "osm_ref": "way/294907931",
+   "tags": {
+    "alt_name": "AMC Azur Hotel",
+    "building": "hotel",
+    "building:levels": "5",
+    "building:material": "plaster",
+    "check_date": "2023-04-09",
+    "name": "AMC Royal Hotel & Spa",
+    "roof:shape": "flat",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30496,
+    "lng": 33.72871
+   },
+   "bounds": {
+    "south": 27.30424,
+    "west": 33.7281,
+    "north": 27.30567,
+    "east": 33.72933
+   }
+  },
+  {
+   "osm_ref": "way/294907932",
+   "tags": {
+    "building": "hotel",
+    "building:levels": "5",
+    "building:material": "plaster",
+    "check_date": "2023-04-09",
+    "name": "Palma Resort",
+    "roof:shape": "flat",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.30419,
+    "lng": 33.72982
+   },
+   "bounds": {
+    "south": 27.30375,
+    "west": 33.72902,
+    "north": 27.30464,
+    "east": 33.73063
+   }
+  },
+  {
+   "osm_ref": "way/294937288",
+   "tags": {
+    "building": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Mirage Bay Hotel Reception",
+    "old_name": "LillyLand Beach Hotel Reception",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09404,
+    "lng": 33.84208
+   },
+   "bounds": {
+    "south": 27.09382,
+    "west": 33.84192,
+    "north": 27.09425,
+    "east": 33.84224
+   }
+  },
+  {
+   "osm_ref": "way/30685555",
+   "tags": {
+    "contact:phone": "+20 10 01714001",
+    "name": "Arabella Azur",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24027,
+    "lng": 33.847
+   },
+   "bounds": {
+    "south": 27.23869,
+    "west": 33.84425,
+    "north": 27.24185,
+    "east": 33.84976
+   }
+  },
+  {
+   "osm_ref": "way/30685556",
+   "tags": {
+    "addr:city": "Hurghada, Red Sea",
+    "addr:street": "El-Cornich St",
+    "air_conditioning": "yes",
+    "beds": "838",
+    "contact:facebook": "https://www.facebook.com/azurhotelsegypt/",
+    "contact:instagram": "https://www.instagram.com/azur_hotels/",
+    "contact:pinterest": "https://www.pinterest.com/azur_hotels/",
+    "email": "arabiaazur@azur.travel",
+    "fax": "+20 65 3615007",
+    "internet_access": "wlan",
+    "name": "Arabia Azur",
+    "payment:credit_cards": "yes",
+    "phone": "+20 65 3615000-8",
+    "rooms": "526",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.azur.travel",
+    "wheelchair": "limited"
+   },
+   "center": {
+    "lat": 27.24213,
+    "lng": 33.84611
+   },
+   "bounds": {
+    "south": 27.24022,
+    "west": 33.84317,
+    "north": 27.24404,
+    "east": 33.84905
+   }
+  },
+  {
+   "osm_ref": "way/317970079",
+   "tags": {
+    "building": "yes",
+    "contact:phone": "+20 65 3500035",
+    "name": "Palm Beach Resort",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.28967,
+    "lng": 33.76155
+   },
+   "bounds": {
+    "south": 27.2893,
+    "west": 33.76106,
+    "north": 27.29005,
+    "east": 33.76203
+   }
+  },
+  {
+   "osm_ref": "way/327114916",
+   "tags": {
+    "brand": "Red Sea Hotels",
+    "contact:phone": "+20 65 3950154",
+    "contact:website": "https://redseahotels.com/resorts/makadi-bay/the-makadi-palace/",
+    "name": "The Makadi Palace",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.00196,
+    "lng": 33.90898
+   },
+   "bounds": {
+    "south": 27.0006,
+    "west": 33.90697,
+    "north": 27.00332,
+    "east": 33.91099
+   }
+  },
+  {
+   "osm_ref": "way/327114918",
+   "tags": {
+    "brand": "Red Sea Hotels",
+    "contact:phone": "+20 65 3569164",
+    "name": "The Grand Makadi",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+   },
+   "center": {
+    "lat": 27.00285,
+    "lng": 33.9101
+   },
+   "bounds": {
+    "south": 27.00107,
+    "west": 33.90824,
+    "north": 27.00463,
+    "east": 33.91195
+   }
+  },
+  {
+   "osm_ref": "way/327116904",
+   "tags": {
+    "name": "Makadi Palace Family Star",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.00043,
+    "lng": 33.90678
+   },
+   "bounds": {
+    "south": 26.9983,
+    "west": 33.90411,
+    "north": 27.00256,
+    "east": 33.90945
+   }
+  },
+  {
+   "osm_ref": "way/327116905",
+   "tags": {
+    "brand": "Red Sea Hotels",
+    "contact:phone": "+20 65 3590165",
+    "contact:website": "https://redseahotels.com/resorts/makadi-bay/the-makadi-spa/",
+    "lit": "yes",
+    "name": "The Makadi Spa",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27,
+    "lng": 33.90945
+   },
+   "bounds": {
+    "south": 26.99885,
+    "west": 33.90851,
+    "north": 27.00114,
+    "east": 33.9104
+   }
+  },
+  {
+   "osm_ref": "way/370212841",
+   "tags": {
+    "contact:phone": "+20 12 25555070",
+    "contact:website": "https://orienthg.com/en/stella-gardens-resort-spa",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "Stella Gardens Resort & Spa",
+    "operator": "Flash International",
+    "rooms": "750",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98015,
+    "lng": 33.90476
+   },
+   "bounds": {
+    "south": 26.97774,
+    "west": 33.90282,
+    "north": 26.98256,
+    "east": 33.9067
+   }
+  },
+  {
+   "osm_ref": "way/375349448",
+   "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "contact:phone": "+20 10 40044055",
+    "contact:website": "https://whitevalleyhotels.com/",
+    "designation": "hotel",
+    "name": "White Valley",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09962,
+    "lng": 33.83984
+   },
+   "bounds": {
+    "south": 27.09892,
+    "west": 33.8392,
+    "north": 27.10031,
+    "east": 33.84047
+   }
+  },
+  {
+   "osm_ref": "way/387444128",
+   "tags": {
+    "addr:city": "El Gouna",
+    "addr:street": "Abu Tig Marina",
+    "building": "yes",
+    "name": "Ali Pasha El Gouna",
+    "tourism": "hotel",
+    "website": "https://www.hotels.elgouna.com/ali-pasha-hotel/",
+    "wikidata": "Q57655323"
+   },
+   "center": {
+    "lat": 27.40649,
+    "lng": 33.67393
+   },
+   "bounds": {
+    "south": 27.40622,
+    "west": 33.67349,
+    "north": 27.40677,
+    "east": 33.67437
+   }
+  },
+  {
+   "osm_ref": "way/387445603",
+   "tags": {
+    "addr:city": "El Gouna",
+    "addr:street": "Abu Tig Marina",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Mosaique Hotel",
+    "tourism": "hotel",
+    "website": "https://www.hotels.elgouna.com/de/mosaique-hotel/",
+    "wikidata": "Q57654536"
+   },
+   "center": {
+    "lat": 27.41231,
+    "lng": 33.67259
+   },
+   "bounds": {
+    "south": 27.4118,
+    "west": 33.67207,
+    "north": 27.41283,
+    "east": 33.67312
+   }
+  },
+  {
+   "osm_ref": "way/450787073",
+   "tags": {
+    "building": "yes",
+    "name": "Nemo",
+    "tourism": "hotel",
+    "website": "https://nemodive.com/"
+   },
+   "center": {
+    "lat": 26.76589,
+    "lng": 33.94324
+   },
+   "bounds": {
+    "south": 26.76576,
+    "west": 33.94311,
+    "north": 26.76602,
+    "east": 33.94336
+   }
+  },
+  {
+   "osm_ref": "way/487715514",
+   "tags": {
+    "landuse": "grass",
+    "leisure": "resort",
+    "name": "Jaz Aquaviva"
+   },
+   "center": {
+    "lat": 26.98283,
+    "lng": 33.87444
+   },
+   "bounds": {
+    "south": 26.98096,
+    "west": 33.87269,
+    "north": 26.98471,
+    "east": 33.8762
+   }
+  },
+  {
+   "osm_ref": "way/504399336",
+   "tags": {
+    "building": "yes",
+    "check_date": "2025-12-21",
+    "name": "Turtle's Inn",
+    "tourism": "hotel",
+    "wikidata": "Q57656117"
+   },
+   "center": {
+    "lat": 27.40787,
+    "lng": 33.67397
+   },
+   "bounds": {
+    "south": 27.4077,
+    "west": 33.6738,
+    "north": 27.40805,
+    "east": 33.67414
+   }
+  },
+  {
+   "osm_ref": "way/504399339",
+   "tags": {
+    "building": "yes",
+    "check_date": "2025-12-20",
+    "internet_access": "wlan",
+    "name": "Fanadir Hotel",
+    "tourism": "hotel",
+    "wikidata": "Q57654071"
+   },
+   "center": {
+    "lat": 27.41158,
+    "lng": 33.67315
+   },
+   "bounds": {
+    "south": 27.41108,
+    "west": 33.67262,
+    "north": 27.41208,
+    "east": 33.67369
+   }
+  },
+  {
+   "osm_ref": "way/581194798",
+   "tags": {
+    "building": "yes",
+    "email": "reservation@goldenbeachresort.net",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Golden Beach Resort",
+    "old_name": "Calimera",
+    "phone": "+2 065 35020 53-58",
+    "tourism": "hotel",
+    "website": "https://www.goldenbeachresort.net/"
+   },
+   "center": {
+    "lat": 27.31077,
+    "lng": 33.71713
+   },
+   "bounds": {
+    "south": 27.31043,
+    "west": 33.71664,
+    "north": 27.31112,
+    "east": 33.71762
+   }
+  },
+  {
+   "osm_ref": "way/583873964",
+   "tags": {
+    "name": "Al Saraya Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.0478,
+    "lng": 33.87329
+   },
+   "bounds": {
+    "south": 27.04617,
+    "west": 33.87103,
+    "north": 27.04943,
+    "east": 33.87556
+   }
+  },
+  {
+   "osm_ref": "way/583877421",
+   "tags": {
+    "contact:phone": "+20 10 90119923",
+    "contact:website": "https://veranda.selena-development.com/",
+    "name": "Veranda Sahl Hasheesh",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.03741,
+    "lng": 33.87575
+   },
+   "bounds": {
+    "south": 27.03541,
+    "west": 33.87376,
+    "north": 27.03942,
+    "east": 33.87773
+   }
+  },
+  {
+   "osm_ref": "way/585927923",
+   "tags": {
+    "brand": "Labranda",
+    "name": "Lemon & Soul Makadi Bay",
+    "old_name": "Labranda Garden Makadi",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.97447,
+    "lng": 33.90462
+   },
+   "bounds": {
+    "south": 26.97294,
+    "west": 33.90298,
+    "north": 26.976,
+    "east": 33.90626
+   }
+  },
+  {
+   "osm_ref": "way/603746291",
+   "tags": {
+    "building": "yes",
+    "name": "La Mora Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24201,
+    "lng": 33.83647
+   },
+   "bounds": {
+    "south": 27.24185,
+    "west": 33.83602,
+    "north": 27.24217,
+    "east": 33.83693
+   }
+  },
+  {
+   "osm_ref": "way/603750805",
+   "tags": {
+    "building": "yes",
+    "name": "Triton Empire Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25913,
+    "lng": 33.81806
+   },
+   "bounds": {
+    "south": 27.25903,
+    "west": 33.81784,
+    "north": 27.25923,
+    "east": 33.81828
+   }
+  },
+  {
+   "osm_ref": "way/603750806",
+   "tags": {
+    "building": "yes",
+    "name": "Triton Empire Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25906,
+    "lng": 33.81764
+   },
+   "bounds": {
+    "south": 27.25885,
+    "west": 33.81747,
+    "north": 27.25926,
+    "east": 33.81781
+   }
+  },
+  {
+   "osm_ref": "way/633514933",
+   "tags": {
+    "landuse": "residential",
+    "leisure": "resort",
+    "name": "Jaz Soma Bay"
+   },
+   "center": {
+    "lat": 26.83328,
+    "lng": 33.94369
+   },
+   "bounds": {
+    "south": 26.83271,
+    "west": 33.94082,
+    "north": 26.83386,
+    "east": 33.94656
+   }
+  },
+  {
+   "osm_ref": "way/633514934",
+   "tags": {
+    "landuse": "residential",
+    "leisure": "resort",
+    "name": "Mövenpick Waterpark Resort & Spa Soma Bay"
+   },
+   "center": {
+    "lat": 26.82734,
+    "lng": 33.93992
+   },
+   "bounds": {
+    "south": 26.82628,
+    "west": 33.93661,
+    "north": 26.8284,
+    "east": 33.94323
+   }
+  },
+  {
+   "osm_ref": "way/633514935",
+   "tags": {
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "leisure": "resort",
+    "name": "Amwaj Beach Club Abu Soma",
+    "wikidata": "Q64022982"
+   },
+   "center": {
+    "lat": 26.8135,
+    "lng": 33.94568
+   },
+   "bounds": {
+    "south": 26.81276,
+    "west": 33.94338,
+    "north": 26.81423,
+    "east": 33.94797
+   }
+  },
+  {
+   "osm_ref": "way/646991159",
+   "tags": {
+    "building": "yes",
+    "name": "Jaz Aquaviva",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98163,
+    "lng": 33.87372
+   },
+   "bounds": {
+    "south": 26.98103,
+    "west": 33.87308,
+    "north": 26.98224,
+    "east": 33.87437
+   }
+  },
+  {
+   "osm_ref": "way/666242436",
+   "tags": {
+    "brand": "SUNRISE",
+    "contact:phone": "+20 12 11616814",
+    "name": "SUNRISE Alora Aqua Park Resort",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.sunrise-resorts.com/alora-aqua-park-resort"
+   },
+   "center": {
+    "lat": 27.30731,
+    "lng": 33.72467
+   },
+   "bounds": {
+    "south": 27.30563,
+    "west": 33.72304,
+    "north": 27.30899,
+    "east": 33.7263
+   }
+  },
+  {
+   "osm_ref": "way/666245493",
+   "tags": {
+    "leisure": "resort",
+    "name": "Magic Beach"
+   },
+   "center": {
+    "lat": 27.2642,
+    "lng": 33.80645
+   },
+   "bounds": {
+    "south": 27.26371,
+    "west": 33.80601,
+    "north": 27.26468,
+    "east": 33.80689
+   }
+  },
+  {
+   "osm_ref": "way/666411400",
+   "tags": {
+    "addr:city": "EG Safaga",
+    "addr:street": "Abu Soma Bay",
+    "building": "hotel",
+    "email": "reservation@shamshotels.com",
+    "fax": "+ 20 653260119",
+    "name": "Shams Prestige Abu Soma",
+    "phone": "+ 20 653260124",
+    "rooms": "68",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://shamsprestige.com/shams-prestige-abu-soma-resort"
+   },
+   "center": {
+    "lat": 26.80287,
+    "lng": 33.94531
+   },
+   "bounds": {
+    "south": 26.80276,
+    "west": 33.94524,
+    "north": 26.80298,
+    "east": 33.94538
+   }
+  },
+  {
+   "osm_ref": "way/673347525",
+   "tags": {
+    "leisure": "resort",
+    "name": "منتجع اكوا فيستا",
+    "name:ar": "منتجع اكوا فيستا",
+    "name:en": "Aqua Vista Resort",
+    "name:fr": "Aqua Vista Resort",
+    "operator": "Pickalbatros"
+   },
+   "center": {
+    "lat": 27.12474,
+    "lng": 33.82179
+   },
+   "bounds": {
+    "south": 27.12329,
+    "west": 33.82009,
+    "north": 27.12618,
+    "east": 33.82349
+   }
+  },
+  {
+   "osm_ref": "way/673422372",
+   "tags": {
+    "brand": "JAZ",
+    "contact:phone": "+20 10 44000106",
+    "contact:website": "https://www.jazhotels.com/hoteldetail/78-egypt-sahl-hasheesh-jaz-elite-asteria",
+    "name": "JAZ Elite Asteria",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.01571,
+    "lng": 33.89587
+   },
+   "bounds": {
+    "south": 27.01412,
+    "west": 33.89321,
+    "north": 27.01729,
+    "east": 33.89852
+   }
+  },
+  {
+   "osm_ref": "way/695525640",
+   "tags": {
+    "building": "hotel",
+    "contact:phone": "+20 12 83591110",
+    "name": "La Maison Bleue",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://lamaison-bleue.com",
+    "wikidata": "Q57241344"
+   },
+   "center": {
+    "lat": 27.42257,
+    "lng": 33.67043
+   },
+   "bounds": {
+    "south": 27.42239,
+    "west": 33.67017,
+    "north": 27.42276,
+    "east": 33.6707
+   }
+  },
+  {
+   "osm_ref": "way/752990050",
+   "tags": {
+    "contact:phone": "+20 65 3545163",
+    "name": "Casa Cook El Gouna",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.42499,
+    "lng": 33.66729
+   },
+   "bounds": {
+    "south": 27.42312,
+    "west": 33.66539,
+    "north": 27.42685,
+    "east": 33.66919
+   }
+  },
+  {
+   "osm_ref": "way/754598079",
+   "tags": {
+    "leisure": "resort",
+    "name": "منتجع دزرت روز",
+    "name:ar": "منتجع دزرت روز",
+    "name:en": "Desert Rose Resort",
+    "wikidata": "Q111400524"
+   },
+   "center": {
+    "lat": 27.09872,
+    "lng": 33.83709
+   },
+   "bounds": {
+    "south": 27.09425,
+    "west": 33.83271,
+    "north": 27.1032,
+    "east": 33.84147
+   }
+  },
+  {
+   "osm_ref": "way/761700356",
+   "tags": {
+    "contact:phone": "+20 10 10308387",
+    "name": "Caves Beach Resort",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://cavesresort-hurghada.com/",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.31786,
+    "lng": 33.70973
+   },
+   "bounds": {
+    "south": 27.31534,
+    "west": 33.70768,
+    "north": 27.32037,
+    "east": 33.71179
+   }
+  },
+  {
+   "osm_ref": "way/761701735",
+   "tags": {
+    "contact:website": "https://selenabay.com",
+    "name": "Selena Bay beach resort",
+    "note": "Under construction as of 2020/01",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.31734,
+    "lng": 33.71055
+   },
+   "bounds": {
+    "south": 27.31479,
+    "west": 33.70847,
+    "north": 27.3199,
+    "east": 33.71263
+   }
+  },
+  {
+   "osm_ref": "way/764529606",
+   "tags": {
+    "name": "The Grand Palace",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17562,
+    "lng": 33.82607
+   },
+   "bounds": {
+    "south": 27.17498,
+    "west": 33.82473,
+    "north": 27.17626,
+    "east": 33.8274
+   }
+  },
+  {
+   "osm_ref": "way/769983218",
+   "tags": {
+    "leisure": "resort",
+    "name": "مدينة مكادي ريزورت",
+    "name:ar": "مدينة مكادي ريزورت",
+    "name:en": "Madinat Makadi Resort",
+    "name:fr": "Madinat Makadi Resort"
+   },
+   "center": {
+    "lat": 26.98197,
+    "lng": 33.88463
+   },
+   "bounds": {
+    "south": 26.97118,
+    "west": 33.86611,
+    "north": 26.99275,
+    "east": 33.90314
+   }
+  },
+  {
+   "osm_ref": "way/770563050",
+   "tags": {
+    "leisure": "resort",
+    "name": "منتجع ريانة",
+    "name:ar": "منتجع ريانة",
+    "name:en": "Rihana Resort",
+    "name:fr": "Rihana Resort",
+    "place": "neighbourhood"
+   },
+   "center": {
+    "lat": 27.40002,
+    "lng": 33.67308
+   },
+   "bounds": {
+    "south": 27.39842,
+    "west": 33.67127,
+    "north": 27.40163,
+    "east": 33.6749
+   }
+  },
+  {
+   "osm_ref": "way/776016524",
+   "tags": {
+    "leisure": "resort",
+    "name": "Jaz Aquaviva"
+   },
+   "center": {
+    "lat": 26.9822,
+    "lng": 33.87423
+   },
+   "bounds": {
+    "south": 26.98073,
+    "west": 33.87267,
+    "north": 26.98368,
+    "east": 33.87579
+   }
+  },
+  {
+   "osm_ref": "way/777125436",
+   "tags": {
+    "contact:phone": "+20 65 3590812",
+    "name": "Siva Golden Bay Makadi",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+   },
+   "center": {
+    "lat": 26.96886,
+    "lng": 33.92066
+   },
+   "bounds": {
+    "south": 26.96622,
+    "west": 33.91742,
+    "north": 26.9715,
+    "east": 33.9239
+   }
+  },
+  {
+   "osm_ref": "way/88800067",
+   "tags": {
+    "landuse": "recreation",
+    "name": "El Goundol Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.15214,
+    "lng": 33.82477
+   },
+   "bounds": {
+    "south": 27.15176,
+    "west": 33.82418,
+    "north": 27.15252,
+    "east": 33.82536
+   }
+  },
+  {
+   "osm_ref": "way/902067823",
+   "tags": {
+    "leisure": "resort",
+    "name": "Serenity Sky Arc Sahl Hasheesh"
+   },
+   "center": {
+    "lat": 27.04778,
+    "lng": 33.89863
+   },
+   "bounds": {
+    "south": 27.04624,
+    "west": 33.89724,
+    "north": 27.04931,
+    "east": 33.90002
+   }
+  },
+  {
+   "osm_ref": "way/94519164",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:street": "شارع يوسف عفيفى",
+    "alt_name": "Grand Blue Saint Marea Aqua Park",
+    "barrier": "fence",
+    "landuse": "retail",
+    "name": "Grand Blue Saint Maria Aqua Park",
+    "old_name": "Pharaoh Club",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "https://grandbluehotels.com/"
+   },
+   "center": {
+    "lat": 27.15061,
+    "lng": 33.82757
+   },
+   "bounds": {
+    "south": 27.15002,
+    "west": 33.82691,
+    "north": 27.15121,
+    "east": 33.82823
+   }
+  },
+  {
+   "osm_ref": "way/95099260",
+   "tags": {
+    "contact:phone": "+20 65 3464001",
+    "name": "Beach Albatros Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.12228,
+    "lng": 33.82796
+   },
+   "bounds": {
+    "south": 27.12119,
+    "west": 33.82409,
+    "north": 27.12337,
+    "east": 33.83184
+   }
+  },
+  {
+   "osm_ref": "way/98933254",
+   "tags": {
+    "name": "Beirut Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25189,
+    "lng": 33.83709
+   },
+   "bounds": {
+    "south": 27.25129,
+    "west": 33.83639,
+    "north": 27.2525,
+    "east": 33.83779
+   }
+  },
+  {
+   "osm_ref": "way/99750697",
+   "tags": {
+    "contact:phone": "+20 65 3461001",
+    "landuse": "residential",
+    "leisure": "resort",
+    "name": "Pharaoh Azur Beach Resort",
+    "stars": "5",
+    "wikidata": "Q111400536"
+   },
+   "center": {
+    "lat": 27.08833,
+    "lng": 33.85079
+   },
+   "bounds": {
+    "south": 27.0849,
+    "west": 33.84732,
+    "north": 27.09176,
+    "east": 33.85426
+   }
+  },
+  {
+   "osm_ref": "way/99750701",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:postcode": "84513",
+    "addr:street": "El Geesh – Hurghada Road",
+    "brand": "Hwaidak Hotels",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Titanic  Resort",
+    "phone": "+20 2 34567890",
+    "source": "Bing",
+    "tourism": "hotel",
+    "website": "https://www.hwaidak-hotels.com/hotels/Th4a9xbSxNvtJ9cluDVr"
+   },
+   "center": {
+    "lat": 27.10454,
+    "lng": 33.8233
+   },
+   "bounds": {
+    "south": 27.10348,
+    "west": 33.8213,
+    "north": 27.10561,
+    "east": 33.82531
+   }
+  },
+  {
+   "osm_ref": "way/99750702",
+   "tags": {
+    "contact:phone": "+20 65 3460020",
+    "contact:website": "https://www.sunrise-resorts.com/crystal-bay-resort",
+    "name": "Sunrise Crystal Bay Resort",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.10227,
+    "lng": 33.82914
+   },
+   "bounds": {
+    "south": 27.10029,
+    "west": 33.8263,
+    "north": 27.10425,
+    "east": 33.83197
+   }
+  },
+  {
+   "osm_ref": "way/99750703",
+   "tags": {
+    "landuse": "residential",
+    "name": "Reemyvera Resort",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09337,
+    "lng": 33.8439
+   },
+   "bounds": {
+    "south": 27.09021,
+    "west": 33.83953,
+    "north": 27.09652,
+    "east": 33.84828
+   }
+  },
+  {
+   "osm_ref": "way/99750704",
+   "tags": {
+    "addr:city": "Hurghada",
+    "contact:phone": "+20 10 71750007",
+    "contact:website": "https://www.coralbeacheg.com/",
+    "internet_access": "wlan",
+    "name": "Coral Beach Hotel Hurghada",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.08208,
+    "lng": 33.86783
+   },
+   "bounds": {
+    "south": 27.08014,
+    "west": 33.86423,
+    "north": 27.08402,
+    "east": 33.87143
+   }
+  },
+  {
+   "osm_ref": "way/99750705",
+   "tags": {
+    "contact:phone": "+20 65 3461421",
+    "landuse": "residential",
+    "name": "Titanic Beach Hotel Spa and Aquapark",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09014,
+    "lng": 33.85013
+   },
+   "bounds": {
+    "south": 27.08754,
+    "west": 33.84669,
+    "north": 27.09275,
+    "east": 33.85357
+   }
+  },
+  {
+   "osm_ref": "way/99750707",
+   "tags": {
+    "air_conditioning": "yes",
+    "brand": "Rixos",
+    "contact:phone": "+20 11 03250000",
+    "internet_access": "wlan",
+    "name": "Rixos Premium Magawish Suites & Villas",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.rixos.com/en/hotel-resort/rixos-premium-magawish-suites-villas",
+    "wheelchair": "limited"
+   },
+   "center": {
+    "lat": 27.14425,
+    "lng": 33.82752
+   },
+   "bounds": {
+    "south": 27.13927,
+    "west": 33.82229,
+    "north": 27.14924,
+    "east": 33.83275
+   }
+  },
+  {
+   "osm_ref": "way/99750708",
+   "tags": {
+    "contact:phone": "+20 12 79034444",
+    "name": "Aladdin Beach Resort",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.10626,
+    "lng": 33.82927
+   },
+   "bounds": {
+    "south": 27.10545,
+    "west": 33.82589,
+    "north": 27.10706,
+    "east": 33.83264
+   }
+  },
+  {
+   "osm_ref": "way/99750710",
+   "tags": {
+    "brand": "SUNRISE",
+    "name": "SUNRISE Alma Bay Resort",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.sunrise-resorts.com/alma-bay-resort",
+    "wheelchair": "limited"
+   },
+   "center": {
+    "lat": 27.11643,
+    "lng": 33.82614
+   },
+   "bounds": {
+    "south": 27.11522,
+    "west": 33.82477,
+    "north": 27.11764,
+    "east": 33.8275
+   }
+  },
+  {
+   "osm_ref": "way/99750711",
+   "tags": {
+    "image": "https://photos.app.goo.gl/YkScDqojMvD3VgWR7",
+    "landuse": "residential",
+    "leisure": "resort",
+    "name": "بيتش الباتروس جاردن",
+    "name:ar": "بيتش الباتروس جاردن",
+    "name:en": "Beach Albatros Garden",
+    "name:fr": "Beach Albatros Garden",
+    "place": "neighbourhood"
+   },
+   "center": {
+    "lat": 27.1223,
+    "lng": 33.82226
+   },
+   "bounds": {
+    "south": 27.12132,
+    "west": 33.82074,
+    "north": 27.12328,
+    "east": 33.82377
+   }
+  },
+  {
+   "osm_ref": "way/99750714",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:street": "Safaga Road",
+    "beds": "1000",
+    "brand": "Pickalbatros",
+    "email": "1001_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Alf Leila Wa Leila",
+    "source": "Bing",
+    "stars": "4",
+    "toilets:wheelchair": "yes",
+    "tourism": "hotel",
+    "website": "https://pickalbatros.com/hotels-resorts/alf-leila-wa-leila/",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.09207,
+    "lng": 33.82362
+   },
+   "bounds": {
+    "south": 27.09063,
+    "west": 33.8205,
+    "north": 27.09351,
+    "east": 33.82675
+   }
+  },
+  {
+   "osm_ref": "way/99750717",
+   "tags": {
+    "contact:phone": "+20 65 3460140",
+    "contact:website": "https://www.sunrise-resorts.com/",
+    "leisure": "resort",
+    "name": "Sunrise Select Garden Beach Resort & Spa",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09983,
+    "lng": 33.8307
+   },
+   "bounds": {
+    "south": 27.09754,
+    "west": 33.82792,
+    "north": 27.10212,
+    "east": 33.83347
+   }
+  },
+  {
+   "osm_ref": "way/99750719",
+   "tags": {
+    "contact:phone": "+20 11 48951204",
+    "name": "Cecelia Resort",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.11457,
+    "lng": 33.82601
+   },
+   "bounds": {
+    "south": 27.11389,
+    "west": 33.82499,
+    "north": 27.11525,
+    "east": 33.82704
+   }
+  },
+  {
+   "osm_ref": "way/99750723",
+   "tags": {
+    "contact:phone": "+20 10 29285547",
+    "landuse": "residential",
+    "name": "Mirage Bay Resort & Aqua Park",
+    "source": "Bing",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.09497,
+    "lng": 33.84341
+   },
+   "bounds": {
+    "south": 27.09124,
+    "west": 33.83831,
+    "north": 27.0987,
+    "east": 33.8485
+   }
+  },
+  {
+   "osm_ref": "way/99750726",
+   "tags": {
+    "contact:phone": "+20 10 05389090",
+    "name": "Ali Baba Palace",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.10473,
+    "lng": 33.82919
+   },
+   "bounds": {
+    "south": 27.10331,
+    "west": 33.82607,
+    "north": 27.10615,
+    "east": 33.8323
+   }
+  },
+  {
+   "osm_ref": "way/99750727",
+   "tags": {
+    "contact:phone": "+20 65 3460040",
+    "name": "Sentido Mamlouk Palace",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.10112,
+    "lng": 33.82951
+   },
+   "bounds": {
+    "south": 27.09925,
+    "west": 33.82713,
+    "north": 27.10299,
+    "east": 33.83189
+   }
+  },
+  {
+   "osm_ref": "way/99750728",
+   "tags": {
+    "contact:phone": "+20 12 73299991",
+    "contact:website": "https://www.kaisolhotels.com/",
+    "landuse": "retail",
+    "name": "KaiSol Romance Resort",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.04831,
+    "lng": 33.89365
+   },
+   "bounds": {
+    "south": 27.04766,
+    "west": 33.89072,
+    "north": 27.04896,
+    "east": 33.89658
+   }
+  },
+  {
+   "osm_ref": "way/99750730",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:street": "Safaga Road km 12",
+    "brand": "Mercure",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Mercure",
+    "phone": "+20 65 3464646",
+    "rooms": "312",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.accorhotels.com/gb/hotel-1815-mercure-hurghada-hotel",
+    "wikidata": "Q111400525"
+   },
+   "center": {
+    "lat": 27.13096,
+    "lng": 33.82758
+   },
+   "bounds": {
+    "south": 27.12815,
+    "west": 33.82363,
+    "north": 27.13376,
+    "east": 33.83154
+   }
+  },
+  {
+   "osm_ref": "way/99750731",
+   "tags": {
+    "name": "Al Kasr",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.04439,
+    "lng": 33.88454
+   },
+   "bounds": {
+    "south": 27.04169,
+    "west": 33.88166,
+    "north": 27.04709,
+    "east": 33.88741
+   }
+  },
+  {
+   "osm_ref": "way/99750732",
+   "tags": {
+    "leisure": "resort",
+    "name": "جولدن 5 سيتي",
+    "name:ar": "جولدن 5 سيتي",
+    "name:en": "Golden 5 City"
+   },
+   "center": {
+    "lat": 27.0976,
+    "lng": 33.84152
+   },
+   "bounds": {
+    "south": 27.09278,
+    "west": 33.83534,
+    "north": 27.10243,
+    "east": 33.84771
+   }
+  },
+  {
+   "osm_ref": "way/99751363",
+   "tags": {
+    "contact:phone": "+20 12 00000461",
+    "contact:website": "https://hotelsgravity.com/",
+    "name": "Gravity Sahl Hasheesh",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.01903,
+    "lng": 33.89239
+   },
+   "bounds": {
+    "south": 27.01726,
+    "west": 33.89053,
+    "north": 27.0208,
+    "east": 33.89426
+   }
+  },
+  {
+   "osm_ref": "way/99751364",
+   "tags": {
+    "contact:phone": "+20 65 3590250",
+    "name": "Prima Life Makadi Resort",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "http://www.primalife-egypt.com/"
+   },
+   "center": {
+    "lat": 27.00019,
+    "lng": 33.90463
+   },
+   "bounds": {
+    "south": 26.99798,
+    "west": 33.90266,
+    "north": 27.0024,
+    "east": 33.9066
+   }
+  },
+  {
+   "osm_ref": "way/99751367",
+   "tags": {
+    "contact:phone": "+20 12 20071288",
+    "contact:website": "http://sahlhasheesh.tropitelhotels.com/",
+    "landuse": "residential",
+    "name": "Tropitel Sahl Hasheesh",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.02036,
+    "lng": 33.89109
+   },
+   "bounds": {
+    "south": 27.01836,
+    "west": 33.88943,
+    "north": 27.02236,
+    "east": 33.89275
+   }
+  },
+  {
+   "osm_ref": "way/99751798",
+   "tags": {
+    "contact:phone": "+20 65 3590310",
+    "name": "JAZ Palmariva Beach",
+    "rooms": "505",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98281,
+    "lng": 33.91149
+   },
+   "bounds": {
+    "south": 26.98029,
+    "west": 33.90871,
+    "north": 26.98532,
+    "east": 33.91427
+   }
+  },
+  {
+   "osm_ref": "way/99751800",
+   "tags": {
+    "addr:city": "Makadi Bay",
+    "addr:street": "Safaga Road",
+    "contact:phone": "+20 65 3590100",
+    "leisure": "resort",
+    "name": "Cleopatra Luxury Resort Makadi Bay",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.98601,
+    "lng": 33.90373
+   },
+   "bounds": {
+    "south": 26.98315,
+    "west": 33.9001,
+    "north": 26.98888,
+    "east": 33.90737
+   }
+  },
+  {
+   "osm_ref": "way/99751804",
+   "tags": {
+    "air_conditioning": "yes",
+    "bar": "yes",
+    "brand": "Pickalbatros",
+    "contact:phone": "+20 10 50979886",
+    "contact:website": "https://www.pickalbatros.com/makadi-resort",
+    "email": "albatrosmakadi_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Albatros Makadi Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.9797,
+    "lng": 33.91446
+   },
+   "bounds": {
+    "south": 26.97639,
+    "west": 33.9111,
+    "north": 26.98301,
+    "east": 33.91782
+   }
+  },
+  {
+   "osm_ref": "way/99751805",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:street": "36km Safaga Road, Makadi Bay",
+    "brand": "Serenity",
+    "email": "gr@serenityhotelsegypt.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "layer": "1",
+    "name": "Serenity Alpha Beach",
+    "phone": "+20 653 590 967",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://serenitygroupegypt.com/serenity-alpha-beach/"
+   },
+   "center": {
+    "lat": 26.9723,
+    "lng": 33.91984
+   },
+   "bounds": {
+    "south": 26.97084,
+    "west": 33.91659,
+    "north": 26.97376,
+    "east": 33.92309
+   }
+  },
+  {
+   "osm_ref": "way/99756095",
+   "tags": {
+    "contact:phone": "+20 11 26666280",
+    "contact:website": "https://baronhotels.com/baron-palace-sahl-hasheesh/",
+    "name": "Baron Palace Sahl Hasheesh",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.02929,
+    "lng": 33.88433
+   },
+   "bounds": {
+    "south": 27.02738,
+    "west": 33.88267,
+    "north": 27.03119,
+    "east": 33.88599
+   }
+  },
+  {
+   "osm_ref": "way/99756097",
+   "tags": {
+    "name": "Marine Sports Club Red Sea",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17698,
+    "lng": 33.82586
+   },
+   "bounds": {
+    "south": 27.17632,
+    "west": 33.82439,
+    "north": 27.17763,
+    "east": 33.82732
+   }
+  },
+  {
+   "osm_ref": "way/99756099",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:postcode": "84111",
+    "addr:street": "Youssif Afifi Road",
+    "contact:phone": "+20 65 3465200",
+    "fax": "+20 65 3465-210",
+    "name": "Steigenberger Aqua Magic",
+    "source": "survey",
+    "stars": "5",
+    "toilets:wheelchair": "yes",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.16283,
+    "lng": 33.82311
+   },
+   "bounds": {
+    "south": 27.16043,
+    "west": 33.8219,
+    "north": 27.16523,
+    "east": 33.82433
+   }
+  },
+  {
+   "osm_ref": "way/99756101",
+   "tags": {
+    "brand": "JAZ",
+    "contact:phone": "+20 65 3465243",
+    "name": "JAZ Elite Casa Del Mar Beach",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.1584,
+    "lng": 33.82765
+   },
+   "bounds": {
+    "south": 27.15747,
+    "west": 33.82576,
+    "north": 27.15933,
+    "east": 33.82954
+   }
+  },
+  {
+   "osm_ref": "way/99756103",
+   "tags": {
+    "contact:phone": "+20 65 3465279",
+    "name": "Royal Lagoons Aqua Park Resort & Spa",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.15947,
+    "lng": 33.82308
+   },
+   "bounds": {
+    "south": 27.15787,
+    "west": 33.82117,
+    "north": 27.16108,
+    "east": 33.82498
+   }
+  },
+  {
+   "osm_ref": "way/99756104",
+   "tags": {
+    "contact:phone": "+20 65 3463100",
+    "name": "The Grand Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17397,
+    "lng": 33.82603
+   },
+   "bounds": {
+    "south": 27.1727,
+    "west": 33.82434,
+    "north": 27.17523,
+    "east": 33.82772
+   }
+  },
+  {
+   "osm_ref": "way/99756105",
+   "tags": {
+    "leisure": "resort",
+    "name": "Gravity Hotel & Aqua Park Hurghada",
+    "operator": "Gravity Hotels & Resorts",
+    "source": "Bing"
+   },
+   "center": {
+    "lat": 27.15744,
+    "lng": 33.82909
+   },
+   "bounds": {
+    "south": 27.15575,
+    "west": 33.82613,
+    "north": 27.15913,
+    "east": 33.83206
+   }
+  },
+  {
+   "osm_ref": "way/99756107",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:street": "Safaga Rd",
+    "brand": "Swiss Inn",
+    "contact:phone": "+20 65 3465036",
+    "internet_access": "yes",
+    "name": "Swiss Inn Resort Hurghada",
+    "rooms": "401",
+    "smoking": "yes",
+    "stars": "5",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.1596,
+    "lng": 33.82831
+   },
+   "bounds": {
+    "south": 27.1583,
+    "west": 33.82541,
+    "north": 27.16089,
+    "east": 33.83122
+   }
+  },
+  {
+   "osm_ref": "way/99756110",
+   "tags": {
+    "contact:phone": "+20 65 3465400",
+    "internet_access": "wlan",
+    "name": "Steigenberger Al Dau Beach",
+    "source": "Bing",
+    "stars": "5",
+    "toilets:wheelchair": "yes",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+   },
+   "center": {
+    "lat": 27.16405,
+    "lng": 33.8258
+   },
+   "bounds": {
+    "south": 27.16173,
+    "west": 33.82337,
+    "north": 27.16637,
+    "east": 33.82824
+   }
+  },
+  {
+   "osm_ref": "way/99756112",
+   "tags": {
+    "brand": "Hilton",
+    "name": "Hilton Hurghada Resort",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.15826,
+    "lng": 33.8241
+   },
+   "bounds": {
+    "south": 27.15751,
+    "west": 33.82274,
+    "north": 27.159,
+    "east": 33.82546
+   }
+  },
+  {
+   "osm_ref": "way/99756968",
+   "tags": {
+    "brand": "SUNRISE",
+    "contact:phone": "+20 65 3465072",
+    "name": "SUNRISE Aqua Joy Resort",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.sunrise-resorts.com/aqua-joy-resort"
+   },
+   "center": {
+    "lat": 27.16711,
+    "lng": 33.82549
+   },
+   "bounds": {
+    "south": 27.16656,
+    "west": 33.82322,
+    "north": 27.16765,
+    "east": 33.82776
+   }
+  },
+  {
+   "osm_ref": "way/99756976",
+   "tags": {
+    "name": "الحمراء",
+    "name:ar": "الحمراء",
+    "name:en": "Alhambra",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.16753,
+    "lng": 33.8221
+   },
+   "bounds": {
+    "south": 27.16625,
+    "west": 33.82127,
+    "north": 27.16881,
+    "east": 33.82294
+   }
+  },
+  {
+   "osm_ref": "way/99756983",
+   "tags": {
+    "name": "Desert Inn",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17112,
+    "lng": 33.82251
+   },
+   "bounds": {
+    "south": 27.17061,
+    "west": 33.82156,
+    "north": 27.17164,
+    "east": 33.82346
+   }
+  },
+  {
+   "osm_ref": "way/99756985",
+   "tags": {
+    "name": "شاطئ السمكة",
+    "name:ar": "شاطئ السمكة",
+    "name:en": "El Samaka Beach",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.17072,
+    "lng": 33.82528
+   },
+   "bounds": {
+    "south": 27.17009,
+    "west": 33.82389,
+    "north": 27.17135,
+    "east": 33.82667
+   }
+  },
+  {
+   "osm_ref": "way/99771285",
+   "tags": {
+    "landuse": "retail",
+    "name": "La Perla",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.197,
+    "lng": 33.84007
+   },
+   "bounds": {
+    "south": 27.19663,
+    "west": 33.83969,
+    "north": 27.19737,
+    "east": 33.84045
+   }
+  },
+  {
+   "osm_ref": "way/99771286",
+   "tags": {
+    "landuse": "retail",
+    "name": "Les Rois",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.20007,
+    "lng": 33.84201
+   },
+   "bounds": {
+    "south": 27.1994,
+    "west": 33.84148,
+    "north": 27.20074,
+    "east": 33.84253
+   }
+  },
+  {
+   "osm_ref": "way/99771290",
+   "tags": {
+    "contact:phone": "+20 65 3404455",
+    "name": "Serry Beach Resort",
+    "name:ar": "منتجع سندباد بيتش",
+    "name:en": "Serry Beach Resort",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.theserry.com/en"
+   },
+   "center": {
+    "lat": 27.18688,
+    "lng": 33.8324
+   },
+   "bounds": {
+    "south": 27.18458,
+    "west": 33.83057,
+    "north": 27.18919,
+    "east": 33.83424
+   }
+  },
+  {
+   "osm_ref": "way/99771305",
+   "tags": {
+    "contact:phone": "+20 10 05383741",
+    "designation": "4",
+    "name": "Marlin Inn",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.1918,
+    "lng": 33.83569
+   },
+   "bounds": {
+    "south": 27.19091,
+    "west": 33.83463,
+    "north": 27.19268,
+    "east": 33.83675
+   }
+  },
+  {
+   "osm_ref": "way/99771306",
+   "tags": {
+    "brand": "Pickalbatros",
+    "email": "bluspa_res@pickalbatros.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Pickalbatros Blu Spa Resort",
+    "phone": "+20 65 3463310",
+    "tourism": "hotel",
+    "website": "https://www.pickalbatros.com/"
+   },
+   "center": {
+    "lat": 27.18189,
+    "lng": 33.82607
+   },
+   "bounds": {
+    "south": 27.18062,
+    "west": 33.82427,
+    "north": 27.18316,
+    "east": 33.82786
+   }
+  },
+  {
+   "osm_ref": "way/99771307",
+   "tags": {
+    "addr:city": "Hurghada",
+    "brand": "Marriott",
+    "brand:wikidata": "Q3918608",
+    "contact:phone": "+20 65 3404420",
+    "name": "Hurghada Marriott Beach Resort",
+    "rooms": "281",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.marriott.com/en-us/hotels/hrgeg-hurghada-marriott-beach-resort/overview/"
+   },
+   "center": {
+    "lat": 27.19732,
+    "lng": 33.8445
+   },
+   "bounds": {
+    "south": 27.19606,
+    "west": 33.84351,
+    "north": 27.19858,
+    "east": 33.84548
+   }
+  },
+  {
+   "osm_ref": "way/99771311",
+   "tags": {
+    "contact:phone": "+20 10 01712001",
+    "contact:website": "https://www.azurhospitality.com/",
+    "landuse": "residential",
+    "name": "منتجع جيفتون آزور",
+    "name:ar": "منتجع جيفتون آزور",
+    "name:en": "Giftun Azur Resort",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18402,
+    "lng": 33.82826
+   },
+   "bounds": {
+    "south": 27.1821,
+    "west": 33.82614,
+    "north": 27.18594,
+    "east": 33.83039
+   }
+  },
+  {
+   "osm_ref": "way/99771315",
+   "tags": {
+    "contact:phone": "+20 65 3463131",
+    "name": "Siva Grand Beach",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.18577,
+    "lng": 33.83096
+   },
+   "bounds": {
+    "south": 27.18388,
+    "west": 33.82877,
+    "north": 27.18766,
+    "east": 33.83314
+   }
+  },
+  {
+   "osm_ref": "way/99771317",
+   "tags": {
+    "name": "Tiba Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.20054,
+    "lng": 33.84111
+   },
+   "bounds": {
+    "south": 27.20005,
+    "west": 33.84079,
+    "north": 27.20104,
+    "east": 33.84143
+   }
+  },
+  {
+   "osm_ref": "way/99799877",
+   "tags": {
+    "name": "Paradiana Lagune Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21131,
+    "lng": 33.84373
+   },
+   "bounds": {
+    "south": 27.21076,
+    "west": 33.8432,
+    "north": 27.21187,
+    "east": 33.84425
+   }
+  },
+  {
+   "osm_ref": "way/99799878",
+   "tags": {
+    "name": "Seagull Beach Club",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21647,
+    "lng": 33.84057
+   },
+   "bounds": {
+    "south": 27.21546,
+    "west": 33.839,
+    "north": 27.21749,
+    "east": 33.84213
+   }
+  },
+  {
+   "osm_ref": "way/99799882",
+   "tags": {
+    "name": "Aqua Fun",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21411,
+    "lng": 33.84158
+   },
+   "bounds": {
+    "south": 27.2134,
+    "west": 33.84063,
+    "north": 27.21482,
+    "east": 33.84253
+   }
+  },
+  {
+   "osm_ref": "way/99799883",
+   "tags": {
+    "contact:phone": "+20 65 3442272",
+    "name": "Regina Resort",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21981,
+    "lng": 33.83963
+   },
+   "bounds": {
+    "south": 27.21884,
+    "west": 33.83789,
+    "north": 27.22079,
+    "east": 33.84136
+   }
+  },
+  {
+   "osm_ref": "way/99799888",
+   "tags": {
+    "contact:phone": "+20 65 3444150",
+    "name": "La Pacha Resort",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.21872,
+    "lng": 33.84008
+   },
+   "bounds": {
+    "south": 27.21805,
+    "west": 33.83817,
+    "north": 27.2194,
+    "east": 33.84199
+   }
+  },
+  {
+   "osm_ref": "way/99799889",
+   "tags": {
+    "name": "Seagull Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2158,
+    "lng": 33.84109
+   },
+   "bounds": {
+    "south": 27.2146,
+    "west": 33.83948,
+    "north": 27.217,
+    "east": 33.8427
+   }
+  },
+  {
+   "osm_ref": "way/99799891",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:country": "EG",
+    "addr:housenumber": "76",
+    "addr:postcode": "84511",
+    "addr:street": "Sheraton Road",
+    "contact:email": "safirhgh@hurghada.ie-eg.com",
+    "contact:fax": "+2065442904",
+    "contact:phone": "+2065442901",
+    "contact:website": "http://www.safirhotels.com",
+    "email": "safirhgh@hurghada.ie-eg.com",
+    "fax": "+2065442904",
+    "name": "Sea Shell",
+    "operator": "Safir Hotels",
+    "phone": "+2065442901",
+    "rooms": "141",
+    "stars": "4",
+    "tourism": "hotel",
+    "url": "http://www.booking.com/hotel/eg/sea-shell-hurghada.en.html",
+    "website": "http://www.safirhotels.com"
+   },
+   "center": {
+    "lat": 27.2009,
+    "lng": 33.85132
+   },
+   "bounds": {
+    "south": 27.20044,
+    "west": 33.85053,
+    "north": 27.20137,
+    "east": 33.85212
+   }
+  },
+  {
+   "osm_ref": "way/99799895",
+   "tags": {
+    "name": "Roma Beach Club",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2125,
+    "lng": 33.84212
+   },
+   "bounds": {
+    "south": 27.21191,
+    "west": 33.84155,
+    "north": 27.21308,
+    "east": 33.84269
+   }
+  },
+  {
+   "osm_ref": "way/99861776",
+   "tags": {
+    "air_conditioning": "yes",
+    "name": "Shams Safaga Resort",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.80072,
+    "lng": 33.94364
+   },
+   "bounds": {
+    "south": 26.79923,
+    "west": 33.94241,
+    "north": 26.80221,
+    "east": 33.94486
+   }
+  },
+  {
+   "osm_ref": "way/99861785",
+   "tags": {
+    "name": "Lotus Bay Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.79268,
+    "lng": 33.93543
+   },
+   "bounds": {
+    "south": 26.79115,
+    "west": 33.93432,
+    "north": 26.79422,
+    "east": 33.93653
+   }
+  },
+  {
+   "osm_ref": "way/99861803",
+   "tags": {
+    "internet_access": "yes",
+    "name": "Amarina Abu Soma Resort & Aquapark",
+    "phone": "002 065 326 01 00",
+    "rooms": "393",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.amarinahotels.com/amarina-abu-soma-resort"
+   },
+   "center": {
+    "lat": 26.79733,
+    "lng": 33.94128
+   },
+   "bounds": {
+    "south": 26.7956,
+    "west": 33.93984,
+    "north": 26.79906,
+    "east": 33.94271
+   }
+  },
+  {
+   "osm_ref": "way/99861808",
+   "tags": {
+    "leisure": "resort",
+    "name": "منتجع بالم رويال سوما باي",
+    "name:ar": "منتجع بالم رويال سوما باي",
+    "name:en": "Palm Royale Resort Soma Bay"
+   },
+   "center": {
+    "lat": 26.83683,
+    "lng": 33.94929
+   },
+   "bounds": {
+    "south": 26.83489,
+    "west": 33.94432,
+    "north": 26.83878,
+    "east": 33.95426
+   }
+  },
+  {
+   "osm_ref": "way/99861812",
+   "tags": {
+    "landuse": "grass",
+    "name": "Shams Prestige Abu Soma",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.80302,
+    "lng": 33.94628
+   },
+   "bounds": {
+    "south": 26.80225,
+    "west": 33.94511,
+    "north": 26.80379,
+    "east": 33.94745
+   }
+  },
+  {
+   "osm_ref": "way/99861813",
+   "tags": {
+    "check_date": "2025-12-15",
+    "leisure": "resort",
+    "name": "Eagle Paradise Abu Soma",
+    "source": "Bing"
+   },
+   "center": {
+    "lat": 26.79629,
+    "lng": 33.9399
+   },
+   "bounds": {
+    "south": 26.79463,
+    "west": 33.93813,
+    "north": 26.79794,
+    "east": 33.94167
+   }
+  },
+  {
+   "osm_ref": "way/99861820",
+   "tags": {
+    "landuse": "residential",
+    "leisure": "resort",
+    "name": "Caribbean World Resort",
+    "source": "Bing",
+    "website": "https://www.caribbeanworldresorts.com/"
+   },
+   "center": {
+    "lat": 26.83205,
+    "lng": 33.94218
+   },
+   "bounds": {
+    "south": 26.83092,
+    "west": 33.93861,
+    "north": 26.83319,
+    "east": 33.94574
+   }
+  },
+  {
+   "osm_ref": "way/99861827",
+   "tags": {
+    "leisure": "resort",
+    "name": "Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 26.79892,
+    "lng": 33.94255
+   },
+   "bounds": {
+    "south": 26.79751,
+    "west": 33.94125,
+    "north": 26.80032,
+    "east": 33.94384
+   }
+  },
+  {
+   "osm_ref": "way/99861829",
+   "tags": {
+    "landuse": "residential",
+    "name": "Robinson Club Soma Bay",
+    "source": "Bing",
+    "tourism": "hotel",
+    "wikidata": "Q64016780"
+   },
+   "center": {
+    "lat": 26.84743,
+    "lng": 33.99048
+   },
+   "bounds": {
+    "south": 26.8448,
+    "west": 33.98815,
+    "north": 26.85005,
+    "east": 33.99281
+   }
+  },
+  {
+   "osm_ref": "way/99870830",
+   "tags": {
+    "contact:phone": "+20 65 3547821",
+    "int_name": "Geisum Hotel",
+    "name": "Sand Beach Hotel",
+    "source": "Bing",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.261,
+    "lng": 33.82089
+   },
+   "bounds": {
+    "south": 27.26024,
+    "west": 33.8203,
+    "north": 27.26175,
+    "east": 33.82147
+   }
+  },
+  {
+   "osm_ref": "way/99870832",
+   "tags": {
+    "contact:phone": "+20 65 3548610",
+    "contact:website": "https://meraki-resort.com/hrg/",
+    "name": "Meraki Resort",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26122,
+    "lng": 33.81464
+   },
+   "bounds": {
+    "south": 27.26018,
+    "west": 33.81427,
+    "north": 27.26225,
+    "east": 33.815
+   }
+  },
+  {
+   "osm_ref": "way/99870835",
+   "tags": {
+    "name": "Zahbia Beach Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24338,
+    "lng": 33.84056
+   },
+   "bounds": {
+    "south": 27.24246,
+    "west": 33.83878,
+    "north": 27.2443,
+    "east": 33.84234
+   }
+  },
+  {
+   "osm_ref": "way/99870838",
+   "tags": {
+    "addr:city": "Hurgada",
+    "contact:phone": "+20 10 00780209",
+    "name": "Sunny Days Mirette Resort",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.24449,
+    "lng": 33.8403
+   },
+   "bounds": {
+    "south": 27.24347,
+    "west": 33.83874,
+    "north": 27.24551,
+    "east": 33.84185
+   }
+  },
+  {
+   "osm_ref": "way/99870840",
+   "tags": {
+    "contact:phone": "+20 65 3547816",
+    "name": "إمباير بيتش",
+    "name:en": "Empire Beach",
+    "source": "Bing",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2616,
+    "lng": 33.82059
+   },
+   "bounds": {
+    "south": 27.26057,
+    "west": 33.81976,
+    "north": 27.26263,
+    "east": 33.82143
+   }
+  },
+  {
+   "osm_ref": "way/99870842",
+   "tags": {
+    "name": "Shedwan Golden Beach Hotel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26115,
+    "lng": 33.81654
+   },
+   "bounds": {
+    "south": 27.25997,
+    "west": 33.81496,
+    "north": 27.26233,
+    "east": 33.81811
+   }
+  },
+  {
+   "osm_ref": "way/99870845",
+   "tags": {
+    "name": "Nefertiti Aqua Park Beach Resort",
+    "source": "Bing",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.27168,
+    "lng": 33.78858
+   },
+   "bounds": {
+    "south": 27.27042,
+    "west": 33.78742,
+    "north": 27.27293,
+    "east": 33.78974
+   }
+  },
+  {
+   "osm_ref": "way/99870848",
+   "tags": {
+    "contact:phone": "+20 65 3613755",
+    "contact:website": "https://www.ananea.com/ananea-hurghada/",
+    "name": "Ananea Hurghada",
+    "source": "Bing",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.25771,
+    "lng": 33.83237
+   },
+   "bounds": {
+    "south": 27.25619,
+    "west": 33.83119,
+    "north": 27.25923,
+    "east": 33.83355
+   }
+  },
+  {
+   "osm_ref": "way/99870852",
+   "tags": {
+    "contact:phone": "+20 10 22446677",
+    "landuse": "retail",
+    "name": "كازابلانكا بيتش",
+    "name:en": "Casablanca Beach",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.27369,
+    "lng": 33.78433
+   },
+   "bounds": {
+    "south": 27.273,
+    "west": 33.78363,
+    "north": 27.27438,
+    "east": 33.78504
+   }
+  },
+  {
+   "osm_ref": "way/99870853",
+   "tags": {
+    "contact:phone": "+20 65 3546692",
+    "int_name": "Sand Beach Hotel",
+    "name": "El Geisum Village",
+    "source": "Bing",
+    "stars": "2",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26081,
+    "lng": 33.82159
+   },
+   "bounds": {
+    "south": 27.25997,
+    "west": 33.82095,
+    "north": 27.26165,
+    "east": 33.82224
+   }
+  },
+  {
+   "osm_ref": "way/99870854",
+   "tags": {
+    "addr:city": "Hurghada",
+    "addr:state": "Red Sea",
+    "addr:street": "Gabal El Hareem Street",
+    "contact:facebook": "http://www.facebook.com/Hilton.Hurghada.Plaza",
+    "contact:google_plus": "https://plus.google.com/+HiltonHurghadaPlaza",
+    "email": "hurghada-plaza.info@hilton.com",
+    "name": "Hilton Hurghada Plaza",
+    "operator": "Hilton",
+    "phone": "+20 100 168 6120",
+    "rooms": "204",
+    "smoking": "yes",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www3.hilton.com/en/hotels/egypt/hilton-hurghada-plaza-HRGHITW/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6HRGHITW",
+    "wheelchair": "yes",
+    "wikidata": "Q30307361",
+    "wikimedia_commons": "Category:Hilton Hurghada Plaza"
+   },
+   "center": {
+    "lat": 27.25808,
+    "lng": 33.83057
+   },
+   "bounds": {
+    "south": 27.25623,
+    "west": 33.82838,
+    "north": 27.25994,
+    "east": 33.83276
+   }
+  },
+  {
+   "osm_ref": "way/99870856",
+   "tags": {
+    "contact:phone": "+20 10 05388592",
+    "contact:website": "https://seastarbeaurivage.com/",
+    "name": "Sea Star Beau Rivage Hotel",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.26623,
+    "lng": 33.80568
+   },
+   "bounds": {
+    "south": 27.26526,
+    "west": 33.80405,
+    "north": 27.26721,
+    "east": 33.80732
+   }
+  },
+  {
+   "osm_ref": "way/99872508",
+   "tags": {
+    "barrier": "fence",
+    "contact:phone": "+20 65 3463448",
+    "name": "Moreno Horizon Spa & Resort",
+    "source": "Bing",
+    "stars": "4",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.23646,
+    "lng": 33.84789
+   },
+   "bounds": {
+    "south": 27.2355,
+    "west": 33.84635,
+    "north": 27.23743,
+    "east": 33.84943
+   }
+  },
+  {
+   "osm_ref": "way/99885209",
+   "tags": {
+    "name": "Grand Solei Moon Valley Hotel",
+    "source": "Bing",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.2105,
+    "lng": 33.8425
+   },
+   "bounds": {
+    "south": 27.20986,
+    "west": 33.84192,
+    "north": 27.21114,
+    "east": 33.84309
+   }
+  },
+  {
+   "osm_ref": "way/99885247",
+   "tags": {
+    "contact:phone": "+20 65 3449384",
+    "name": "Sun & Sea Hotel",
+    "source": "Bing",
+    "stars": "3",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.209,
+    "lng": 33.84474
+   },
+   "bounds": {
+    "south": 27.20845,
+    "west": 33.84414,
+    "north": 27.20954,
+    "east": 33.84535
+   }
+  },
+  {
+   "osm_ref": "way/99905044",
+   "tags": {
+    "contact:phone": "+20 12 20541333",
+    "contact:website": "https://www.rewaya-resorts.com",
+    "name": "Rewaya Inn Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.31415,
+    "lng": 33.71371
+   },
+   "bounds": {
+    "south": 27.31209,
+    "west": 33.71154,
+    "north": 27.3162,
+    "east": 33.71588
+   }
+  },
+  {
+   "osm_ref": "way/99905048",
+   "tags": {
+    "contact:phone": "+20 65 3610595",
+    "contact:website": "https://www.rewaya-resorts.com",
+    "name": "Rewaya Majestic Resort",
+    "stars": "5",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.31282,
+    "lng": 33.71523
+   },
+   "bounds": {
+    "south": 27.31127,
+    "west": 33.71373,
+    "north": 27.31437,
+    "east": 33.71672
+   }
+  },
+  {
+   "osm_ref": "way/99905056",
+   "tags": {
+    "leisure": "resort",
+    "name": "Golden Beach Resort"
+   },
+   "center": {
+    "lat": 27.31184,
+    "lng": 33.71813
+   },
+   "bounds": {
+    "south": 27.30943,
+    "west": 33.71558,
+    "north": 27.31424,
+    "east": 33.72068
+   }
+  },
+  {
+   "osm_ref": "way/99906533",
+   "tags": {
+    "contact:phone": "+20 65 3500079",
+    "name": "Youth Hostel",
+    "tourism": "hotel"
+   },
+   "center": {
+    "lat": 27.28472,
+    "lng": 33.76882
+   },
+   "bounds": {
+    "south": 27.28402,
+    "west": 33.7681,
+    "north": 27.28542,
+    "east": 33.76955
+   }
+  },
+  {
+   "osm_ref": "way/99906552",
+   "tags": {
+    "leisure": "resort",
+    "name": "Youth Hostel",
+    "source": "Bing"
+   },
+   "center": {
+    "lat": 27.28622,
+    "lng": 33.76734
+   },
+   "bounds": {
+    "south": 27.28543,
+    "west": 33.76647,
+    "north": 27.28701,
+    "east": 33.7682
+   }
+  }
+ ]
+}
