@@ -4,13 +4,13 @@ _2026-12-07 · data version in `src/data/meta.json` · automated checks re-run o
 
 ## Verdict
 
-**The app is complete and safe to show, but the data is not finished.** Infrastructure, validation and dashboard pass their gates. The research gate does **not**: 10 of 100 resorts are researched and none is complete. Everything unresearched shows "Unknown" / "Not yet researched" instead of guesses.
+**The app is complete and safe to show, but the data is broad and shallow.** Infrastructure, validation and dashboard pass their gates. The research gate does **not**: 89 of 100 resorts have research records, but none is complete, 83 % of facts are level C (estimates) and 94 % of guest points rest on one source. Everything missing shows "Unknown" / "Not yet researched" instead of guesses.
 
 ## Gate results
 
 | Check | Target | Result | Status |
 |---|---|---|---|
-| Unit tests (pipeline, validator, freshness, Google matching, selection) | all pass | 34/34 | ✅ |
+| Unit tests (pipeline, validator, freshness, Google matching, selection) | all pass | 42/42 | ✅ |
 | UI + PWA tests, iPhone profile, also under the `/Hurghada_Resorts_v1/` base path | all pass | 20/20 | ✅ |
 | Validator catches broken records | 100 % | 15/15 deliberately broken records rejected | ✅ |
 | No horizontal scroll (list, filters, detail, about) | none | verified in tests | ✅ |
@@ -18,30 +18,31 @@ _2026-12-07 · data version in `src/data/meta.json` · automated checks re-run o
 | First load, production build | ≤ 3 s on 4G | 1.0 s (9 Mbit/s, 170 ms) · 2.0 s (slow 4G 1.6 Mbit/s, 150 ms) | ✅ |
 | Bundle | – | 762 kB JS (221 kB gzipped) | ℹ️ |
 | Coverage P1 fields | ≥ 95 % | see below | ❌ |
-| Upsides + downsides ≥ 3 each | ≥ 95 % of resorts | 4 of 100 | ❌ |
+| Upsides + downsides ≥ 3 each | ≥ 95 % of resorts | 24 of 100 | ❌ |
 | Random audit of 10 resorts against a second source | ≥ 95 % agreement | **not done** | ❌ |
 | Real iPhone test | pass | **not done** (needs your device) | ⏳ |
 | Colour contrast, VoiceOver walk-through | no blockers | **not done** (only automated name check) | ⏳ |
 
-## Coverage (from `COVERAGE.md`)
+## Coverage (from `COVERAGE.md`, 89 of 100 researched)
 
 | Field | Filled | Verified (A/B) |
 |---|---:|---:|
-| Board | 30 % | 3 % |
+| Board | 61 % | 8 % |
 | Price tier | 26 % | 0 % |
-| Beach type | 26 % | 3 % |
-| Guest type | 26 % | 6 % |
-| Dining counts + all-inclusive | 9 % | 1 % |
-| Upsides ≥ 3 / Downsides ≥ 3 | 6 % / 4 % | – |
-| Year built | 3 % | 1 % |
-| Last renovation | 0 % | 0 % |
+| Beach type | 28 % | 3 % |
+| Guest type | 27 % | 6 % |
+| Dining counts + all-inclusive | 64 % | 4 % |
+| Upsides ≥ 3 / Downsides ≥ 3 | 52 % / 30 % | – |
+| Year built | 14 % | 2 % |
+| Last renovation | 7 % | 0 % |
+| Rooms / Kids' club / Aqua park | 64 % / 38 % / 31 % | – |
 | Tripadvisor / HolidayCheck | 0 % | 0 % |
-| Google rating | 0 % until the workflow is run | – |
+| Google rating | 0 % (key works; daily quota used up, see finding 10) | – |
 | Distances, stars | 100 %, 67 % | – |
 
 ## Findings
 
-1. **Research is far from the P1 targets.** At ≈ 9k tokens per resort the remaining 90 resorts are a large effort; the tracker lists the method.
+1. **Research is wide but shallow.** 89 of 100 resorts have records, mostly from one or two searches each. Level C is 276 of 334 facts; no value is verified (level A).
 2. **Evidence is weak.** No level A values; most review points rest on one source. Both are visible in the app (badges, "1×").
 3. **Search-only access:** Tripadvisor and HolidayCheck cannot be read, so their ratings are absent. Only Google (API) can fill the score.
 4. **Google ratings are not persisted.** A normal merge republishes without them; re-run the workflow after merges until a storage decision is made.
@@ -57,3 +58,5 @@ _2026-12-07 · data version in `src/data/meta.json` · automated checks re-run o
 2. Continue research batches by `overall_rank` (see `RESEARCH_TRACKER.md`), re-checking critical values against a different website.
 3. Do the real-iPhone and VoiceOver checks.
 4. Decide on legal notice, languages and Google/Tripadvisor terms before a public launch.
+10. **Google quota.** The key now works (test returned HTTP 200) and the first fetch matched 80 of 100 resorts, but it exposed matching faults (a spa matched to a hotel, one place given to two resorts, 8+ false rejections). The matching rule was fixed (lodging type, same-name up to 600 m, one place per resort), but the corrected run failed with HTTP 429 *daily quota exceeded*, so the corrected matching has not yet run against real Google data and the live site shows no Google ratings. Raise the daily Text Search quota (≥ 300) or wait for the reset, then re-run the refresh.
+11. **Batch 03 was not independently re-checked** (see `RESEARCH_TRACKER.md`).
