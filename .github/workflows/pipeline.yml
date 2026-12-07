@@ -64,7 +64,9 @@ jobs:
         timeout-minutes: 10
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
-          TRIPADVISOR_API_KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
+          # TRIPADVISOR_API_KEY is deliberately NOT passed here: this step does not use the shared call ledger
+          # (branch `ta-ledger`), so it could spend Tripadvisor calls the 300-per-week budget never sees.
+          # Tripadvisor runs go through "Test Tripadvisor key" (one resort) until a ledger-aware run is added.
           RECHECK: ${{ inputs.recheck }}
           ONLY: ${{ inputs.only }}
         run: npm run data && npm run ratings
