@@ -20,7 +20,7 @@ import { computeCompositeScore } from '../src/scoring.js';
 import { validate } from './lib/validate.mjs';
 import { distancesFor, isDone, validateRecord } from './lib/research.mjs';
 import { sharesDistinctiveWord } from './lib/names.mjs';
-import { RULES, loadSnapshot, selectResorts } from './select_resorts.mjs';
+import { RULES, loadSnapshot, selectResorts, zoneFor } from './select_resorts.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rel = (p) => path.join(ROOT, p);
@@ -52,10 +52,19 @@ const nearbyCurated = (resort, used) => curated
 
 // ---- build
 const snapshot = loadSnapshot();
-const { selected, steps, zoneCandidates } = selectResorts(snapshot);
+const { selected, steps, zoneCandidates, all } = selectResorts(snapshot);
 const selectedByRef = new Map(selected.map((s) => [s.osm_ref, s]));
-const missing = pinned.filter((p) => !selectedByRef.has(p.osm_ref));
-if (missing.length) problems.push(`pinned resorts no longer selected by the rules (remove from pinned.json only with approval): ${missing.map((m) => `${m.id} ${m.name}`).join('; ')}`);
+// Frozen list: a pinned resort that no longer passes the rules is KEPT and flagged for review.
+// Only a resort that vanished from the OSM snapshot entirely needs a manual decision.
+const allByRef = new Map(all.map((h) => [h.osm_ref, h]));
+const keptPinned = [];
+for (const p of pinned.filter((x) => !selectedByRef.has(x.osm_ref))) {
+  const h = allByRef.get(p.osm_ref);
+  if (!h) { problems.push(`pinned resort ${p.id} ${p.name} (${p.osm_ref}) is no longer in the OSM snapshot: decide whether to remove it from pinned.json`); continue; }
+  selectedByRef.set(p.osm_ref, { ...h, name: h.name ?? p.name, zone: zoneFor(h.center.lat), zoneRank: null, overallRank: null, selectedBy: 'pinned' });
+  zoneCandidates[zoneFor(h.center.lat)] ??= 1;
+  keptPinned.push(`${p.id} ${p.name}`);
+}
 const newCandidates = selected.filter((s) => !pinned.some((p) => p.osm_ref === s.osm_ref));
 
 const used = new Set();
@@ -247,7 +256,13 @@ ${Object.entries(byZone).map(([zone, list]) => `### ${zone} — ${list.length} o
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
-${[...list].sort((a, b) => a.selection.zone_rank - b.selection.zone_rank).map((r) => `| ${r.selection.zone_rank} | ${r.selection.overall_rank} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${r.selection.selected_by === 'area_minimum' ? 'area minimum' : 'size overall'} |`).join('\n')}`).join('\n\n')}
+${[...list].sort((a, b) => (a.selection.zone_rank ?? 999) - (b.selection.zone_rank ?? 999)).map((r) => `| ${r.selection.zone_rank ?? '–'} | ${r.selection.overall_rank ?? '–'} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${{ area_minimum: 'area minimum', overall_size: 'size overall', pinned: 'pinned (review)' }[r.selection.selected_by]} |`).join('\n')}`).join('\n\n')}
+
+## Pinned but no longer matching the rules — ${keptPinned.length}
+
+Kept because the list is frozen; review whether they should stay.
+
+${keptPinned.length ? keptPinned.map((k) => `- ${k}`).join('\n') : 'None.'}
 
 ## New candidates (qualify by the rules, not pinned) — ${newCandidates.length}
 
@@ -282,4 +297,5 @@ ${warnings.map((w) => `- ${w}`).join('\n') || 'None.'}
 `);
 
 console.log(`✓ ${n} resorts · v${meta.data_version} · researched ${researched.length} (complete ${done.length}) · warnings ${warnings.length}`);
+if (keptPinned.length) console.log(`  ⚠ ${keptPinned.length} pinned resort(s) no longer match the rules and were kept: ${keptPinned.join('; ')}`);
 if (newCandidates.length) console.log(`  ${newCandidates.length} new candidate(s) qualify but are not pinned (see SELECTION.md)`);
