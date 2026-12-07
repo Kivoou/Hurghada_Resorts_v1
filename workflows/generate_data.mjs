@@ -3,8 +3,7 @@
  * Deterministic mock-data generator for Hurghada resorts.
  *
  * - Seeded PRNG (mulberry32) → identical output on every run (stable tests & diffs).
- * - Composite score = Bayesian-shrunk, review-volume-weighted blend of the three
- *   platforms, each normalised to 0..1 on its own scale.
+ * - Composite score comes from src/scoring.js (shared with the UI).
  * - Every record is validated against schema/resort.schema.json before writing;
  *   any violation aborts with exit code 1.
  *
@@ -13,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { computeCompositeScore } from '../src/scoring.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SCHEMA_PATH = path.join(ROOT, 'schema/resort.schema.json');
@@ -66,31 +66,6 @@ const FOOD_BY_TIER = {
   3: ['All Inclusive', 'Ultra All Inclusive', 'Half Board'],
   4: ['Ultra All Inclusive', 'Half Board', 'Bed & Breakfast'],
 };
-
-// ------------------------------------------------------------ composite score
-const PRIOR_MEAN = 0.72;   // platform-agnostic expected quality (0..1)
-const PRIOR_WEIGHT = 250;  // pseudo-reviews pulling small samples toward the prior
-
-/** Bayesian shrinkage of a 0..1 rating with n reviews. */
-const shrink = (normalised, count) =>
-  (count * normalised + PRIOR_WEIGHT * PRIOR_MEAN) / (count + PRIOR_WEIGHT);
-
-/** Weighted by log review volume so one huge platform can't fully dominate. */
-function computeCompositeScore(resort) {
-  const sources = [
-    { norm: (resort.google_rating - 1) / 4, count: resort.google_count },
-    { norm: (resort.hc_rating - 1) / 5,     count: resort.hc_count },
-    { norm: (resort.ta_rating - 1) / 4,     count: resort.ta_count },
-  ];
-  let weightedSum = 0;
-  let weightTotal = 0;
-  for (const { norm, count } of sources) {
-    const weight = Math.log10(count + 10);
-    weightedSum += shrink(norm, count) * weight;
-    weightTotal += weight;
-  }
-  return round(clamp((weightedSum / weightTotal) * 100, 0, 100), 1);
-}
 
 // --------------------------------------------------------------- generation
 function buildGuestProfile(beachType, priceTier) {

@@ -1,9 +1,6 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
 
-// Leaflet raster tile hosts — aborted so tests are deterministic & offline-safe.
-const TILE_PATTERN = /(tile\.openstreetmap\.org|basemaps\.cartocdn\.com|tile\.opentopomap\.org|arcgisonline\.com)/;
-
 export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
@@ -29,10 +26,3 @@ export default defineConfig({
   },
 });
 
-/**
- * Shared fixture hook: call in each spec's beforeEach to abort tile traffic.
- * @param {import('@playwright/test').Page} page
- */
-export async function blockMapTiles(page) {
-  await page.route(TILE_PATTERN, (route) => route.abort());
-}

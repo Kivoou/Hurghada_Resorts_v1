@@ -1,122 +1,43 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { AnimatePresence, LayoutGroup, MotionConfig } from 'framer-motion';
+import { MapPanel } from './components/MapPanel';
+import { DynamicIsland } from './components/DynamicIsland';
+import { ListHeader } from './components/ListHeader';
+import { ResortList } from './components/ResortList';
+import { ResortDetail } from './components/ResortDetail';
+import { useFilterStore } from './store/useFilterStore';
+import { SPRING } from './lib/constants';
 
-function App() {
-  const [count, setCount] = useState(0)
+/**
+ * Layout: sticky map (40dvh) + virtualised list sheet (60dvh).
+ * Overlays (island, detail) live at the root so shared `layoutId` morphs are
+ * never clipped by react-window's scroll container.
+ */
+export default function App() {
+  const selectedId = useFilterStore((s) => s.selectedId);
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <MotionConfig reducedMotion="user" transition={SPRING}>
+      <LayoutGroup>
+        <div className="flex h-[100dvh] w-full flex-col overflow-hidden">
+          {/* +1.5rem compensates for the sheet's -mt-6 overlap → 40/60 split */}
+          <section aria-label="Resort map" className="sticky top-0 z-0 h-[calc(40dvh+1.5rem)] shrink-0 [touch-action:pan-y]">
+            <MapPanel />
+          </section>
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+          <main className="relative z-10 -mt-6 flex min-h-0 flex-1 flex-col rounded-t-[28px] bg-[#f4f1ec] pb-safe shadow-[0_-10px_30px_-12px_rgba(0,0,0,0.18)] dark:bg-black">
+            <ListHeader />
+            <div className="min-h-0 flex-1">
+              <ResortList />
+            </div>
+          </main>
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <DynamicIsland />
+
+        <AnimatePresence>
+          {selectedId && <ResortDetail key={selectedId} resortId={selectedId} />}
+        </AnimatePresence>
+      </LayoutGroup>
+    </MotionConfig>
+  );
 }
-
-export default App
