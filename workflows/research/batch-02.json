@@ -2,70 +2,310 @@
   "relation/19894180": {
     "checked_at": "2026-12-07",
     "facts": {
-      "board": { "v": "All Inclusive", "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"], "note": "single listing" },
-      "dining": { "v": { "restaurants": { "n": 4, "ai": "included" } }, "lvl": "X", "alt": [{ "restaurants": { "n": 8 } }], "src": ["https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/", "https://www.hotels.com/ho220701/long-beach-resort-hurghada-egypt/"], "note": "Oyster: 4 restaurants; Hotels.com: 8. Also 3 beach bars per Hotels.com" }
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"
+        ],
+        "note": "single listing"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "included"
+          }
+        },
+        "lvl": "X",
+        "alt": [
+          {
+            "restaurants": {
+              "n": 8
+            }
+          }
+        ],
+        "src": [
+          "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/",
+          "https://www.hotels.com/ho220701/long-beach-resort-hurghada-egypt/"
+        ],
+        "note": "Oyster: 4 restaurants; Hotels.com: 8. Also 3 beach bars per Hotels.com"
+      }
     },
     "upsides": [
-      { "t": "Large private beach with plenty of loungers", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"] },
-      { "t": "Rooms have balconies with garden or sea views", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"] }
+      {
+        "t": "Large private beach with plenty of loungers",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"
+        ]
+      },
+      {
+        "t": "Rooms have balconies with garden or sea views",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"
+        ]
+      }
     ],
     "downsides": [
-      { "t": "Interiors and some rooms look dated", "n": 1, "src": ["https://www.oyster.com/it/egypt/hotels/hilton-hurghada-long-beach-resort/"] },
-      { "t": "Isolated: 30+ minutes from Hurghada city", "n": 1, "src": ["https://www.hotels.com/ho3508624704"] }
+      {
+        "t": "Interiors and some rooms look dated",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/it/egypt/hotels/hilton-hurghada-long-beach-resort/"
+        ]
+      },
+      {
+        "t": "Isolated: 30+ minutes from Hurghada city",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3508624704"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/754598079": {
     "checked_at": "2026-12-07",
     "facts": {
-      "aqua_park": { "v": true, "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"], "note": "six slides and a toddler pool" },
-      "spa": { "v": true, "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"] },
-      "gym": { "v": true, "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"] },
-      "dining": { "v": { "restaurants": { "n": 5, "ai": "n/a" }, "bars": { "n": 10, "ai": "n/a" } }, "lvl": "C", "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"], "note": "à la carte venues need booking 24 h ahead; supervised kids activities and babysitting, but no separate kids club found" }
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ],
+        "note": "six slides and a toddler pool"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ]
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 5,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 10,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ],
+        "note": "à la carte venues need booking 24 h ahead; supervised kids activities and babysitting, but no separate kids club found"
+      }
     },
     "upsides": [
-      { "t": "Pools and beach strongly praised", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d582755"] },
-      { "t": "Spacious, clean rooms", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d582755"] },
-      { "t": "Aqua park with slides and toddler pool", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"] }
+      {
+        "t": "Pools and beach strongly praised",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d582755"
+        ]
+      },
+      {
+        "t": "Spacious, clean rooms",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d582755"
+        ]
+      },
+      {
+        "t": "Aqua park with slides and toddler pool",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ]
+      }
     ],
     "downsides": [
-      { "t": "Basic room amenities and tiny showers", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"] },
-      { "t": "À la carte tables must be booked a day ahead", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"] },
-      { "t": "In-room Wi-Fi is spotty", "n": 1, "src": ["https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"] },
-      { "t": "Can feel crowded depending on season", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d582755"] }
+      {
+        "t": "Basic room amenities and tiny showers",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ]
+      },
+      {
+        "t": "À la carte tables must be booked a day ahead",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ]
+      },
+      {
+        "t": "In-room Wi-Fi is spotty",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
+        ]
+      },
+      {
+        "t": "Can feel crowded depending on season",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d582755"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/171247656": {
     "checked_at": "2026-12-07",
     "facts": {
-      "year_built": { "v": 2009, "lvl": "C", "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"], "note": "single listing" },
-      "board": { "v": "All Inclusive", "lvl": "C", "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"], "note": "listing title; Expedia-group sites share one feed" },
-      "dining": { "v": { "buffet": { "n": 2, "ai": "included" }, "a_la_carte": { "n": 7, "ai": "limited" } }, "lvl": "C", "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/", "https://www.expedia.com/es/Hurghada-Hoteles-Jaz-Aquamarine-Resort-All-Inclusive.h3032478.Informacion-Hotel"], "note": "9 venues = 2 buffet + 7 à la carte; Sea Food, Steak House and Teppanyaki cost extra" },
-      "kids_club": { "v": true, "lvl": "C", "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"] },
-      "aqua_park": { "v": true, "lvl": "B", "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/", "https://www.tripadvisor.com/Hotel_Review-d1557730"], "note": "8 kids' and 14 adult slides; min. 1.2 m and 10 years" }
+      "year_built": {
+        "v": 2009,
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
+        ],
+        "note": "single listing"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
+        ],
+        "note": "listing title; Expedia-group sites share one feed"
+      },
+      "dining": {
+        "v": {
+          "buffet": {
+            "n": 2,
+            "ai": "included"
+          },
+          "a_la_carte": {
+            "n": 7,
+            "ai": "limited"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/",
+          "https://www.expedia.com/es/Hurghada-Hoteles-Jaz-Aquamarine-Resort-All-Inclusive.h3032478.Informacion-Hotel"
+        ],
+        "note": "9 venues = 2 buffet + 7 à la carte; Sea Food, Steak House and Teppanyaki cost extra"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/",
+          "https://www.tripadvisor.com/Hotel_Review-d1557730"
+        ],
+        "note": "8 kids' and 14 adult slides; min. 1.2 m and 10 years"
+      }
     },
     "upsides": [
-      { "t": "Kids love the slides; family-friendly", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d1557730"] },
-      { "t": "Staff praised", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d1557730"] },
-      { "t": "Clean, well maintained, delicious food", "n": 1, "src": ["https://www.tripadvisor.com/Hotel_Review-d1557730"] }
+      {
+        "t": "Kids love the slides; family-friendly",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1557730"
+        ]
+      },
+      {
+        "t": "Staff praised",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1557730"
+        ]
+      },
+      {
+        "t": "Clean, well maintained, delicious food",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1557730"
+        ]
+      }
     ],
     "downsides": [
-      { "t": "Seafood, steakhouse and teppanyaki cost extra", "n": 1, "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"] },
-      { "t": "Water park limited to children over 1.2 m and 10 years", "n": 1, "src": ["https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"] }
+      {
+        "t": "Seafood, steakhouse and teppanyaki cost extra",
+        "n": 1,
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
+        ]
+      },
+      {
+        "t": "Water park limited to children over 1.2 m and 10 years",
+        "n": 1,
+        "src": [
+          "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
+        ]
+      }
     ],
     "period": "undated (current listings)"
   },
   "way/99751804": {
     "checked_at": "2026-12-07",
     "facts": {
-      "board": { "v": "All Inclusive", "lvl": "C", "src": ["https://www.hotels.com/ho3579778304/"], "note": "another listing disputes free breakfast" },
-      "dining": { "v": { "restaurants": { "n": 4, "ai": "included" } }, "lvl": "C", "src": ["https://www.hotels.com/ho3579778304/"], "note": "15 outdoor pools; water park access included per Expedia listing" },
-      "aqua_park": { "v": true, "lvl": "C", "src": ["https://www.expedia.com/es/Makadi-Bay-Hoteles-Albatros-Makadi-Resort.h111836822.Informacion-Hotel"] }
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3579778304/"
+        ],
+        "note": "another listing disputes free breakfast"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "included"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho3579778304/"
+        ],
+        "note": "15 outdoor pools; water park access included per Expedia listing"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/es/Makadi-Bay-Hoteles-Albatros-Makadi-Resort.h111836822.Informacion-Hotel"
+        ]
+      }
     },
     "upsides": [
-      { "t": "Very high cleanliness scores", "n": 1, "src": ["https://www.hotels.com/ho3579778304/"] },
-      { "t": "Every room has a balcony", "n": 1, "src": ["https://www.hotels.com/ho3579778304/"] }
+      {
+        "t": "Very high cleanliness scores",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3579778304/"
+        ]
+      },
+      {
+        "t": "Every room has a balcony",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho3579778304/"
+        ]
+      }
     ],
     "downsides": [],
     "period": "undated (current listings)"
@@ -74,12 +314,37 @@
     "checked_at": "2026-12-07",
     "facts": {},
     "upsides": [
-      { "t": "Helpful, cheerful staff and quick room service", "n": 2, "src": ["https://www.kayak.com/Hurghada-Hotels-Tropitel-Sahl-Hasheesh.506164.ksp", "https://r.pl/hurghada-wczasy/tropitel-sahl-hasheesh/opinie?strona=6"] }
+      {
+        "t": "Helpful, cheerful staff and quick room service",
+        "n": 2,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Tropitel-Sahl-Hasheesh.506164.ksp",
+          "https://r.pl/hurghada-wczasy/tropitel-sahl-hasheesh/opinie?strona=6"
+        ]
+      }
     ],
     "downsides": [
-      { "t": "Beach not good", "n": 1, "src": ["https://www.kayak.com/Hurghada-Hotels-Tropitel-Sahl-Hasheesh.506164.ksp"] },
-      { "t": "Food seen as weak", "n": 1, "src": ["https://r.pl/hurghada-wczasy/tropitel-sahl-hasheesh/opinie?strona=6"] },
-      { "t": "Generic room decor", "n": 1, "src": ["https://www.oyster.com/it/egypt/hotels/tropitel-sahl-hasheesh/"] }
+      {
+        "t": "Beach not good",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Tropitel-Sahl-Hasheesh.506164.ksp"
+        ]
+      },
+      {
+        "t": "Food seen as weak",
+        "n": 1,
+        "src": [
+          "https://r.pl/hurghada-wczasy/tropitel-sahl-hasheesh/opinie?strona=6"
+        ]
+      },
+      {
+        "t": "Generic room decor",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/it/egypt/hotels/tropitel-sahl-hasheesh/"
+        ]
+      }
     ],
     "period": "2025-2026 (aggregators)"
   }

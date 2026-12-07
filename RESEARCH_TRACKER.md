@@ -11,10 +11,17 @@ Generated numbers live in `COVERAGE.md`. This file is the human log.
 
 | 03 a–i | 2026-12-07 | 79 more resorts, in nine parallel groups of ten (one agent each, 1–2 searches per resort) | Four agents (A, E, H, I) hit a usage limit but had already saved their records; their files were validated and completed by hand (two conflict records got their `alt` values). No second-source re-check was done on batch 03 |
 
-## Not researched (11)
+## Not researched (7)
 
-Selena Bay Beach Resort, Nefertiti Aqua Park Beach Resort, Shedwan Golden Beach Hotel, Zahbia Beach Resort, Old Vic Village Hotel, The Grand Hotel, Gravity Hotel & Aqua Park, Golden 5 City, The Makadi Palace, Makadi Palace Family Star, Jaz Soma Bay.
-Reason in each case: search results mixed the hotel with sister or similarly named properties, or returned nothing for it. These need a search by exact official name or a Google Place check.
+Selena Bay Beach Resort, Nefertiti Aqua Park Beach Resort, Shedwan Golden Beach Hotel, Zahbia Beach Resort, Old Vic Village Hotel, The Grand Hotel, Golden 5 City.
+A second attempt (batch 04) found nothing safe for them: results mix each hotel with differently named neighbours or sister properties, or return no listing at all (Old Vic Village). A Nefertiti record was written from "Bella Rose Nefertiti" listings but **removed**: the name link was inferred, not shown. These need a source that ties the hotel to its address (e.g. a Google Place check after the quota resets, or the hotel's own page).
+
+## Batch 04 (skipped resorts) and second-source audit
+
+- Batch 04 recorded 4 of the 11 skipped resorts: Gravity Hotel & Aqua Park (aqua park only; formerly Samra Bay), The Makadi Palace (separate hotel from Family Star per Red Sea Hotels), Makadi Palace Family Star (board and aqua park; name match slightly loose), Jaz Soma Bay (listed as JAZ Soma Beach, formerly Solymar).
+- **Second-source audit** of 10 resorts, 36 facts (board, dining, kids' club, aqua park, minimum age, rooms), re-searched at providers other than the original: **13 agree, 0 disagree, 23 unclear.** "Unclear" mostly means only Expedia-family pages turned up. 8 agreeing facts were upgraded from level C to B. Two board agreements (Sunny Days, Arabella Azur) rest on page titles only.
+- The audit found no contradiction, but it also could not confirm most facts, so it does not demonstrate the 95 % agreement target.
+- Price tier is now **estimated from OSM stars** (3★→€, 4★→€€, 5★→€€€) for resorts without a sourced value: level C, shown as "est.".
 
 ## Quality of batch 03 (measured)
 

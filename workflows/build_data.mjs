@@ -18,7 +18,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { computeCompositeScore } from '../src/scoring.js';
 import { validate } from './lib/validate.mjs';
-import { distancesFor, isDone, validateRecord } from './lib/research.mjs';
+import { distancesFor, estimatePriceTier, isDone, validateRecord } from './lib/research.mjs';
 import { sharesDistinctiveWord } from './lib/names.mjs';
 import { RULES, loadSnapshot, normaliseName, selectResorts, zoneFor } from './select_resorts.mjs';
 
@@ -142,6 +142,8 @@ const resorts = pinned.flatMap((p) => {
   const record = research[p.osm_ref] ?? null;
   const facts = record?.facts ?? {};
   const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
+  // No sourced price tier: estimate from OSM stars (level C = shown as "est.", never in a score).
+  if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'C' };
   const levels = Object.fromEntries(TAG_KEYS.map((k) => [k, t[k].lvl]));
   const known = TAG_KEYS.filter((k) => t[k].lvl);
   const verified = known.filter((k) => ['A', 'B'].includes(t[k].lvl));

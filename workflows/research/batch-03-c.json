@@ -120,15 +120,21 @@
         "lvl": "C",
         "src": [
           "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
+          "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/",
+          "https://www.tripadvisor.com/Hotel_Review-d652945",
+          "https://www.lastminute.com/hotels/egypt/hurghada/arabella-azur-resort-all-inclusive_hid-396265"
         ],
-        "note": "listing name says all inclusive"
+        "note": "listing name says all inclusive",
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -142,7 +148,9 @@
           "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort",
           "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
         ],
-        "note": "Booking.com names only one grill restaurant; bar counts differ"
+        "note": "Booking.com names only one grill restaurant; bar counts differ",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,

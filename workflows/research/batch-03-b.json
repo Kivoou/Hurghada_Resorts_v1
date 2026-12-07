@@ -73,10 +73,14 @@
       },
       "rooms": {
         "v": 459,
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://www.hotels.com/ho3585542496/"
-        ]
+          "https://www.hotels.com/ho3585542496/",
+          "https://joinup.md/media/2022/10/9.1-ALO-Factsheet-February-2025-2.pdf",
+          "https://1atravel.rs/putovanje/caesar-palace-hotel-aqua-park-ex-mirage-aqua/fact-sheet-2025-86"
+        ],
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -84,7 +88,9 @@
         "src": [
           "https://www.hotels.com/ho3585542496/"
         ],
-        "note": "some rate plans all-inclusive"
+        "note": "some rate plans all-inclusive",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -106,22 +112,29 @@
           "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort",
           "https://www.hotels.com/ho3585542496/"
         ],
-        "note": "easyJet: buffet plus 3 a la carte (Italian, Asian, Egyptian) and snack bar; hotels.com says 3 restaurants and 3 bars"
+        "note": "easyJet: buffet plus 3 a la carte (Italian, Asian, Egyptian) and snack bar; hotels.com says 3 restaurants and 3 bars",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://www.hotels.com/ho3585542496/"
+          "https://www.hotels.com/ho3585542496/",
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort"
         ],
-        "note": "complimentary children's club per listing"
+        "note": "complimentary children's club per listing",
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -518,14 +531,19 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
-        "lvl": "C",
+        "lvl": "B",
         "src": [
-          "https://in.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-all-inclusive-hurghada-egypt/"
-        ]
+          "https://in.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-all-inclusive-hurghada-egypt/",
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-el-palacio-resort-spa-all-inclusive-100790/"
+        ],
+        "audit": "agree",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -538,7 +556,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
         ],
-        "note": "one source says 4 restaurants; bar count differs between sources"
+        "note": "one source says 4 restaurants; bar count differs between sources",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,

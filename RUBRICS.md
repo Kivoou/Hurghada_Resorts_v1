@@ -19,7 +19,7 @@ How values are defined, sourced and checked. The validator (`npm run research:ch
 | Field | Definition | Range |
 |---|---|---|
 | `board` | Main board plan | All Inclusive · Ultra All Inclusive · Half Board · Full Board · Bed & Breakfast |
-| `price_tier` | 1–4 from stars, brand positioning and tour-operator category (no live prices) | 1–4 |
+| `price_tier` | 1–4 from stars, brand positioning and tour-operator category (no live prices). **When no source exists it is estimated from OSM stars (3★→1, 4★→2, 5★→3, level C "est."); tier 4 needs a source** | 1–4 |
 | `beach_type` | sandy · house_reef (reef reachable from the beach) · lagoon · pontoon (jetty to reef) · mixed | enum |
 | `sea_entry` | sand · partly_coral · reef_plateau (water shoes advised) | enum |
 | `guest_profile` | family (kids' club or kids' pool or family-marketed), couples, adults_only, divers, kitesurfers, budget | set |

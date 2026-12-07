@@ -5,13 +5,17 @@
       "year_built": {
         "v": 2025,
         "lvl": "C",
-        "src": ["https://ca.trip.com/hotels/el-gouna-hotel-detail-103702264/doubletree-by-hilton-mangroovy-el-gouna-resort/"],
+        "src": [
+          "https://ca.trip.com/hotels/el-gouna-hotel-detail-103702264/doubletree-by-hilton-mangroovy-el-gouna-resort/"
+        ],
         "note": "single listing; official page calls it newly built"
       },
       "rooms": {
         "v": 381,
         "lvl": "C",
-        "src": ["https://www.thehotelguru.com/en-us/hotel/doubletree-by-hilton-mangroovy-el-gouna-resort-el-gouna"],
+        "src": [
+          "https://www.thehotelguru.com/en-us/hotel/doubletree-by-hilton-mangroovy-el-gouna-resort-el-gouna"
+        ],
         "note": "approximate, single listing"
       },
       "kids_club": {
@@ -24,10 +28,15 @@
       },
       "dining": {
         "v": {
-          "bars": { "n": 4, "ai": "n/a" }
+          "bars": {
+            "n": 4,
+            "ai": "n/a"
+          }
         },
         "lvl": "C",
-        "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/doubletree-by-hilton-mangroovy-el-gouna-resort"],
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/doubletree-by-hilton-mangroovy-el-gouna-resort"
+        ],
         "note": "easyJet: buffet plus a la carte restaurant and 4 bars (some extra charges); Hilton dining page describes a single restaurant, so restaurant count left out"
       }
     },
@@ -35,17 +44,23 @@
       {
         "t": "Guests praise attentive service",
         "n": 1,
-        "src": ["https://www.expedia.ie/El-Gouna-Hotels-Doubletree-By-Hilton-Mangroovy-El-Gouna-Resort.h104495496.Hotel-Reviews"]
+        "src": [
+          "https://www.expedia.ie/El-Gouna-Hotels-Doubletree-By-Hilton-Mangroovy-El-Gouna-Resort.h104495496.Hotel-Reviews"
+        ]
       },
       {
         "t": "Spacious rooms with comfortable beds",
         "n": 1,
-        "src": ["https://www.expedia.ie/El-Gouna-Hotels-Doubletree-By-Hilton-Mangroovy-El-Gouna-Resort.h104495496.Hotel-Reviews"]
+        "src": [
+          "https://www.expedia.ie/El-Gouna-Hotels-Doubletree-By-Hilton-Mangroovy-El-Gouna-Resort.h104495496.Hotel-Reviews"
+        ]
       },
       {
         "t": "Buffet breakfast and pool bar liked",
         "n": 1,
-        "src": ["https://www.expedia.com/Doubletree-By-Hilton-Mangroovy-El-Gouna-Resort.h104495496.Hotel-Information"]
+        "src": [
+          "https://www.expedia.com/Doubletree-By-Hilton-Mangroovy-El-Gouna-Resort.h104495496.Hotel-Information"
+        ]
       }
     ],
     "downsides": [],
@@ -57,13 +72,17 @@
       "year_built": {
         "v": 2004,
         "lvl": "C",
-        "src": ["https://www.elgouna.com/hotels/the-three-corners-ocean-view-hotel"],
+        "src": [
+          "https://www.elgouna.com/hotels/the-three-corners-ocean-view-hotel"
+        ],
         "note": "one source states opened 2004"
       },
       "renovation": {
         "v": 2022,
         "lvl": "X",
-        "alt": [2023],
+        "alt": [
+          2023
+        ],
         "src": [
           "https://www.elgouna.com/hotels/the-three-corners-ocean-view-hotel",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"
@@ -73,7 +92,10 @@
       "rooms": {
         "v": 162,
         "lvl": "X",
-        "alt": [160, 155],
+        "alt": [
+          160,
+          155
+        ],
         "src": [
           "https://www.elgouna.com/hotels/the-three-corners-ocean-view-hotel",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"
@@ -81,9 +103,13 @@
         "note": "listings give 162, 160 and 155 rooms"
       },
       "guest_profile": {
-        "v": ["adults_only"],
+        "v": [
+          "adults_only"
+        ],
         "lvl": "C",
-        "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"],
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"
+        ],
         "note": "marketed adults-only; minimum age not stated"
       }
     },
@@ -91,34 +117,46 @@
       {
         "t": "Quiet adults-only base by the marina",
         "n": 1,
-        "src": ["https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"]
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"
+        ]
       },
       {
         "t": "Breakfast has good choice and quality",
         "n": 1,
-        "src": ["https://au.trip.com/hotels/el-gouna-hotel-detail-2705857/the-three-corners-ocean-view-hotel-prestige-adults-only-plus-16/review.html"]
+        "src": [
+          "https://au.trip.com/hotels/el-gouna-hotel-detail-2705857/the-three-corners-ocean-view-hotel-prestige-adults-only-plus-16/review.html"
+        ]
       },
       {
         "t": "Shuttle boat to beach club on Zeytouna Island",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d580711.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d580711.html"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Some noise from nearby nightlife",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d580711.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d580711.html"
+        ]
       },
       {
         "t": "Seen as pricey for the star rating",
         "n": 1,
-        "src": ["https://au.trip.com/hotels/el-gouna-hotel-detail-2705857/the-three-corners-ocean-view-hotel-prestige-adults-only-plus-16/review.html"]
+        "src": [
+          "https://au.trip.com/hotels/el-gouna-hotel-detail-2705857/the-three-corners-ocean-view-hotel-prestige-adults-only-plus-16/review.html"
+        ]
       },
       {
         "t": "Reception staff not always friendly",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d580711.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d580711.html"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -129,47 +167,63 @@
       "website": {
         "v": "https://www.marriott.com/hrgsi",
         "lvl": "B",
-        "src": ["https://www.marriott.com/hrgsi"]
+        "src": [
+          "https://www.marriott.com/hrgsi"
+        ]
       },
       "rooms": {
         "v": 339,
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho248695/sheraton-miramar-resort-el-gouna-el-gouna-egypt"],
+        "src": [
+          "https://uk.hotels.com/ho248695/sheraton-miramar-resort-el-gouna-el-gouna-egypt"
+        ],
         "note": "single listing"
       },
       "spa": {
         "v": true,
         "lvl": "B",
-        "src": ["https://www.marriott.com/hrgsi"]
+        "src": [
+          "https://www.marriott.com/hrgsi"
+        ]
       },
       "gym": {
         "v": true,
         "lvl": "B",
-        "src": ["https://www.marriott.com/hrgsi"]
+        "src": [
+          "https://www.marriott.com/hrgsi"
+        ]
       }
     },
     "upsides": [
       {
         "t": "Attentive, friendly staff",
         "n": 1,
-        "src": ["https://www.kayak.com/El-Gouna-Hotels-Sheraton-Miramar-Resort-El-Gouna.13090.ksp"]
+        "src": [
+          "https://www.kayak.com/El-Gouna-Hotels-Sheraton-Miramar-Resort-El-Gouna.13090.ksp"
+        ]
       },
       {
         "t": "Lagoons, gardens and several pools",
         "n": 1,
-        "src": ["https://uk.hotels.com/ho248695/sheraton-miramar-resort-el-gouna-el-gouna-egypt"]
+        "src": [
+          "https://uk.hotels.com/ho248695/sheraton-miramar-resort-el-gouna-el-gouna-egypt"
+        ]
       },
       {
         "t": "Clean rooms and tasty buffet food",
         "n": 1,
-        "src": ["https://www.kayak.com/El-Gouna-Hotels-Sheraton-Miramar-Resort-El-Gouna.13090.ksp"]
+        "src": [
+          "https://www.kayak.com/El-Gouna-Hotels-Sheraton-Miramar-Resort-El-Gouna.13090.ksp"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Service slows down at busy times",
         "n": 1,
-        "src": ["https://www.kayak.com/El-Gouna-Hotels-Sheraton-Miramar-Resort-El-Gouna.13090.ksp"]
+        "src": [
+          "https://www.kayak.com/El-Gouna-Hotels-Sheraton-Miramar-Resort-El-Gouna.13090.ksp"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -180,58 +234,79 @@
       "website": {
         "v": "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
         "lvl": "B",
-        "src": ["https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html"]
+        "src": [
+          "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html"
+        ]
       },
       "year_built": {
         "v": 1996,
         "lvl": "B",
-        "src": ["https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html"],
+        "src": [
+          "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html"
+        ],
         "note": "official page: opened January 1996"
       },
       "rooms": {
         "v": 420,
         "lvl": "C",
-        "src": ["https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"],
+        "src": [
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+        ],
         "note": "single listing"
       },
       "spa": {
         "v": true,
         "lvl": "B",
-        "src": ["https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html", "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"]
+        "src": [
+          "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+        ]
       },
       "gym": {
         "v": true,
         "lvl": "C",
-        "src": ["https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"]
+        "src": [
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+        ]
       }
     },
     "upsides": [
       {
         "t": "Beachfront setting with lagoon views",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d607471"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d607471"
+        ]
       },
       {
         "t": "Walkable to El Gouna downtown",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d607471"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d607471"
+        ]
       },
       {
         "t": "Three pools and full-service spa",
         "n": 1,
-        "src": ["https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html"]
+        "src": [
+          "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Rooms can feel dated",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d607471"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d607471"
+        ]
       },
       {
         "t": "Airport shuttle costs extra, airport is far",
         "n": 1,
-        "src": ["https://www.expedia.com/Hurghada-Hotels-Movenpick-Resort-Spa-El-Gouna.h34532.Hotel-Information"]
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Movenpick-Resort-Spa-El-Gouna.h34532.Hotel-Information"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -242,7 +317,9 @@
       "rooms": {
         "v": 239,
         "lvl": "C",
-        "src": ["https://www.expedia.com/El-Gouna-Hotels-Labranda-Club-Paradisio-El-Gouna.h7368416.Hotel-Information"],
+        "src": [
+          "https://www.expedia.com/El-Gouna-Hotels-Labranda-Club-Paradisio-El-Gouna.h7368416.Hotel-Information"
+        ],
         "note": "single listing"
       }
     },
@@ -250,19 +327,25 @@
       {
         "t": "Beachfront location and good value",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d668305.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d668305.html"
+        ]
       },
       {
         "t": "Friendly, attentive staff",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d668305.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d668305.html"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Extra charges beyond the package",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d668305.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d668305.html"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -273,19 +356,25 @@
       "year_built": {
         "v": 2010,
         "lvl": "C",
-        "src": ["https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort"],
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort"
+        ],
         "note": "single listing"
       },
       "renovation": {
         "v": 2022,
         "lvl": "C",
-        "src": ["https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort"],
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort"
+        ],
         "note": "single listing"
       },
       "rooms": {
         "v": 262,
         "lvl": "X",
-        "alt": [303],
+        "alt": [
+          303
+        ],
         "src": [
           "https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort",
           "https://hotels.com/ho342909/three-corners-sunny-beach-resort-hurghada-egypt"
@@ -305,24 +394,32 @@
       {
         "t": "Beautiful gardens and swimming pools",
         "n": 1,
-        "src": ["https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"]
+        "src": [
+          "https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"
+        ]
       },
       {
         "t": "Helpful staff and good value",
         "n": 1,
-        "src": ["https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"]
+        "src": [
+          "https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Rooms in need of renovation",
         "n": 1,
-        "src": ["https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"]
+        "src": [
+          "https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"
+        ]
       },
       {
         "t": "Weak mobile internet reported",
         "n": 1,
-        "src": ["https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"]
+        "src": [
+          "https://hotelscombined.com/Hotel/The_Three_Corners_Sunny_Beach_Resort.htm"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -333,52 +430,80 @@
       "renovation": {
         "v": 2025,
         "lvl": "C",
-        "src": ["https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"],
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"
+        ],
         "note": "listing says total renovation completed December 2025"
       },
       "rooms": {
         "v": 807,
         "lvl": "C",
-        "src": ["https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"]
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho4064039488/", "https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"],
-        "note": "Expedia-group listings share one data feed"
+        "src": [
+          "https://uk.hotels.com/ho4064039488/",
+          "https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"
+        ],
+        "note": "Expedia-group listings share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
-          "restaurants": { "n": 7, "ai": "included" }
+          "restaurants": {
+            "n": 7,
+            "ai": "included"
+          }
         },
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho4064039488/"],
-        "note": "bar counts overlap between categories in listing, so not recorded"
+        "src": [
+          "https://uk.hotels.com/ho4064039488/"
+        ],
+        "note": "bar counts overlap between categories in listing, so not recorded",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho4064039488/"],
-        "note": "listing says free water park"
+        "src": [
+          "https://uk.hotels.com/ho4064039488/"
+        ],
+        "note": "listing says free water park",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
       {
         "t": "Free water park included",
         "n": 1,
-        "src": ["https://uk.hotels.com/ho4064039488/"]
+        "src": [
+          "https://uk.hotels.com/ho4064039488/"
+        ]
       },
       {
         "t": "Private beach with many pools",
         "n": 1,
-        "src": ["https://uk.hotels.com/ho4064039488/"]
+        "src": [
+          "https://uk.hotels.com/ho4064039488/"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Amenities scored lowest in guest ratings",
         "n": 1,
-        "src": ["https://uk.hotels.com/ho4064039488/"]
+        "src": [
+          "https://uk.hotels.com/ho4064039488/"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -389,65 +514,91 @@
       "rooms": {
         "v": 751,
         "lvl": "C",
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort"]
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort"
+        ]
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort", "https://www.expedia.com/es/Hurghada-Hoteles-Rewaya-Majestic-Resort.h116887182.Informacion-Hotel"],
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort",
+          "https://www.expedia.com/es/Hurghada-Hoteles-Rewaya-Majestic-Resort.h116887182.Informacion-Hotel"
+        ],
         "note": "Expedia-group listings share one data feed"
       },
       "dining": {
         "v": {
-          "restaurants": { "n": 8, "ai": "included" }
+          "restaurants": {
+            "n": 8,
+            "ai": "included"
+          }
         },
         "lvl": "C",
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort"]
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort"
+        ]
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort"]
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort"
+        ]
       },
       "aqua_park": {
         "v": true,
         "lvl": "C",
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort"],
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort"
+        ],
         "note": "listing says free water park"
       },
       "gym": {
         "v": true,
         "lvl": "C",
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort"]
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort"
+        ]
       }
     },
     "upsides": [
       {
         "t": "Rooms described as spacious, modern and clean",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d33306408.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d33306408.html"
+        ]
       },
       {
         "t": "Many pools plus private beach",
         "n": 1,
-        "src": ["https://hotels.com/ho3741389824/rewaya-majestic-resort"]
+        "src": [
+          "https://hotels.com/ho3741389824/rewaya-majestic-resort"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Occasional maintenance problems",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d33306408.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d33306408.html"
+        ]
       },
       {
         "t": "No hot water in bungalows, per one guest",
         "n": 1,
-        "src": ["https://ca.trip.com/hotels/hurghada-hotel-detail-129340428/rewaya-majestic-resort/"]
+        "src": [
+          "https://ca.trip.com/hotels/hurghada-hotel-detail-129340428/rewaya-majestic-resort/"
+        ]
       },
       {
         "t": "Little daytime entertainment for children",
         "n": 1,
-        "src": ["https://ca.trip.com/hotels/hurghada-hotel-detail-129340428/rewaya-majestic-resort/"]
+        "src": [
+          "https://ca.trip.com/hotels/hurghada-hotel-detail-129340428/rewaya-majestic-resort/"
+        ]
       }
     ],
     "period": "undated (current listings)"
@@ -458,69 +609,101 @@
       "year_built": {
         "v": 2000,
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"],
+        "src": [
+          "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
+        ],
         "note": "single listing; property also listed as ex Movie Gate"
       },
       "rooms": {
         "v": 634,
         "lvl": "X",
-        "alt": [456],
-        "src": ["https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive", "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"],
+        "alt": [
+          456
+        ],
+        "src": [
+          "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive",
+          "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"
+        ],
         "note": "listings give 634 and 456 rooms"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive", "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"],
+        "src": [
+          "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive",
+          "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"
+        ],
         "note": "Expedia-group listings share one data feed"
       },
       "dining": {
         "v": {
-          "restaurants": { "n": 7, "ai": "included" },
-          "bars": { "n": 8, "ai": "included" }
+          "restaurants": {
+            "n": 7,
+            "ai": "included"
+          },
+          "bars": {
+            "n": 8,
+            "ai": "included"
+          }
         },
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"],
+        "src": [
+          "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
+        ],
         "note": "most listings say 7 restaurants and 8 bars; Booking.com names only two"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
-        "src": ["https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"]
+        "src": [
+          "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
+        ]
       }
     },
     "upsides": [
       {
         "t": "Good value for the price",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d594626.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d594626.html"
+        ]
       },
       {
         "t": "Italian restaurant liked by guests",
         "n": 1,
-        "src": ["https://www.nz.kayak.com/Hurghada-Hotels-Movie-Gate-Golden-Beach-Hotel.259446.ksp"]
+        "src": [
+          "https://www.nz.kayak.com/Hurghada-Hotels-Movie-Gate-Golden-Beach-Hotel.259446.ksp"
+        ]
       },
       {
         "t": "Wide beach in a quiet location",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d594626.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d594626.html"
+        ]
       }
     ],
     "downsides": [
       {
         "t": "Food quality criticised in several reviews",
         "n": 1,
-        "src": ["https://www.nz.kayak.com/Hurghada-Hotels-Movie-Gate-Golden-Beach-Hotel.259446.ksp"]
+        "src": [
+          "https://www.nz.kayak.com/Hurghada-Hotels-Movie-Gate-Golden-Beach-Hotel.259446.ksp"
+        ]
       },
       {
         "t": "Some guests did not get paid-for pool view",
         "n": 1,
-        "src": ["https://www.nz.kayak.com/Hurghada-Hotels-Movie-Gate-Golden-Beach-Hotel.259446.ksp"]
+        "src": [
+          "https://www.nz.kayak.com/Hurghada-Hotels-Movie-Gate-Golden-Beach-Hotel.259446.ksp"
+        ]
       },
       {
         "t": "Far from central Hurghada, transport needed",
         "n": 1,
-        "src": ["https://www.tripadvisor.com/Hotel_Review-d594626.html"]
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d594626.html"
+        ]
       }
     ],
     "period": "undated (current listings)"

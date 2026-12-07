@@ -213,19 +213,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -747,19 +747,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -838,19 +838,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -1016,14 +1016,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -1047,7 +1047,9 @@
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -1056,7 +1058,9 @@
             "https://uk.hotels.com/ho4064039488/",
             "https://www.travelocity.com/Hurghada-Hotels-Rewaya-Inn-Resort.h126969984.Hotel-Information"
           ],
-          "note": "Expedia-group listings share one data feed"
+          "note": "Expedia-group listings share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -1069,7 +1073,9 @@
           "src": [
             "https://uk.hotels.com/ho4064039488/"
           ],
-          "note": "bar counts overlap between categories in listing, so not recorded"
+          "note": "bar counts overlap between categories in listing, so not recorded",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -1077,7 +1083,9 @@
           "src": [
             "https://uk.hotels.com/ho4064039488/"
           ],
-          "note": "listing says free water park"
+          "note": "listing says free water park",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -1144,14 +1152,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -1561,14 +1569,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -1589,10 +1597,14 @@
         },
         "rooms": {
           "v": 459,
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://www.hotels.com/ho3585542496/"
-          ]
+            "https://www.hotels.com/ho3585542496/",
+            "https://joinup.md/media/2022/10/9.1-ALO-Factsheet-February-2025-2.pdf",
+            "https://1atravel.rs/putovanje/caesar-palace-hotel-aqua-park-ex-mirage-aqua/fact-sheet-2025-86"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -1600,7 +1612,9 @@
           "src": [
             "https://www.hotels.com/ho3585542496/"
           ],
-          "note": "some rate plans all-inclusive"
+          "note": "some rate plans all-inclusive",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -1622,22 +1636,29 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort",
             "https://www.hotels.com/ho3585542496/"
           ],
-          "note": "easyJet: buffet plus 3 a la carte (Italian, Asian, Egyptian) and snack bar; hotels.com says 3 restaurants and 3 bars"
+          "note": "easyJet: buffet plus 3 a la carte (Italian, Asian, Egyptian) and snack bar; hotels.com says 3 restaurants and 3 bars",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://www.hotels.com/ho3585542496/"
+            "https://www.hotels.com/ho3585542496/",
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort"
           ],
-          "note": "complimentary children's club per listing"
+          "note": "complimentary children's club per listing",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -1839,19 +1860,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 1,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": null
   },
@@ -1891,14 +1912,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -2234,7 +2255,7 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
@@ -2243,7 +2264,7 @@
       ]
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": "B"
@@ -2390,11 +2411,11 @@
     },
     "levels": {
       "price_tier": null,
-      "food_concept": "C",
+      "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -2405,14 +2426,19 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://in.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-all-inclusive-hurghada-egypt/"
-          ]
+            "https://in.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-all-inclusive-hurghada-egypt/",
+            "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-el-palacio-resort-spa-all-inclusive-100790/"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -2425,7 +2451,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Sunny-Days-El-Palacio-Resort-Spa-Families-And-Couples-Only.h9477876.Hotel-Information"
           ],
-          "note": "one source says 4 restaurants; bar count differs between sources"
+          "note": "one source says 4 restaurants; bar count differs between sources",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -2666,14 +2694,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -2815,19 +2843,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
-      "food_concept": "C",
+      "price_tier": "C",
+      "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -2854,15 +2882,21 @@
           "lvl": "C",
           "src": [
             "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
+            "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/",
+            "https://www.tripadvisor.com/Hotel_Review-d652945",
+            "https://www.lastminute.com/hotels/egypt/hurghada/arabella-azur-resort-all-inclusive_hid-396265"
           ],
-          "note": "listing name says all inclusive"
+          "note": "listing name says all inclusive",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -2876,7 +2910,9 @@
             "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort",
             "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
           ],
-          "note": "Booking.com names only one grill restaurant; bar counts differ"
+          "note": "Booking.com names only one grill restaurant; bar counts differ",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -2973,19 +3009,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -3104,14 +3140,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -3255,19 +3291,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -3551,19 +3587,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -3666,14 +3702,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -3784,14 +3820,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 1,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -3951,17 +3987,24 @@
           "lvl": "B",
           "src": [
             "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
-            "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431"
+            "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
+            "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/"
           ],
-          "note": "listed as adults friendly 16 years plus"
+          "note": "listed as adults friendly 16 years plus",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "Ultra All Inclusive",
           "lvl": "B",
           "src": [
             "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
-            "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html"
-          ]
+            "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html",
+            "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/",
+            "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -3970,11 +4013,14 @@
               "ai": "n/a"
             }
           },
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/"
+            "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
+            "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort"
           ],
-          "note": "bar count unclear in listing"
+          "note": "bar count unclear in listing",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -4115,19 +4161,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -4414,19 +4460,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -4526,19 +4572,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -4665,7 +4711,40 @@
     },
     "tags_confidence": "untagged",
     "sources": [],
-    "research": null
+    "research": {
+      "checked_at": "2026-12-07",
+      "done": false,
+      "facts": {
+        "aqua_park": {
+          "v": true,
+          "lvl": "C",
+          "src": [
+            "https://www.tripadvisor.com/Hotel_Review-d11915757",
+            "https://sg.hotels.com/ho650560/samra-bay-hotel-resort-hurghada-egypt"
+          ],
+          "note": "listing title and description mention an aqua/water park; former name Samra Bay"
+        }
+      },
+      "upsides": [
+        {
+          "t": "Staff, cleanliness and location rated highest by guests",
+          "n": 1,
+          "src": [
+            "https://www.booking.com/reviews/eg/hotel/samra-bay-hurghada.en-gb.html"
+          ]
+        }
+      ],
+      "downsides": [
+        {
+          "t": "Animation programme thin, only a couple of times weekly",
+          "n": 1,
+          "src": [
+            "https://r.pl/hurghada-wczasy/gravity-hotel-aqua-park/opinie"
+          ]
+        }
+      ],
+      "period": "undated (current listings)"
+    }
   },
   {
     "id": "hrg-040",
@@ -4703,19 +4782,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -4826,14 +4905,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -4951,14 +5030,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -5097,14 +5176,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -5196,19 +5275,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -5378,14 +5457,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -5495,19 +5574,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -5737,19 +5816,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -5962,14 +6041,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": "sandy",
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": "C",
       "guest_profile": null
@@ -6361,9 +6440,12 @@
           ],
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
-            "https://www.lastminute.com/hotels/egypt/hurghada/mirage-bay-resort-aqua-park-lilly-land_hid-437417"
+            "https://www.lastminute.com/hotels/egypt/hurghada/mirage-bay-resort-aqua-park-lilly-land_hid-437417",
+            "https://www.tripadvisor.com/Hotel_Review-d638104"
           ],
-          "note": "listings give 671 and 700 units"
+          "note": "listings give 671 and 700 units",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -6372,7 +6454,9 @@
             "https://www.travelocity.com/es/Hurghada-Hoteles-Mirage-Bay-Resort-Aqua-Park-Lilly-Land.h4884477.Informacion-Hotel",
             "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
           ],
-          "note": "Expedia-group listings (Travelocity, Hotels.com) share one data feed"
+          "note": "Expedia-group listings (Travelocity, Hotels.com) share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -6394,15 +6478,20 @@
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
             "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
           ],
-          "note": "buffet vs à la carte not stated; listings feed may be shared"
+          "note": "buffet vs à la carte not stated; listings feed may be shared",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "B",
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
-            "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
-          ]
+            "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt",
+            "https://holidays.eurowings.com/en-de/hotel/all-destinations/egypt/hurghada/mirage-bay-resort-and-aquapark-16351"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -6410,7 +6499,9 @@
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
             "https://www.broadwaytravel.com/blog/the-10-best-family-hotels-in-hurghada/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -6560,14 +6651,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -6821,19 +6912,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -6941,19 +7032,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -7050,19 +7141,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -7161,14 +7252,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -7280,14 +7371,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": "house_reef",
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": "C",
       "guest_profile": null
@@ -7348,14 +7439,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -7671,19 +7762,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -7767,19 +7858,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
-      "food_concept": "C",
+      "price_tier": "C",
+      "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -7792,15 +7883,20 @@
             "https://www.travelocity.com/Hurghada-Hotels-Otium-Pyramisa-Beach-Resort.h1769008.Hotel-Information",
             "https://za.hotels.com/ho490264/otium-pyramisa-beach-resort-hurghada-sahl-hasheesh-sahl-hasheeh-egypt"
           ],
-          "note": "Expedia-group listings share one feed"
+          "note": "Expedia-group listings share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://www.travelocity.com/Hurghada-Hotels-Otium-Pyramisa-Beach-Resort.h1769008.Hotel-Information"
+            "https://www.travelocity.com/Hurghada-Hotels-Otium-Pyramisa-Beach-Resort.h1769008.Hotel-Information",
+            "https://www.booking.com/hotel/eg/dessole-pyramisa-sahl-hasheesh.html"
           ],
-          "note": "Booking.com says a soft version without alcohol"
+          "note": "Booking.com says a soft version without alcohol",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7814,7 +7910,9 @@
             "https://www.booking.com/hotel/eg/dessole-pyramisa-sahl-hasheesh.html",
             "https://www.priceline.com/hotel-deals/en-us/P3000080000/H59134804/pyramisa-beach-resort-sahl-hasheesh.ssp"
           ],
-          "note": "restaurant count differs between listings (3 vs 3 a la carte plus main), so not recorded; Hotels.com lists 2 pool bars plus beach bar"
+          "note": "restaurant count differs between listings (3 vs 3 a la carte plus main), so not recorded; Hotels.com lists 2 pool bars plus beach bar",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -8324,14 +8422,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -8463,19 +8561,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -8589,14 +8687,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -8612,7 +8710,9 @@
           "lvl": "C",
           "src": [
             "https://www.hotels.com/ho487969/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -8630,14 +8730,19 @@
             "https://www.hotels.com/ho487969/",
             "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information"
           ],
-          "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed"
+          "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
-            "https://www.hotels.com/ho487969/"
-          ]
+            "https://www.hotels.com/ho487969/",
+            "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -8725,21 +8830,107 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
-    "food_concept": null,
+    "price_tier": 2,
+    "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
-      "food_concept": null,
+      "price_tier": "C",
+      "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "partly_sourced",
     "sources": [],
-    "research": null
+    "research": {
+      "checked_at": "2026-12-07",
+      "done": false,
+      "facts": {
+        "rooms": {
+          "v": 511,
+          "lvl": "X",
+          "alt": [
+            512
+          ],
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/",
+            "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
+          ],
+          "note": "listings differ: 511 vs 512 rooms"
+        },
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "B",
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/",
+            "https://nz.trip.com/hotels/hurghada-hotel-detail-22872727/makadi-palace-all-inclusive"
+          ],
+          "note": "guests report not all food and drink is covered"
+        },
+        "dining": {
+          "v": {
+            "restaurants": {
+              "n": 5,
+              "ai": "n/a"
+            }
+          },
+          "lvl": "C",
+          "src": [
+            "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
+          ],
+          "note": "one Booking.com listing gives 11; Thai and Mediterranean a la carte mentioned, counts not found"
+        }
+      },
+      "upsides": [
+        {
+          "t": "Reef at the beach popular with snorkelers",
+          "n": 1,
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/"
+          ]
+        },
+        {
+          "t": "Thai and Mediterranean restaurants praised",
+          "n": 1,
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/"
+          ]
+        },
+        {
+          "t": "Attentive staff and large rooms per some guests",
+          "n": 1,
+          "src": [
+            "https://nz.trip.com/hotels/hurghada-hotel-detail-22872727/makadi-palace-all-inclusive"
+          ]
+        }
+      ],
+      "downsides": [
+        {
+          "t": "Buffet food quality gets mixed reviews",
+          "n": 1,
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/"
+          ]
+        },
+        {
+          "t": "Rooms feel dated",
+          "n": 1,
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/"
+          ]
+        },
+        {
+          "t": "All-inclusive does not cover all food and drink",
+          "n": 1,
+          "src": [
+            "https://www.oyster.com/egypt/hotels/makadi-palace/"
+          ]
+        }
+      ],
+      "period": "undated (current listings)"
+    }
   },
   {
     "id": "hrg-075",
@@ -8794,7 +8985,30 @@
     },
     "tags_confidence": "estimated",
     "sources": [],
-    "research": null
+    "research": {
+      "checked_at": "2026-12-07",
+      "done": false,
+      "facts": {
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "C",
+          "src": [
+            "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
+          ]
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "B",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/family-star-makadi",
+            "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
+          ]
+        }
+      },
+      "upsides": [],
+      "downsides": [],
+      "period": null
+    }
   },
   {
     "id": "hrg-076",
@@ -9162,7 +9376,9 @@
             "https://www.hotels.com/es/ho3893865632/",
             "https://www.expedia.com/Makadi-Bay-Hotels-Xanadu-Club-Makadi-Bay.h121652051.Hotel-Information"
           ],
-          "note": "Expedia-group listings share one feed"
+          "note": "Expedia-group listings share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -9170,7 +9386,9 @@
           "src": [
             "https://www.hotels.com/es/ho3893865632/"
           ],
-          "note": "listed as High Class All Inclusive"
+          "note": "listed as High Class All Inclusive",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9188,14 +9406,19 @@
             "https://www.hotels.com/es/ho3893865632/",
             "https://www.expedia.com/Makadi-Bay-Hotels-Xanadu-Club-Makadi-Bay.h121652051.Hotel-Information"
           ],
-          "note": "sister property Xanadu Makadi Bay has different counts and was excluded; guests ask about a la carte cost"
+          "note": "sister property Xanadu Makadi Bay has different counts and was excluded; guests ask about a la carte cost",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/xanadu-club-makadi-bay"
-          ]
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/xanadu-club-makadi-bay",
+            "https://au.hotels.com/ho3893865632/xanadu-club-makadi-bay"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -9564,19 +9787,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -9701,14 +9924,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -9924,14 +10147,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -9944,17 +10167,22 @@
       "facts": {
         "rooms": {
           "v": 339,
-          "lvl": "C",
+          "lvl": "B",
           "src": [
-            "https://www.expedia.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Information"
-          ]
+            "https://www.expedia.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Information",
+            "https://www.tripadvisor.com/Hotel_Review-d651120"
+          ],
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Reviews"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9975,7 +10203,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/jaz-palmariva-beach"
           ],
-          "note": "plus 1 beach club restaurant per easyJet"
+          "note": "plus 1 beach club restaurant per easyJet",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -10042,14 +10272,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -10302,19 +10532,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -10395,19 +10625,19 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 2,
     "food_concept": null,
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "estimated",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -10909,7 +11139,67 @@
     },
     "tags_confidence": "untagged",
     "sources": [],
-    "research": null
+    "research": {
+      "checked_at": "2026-12-07",
+      "done": false,
+      "facts": {
+        "rooms": {
+          "v": 433,
+          "lvl": "C",
+          "src": [
+            "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+          ],
+          "note": "listed as JAZ Soma Beach (formerly Solymar Soma Beach), Soma Bay"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "C",
+          "src": [
+            "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+          ]
+        }
+      },
+      "upsides": [
+        {
+          "t": "Very clean rooms and public areas",
+          "n": 1,
+          "src": [
+            "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+          ]
+        },
+        {
+          "t": "Spacious pools and clean sandy beach",
+          "n": 1,
+          "src": [
+            "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+          ]
+        },
+        {
+          "t": "Excellent service and staff",
+          "n": 1,
+          "src": [
+            "https://www.traveloka.com/en-au/hotel/egypt/jaz-soma-beach-9000000927118"
+          ]
+        }
+      ],
+      "downsides": [
+        {
+          "t": "Food quality inconsistent",
+          "n": 1,
+          "src": [
+            "https://www.traveloka.com/en-au/hotel/egypt/jaz-soma-beach-9000000927118"
+          ]
+        },
+        {
+          "t": "No elevators",
+          "n": 1,
+          "src": [
+            "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
+          ]
+        }
+      ],
+      "period": "undated (current listings)"
+    }
   },
   {
     "id": "hrg-093",
@@ -11478,14 +11768,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "Ultra All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -11614,14 +11904,14 @@
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
-    "price_tier": null,
+    "price_tier": 3,
     "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": null,
+      "price_tier": "C",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
