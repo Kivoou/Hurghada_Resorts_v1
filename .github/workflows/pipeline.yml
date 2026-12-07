@@ -74,7 +74,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ratings
-          path: workflows/ratings.json
+          path: |
+            workflows/ratings.json
+            workflows/ta_usage.json
           if-no-files-found: ignore
 
       - name: Build data (rules + schema validation)

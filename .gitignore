@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 test-results/
 playwright-report/
+
+# raw Tripadvisor probe output (their content, for inspection only)
+workflows/ta_probe/

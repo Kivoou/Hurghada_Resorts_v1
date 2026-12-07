@@ -15,6 +15,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { namesEquivalent, sharesDistinctiveWord } from './lib/names.mjs';
+import { createBudget, meteredFetch, describeBudget } from './lib/ta_budget.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Resorts come from the rule-based selection; ratings are keyed by OSM element (stable across rebuilds).
@@ -166,6 +167,18 @@ const PROVIDERS = {
   ta: { env: 'TRIPADVISOR_API_KEY', fetch: fetchTripadvisor },
 };
 
+const forcedFilter = (recheck) => (recheck === 'all' ? () => true : ((ids) => (r) => ids.has(r.id))(new Set(recheck)));
+
+/**
+ * Worst-case Tripadvisor calls a run would send: 2 per resort that would actually be asked
+ * (search + details). Saved results and saved "no match" entries are skipped unless re-checked.
+ */
+export function plannedTaCalls({ seed, existing = {}, limit, recheck = [] }) {
+  const forced = forcedFilter(recheck);
+  const asked = seed.slice(0, limit ?? seed.length).filter((r) => forced(r) || !(existing[r.id]?.ta || existing[r.id]?.ta_miss));
+  return { resorts: asked.length, calls: asked.length * 2 };
+}
+
 /**
  * Fetch ratings for every resort and provider that has a key.
  *
@@ -177,7 +190,7 @@ const PROVIDERS = {
  */
 export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck = [], fetchImpl = fetch, log = console.log, gapMs = REQUEST_GAP_MS }) {
   const ratings = structuredClone(existing);
-  const forced = recheck === 'all' ? () => true : ((ids) => (r) => ids.has(r.id))(new Set(recheck));
+  const forced = forcedFilter(recheck);
   // one listing belongs to one resort: google place_id / tripadvisor location_id → the resort that owns it
   const claimKey = { google: (x) => x?.place_id, ta: (x) => x?.location_id };
   const claimed = { google: new Map(), ta: new Map() };
@@ -196,7 +209,8 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck
     ratings[resort.id] = entry;
   };
 
-  for (const resort of seed.slice(0, limit ?? seed.length)) {
+  let stopped = false; // the Tripadvisor call budget ran out: stop everything, keep what we have
+  outer: for (const resort of seed.slice(0, limit ?? seed.length)) {
     for (const [name, provider] of providers) {
       const saved = ratings[resort.id];
       const isForced = forced(resort);
@@ -234,13 +248,18 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck
           log(`  · ${name.padEnd(6)} ${resort.id} ${resort.name}: nothing found nearby`);
         }
       } catch (error) {
+        if (error.code === 'BUDGET') {
+          stopped = true;
+          log(`  ■ STOPPED at ${resort.id}: ${error.message}`);
+          break outer;
+        }
         summary[name].failed += 1;
         log(`  ✗ ${name.padEnd(6)} ${resort.id} ${resort.name}: ${error.message}`);
       }
       if (gapMs) await new Promise((r) => setTimeout(r, gapMs));
     }
   }
-  return { ratings, summary };
+  return { ratings, summary, stopped };
 }
 
 // ------------------------------------------------------------------- CLI
@@ -262,14 +281,28 @@ if (isCli) {
   const active = Object.entries(PROVIDERS).filter(([n]) => (!only || only === n) && keys[n]).map(([n]) => n);
   console.log(`Resorts: ${limit ?? seed.length} · providers with keys: ${active.join(', ') || 'none'}`);
   for (const [n, p] of Object.entries(PROVIDERS)) if (!keys[n]) console.log(`  (skip ${n}: set ${p.env})`);
+
+  // Tripadvisor is paid beyond the free tier: show the worst case, and refuse a run that would not fit the weekly budget.
+  const budget = createBudget();
+  let taPlan = null;
+  if (!only || only === 'ta') {
+    taPlan = plannedTaCalls({ seed, existing, limit, recheck });
+    console.log(`Tripadvisor budget: ${describeBudget(budget)} · this run asks ${taPlan.resorts} resort(s) = at most ${taPlan.calls} calls`);
+  }
   if (dryRun || !active.length) {
     console.log(dryRun ? 'Dry run: no requests sent.' : 'Nothing to do.');
     process.exit(0);
   }
+  if (active.includes('ta') && taPlan.calls > budget.remaining()) {
+    console.error(`✗ Refusing to start: worst case ${taPlan.calls} Tripadvisor calls, only ${budget.remaining()} left this week. Lower --limit (each resort costs up to 2 calls).`);
+    process.exit(3);
+  }
 
-  const { ratings, summary } = await fetchAll({ seed, existing, keys, only, limit, recheck });
+  const { ratings, summary, stopped } = await fetchAll({ seed, existing, keys, only, limit, recheck, fetchImpl: meteredFetch(budget) });
   fs.writeFileSync(RATINGS_PATH, `${JSON.stringify(ratings, null, 2)}\n`);
+  if (active.includes('ta')) console.log(`Tripadvisor budget after this run: ${describeBudget(budget)} (commit workflows/ta_usage.json together with ratings.json)`);
   console.log('Summary:', JSON.stringify(summary));
+  if (stopped) console.log('Run stopped early by the call budget; partial results were saved.');
   console.log(`Wrote ${path.relative(ROOT, RATINGS_PATH)}. Rebuilding data…`);
   await import('./build_data.mjs');
 }
