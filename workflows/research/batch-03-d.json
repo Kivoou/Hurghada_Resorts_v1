@@ -1,0 +1,632 @@
+{
+  "way/99771311": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Giftun-Azur-Resort.h1661755.Hotel-Information",
+          "https://in.hotels.com/ho254553/giftun-azur-resort-hurghada-egypt"
+        ],
+        "note": "Expedia-group listings share one data feed"
+      },
+      "dining": {
+        "v": {
+          "bars": {
+            "n": 7,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://booking.com/hotel/eg/giftun-azur-resort.html",
+          "https://in.hotels.com/ho254553/giftun-azur-resort-hurghada-egypt"
+        ],
+        "note": "Booking lists 7 restaurants and 7 bars; Hotels.com lists 4 restaurants, so restaurant count not recorded"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://booking.com/hotel/eg/giftun-azur-resort.html"
+        ],
+        "note": "charges may apply per Booking listing"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Staff described as friendly and attentive",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H23967504/giftun-azur-resort.ssp"
+        ]
+      },
+      {
+        "t": "Beach and sea view often praised",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H23967504/giftun-azur-resort.ssp"
+        ]
+      },
+      {
+        "t": "Location and cleanliness score well",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H23967504/giftun-azur-resort.ssp"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Food quality split, some call it poor",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H23967504/giftun-azur-resort.ssp"
+        ]
+      },
+      {
+        "t": "Some rooms described as small",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H23967504/giftun-azur-resort.ssp"
+        ]
+      },
+      {
+        "t": "Entertainment team seen as inexperienced",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H23967504/giftun-azur-resort.ssp"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99771306": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "min_age": {
+        "v": 16,
+        "lvl": "B",
+        "src": [
+          "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
+          "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431"
+        ],
+        "note": "listed as adults friendly 16 years plus"
+      },
+      "board": {
+        "v": "Ultra All Inclusive",
+        "lvl": "B",
+        "src": [
+          "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
+          "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/"
+        ],
+        "note": "bar count unclear in listing"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+        ],
+        "note": "modern spa mentioned in review summary"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Staff friendly and attentive",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+        ]
+      },
+      {
+        "t": "Clean pools and calm adults-only setting",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+        ]
+      },
+      {
+        "t": "Clean rooms with new furniture and nice food",
+        "n": 1,
+        "src": [
+          "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Occasional service inconsistencies noted",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+        ]
+      },
+      {
+        "t": "No on-site parking",
+        "n": 1,
+        "src": [
+          "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99756110": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 400,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-Information"
+        ],
+        "note": "single source; hotel now described as all-suite"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho256230/steigenberger-aldau-beach-hotel-hurghada-egypt",
+          "https://www.frommers.com/destinations/hurghada/hotels/steigenberger-al-dau-beach-hotel"
+        ],
+        "note": "booking sites list 3 restaurants and 5 bars/lounges; Frommers counts 4 dining outlets"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/steigenberger-al-dau-beach-hotel-470368"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://expedia.com/Red-Sea-Governorate-hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-information",
+          "https://fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/steigenberger-al-dau-beach-hotel-470368"
+        ],
+        "note": "13 treatment rooms per Expedia"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://expedia.com/Red-Sea-Governorate-hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-information"
+        ],
+        "note": "dive club run by Ilios"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://expedia.com/Red-Sea-Governorate-hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-information"
+        ],
+        "note": "free water park per listing"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Large private beach with many loungers",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/es/egypt/hotels/steigenberger-al-dau-beach-hotel/"
+        ]
+      },
+      {
+        "t": "Several pools including kids pools",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/es/egypt/hotels/steigenberger-al-dau-beach-hotel/"
+        ]
+      },
+      {
+        "t": "Helpful staff, often recommended for families",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/es/egypt/hotels/steigenberger-al-dau-beach-hotel/"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Rooms and interiors look dated",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d647102"
+        ]
+      },
+      {
+        "t": "Rooms concentrated in one large building",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d647102"
+        ]
+      },
+      {
+        "t": "Somewhat remote from downtown Hurghada",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/es/egypt/hotels/steigenberger-al-dau-beach-hotel/"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99756099": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com.au/Hurghada-Hotels-Steigenberger-Aqua-Magic-Hotel.h2392023.Hotel-Information",
+          "https://uk.hotels.com/ho3865992384/"
+        ],
+        "note": "Expedia-group listings share one data feed"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/steigenberger-aqua-magic"
+        ],
+        "note": "free water park with slides and lazy river"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/steigenberger-aqua-magic"
+        ],
+        "note": "Magic Tots and Magic Teens clubs named"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Many pools plus lazy river and water park",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1049226"
+        ]
+      },
+      {
+        "t": "Family-friendly with lively atmosphere",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1049226"
+        ]
+      },
+      {
+        "t": "Beach well kept with plenty of loungers",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1049226"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Busy, not suited to quiet seekers",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/steigenberger-aqua-magic/"
+        ]
+      },
+      {
+        "t": "Downtown about 20 minutes away by car",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/steigenberger-aqua-magic/"
+        ]
+      },
+      {
+        "t": "Some repeat guests feel standards slipped",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1049226"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99756107": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://sp.booking.com/hotel/eg/swiss-inn-resort-hurghada-eg.html"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://sp.booking.com/hotel/eg/swiss-inn-resort-hurghada-eg.html"
+        ],
+        "note": "full-service spa per listing"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Convenient spot near Memsha promenade",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23033787"
+        ]
+      },
+      {
+        "t": "Private sandy beach and pools",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23033787"
+        ]
+      },
+      {
+        "t": "Described as a nice family hotel",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23033787"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "One group reported bookings not honoured in 2025",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23033787"
+        ]
+      },
+      {
+        "t": "Mixed ratings with a share of poor scores",
+        "n": 1,
+        "src": [
+          "https://www.expedia.ie/Hurghada-Hotels-Swiss-Inn-Resort-Hurghada.h1156071.Hotel-Information"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99756101": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho367508/jaz-casa-del-mar-beach-hurghada-egypt"
+        ],
+        "note": "three restaurants named in listing; board plan conflicts between sources"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://booking.com/hotel/eg/grand-plaza.html"
+        ],
+        "note": "charges may apply"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho367508/jaz-casa-del-mar-beach-hurghada-egypt"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Extensive breakfast buffet, varied dinner",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23263857.html"
+        ]
+      },
+      {
+        "t": "Spacious, modern, clean rooms",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23263857.html"
+        ]
+      },
+      {
+        "t": "Calm setting with little noise",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23263857.html"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Spa prices high with pushy sales",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23263857.html"
+        ]
+      },
+      {
+        "t": "Breakfast choice thins out later in morning",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d23263857.html"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99750730": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 469,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Mercure-Hurghada-Hotel.h28208.Hotel-Information"
+        ],
+        "note": "single listing"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 3,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Mercure-Hurghada-Hotel.h28208.Hotel-Information",
+          "https://www.booking.com/hotel/eg/hurghada-red-sea.html"
+        ],
+        "note": "Travelocity: 3 restaurants, beach bar, poolside bar, bar/lounge; Booking also says 3 restaurants but names two"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Staff praised and hotel well organised",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d299638"
+        ]
+      },
+      {
+        "t": "Private beach, marina and outdoor pool",
+        "n": 1,
+        "src": [
+          "https://www.agoda.com/mercure-hurghada-hotel/hotel/hurghada-eg.html"
+        ]
+      },
+      {
+        "t": "Priced below average for 4-star Hurghada",
+        "n": 1,
+        "src": [
+          "https://www.momondo.com.au/hotels/hurghada/Mercure-Hurghada-Hotel.mhd50809.ksp"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Renovation work under way, room Wi-Fi issues reported",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d299638"
+        ]
+      },
+      {
+        "t": "On-site shop prices higher than in town",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d299638"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/95099260": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 664,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
+        ],
+        "note": "single listing"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho236065/beach-albatros-resort-all-inclusive-families-couples-only-hurghada-egypt",
+          "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
+        ],
+        "note": "Expedia-group listings share one data feed"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://booking.com/hotel/eg/beach-albatros-resort.html",
+          "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
+        ],
+        "note": "free water park"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://booking.com/hotel/eg/beach-albatros-resort.html",
+          "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
+        ],
+        "note": "free children club"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Friendly, professional staff",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d557263"
+        ]
+      },
+      {
+        "t": "Very clean with attentive service",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/2532388"
+        ]
+      },
+      {
+        "t": "Private beach, many pools and free water park",
+        "n": 1,
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Check-in can be slow",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d557263"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  }
+}

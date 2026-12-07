@@ -1,0 +1,649 @@
+{
+  "way/30685556": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "year_built": {
+        "v": 1990,
+        "lvl": "C",
+        "src": [
+          "https://bh.trip.com/hotels/hurghada-hotel-detail-3153645/arabia-azur-resort"
+        ],
+        "note": "single listing"
+      },
+      "renovation": {
+        "v": 2023,
+        "lvl": "C",
+        "src": [
+          "https://bh.trip.com/hotels/hurghada-hotel-detail-3153645/arabia-azur-resort"
+        ],
+        "note": "single listing"
+      },
+      "rooms": {
+        "v": 526,
+        "lvl": "B",
+        "src": [
+          "https://bh.trip.com/hotels/hurghada-hotel-detail-3153645/arabia-azur-resort",
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt"
+        ],
+        "note": "listing name says all inclusive"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.frommers.com/destinations/hurghada/hotels/arabia-azur-resort"
+        ],
+        "note": "bar counts differ across listings, not recorded"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Friendly staff and clean resort",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d651119"
+        ]
+      },
+      {
+        "t": "Family atmosphere with kids' disco entertainment",
+        "n": 1,
+        "src": [
+          "https://app.wanderlog.com/place/details/1746698"
+        ]
+      },
+      {
+        "t": "Food variety and quality praised",
+        "n": 1,
+        "src": [
+          "https://en.hoteles.com/en/de1713582-ty2/family-friendly-hotels-sahl-hasheeh-egypt"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Value questioned because of unexpected extra charges",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d651119"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/30685555": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "year_built": {
+        "v": 2011,
+        "lvl": "C",
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort"
+        ],
+        "note": "single listing"
+      },
+      "renovation": {
+        "v": 2018,
+        "lvl": "C",
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort"
+        ],
+        "note": "single listing"
+      },
+      "rooms": {
+        "v": 296,
+        "lvl": "C",
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
+        ],
+        "note": "listing name says all inclusive"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 2,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-5789925/arabella-azur-resort",
+          "https://uk.hotels.com/ho234402/arabella-azur-resort-all-inclusive-hurghada-egypt/"
+        ],
+        "note": "Booking.com names only one grill restaurant; bar counts differ"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.orbitz.com/Hurghada-Hotels-Arabella-Azur-Resort-All-Inclusive.h980091.Hotel-Reviews"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Friendly, attentive service",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d652945",
+          "https://travelmyth.co.uk/Hurghada/Hotels/Arabella-Azur-Resort_tmid149337"
+        ]
+      },
+      {
+        "t": "Food described as tasty and varied",
+        "n": 2,
+        "src": [
+          "https://travelmyth.co.uk/Hurghada/Hotels/Arabella-Azur-Resort_tmid149337",
+          "https://travel.yandex.ru/hotels/hurgada/arabella-azur-resort-all-inclusive/reviews/"
+        ]
+      },
+      {
+        "t": "Direct reef access for snorkelling and diving",
+        "n": 1,
+        "src": [
+          "https://travelmyth.co.uk/Hurghada/Hotels/Arabella-Azur-Resort_tmid149337"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Dining variety and consistency could be better",
+        "n": 1,
+        "src": [
+          "https://travelmyth.co.uk/Hurghada/Hotels/Arabella-Azur-Resort_tmid149337"
+        ]
+      },
+      {
+        "t": "Strict dress code in restaurants and pool areas",
+        "n": 1,
+        "src": [
+          "https://www.expedia.co.uk/Hurghada-Hotels-Arabella-Azur-Resort-All-Inclusive.h980091.Hotel-Reviews"
+        ]
+      },
+      {
+        "t": "Guest feedback described as mixed",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/5801116"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99872508": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.booking.com/hotel/eg/moreno-horizon-spa-and-resort.html"
+        ],
+        "note": "all-inclusive status not confirmed"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d27425616"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d27425616"
+        ]
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d27425616"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Seaside location praised",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d27425616"
+        ]
+      },
+      {
+        "t": "Seen as budget-friendly",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d27425616"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Cleanliness and room scores only middling",
+        "n": 1,
+        "src": [
+          "https://www.skyscanner.com.au/hotels/egypt/hurghada-hotels/moreno-horizon-spa-and-resort/ht-218542063"
+        ]
+      },
+      {
+        "t": "Recent 2026 reviews critical of overall standard",
+        "n": 1,
+        "src": [
+          "https://tophotels.ru/en/hotel/al4892"
+        ]
+      },
+      {
+        "t": "Room standard seen as below the price",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d27425616"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99799883": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 417,
+        "lvl": "C",
+        "src": [
+          "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
+        ],
+        "note": "an older listing gives 336"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.wotif.com/Hurghada-Hotels-Regina-Swiss-Inn-Resort-And-Aqua-Park.h1683749.Hotel-Information"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          },
+          "cafes": {
+            "n": 1,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt",
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/regina-resort-aqua-park-hurghada-100291/"
+        ],
+        "note": "bar counts differ (3 to 4)"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/regina-resort-aqua-park-hurghada-100291/"
+        ]
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Affordable with central beachfront location",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316682"
+        ]
+      },
+      {
+        "t": "Friendly staff",
+        "n": 1,
+        "src": [
+          "https://ph.trip.com/hotels/hurghada-hotel-detail-4357076/regina-swiss-inn-resort-and-aqua-park/review.html"
+        ]
+      },
+      {
+        "t": "Free water park and private beach",
+        "n": 1,
+        "src": [
+          "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Cleanliness complaints, including unclean sunbeds",
+        "n": 1,
+        "src": [
+          "https://ph.trip.com/hotels/hurghada-hotel-detail-4357076/regina-swiss-inn-resort-and-aqua-park/review.html"
+        ]
+      },
+      {
+        "t": "Management and attention to detail criticised",
+        "n": 1,
+        "src": [
+          "https://ph.trip.com/hotels/hurghada-hotel-detail-4357076/regina-swiss-inn-resort-and-aqua-park/review.html"
+        ]
+      },
+      {
+        "t": "Restaurant quality drew complaints",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316682"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99799888": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 258,
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho560057/le-pacha-resort-hurghada-egypt"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 4,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho560057/le-pacha-resort-hurghada-egypt"
+        ],
+        "note": "listing name is Le Pacha Resort; 2 bars/lounges plus beach bar and pool bar; counts vary by site; all-inclusive only on some rates"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Central spot within walking distance of the Marina",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/1678752/le-pacha-resort"
+        ]
+      },
+      {
+        "t": "Private beach and two pools",
+        "n": 1,
+        "src": [
+          "https://www.expedia.com/es/Hurghada-Hoteles-Le-Pacha-Resort.h12857049.Informacion-Hotel"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Rooms old and in need of maintenance",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d737017"
+        ]
+      },
+      {
+        "t": "Canteen-style food aimed at all-inclusive guests",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d737017"
+        ]
+      },
+      {
+        "t": "Half board excludes soft drinks at dinner",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d737017"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99799889": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 731,
+        "lvl": "C",
+        "src": [
+          "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
+        ],
+        "note": "listing 'Families & Couples Only - All Inclusive'"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
+        ],
+        "note": "free water park per listing"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Kids enjoy the aqua park",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Hurghada-Seagull-Beach-Resort.140238.ksp"
+        ]
+      },
+      {
+        "t": "Helpful staff, clean rooms, good location",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Hurghada-Seagull-Beach-Resort.140238.ksp"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Cleanliness and professionalism often criticised",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Hurghada-Seagull-Beach-Resort.140238.ksp"
+        ]
+      },
+      {
+        "t": "Old room furniture",
+        "n": 1,
+        "src": [
+          "https://www.kayak.com/Hurghada-Hotels-Hurghada-Seagull-Beach-Resort.140238.ksp"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99771290": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 453,
+        "lvl": "B",
+        "src": [
+          "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
+          "https://www.travelocity.com/Hurghada-Hotels-Serry-Beach-Resort.h94616534.Hotel-Information"
+        ]
+      },
+      "dining": {
+        "v": {
+          "buffet": {
+            "n": 1,
+            "ai": "included"
+          },
+          "a_la_carte": {
+            "n": 4,
+            "ai": "limited"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.jet2holidays.com/egypt/hurghada/hurghada/serry-beach-resort",
+          "https://joinup.ua/media/2023/07/Serry-Beach-Resort-Fact-Sheet-14.03.2024.pdf"
+        ],
+        "note": "Jet2 counts 5 restaurants; Hotels.com lists 3 and Booking 6; fact sheet says other venues included with advance booking except Naz"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://preferredhotels.com/hotels/egypt/serry-beach-resort"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Food singled out for praise",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d25578083"
+        ]
+      },
+      {
+        "t": "Attentive, caring service",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d25578083"
+        ]
+      },
+      {
+        "t": "Prime promenade location with beachfront access",
+        "n": 1,
+        "src": [
+          "https://www.booking.com/hotel/eg/serry-beach-resort.html"
+        ]
+      }
+    ],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "way/99771315": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 550,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho2854164704/"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho2854164704/"
+        ]
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho2854164704/"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Good value with beachfront position",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316685"
+        ]
+      },
+      {
+        "t": "Great pool and beach with plenty of sunbeds",
+        "n": 1,
+        "src": [
+          "https://www.hotels.com/ho2854164704/"
+        ]
+      },
+      {
+        "t": "Food and service liked by some guests",
+        "n": 1,
+        "src": [
+          "https://tophotels.ru/en/hotel/al10869"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Some rooms look dated",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d316685"
+        ]
+      },
+      {
+        "t": "Reviewer advised against it for families with picky kids",
+        "n": 1,
+        "src": [
+          "https://www.reviewcentre.com/travel/hotels-accommodation/hotels-in-africa/hotels-in-egypt/hurghada-siva-grand-beach-hotel-16170948"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  }
+}

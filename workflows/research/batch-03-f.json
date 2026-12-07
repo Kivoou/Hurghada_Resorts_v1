@@ -1,0 +1,411 @@
+{
+  "way/99750703": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.wakacje.pl/opinie/hotele/reemyvera-resort-marina-h2186.html"
+        ],
+        "note": "Polish listing: all inclusive, breakfast and dinner"
+      }
+    },
+    "upsides": [],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "way/171497285": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.oyster.com/egypt/hotels/titanic-palace/"
+        ],
+        "note": "some food and drinks not covered"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Large pools and aqua park with slides",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/titanic-palace/"
+        ]
+      },
+      {
+        "t": "Friendly, attentive service and clean",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d2206878"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Mixed reviews on food quality",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/titanic-palace/"
+        ]
+      },
+      {
+        "t": "Some food and drinks excluded from all-inclusive",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/titanic-palace/"
+        ]
+      },
+      {
+        "t": "Rooms dated with some maintenance issues",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/titanic-palace/"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99750705": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "aqua_park": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d583951.html",
+          "https://wanderlog.com/place/details/1745187/titanic-beach-spa-and-aqua-park"
+        ],
+        "note": "named in hotel title; reviews mention aquapark and wave pool"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://wanderlog.com/place/details/1745187/titanic-beach-spa-and-aqua-park"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Pools, aquapark and beach area liked",
+        "n": 1,
+        "src": [
+          "https://wanderlog.com/place/details/1745187/titanic-beach-spa-and-aqua-park"
+        ]
+      },
+      {
+        "t": "Service praised, especially beach staff",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d583951.html"
+        ]
+      },
+      {
+        "t": "Comfortable, spacious rooms",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d583951.html"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Food and alcohol below expected standard",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d583951.html"
+        ]
+      },
+      {
+        "t": "Queues for drinks when no waiter around",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d583951.html"
+        ]
+      },
+      {
+        "t": "Some rooms need updating, maintenance issues",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d583951.html"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99750697": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 360,
+        "lvl": "X",
+        "alt": [
+          43
+        ],
+        "src": [
+          "https://www.tripadvisor.com/13532217",
+          "https://www.hotels.com/ho2842544192",
+          "https://www.trip.com/hotels/hurghada-hotel-detail-6260844/pharaoh-azur-resort/review.html"
+        ],
+        "note": "Tripadvisor and Hotels.com give 360; Trip.com gives 43"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Pharaoh-Azur-Resort.h22699695.Hotel-Information",
+          "https://www.travelocity.com/es/Hurghada-Hoteles-Pharaoh-Azur-Resort.h22699695.Opiniones-Hotel"
+        ],
+        "note": "two listings state 3 restaurants; all-inclusive terms vary by rate plan"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/es/Hurghada-Hoteles-Pharaoh-Azur-Resort.h22699695.Opiniones-Hotel"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Very clean",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/13532217"
+        ]
+      },
+      {
+        "t": "Quiet at night",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/13532217"
+        ]
+      }
+    ],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "way/171497288": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 547,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Jasmine-Palace-Resort-Spa.h9714158.Hotel-Information"
+        ]
+      },
+      "dining": {
+        "v": {
+          "bars": {
+            "n": 7,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d6495343"
+        ],
+        "note": "Tripadvisor says 5 restaurants and 7 bars; Travelocity says 6 restaurants; restaurant count omitted"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hotels-Jasmine-Palace-Resort-Spa.h9714158.Hotel-Information"
+        ],
+        "note": "full-service spa per listing"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Friendly service and clean",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d6495343"
+        ]
+      },
+      {
+        "t": "Budget-friendly rates",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d6495343"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Service somewhat inconsistent",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d6495343"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99750704": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "beach_type": {
+        "v": "house_reef",
+        "lvl": "C",
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d608033.html"
+        ],
+        "note": "guest reviews describe a coral reef and lagoons off the beach"
+      }
+    },
+    "upsides": [],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "way/99750728": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "min_age": {
+        "v": 18,
+        "lvl": "B",
+        "src": [
+          "https://www.orbitz.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews",
+          "https://www.lastminute.com/hotels/egypt/sahl-hasheesh/kaisol-romance-resort_hid-445866"
+        ]
+      },
+      "rooms": {
+        "v": 251,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews",
+          "https://www.orbitz.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews"
+        ],
+        "note": "Expedia-group feed"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 6,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.hotels.com/ho772992256/sunrise-romance-resort-grand-select-adults-only-sahl-hasheeh-egypt/"
+        ],
+        "note": "also pool bar, lounge bar and cafe mentioned"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.orbitz.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Staff and food praised",
+        "n": 1,
+        "src": [
+          "https://www.trip.com/hotels/hurghada-hotel-detail-3084492/sunrise-romance-resort-adult-only-sahl-hasheesh/review.html"
+        ]
+      }
+    ],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "way/902067823": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 380,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
+        ],
+        "note": "listed consistently across listings; now renamed SRNTY Sahl Hasheesh"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Very clean with friendly multilingual staff",
+        "n": 1,
+        "src": [
+          "https://www.booking.com/reviews/eg/hotel/serenity-sky-arc-sahl-hasheesh.html"
+        ]
+      }
+    ],
+    "downsides": [],
+    "period": "undated (current listings)"
+  },
+  "relation/12767287": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 292,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Sahl-Hasheeh-Hotels-Old-Palace-Resort-Sahl-Hasheesh.h5648551.Hotel-Information"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 3,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Sahl-Hasheeh-Hotels-Old-Palace.h5648551.Hotel-Information",
+          "https://in.hotels.com/ho424979/old-palace-resort-sahl-hasheesh-sahl-hasheeh-egypt"
+        ],
+        "note": "EasyJet instead describes 2 a la carte restaurants and 5 bars with extra charges for some facilities"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Sahl-Hasheeh-Hotels-Old-Palace-Resort-Sahl-Hasheesh.h5648551.Hotel-Information"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Rooms clean, comfortable and spotless",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d1439266"
+        ]
+      }
+    ],
+    "downsides": [],
+    "period": "undated (current listings)"
+  }
+}

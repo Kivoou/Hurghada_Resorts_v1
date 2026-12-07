@@ -9,7 +9,7 @@ Research and dashboard plan (v3), with what is done. Gates must pass before the 
 | 1 Foundations | Frozen list, record format, validator, coverage, data version | ✅ Done (34 unit tests) |
 | 2 Automatic data | Google fetch, 300 m + name match, 30-day expiry, distances | ✅ Built. ⏳ First live fetch needs the manual workflow run |
 | 3 Pilot | 5 resorts + dashboard sections | ✅ Done; not independently re-checked (see `QA_REPORT.md`) |
-| 4 Batches | Research all 100 | ⏳ 10 of 100 researched, 0 complete |
+| 4 Batches | Research all 100 | ⚠️ 89 of 100 researched, 0 complete; mostly level C, no second-source check on batch 03 |
 | 5 Dashboard | Sections, filters, sorting, search terms, evidence legend, About sheet | ✅ Done (20 UI tests) |
 | 6 Quality check | Coverage, audit, accessibility, performance | ⚠️ Partly: see `QA_REPORT.md` |
 | 7 Launch readiness | About page, attribution, privacy, README | ✅ Done except legal notice and real-iPhone test |
