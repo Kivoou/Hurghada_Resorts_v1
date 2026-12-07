@@ -101,7 +101,7 @@ export function MapPanel() {
   const markers = useMemo(() => results.map((r) => ({ r, tone: toneFor(r, colourMode) })), [results, colourMode]);
   const halo = (id, cls) => {
     const r = id && RESORTS_BY_ID.get(id);
-    return r ? <CircleMarker key={`${cls}-${id}`} center={[r.geo.lat, r.geo.lng]} radius={cls === 'is-hover' ? 13 : 12} interactive={false} pathOptions={{ className: `marker-halo ${cls}` }} /> : null;
+    return r ? <CircleMarker key={`${cls}-${id}`} center={[r.geo.lat, r.geo.lng]} radius={cls === 'is-hover' ? 13 : 12} interactive={false} className={`marker-halo ${cls}`} /> : null;
   };
   const showRings = sortBy === 'airport' || airportFilter.length > 0;
 
@@ -127,10 +127,10 @@ export function MapPanel() {
       <ExploreController explore={explore} />
       <ZoomTracker onZoom={setZoom} />
 
-      {coastline?.map((line, i) => <Polyline key={i} positions={line} interactive={false} pathOptions={{ className: 'coastline' }} />)}
+      {coastline?.map((line, i) => <Polyline key={i} positions={line} interactive={false} className="coastline" />)}
 
       {showRings && [20, 40, 80].map((km) => (
-        <Circle key={km} center={AIRPORT} radius={km * 1000} interactive={false} pathOptions={{ className: 'airport-ring' }} />
+        <Circle key={km} center={AIRPORT} radius={km * 1000} interactive={false} className="airport-ring" />
       ))}
 
       {markers.map(({ r, tone }) => (
@@ -138,7 +138,9 @@ export function MapPanel() {
           key={`${r.id}-${tone ?? 'none'}`}
           center={[r.geo.lat, r.geo.lng]}
           radius={r.id === selectedId ? 9 : 6.5}
-          pathOptions={{ className: `resort-marker t-${tone ?? 'none'}` }}
+          // className must be a creation option: react-leaflet routes pathOptions through
+          // setStyle(), which never applies classes (dev only worked via StrictMode remounts).
+          className={`resort-marker t-${tone ?? 'none'}`}
           eventHandlers={{
             click: () => selectResort(r.id),
             mouseover: () => useFilterStore.getState().setHoverId(r.id),
