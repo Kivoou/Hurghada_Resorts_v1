@@ -88,6 +88,7 @@ export function selectResorts({ hotels, coastline }, rules = RULES) {
       coastDistanceM: coastDistance([[h.center.lat, h.center.lng], ...corners].map(([la, ln]) => project(la, ln))),
     };
   });
+  const all = pool; // every hotel, enriched, before any rule (used to keep pinned resorts)
   steps.push({ rule: 'R0 OSM hotels & resorts in area', remaining: pool.length, removed: [] });
   pool = apply('R1 has a Latin-script name', pool, (h) => h.name);
   pool = apply(`R2 beachfront (≤ ${rules.maxCoastDistanceM} m from coastline)`, pool, (h) => h.coastDistanceM <= rules.maxCoastDistanceM);
@@ -140,7 +141,7 @@ export function selectResorts({ hotels, coastline }, rules = RULES) {
     removed: overall.filter((h) => !picked.has(h.osm_ref)).map((h) => h.name) });
 
   selected.sort((a, b) => b.center.lat - a.center.lat); // north → south
-  return { selected, steps, zoneCandidates };
+  return { selected, steps, zoneCandidates, all };
 }
 
 export function loadSnapshot() {

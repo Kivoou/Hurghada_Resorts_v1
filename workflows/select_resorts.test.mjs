@@ -71,3 +71,12 @@ test('R7: zone minimum guaranteed, rest filled by overall size, exact total', ()
   assert.equal(selected.find((s) => s.name === 'Makadi 1').selectedBy, 'overall_size');
   assert.equal(selected.find((s) => s.name === 'Makadi 3').overallRank, 1);
 });
+
+test('result exposes every hotel (enriched) so pinned resorts can be kept even if a rule drops them', () => {
+  const hotels = [site(1, 'Good Resort', 27.0), site(2, 'Inland Resort', 27.01, { gapM: 2000 })];
+  const { selected, all } = selectResorts({ hotels, coastline });
+  assert.equal(all.length, 2);
+  assert.deepEqual(selected.map((s) => s.name), ['Good Resort']);
+  const inland = all.find((h) => h.name === 'Inland Resort');
+  assert.ok(inland.coastDistanceM > 1000 && inland.center.lat);
+});

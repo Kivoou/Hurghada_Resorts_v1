@@ -117,7 +117,10 @@
           "minimum": 0
         },
         "zone_rank": {
-          "type": "integer",
+          "type": [
+            "integer",
+            "null"
+          ],
           "minimum": 1
         },
         "zone_candidates": {
@@ -125,14 +128,18 @@
           "minimum": 1
         },
         "overall_rank": {
-          "type": "integer",
+          "type": [
+            "integer",
+            "null"
+          ],
           "minimum": 1
         },
         "selected_by": {
           "type": "string",
           "enum": [
             "area_minimum",
-            "overall_size"
+            "overall_size",
+            "pinned"
           ]
         }
       }

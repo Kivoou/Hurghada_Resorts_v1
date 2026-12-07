@@ -160,6 +160,12 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 5 | 84 | [Lotus Bay Hotel](https://www.openstreetmap.org/way/99861785) | 7.5 ha | 12 m | – | area minimum |
 | 6 | 86 | [Amwaj Beach Club Abu Soma](https://www.openstreetmap.org/way/633514935) | 7.4 ha | 17 m | – | area minimum |
 
+## Pinned but no longer matching the rules — 0
+
+Kept because the list is frozen; review whether they should stay.
+
+None.
+
 ## New candidates (qualify by the rules, not pinned) — 0
 
 None.

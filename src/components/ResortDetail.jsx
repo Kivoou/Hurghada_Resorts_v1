@@ -178,9 +178,11 @@ export function ResortDetail({ resortId }) {
                 <li>Beachfront: {selection.coast_distance_m} m from the coastline</li>
                 <li>{selection.footprint_ha != null ? `Site size: ${selection.footprint_ha} ha` : `No site outline; ${resort.stars}★ in OpenStreetMap`}</li>
                 <li>
-                  {selection.selected_by === 'area_minimum'
-                    ? `Among the ${resort.zone} area's largest: #${selection.zone_rank} of ${selection.zone_candidates} qualifying`
-                    : `#${selection.overall_rank} by site size across all areas`}
+                  {selection.selected_by === 'pinned'
+                    ? 'Kept from the original list; it no longer matches the selection rules and is under review'
+                    : selection.selected_by === 'area_minimum'
+                      ? `Among the ${resort.zone} area's largest: #${selection.zone_rank} of ${selection.zone_candidates} qualifying`
+                      : `#${selection.overall_rank} by site size across all areas`}
                 </li>
               </ul>
             </Section>
