@@ -9,6 +9,13 @@
       "lng": 33.66729
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 29.8,
+      "town_km": 2.1,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 93,
       "footprint_ha": 15.6,
@@ -23,6 +30,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -36,6 +45,12 @@
         "kitesurfers"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -48,7 +63,8 @@
         "field": "guest_profile",
         "claim": "Hotel-attached kite centre"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-002",
@@ -60,6 +76,13 @@
       "lng": 33.67217
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://www.hilton.com/en/hotels/hrgegdi-doubletree-mangroovy-el-gouna-resort/",
+    "distances": {
+      "airport_km": 28.6,
+      "town_km": 0.9,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 272,
       "footprint_ha": null,
@@ -74,6 +97,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -83,8 +108,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-003",
@@ -96,6 +128,13 @@
       "lng": 33.67761
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 27.6,
+      "town_km": 0.2,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 22,
       "footprint_ha": 3.4,
@@ -110,6 +149,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -122,6 +163,12 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -129,7 +176,8 @@
         "field": "guest_profile",
         "claim": "Adults only"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-004",
@@ -141,6 +189,13 @@
       "lng": 33.67802
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 27.3,
+      "town_km": 0.4,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 272,
       "footprint_ha": null,
@@ -155,6 +210,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -167,8 +224,15 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-005",
@@ -180,6 +244,13 @@
       "lng": 33.68475
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 25.9,
+      "town_km": 1.7,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 58,
       "footprint_ha": 35,
@@ -194,6 +265,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -206,8 +279,15 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-006",
@@ -219,6 +299,13 @@
       "lng": 33.68289
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 25.2,
+      "town_km": 2.5,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 196,
       "footprint_ha": null,
@@ -233,6 +320,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -242,8 +331,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-007",
@@ -255,6 +351,13 @@
       "lng": 33.70883
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 17.3,
+      "town_km": 10.5,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 12,
       "footprint_ha": 27,
@@ -269,6 +372,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -278,8 +383,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-008",
@@ -291,6 +403,13 @@
       "lng": 33.71055
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 17.1,
+      "town_km": 10.6,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 46,
       "footprint_ha": 23.4,
@@ -305,6 +424,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -314,8 +435,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-009",
@@ -327,6 +455,13 @@
       "lng": 33.71371
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 16.6,
+      "town_km": 11.1,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 110,
       "footprint_ha": 19.7,
@@ -341,6 +476,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -350,8 +487,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-010",
@@ -363,6 +507,13 @@
       "lng": 33.71523
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 16.4,
+      "town_km": 11.3,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 17,
       "footprint_ha": 10.2,
@@ -377,6 +528,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -386,8 +539,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-011",
@@ -399,6 +559,13 @@
       "lng": 33.71813
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 16.2,
+      "town_km": 11.5,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 33,
       "footprint_ha": 27,
@@ -413,6 +580,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -422,8 +591,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-012",
@@ -435,6 +611,13 @@
       "lng": 33.72217
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15.8,
+      "town_km": 11.8,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 4,
       "footprint_ha": 19.7,
@@ -449,6 +632,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -458,8 +643,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-013",
@@ -471,6 +663,13 @@
       "lng": 33.72467
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://www.sunrise-resorts.com/alora-aqua-park-resort",
+    "distances": {
+      "airport_km": 15.5,
+      "town_km": 12.2,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 24,
       "footprint_ha": 12.1,
@@ -485,6 +684,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -494,8 +695,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-014",
@@ -507,6 +715,13 @@
       "lng": 33.72764
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15.3,
+      "town_km": 12.4,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
     "selection": {
       "coast_distance_m": 9,
       "footprint_ha": 10,
@@ -521,6 +736,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -532,8 +749,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-015",
@@ -545,6 +769,13 @@
       "lng": 33.78858
     },
     "stars": 3,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.2,
+      "town_km": 7.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 21,
       "footprint_ha": 6.4,
@@ -559,6 +790,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -568,8 +801,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-016",
@@ -581,6 +821,13 @@
       "lng": 33.80568
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.7,
+      "town_km": 5.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 24,
       "footprint_ha": 7,
@@ -595,6 +842,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -604,8 +853,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-017",
@@ -617,6 +873,13 @@
       "lng": 33.81654
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.4,
+      "town_km": 4.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 5,
       "footprint_ha": 8.2,
@@ -631,6 +894,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -640,8 +905,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-018",
@@ -653,6 +925,13 @@
       "lng": 33.83057
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://www3.hilton.com/en/hotels/egypt/hilton-hurghada-plaza-HRGHITW/index.html?WT.mc_id=zELWAKN0EMEA1HI2DMH3LocalSearch4DGGenericx6HRGHITW",
+    "distances": {
+      "airport_km": 9.6,
+      "town_km": 3.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 24,
       "footprint_ha": 17.9,
@@ -667,6 +946,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -679,8 +960,15 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-019",
@@ -692,6 +980,13 @@
       "lng": 33.83237
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.7,
+      "town_km": 3.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 33,
       "footprint_ha": 7.9,
@@ -706,6 +1001,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -715,8 +1012,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-020",
@@ -728,6 +1032,13 @@
       "lng": 33.84645
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.4,
+      "town_km": 2.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 14,
       "footprint_ha": 16.3,
@@ -742,6 +1053,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -751,8 +1064,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-021",
@@ -764,6 +1084,13 @@
       "lng": 33.8403
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.8,
+      "town_km": 1.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 98,
       "footprint_ha": 7,
@@ -778,6 +1105,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -787,8 +1116,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-022",
@@ -800,6 +1136,13 @@
       "lng": 33.84056
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.7,
+      "town_km": 1.7,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 165,
       "footprint_ha": 7.2,
@@ -814,6 +1157,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -823,8 +1168,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-023",
@@ -836,6 +1188,13 @@
       "lng": 33.84611
     },
     "stars": 4,
+    "status": "operating",
+    "website": "https://www.azur.travel",
+    "distances": {
+      "airport_km": 9,
+      "town_km": 1.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 14,
       "footprint_ha": 24.7,
@@ -850,6 +1209,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -859,8 +1220,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-024",
@@ -872,6 +1240,13 @@
       "lng": 33.847
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.9,
+      "town_km": 1.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 31,
       "footprint_ha": 19.2,
@@ -886,6 +1261,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -895,8 +1272,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-025",
@@ -908,6 +1292,13 @@
       "lng": 33.84789
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.6,
+      "town_km": 1.1,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 0,
       "footprint_ha": 6.5,
@@ -922,6 +1313,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -931,8 +1324,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-026",
@@ -944,6 +1344,13 @@
       "lng": 33.83963
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.7,
+      "town_km": 0.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 31,
       "footprint_ha": 7.5,
@@ -958,6 +1365,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -967,8 +1376,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-027",
@@ -980,6 +1396,13 @@
       "lng": 33.84008
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.7,
+      "town_km": 1,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 2,
       "footprint_ha": 5.7,
@@ -994,6 +1417,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1003,8 +1428,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-028",
@@ -1016,6 +1448,13 @@
       "lng": 33.84109
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.6,
+      "town_km": 1.3,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 0,
       "footprint_ha": 8.5,
@@ -1030,6 +1469,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1042,8 +1483,15 @@
         "budget"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-029",
@@ -1055,6 +1503,13 @@
       "lng": 33.83966
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 5.3,
+      "town_km": 3.7,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 39,
       "footprint_ha": 13.7,
@@ -1069,6 +1524,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1078,8 +1535,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-030",
@@ -1091,6 +1555,13 @@
       "lng": 33.8324
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://www.theserry.com/en",
+    "distances": {
+      "airport_km": 4.4,
+      "town_km": 4.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 41,
       "footprint_ha": 18.6,
@@ -1105,6 +1576,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1114,8 +1587,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-031",
@@ -1127,6 +1607,13 @@
       "lng": 33.83096
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.3,
+      "town_km": 4.8,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 54,
       "footprint_ha": 18.2,
@@ -1141,6 +1628,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1150,8 +1639,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-032",
@@ -1163,6 +1659,13 @@
       "lng": 33.82826
     },
     "stars": 3,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4,
+      "town_km": 5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 148,
       "footprint_ha": 18,
@@ -1177,6 +1680,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1186,8 +1691,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-033",
@@ -1199,6 +1711,13 @@
       "lng": 33.82607
     },
     "stars": null,
+    "status": "operating",
+    "website": "https://www.pickalbatros.com/",
+    "distances": {
+      "airport_km": 3.7,
+      "town_km": 5.3,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 18,
       "footprint_ha": 10,
@@ -1213,6 +1732,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1225,6 +1746,12 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "B",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -1232,7 +1759,8 @@
         "field": "food_concept",
         "claim": "Ultra All Inclusive"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-034",
@@ -1244,6 +1772,13 @@
       "lng": 33.82603
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 3.8,
+      "town_km": 6.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 1,
       "footprint_ha": 9.4,
@@ -1258,6 +1793,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1267,8 +1804,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-035",
@@ -1280,6 +1824,13 @@
       "lng": 33.8258
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.1,
+      "town_km": 7.3,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 59,
       "footprint_ha": 24.9,
@@ -1294,6 +1845,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1303,8 +1856,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-036",
@@ -1316,6 +1876,13 @@
       "lng": 33.82311
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 3.9,
+      "town_km": 7.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 197,
       "footprint_ha": 12.8,
@@ -1330,6 +1897,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1341,6 +1910,12 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -1348,7 +1923,8 @@
         "field": "guest_profile",
         "claim": "All-inclusive, two water parks, lazy river"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-037",
@@ -1360,6 +1936,13 @@
       "lng": 33.82831
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.6,
+      "town_km": 7.7,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 7,
       "footprint_ha": 16.6,
@@ -1374,6 +1957,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1383,8 +1968,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-038",
@@ -1396,6 +1988,13 @@
       "lng": 33.82765
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.6,
+      "town_km": 7.8,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 1,
       "footprint_ha": 7.7,
@@ -1410,6 +2009,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1419,8 +2020,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-039",
@@ -1432,6 +2040,13 @@
       "lng": 33.82909
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.7,
+      "town_km": 7.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 4,
       "footprint_ha": 22.1,
@@ -1446,6 +2061,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1455,8 +2072,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-040",
@@ -1468,6 +2092,13 @@
       "lng": 33.82758
     },
     "stars": 4,
+    "status": "operating",
+    "website": "https://www.accorhotels.com/gb/hotel-1815-mercure-hurghada-hotel",
+    "distances": {
+      "airport_km": 6.7,
+      "town_km": 10.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 57,
       "footprint_ha": 48.9,
@@ -1482,6 +2113,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1491,8 +2124,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-041",
@@ -1504,6 +2144,13 @@
       "lng": 33.82796
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 7.5,
+      "town_km": 11.8,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 13,
       "footprint_ha": 18.6,
@@ -1518,6 +2165,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1527,8 +2176,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-042",
@@ -1540,6 +2196,13 @@
       "lng": 33.82694
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 7.6,
+      "town_km": 12,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 19,
       "footprint_ha": 10.5,
@@ -1554,6 +2217,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1563,8 +2228,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-043",
@@ -1576,6 +2248,13 @@
       "lng": 33.82614
     },
     "stars": 4,
+    "status": "operating",
+    "website": "https://www.sunrise-resorts.com/alma-bay-resort",
+    "distances": {
+      "airport_km": 8,
+      "town_km": 12.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 12,
       "footprint_ha": 7.3,
@@ -1590,6 +2269,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1599,8 +2280,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-044",
@@ -1612,6 +2300,13 @@
       "lng": 33.82698
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.7,
+      "town_km": 13.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 28,
       "footprint_ha": 5.7,
@@ -1626,6 +2321,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1635,8 +2332,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-045",
@@ -1648,6 +2352,13 @@
       "lng": 33.82916
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9,
+      "town_km": 13.4,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 25,
       "footprint_ha": 16.9,
@@ -1662,6 +2373,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1671,8 +2384,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-046",
@@ -1684,6 +2404,13 @@
       "lng": 33.82927
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.1,
+      "town_km": 13.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 17,
       "footprint_ha": 12,
@@ -1698,6 +2425,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1707,8 +2436,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-047",
@@ -1720,6 +2456,13 @@
       "lng": 33.82919
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.3,
+      "town_km": 13.7,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 29,
       "footprint_ha": 19.5,
@@ -1734,6 +2477,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1743,8 +2488,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-048",
@@ -1756,6 +2508,13 @@
       "lng": 33.82914
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.5,
+      "town_km": 14,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 3,
       "footprint_ha": 24.7,
@@ -1770,6 +2529,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1781,8 +2542,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-049",
@@ -1794,6 +2562,13 @@
       "lng": 33.82951
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.7,
+      "town_km": 14.1,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 17,
       "footprint_ha": 19.6,
@@ -1808,6 +2583,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1817,8 +2594,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-050",
@@ -1830,6 +2614,13 @@
       "lng": 33.8307
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.8,
+      "town_km": 14.3,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 15,
       "footprint_ha": 28,
@@ -1844,6 +2635,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1856,8 +2649,15 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-051",
@@ -1869,6 +2669,13 @@
       "lng": 33.83331
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.1,
+      "town_km": 14.4,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 23,
       "footprint_ha": 39.5,
@@ -1883,6 +2690,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1892,8 +2701,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-052",
@@ -1905,6 +2721,13 @@
       "lng": 33.83709
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.2,
+      "town_km": 14.4,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 67,
       "footprint_ha": 86.4,
@@ -1919,6 +2742,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1928,8 +2753,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-053",
@@ -1941,6 +2773,13 @@
       "lng": 33.84152
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.6,
+      "town_km": 14.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 112,
       "footprint_ha": 131.5,
@@ -1955,6 +2794,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -1964,8 +2805,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-054",
@@ -1977,6 +2825,13 @@
       "lng": 33.84341
     },
     "stars": 3,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.9,
+      "town_km": 14.8,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 71,
       "footprint_ha": 83.7,
@@ -1991,6 +2846,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2003,6 +2860,12 @@
         "budget"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2010,7 +2873,8 @@
         "field": "guest_profile",
         "claim": "13 pools, 20 waterslides"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-055",
@@ -2022,6 +2886,13 @@
       "lng": 33.8439
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 11.1,
+      "town_km": 14.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 17,
       "footprint_ha": 60.8,
@@ -2036,6 +2907,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2045,8 +2918,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-056",
@@ -2058,6 +2938,13 @@
       "lng": 33.846
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 11.3,
+      "town_km": 15.1,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 107,
       "footprint_ha": 58.8,
@@ -2072,6 +2959,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2081,8 +2970,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-057",
@@ -2094,6 +2990,13 @@
       "lng": 33.84942
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 11.6,
+      "town_km": 15.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 85,
       "footprint_ha": 32.3,
@@ -2108,6 +3011,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2120,6 +3025,12 @@
         "divers"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2127,7 +3038,8 @@
         "field": "guest_profile",
         "claim": "Family resort with own dive centre"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-058",
@@ -2139,6 +3051,13 @@
       "lng": 33.85013
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 11.7,
+      "town_km": 15.3,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 61,
       "footprint_ha": 39.5,
@@ -2153,6 +3072,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2162,8 +3083,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-059",
@@ -2175,6 +3103,13 @@
       "lng": 33.85079
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 11.9,
+      "town_km": 15.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 67,
       "footprint_ha": 52.4,
@@ -2189,6 +3124,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2198,8 +3135,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-060",
@@ -2211,6 +3155,13 @@
       "lng": 33.85196
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 12.3,
+      "town_km": 15.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 136,
       "footprint_ha": 45.5,
@@ -2225,6 +3176,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2234,8 +3187,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-061",
@@ -2247,6 +3207,13 @@
       "lng": 33.86049
     },
     "stars": 4,
+    "status": "operating",
+    "website": "https://longbeachhurghada.com/",
+    "distances": {
+      "airport_km": 12.9,
+      "town_km": 16.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 42,
       "footprint_ha": 90.1,
@@ -2261,6 +3228,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2270,8 +3239,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-062",
@@ -2283,6 +3259,13 @@
       "lng": 33.86783
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 13.4,
+      "town_km": 16.4,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 23,
       "footprint_ha": 30.8,
@@ -2297,6 +3280,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2306,8 +3291,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-063",
@@ -2319,6 +3311,13 @@
       "lng": 33.88981
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15.7,
+      "town_km": 18,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 3,
       "footprint_ha": 108.7,
@@ -2333,6 +3332,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2342,8 +3343,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-064",
@@ -2355,6 +3363,13 @@
       "lng": 33.89365
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 18,
+      "town_km": 20.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 69,
       "footprint_ha": 8.4,
@@ -2369,6 +3384,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2381,6 +3398,12 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2388,7 +3411,8 @@
         "field": "guest_profile",
         "claim": "Adults only"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-065",
@@ -2400,6 +3424,13 @@
       "lng": 33.89863
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 18.3,
+      "town_km": 20.8,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 1,
       "footprint_ha": 9.4,
@@ -2414,6 +3445,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2423,8 +3456,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-066",
@@ -2436,6 +3476,13 @@
       "lng": 33.88804
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 17.8,
+      "town_km": 20.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 106,
       "footprint_ha": 14.8,
@@ -2450,6 +3497,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2459,8 +3508,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-067",
@@ -2472,6 +3528,13 @@
       "lng": 33.89994
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://www.pyramisahotels.com/",
+    "distances": {
+      "airport_km": 18.4,
+      "town_km": 20.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 14,
       "footprint_ha": 9.1,
@@ -2486,6 +3549,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2495,8 +3560,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-068",
@@ -2508,6 +3580,13 @@
       "lng": 33.88454
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 17.8,
+      "town_km": 20.8,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 200,
       "footprint_ha": 34.2,
@@ -2522,6 +3601,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2534,6 +3615,12 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "B",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2541,7 +3628,8 @@
         "field": "food_concept",
         "claim": "Ultra All-Inclusive"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-069",
@@ -2553,6 +3641,13 @@
       "lng": 33.88433
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 19.3,
+      "town_km": 22.5,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 98,
       "footprint_ha": 13.9,
@@ -2567,6 +3662,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2579,6 +3676,12 @@
         "couples"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "B",
+      "guest_profile": "C"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2586,7 +3689,8 @@
         "field": "beach_type",
         "claim": "Private sandy beach"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-070",
@@ -2598,6 +3702,13 @@
       "lng": 33.89109
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 20.5,
+      "town_km": 23.6,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 27,
       "footprint_ha": 14.6,
@@ -2612,6 +3723,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2624,6 +3737,12 @@
         "divers"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "B",
+      "guest_profile": "C"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2631,7 +3750,8 @@
         "field": "beach_type",
         "claim": "House reef reached from the jetty"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-071",
@@ -2643,6 +3763,13 @@
       "lng": 33.89239
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 20.6,
+      "town_km": 23.7,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 58,
       "footprint_ha": 14.5,
@@ -2657,6 +3784,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2666,8 +3795,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-072",
@@ -2679,6 +3815,13 @@
       "lng": 33.89587
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 21.1,
+      "town_km": 24.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 27,
       "footprint_ha": 18.5,
@@ -2693,6 +3836,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2702,8 +3847,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-073",
@@ -2715,6 +3867,13 @@
       "lng": 33.9101
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/",
+    "distances": {
+      "airport_km": 23.1,
+      "town_km": 25.9,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 65,
       "footprint_ha": 14.6,
@@ -2729,6 +3888,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2738,8 +3899,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-074",
@@ -2751,6 +3919,13 @@
       "lng": 33.90898
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.1,
+      "town_km": 26,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 19,
       "footprint_ha": 12,
@@ -2765,6 +3940,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2774,8 +3951,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-075",
@@ -2787,6 +3971,13 @@
       "lng": 33.90678
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.2,
+      "town_km": 26.1,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 8,
       "footprint_ha": 25.1,
@@ -2801,6 +3992,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2813,8 +4006,15 @@
         "budget"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-076",
@@ -2826,6 +4026,13 @@
       "lng": 33.90463
     },
     "stars": 5,
+    "status": "operating",
+    "website": "http://www.primalife-egypt.com/",
+    "distances": {
+      "airport_km": 23.1,
+      "town_km": 26.1,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 16,
       "footprint_ha": 19.2,
@@ -2840,6 +4047,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2851,8 +4060,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-077",
@@ -2864,6 +4080,13 @@
       "lng": 33.90208
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.1,
+      "town_km": 26.2,
+      "town": "Hurghada Marina"
+    },
     "selection": {
       "coast_distance_m": 85,
       "footprint_ha": 51.2,
@@ -2878,6 +4101,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2890,6 +4115,12 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "B",
+      "guest_profile": "C"
+    },
     "tags_confidence": "partly_sourced",
     "sources": [
       {
@@ -2897,7 +4128,8 @@
         "field": "beach_type",
         "claim": "Best house reef in Makadi Bay"
       }
-    ]
+    ],
+    "research": null
   },
   {
     "id": "hrg-078",
@@ -2909,6 +4141,13 @@
       "lng": 33.89676
     },
     "stars": null,
+    "status": "operating",
+    "website": "https://www.xanaduhotels.com.tr",
+    "distances": {
+      "airport_km": 23.5,
+      "town_km": 25.8,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 65,
       "footprint_ha": 6.7,
@@ -2923,6 +4162,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2932,8 +4173,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-079",
@@ -2945,6 +4193,13 @@
       "lng": 33.90123
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 24,
+      "town_km": 25.4,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 98,
       "footprint_ha": 15.6,
@@ -2959,6 +4214,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -2970,8 +4227,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-080",
@@ -2983,6 +4247,13 @@
       "lng": 33.89693
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.9,
+      "town_km": 25.3,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 237,
       "footprint_ha": 11.5,
@@ -2997,6 +4268,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3008,8 +4281,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-081",
@@ -3021,6 +4301,13 @@
       "lng": 33.89888
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 24.1,
+      "town_km": 25.2,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 160,
       "footprint_ha": 13.6,
@@ -3035,6 +4322,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3044,8 +4333,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-082",
@@ -3057,6 +4353,13 @@
       "lng": 33.90373
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 24.4,
+      "town_km": 25,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 139,
       "footprint_ha": 45.9,
@@ -3071,6 +4374,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3080,8 +4385,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-083",
@@ -3093,6 +4405,13 @@
       "lng": 33.9084
     },
     "stars": null,
+    "status": "operating",
+    "website": "https://orienthg.com/en/stella-beach-resort-spa",
+    "distances": {
+      "airport_km": 24.8,
+      "town_km": 24.7,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 23,
       "footprint_ha": 48.5,
@@ -3107,6 +4426,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3116,8 +4437,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-084",
@@ -3129,6 +4457,13 @@
       "lng": 33.91149
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 25.1,
+      "town_km": 24.6,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 45,
       "footprint_ha": 30.8,
@@ -3143,6 +4478,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3152,8 +4489,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-085",
@@ -3165,6 +4509,13 @@
       "lng": 33.91446
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 25.5,
+      "town_km": 24.2,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 164,
       "footprint_ha": 49,
@@ -3179,6 +4530,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3188,8 +4541,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-086",
@@ -3201,6 +4561,13 @@
       "lng": 33.91984
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://serenitygroupegypt.com/serenity-alpha-beach/",
+    "distances": {
+      "airport_km": 26.5,
+      "town_km": 23.3,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 22,
       "footprint_ha": 20.9,
@@ -3215,6 +4582,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3226,8 +4595,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-087",
@@ -3239,6 +4615,13 @@
       "lng": 33.9139
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://serenitygroupegypt.com/serenity-alma-heights/",
+    "distances": {
+      "airport_km": 26.5,
+      "town_km": 23.1,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 276,
       "footprint_ha": 37.6,
@@ -3253,6 +4636,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3262,8 +4647,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-088",
@@ -3275,6 +4667,13 @@
       "lng": 33.92066
     },
     "stars": 4,
+    "status": "operating",
+    "website": "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/",
+    "distances": {
+      "airport_km": 26.9,
+      "town_km": 22.9,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 78,
       "footprint_ha": 37.7,
@@ -3289,6 +4688,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3298,8 +4699,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-089",
@@ -3311,6 +4719,13 @@
       "lng": 33.96041
     },
     "stars": null,
+    "status": "operating",
+    "website": "https://www.aldiana.com/clubs/naga-bay.html",
+    "distances": {
+      "airport_km": 35.7,
+      "town_km": 15.1,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 83,
       "footprint_ha": 11.7,
@@ -3325,6 +4740,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3334,8 +4751,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-090",
@@ -3347,6 +4771,13 @@
       "lng": 33.99048
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 42.1,
+      "town_km": 10.7,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 34,
       "footprint_ha": 27,
@@ -3361,6 +4792,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3374,8 +4807,15 @@
         "kitesurfers"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-091",
@@ -3387,6 +4827,13 @@
       "lng": 33.94929
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 41.4,
+      "town_km": 8.2,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 28,
       "footprint_ha": 42.6,
@@ -3401,6 +4848,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3410,8 +4859,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-092",
@@ -3423,6 +4879,13 @@
       "lng": 33.94369
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 41.5,
+      "town_km": 7.8,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 3,
       "footprint_ha": 7.3,
@@ -3437,6 +4900,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3446,8 +4911,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-093",
@@ -3459,6 +4931,13 @@
       "lng": 33.94218
     },
     "stars": null,
+    "status": "operating",
+    "website": "https://www.caribbeanworldresorts.com/",
+    "distances": {
+      "airport_km": 41.6,
+      "town_km": 7.7,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 78,
       "footprint_ha": 17.8,
@@ -3473,6 +4952,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3482,8 +4963,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-094",
@@ -3495,6 +4983,13 @@
       "lng": 33.93992
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 42,
+      "town_km": 7.1,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 6,
       "footprint_ha": 15.5,
@@ -3509,6 +5004,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3518,8 +5015,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-095",
@@ -3531,6 +5035,13 @@
       "lng": 33.94568
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 43.6,
+      "town_km": 5.6,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 17,
       "footprint_ha": 7.4,
@@ -3545,6 +5056,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3554,8 +5067,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-096",
@@ -3567,6 +5087,13 @@
       "lng": 33.94364
     },
     "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 44.9,
+      "town_km": 4.2,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 3,
       "footprint_ha": 8,
@@ -3581,6 +5108,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3593,8 +5122,15 @@
         "family"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-097",
@@ -3606,6 +5142,13 @@
       "lng": 33.94255
     },
     "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 45,
+      "town_km": 4,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 76,
       "footprint_ha": 8,
@@ -3620,6 +5163,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3629,8 +5174,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-098",
@@ -3642,6 +5194,13 @@
       "lng": 33.94128
     },
     "stars": 5,
+    "status": "operating",
+    "website": "https://www.amarinahotels.com/amarina-abu-soma-resort",
+    "distances": {
+      "airport_km": 45.2,
+      "town_km": 3.8,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 67,
       "footprint_ha": 10.9,
@@ -3656,6 +5215,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3665,8 +5226,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-099",
@@ -3678,6 +5246,13 @@
       "lng": 33.9399
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 45.2,
+      "town_km": 3.7,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 34,
       "footprint_ha": 12.9,
@@ -3692,6 +5267,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3701,8 +5278,15 @@
       "beach_type": null,
       "guest_profile": []
     },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
     "tags_confidence": "untagged",
-    "sources": []
+    "sources": [],
+    "research": null
   },
   {
     "id": "hrg-100",
@@ -3714,6 +5298,13 @@
       "lng": 33.93543
     },
     "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 45.5,
+      "town_km": 3.3,
+      "town": "Safaga"
+    },
     "selection": {
       "coast_distance_m": 12,
       "footprint_ha": 7.5,
@@ -3728,6 +5319,8 @@
     "hc_count": null,
     "ta_rating": null,
     "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
     "composite_score": null,
     "ratings_status": "pending",
     "ratings_updated": null,
@@ -3741,7 +5334,14 @@
         "kitesurfers"
       ]
     },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
     "tags_confidence": "estimated",
-    "sources": []
+    "sources": [],
+    "research": null
   }
 ]

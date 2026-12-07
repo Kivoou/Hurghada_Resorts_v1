@@ -12,7 +12,8 @@
     "data": "node workflows/build_data.mjs",
     "ratings": "node workflows/fetch_ratings.mjs",
     "test:unit": "node --test workflows/*.test.mjs",
-    "osm": "node workflows/fetch_osm.mjs"
+    "osm": "node workflows/fetch_osm.mjs",
+    "research:check": "node workflows/validate_research.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

@@ -229,6 +229,97 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     await card.click();
     const detail = page.getByTestId('resort-detail');
     await expect(detail).toContainText('Unknown');
-    await expect(detail.getByTestId('sources')).toContainText('No curated tags yet');
+    await expect(detail.getByTestId('sources')).toContainText('No tags yet');
+  });
+});
+
+test.describe('Dashboard sections, filters and data transparency', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto('/');
+    await page.getByTestId('resort-card').first().waitFor();
+  });
+
+  test('about sheet shows data version, evidence legend and closes', async ({ page }) => {
+    await page.getByTestId('about-open').click();
+    const sheet = page.getByTestId('about-sheet');
+    await expect(sheet).toBeVisible();
+    const meta = JSON.parse(fs.readFileSync(new URL('../src/data/meta.json', import.meta.url), 'utf8'));
+    await expect(sheet.getByTestId('data-version')).toContainText(meta.data_version);
+    await expect(sheet.getByTestId('level-legend')).toContainText('Estimate');
+    await expect(sheet).toContainText('OpenStreetMap');
+    const { scrollWidth, innerWidth } = await page.evaluate(() => ({ scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth }));
+    expect(scrollWidth).toBe(innerWidth);
+    await page.getByTestId('about-close').click();
+    await expect(sheet).toHaveCount(0);
+  });
+
+  test('every detail view has all sections, also for unresearched resorts', async ({ page }) => {
+    const unresearched = RESORTS.find((r) => !r.research);
+    test.skip(!unresearched, 'all resorts researched');
+    await page.evaluate((id) => window.__filterStore.getState().selectResort(id), unresearched.id);
+    const detail = page.getByTestId('resort-detail');
+    for (const t of ['ratings', 'reviews', 'dining', 'facts', 'facilities', 'location', 'selection-reason', 'sources']) {
+      await expect(detail.getByTestId(t)).toHaveCount(1);
+    }
+    await expect(detail.getByTestId('dining')).toContainText('Not yet researched');
+    await expect(detail.getByTestId('reviews')).toContainText('not yet researched');
+    await expect(detail.getByTestId('location')).toContainText('km to Hurghada Airport');
+    await expect(detail.getByTestId('fact-renovation')).toContainText('Unknown');
+  });
+
+  test('researched resort shows dining table, facilities, upsides and downsides', async ({ page }) => {
+    const researched = RESORTS.find((r) => r.research?.upsides.length && r.research.facts.dining);
+    test.skip(!researched, 'no researched resort yet');
+    await page.evaluate((id) => window.__filterStore.getState().selectResort(id), researched.id);
+    const detail = page.getByTestId('resort-detail');
+    await expect(detail.getByTestId('upsides').locator('li')).toHaveCount(researched.research.upsides.length);
+    await expect(detail.getByTestId('downsides').locator('li')).toHaveCount(researched.research.downsides.length);
+    const rows = Object.keys(researched.research.facts.dining.v).length;
+    await expect(detail.getByTestId('dining').locator('tbody tr')).toHaveCount(rows);
+    await expect(detail.getByTestId('fact-built')).not.toContainText('Unknown');
+    // Every evidence badge in the legend is explained.
+    await expect(detail.getByTestId('level-legend').locator('[data-level]')).toHaveCount(4);
+    await page.getByTestId('detail-close').click();
+  });
+
+  test('airport sort is ascending and airport filter respects its limit', async ({ page }) => {
+    await page.getByTestId('sort-select').selectOption('airport');
+    const sorted = await page.evaluate(() => window.__filterStore.getState().results.map((r) => r.distances.airport_km));
+    expect(sorted).toEqual([...sorted].sort((a, b) => a - b));
+
+    await page.getByTestId('island-trigger').click();
+    await page.getByTestId('chip-airport-20').click();
+    const within = await page.evaluate(() => window.__filterStore.getState().results.map((r) => r.distances.airport_km));
+    expect(within.length).toBe(RESORTS.filter((r) => r.distances.airport_km <= 20).length);
+    expect(within.every((d) => d <= 20)).toBe(true);
+  });
+
+  test('facility filters label partial coverage and only return researched matches', async ({ page }) => {
+    const meta = JSON.parse(fs.readFileSync(new URL('../src/data/meta.json', import.meta.url), 'utf8'));
+    await page.getByTestId('island-trigger').click();
+    if (meta.coverage.aqua_park / meta.total < 0.8) {
+      await expect(page.getByRole('group', { name: /Facilities/ })).toContainText(`${meta.coverage.aqua_park}/${meta.total}`);
+    }
+    await page.getByTestId('chip-facilities-aqua_park').click();
+    const expected = RESORTS.filter((r) => r.research?.facts.aqua_park?.v === true).map((r) => r.id).sort();
+    const got = (await page.evaluate(() => window.__filterStore.getState().results.map((r) => r.id))).sort();
+    expect(got).toEqual(expected);
+  });
+
+  test('natural-language terms set the new filters', async ({ page }) => {
+    await page.getByTestId('island-trigger').click();
+    await page.getByTestId('search-input').fill('aqua park kids club near airport renovated top rated');
+    const { intents } = await page.evaluate(() => window.__filterStore.getState());
+    expect(intents).toMatchObject({ facilities: ['aqua_park', 'kids_club'], airport: [20], quality: ['renovated'], minRating: [80] });
+  });
+
+  test('card shows facility icons and top upside when researched', async ({ page }) => {
+    const target = RESORTS.find((r) => r.research?.upsides.length);
+    test.skip(!target, 'no researched resort yet');
+    await page.getByTestId('island-trigger').click();
+    await page.getByTestId('search-input').fill(target.name);
+    await page.getByTestId('show-results').click();
+    const card = page.locator(`[data-resort-id="${target.id}"]`);
+    await expect(card.getByTestId('card-upside')).toContainText(target.research.upsides[0].t);
   });
 });

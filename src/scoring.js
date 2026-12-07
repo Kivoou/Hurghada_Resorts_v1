@@ -78,6 +78,10 @@ export function computeMatchScore(resort, prefs) {
     const hits = prefs.guestProfiles.filter((p) => tags.guest_profile.includes(p)).length;
     fit.push(hits / prefs.guestProfiles.length);
   }
+  if (prefs.facilities?.length) {
+    const facts = resort.research?.facts ?? {};
+    fit.push(prefs.facilities.filter((k) => facts[k]?.v === true).length / prefs.facilities.length);
+  }
   if (!fit.length) return resort.composite_score;
   const fitScore = fit.reduce((a, b) => a + b, 0) / fit.length;
   if (resort.composite_score == null) return round1(100 * fitScore);

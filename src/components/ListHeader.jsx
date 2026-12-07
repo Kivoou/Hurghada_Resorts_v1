@@ -1,4 +1,4 @@
-import { ChevronDown } from 'lucide-react';
+import { ChevronDown, Info } from 'lucide-react';
 import { useFilterStore } from '../store/useFilterStore';
 import { SORT_OPTIONS } from '../lib/constants';
 import { OfflineBadge } from './OfflineBadge';
@@ -8,6 +8,7 @@ export function ListHeader() {
   const count = useFilterStore((s) => s.results.length);
   const sortBy = useFilterStore((s) => s.sortBy);
   const setSortBy = useFilterStore((s) => s.setSortBy);
+  const openAbout = useFilterStore((s) => s.openAbout);
 
   return (
     <header className="shrink-0 px-5 pb-2 pt-2">
@@ -19,6 +20,10 @@ export function ListHeader() {
             {count === 1 ? 'resort' : 'resorts'}
           </h1>
           <OfflineBadge />
+          <button type="button" onClick={openAbout} data-testid="about-open" aria-label="About this data"
+            className="grid size-8 shrink-0 place-items-center rounded-full text-zinc-400 active:bg-zinc-900/[0.06]">
+            <Info className="size-[18px]" aria-hidden="true" />
+          </button>
         </div>
         <label className="relative flex h-9 shrink-0 items-center rounded-full bg-zinc-900/[0.06] pl-3.5 pr-8 text-[14px] font-medium dark:bg-white/10">
           <span className="sr-only">Sort by</span>
