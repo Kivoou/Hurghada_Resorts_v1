@@ -32,6 +32,7 @@ export default defineConfig({
     {
       command: 'npm run dev -- --port 5173 --strictPort',
       port: 5173,
+      env: { BASE_PATH: '/' }, // UI tests run at the root; only the PWA project mirrors the Pages base
       reuseExistingServer: !process.env.CI,
       timeout: 60_000,
     },

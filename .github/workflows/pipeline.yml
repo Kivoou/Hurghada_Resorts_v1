@@ -1,0 +1,92 @@
+# One pipeline for test → build → publish.
+#   pull_request : test only (required check "test" gates auto-merge)
+#   push to main : test, then publish to GitHub Pages
+#   weekly       : refresh OSM data (+ ratings if API keys are set), test, publish
+#                  Nothing is committed; if OSM servers fail, the committed snapshot is used.
+name: Pipeline
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * 1' # Mondays 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pipeline-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Build and test exactly as served by GitHub Pages (/<repo>/).
+  BASE_PATH: /${{ github.event.repository.name }}/
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Refresh OpenStreetMap data (scheduled/manual runs only)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true # Overpass is flaky → fall back to the committed snapshot
+        timeout-minutes: 12
+        run: npm run osm
+
+      - name: Fetch ratings (skipped automatically without API key secrets)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+          TRIPADVISOR_API_KEY: ${{ secrets.TRIPADVISOR_API_KEY }}
+        run: npm run data && npm run ratings
+
+      - name: Build data (rules + schema validation)
+        run: npm run data
+
+      - name: Selection report
+        run: cat SELECTION.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Unit tests
+        run: npm run test:unit
+
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: UI + PWA tests (iPhone profile)
+        run: npx playwright test
+
+      - name: Build site
+        if: github.event_name != 'pull_request'
+        run: npm run build
+
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: dist
+
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -28,6 +28,8 @@ const ENDPOINTS = [
 ];
 const ATTEMPTS_PER_ENDPOINT = 4;
 const RETRY_DELAY_MS = 8000;
+const REQUEST_TIMEOUT_MS = 200_000;
+const MIN_SHARE_OF_PREVIOUS = 0.8; // reject a refresh that lost >20 % of hotels
 
 const bboxStr = ({ south, west, north, east }) => `${south},${west},${north},${east}`;
 
@@ -73,6 +75,7 @@ async function overpass(query, label) {
           method: 'POST',
           headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'resort-prototype/0.1' },
           body: new URLSearchParams({ data: query }),
+          signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
         });
         const text = await res.text();
         if (res.ok && text.startsWith('{')) {
@@ -104,5 +107,13 @@ const isCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath
 if (isCli) {
   const hotels = normalizeHotels(await overpass(HOTELS_QUERY, 'hotels'));
   const coastline = normalizeCoast(await overpass(COAST_QUERY, 'coastline'));
+
+  // Guard against partial answers from a lagging mirror: keep the old snapshot instead.
+  const previousPath = path.join(OUT_DIR, 'hotels.json');
+  const previous = fs.existsSync(previousPath) ? JSON.parse(fs.readFileSync(previousPath, 'utf8')).hotels.length : 0;
+  if (hotels.length < previous * MIN_SHARE_OF_PREVIOUS) {
+    console.error(`✗ Only ${hotels.length} hotels vs ${previous} before (< ${MIN_SHARE_OF_PREVIOUS * 100} %). Keeping the existing snapshot.`);
+    process.exit(1);
+  }
   writeSnapshot({ hotels, coastline, source: 'Overpass API' });
 }
