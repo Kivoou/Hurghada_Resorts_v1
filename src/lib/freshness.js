@@ -1,4 +1,4 @@
-import { computeCompositeScore } from '../scoring';
+import { computeCompositeScore } from '../scoring.js';
 
 /**
  * Google ratings are shown only for a limited time after they were fetched.
