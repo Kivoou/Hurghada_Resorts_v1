@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hurghada-resorts.local/schema/resort.schema.json",
+  "title": "Resort",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "name", "zone",
+    "google_rating", "google_count",
+    "hc_rating", "hc_count",
+    "ta_rating", "ta_count",
+    "composite_score", "price_tier", "food_concept",
+    "decision_tags"
+  ],
+  "properties": {
+    "id":              { "type": "string", "pattern": "^hrg-[0-9]{3}$" },
+    "name":            { "type": "string", "minLength": 1 },
+    "zone":            { "type": "string", "enum": ["El Gouna", "Hurghada North", "Hurghada Downtown", "Sahl Hasheesh", "Makadi Bay", "Soma Bay", "Safaga"] },
+    "google_rating":   { "type": "number", "minimum": 1, "maximum": 5 },
+    "google_count":    { "type": "integer", "minimum": 0 },
+    "hc_rating":       { "type": "number", "minimum": 1, "maximum": 6, "description": "HolidayCheck scale 1-6" },
+    "hc_count":        { "type": "integer", "minimum": 0 },
+    "ta_rating":       { "type": "number", "minimum": 1, "maximum": 5, "description": "Tripadvisor scale 1-5" },
+    "ta_count":        { "type": "integer", "minimum": 0 },
+    "composite_score": { "type": "number", "minimum": 0, "maximum": 100 },
+    "price_tier":      { "type": "integer", "minimum": 1, "maximum": 4, "description": "1=budget … 4=luxury" },
+    "food_concept":    { "type": "string", "enum": ["All Inclusive", "Ultra All Inclusive", "Half Board", "Full Board", "Bed & Breakfast"] },
+    "decision_tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["beach_type", "guest_profile"],
+      "properties": {
+        "beach_type":    { "type": "string", "enum": ["sandy", "house_reef", "lagoon", "pontoon", "mixed"] },
+        "guest_profile": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "enum": ["family", "couples", "adults_only", "divers", "kitesurfers", "budget"] }
+        }
+      }
+    }
+  }
+}
