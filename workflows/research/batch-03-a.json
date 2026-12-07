@@ -16,7 +16,9 @@
         "src": [
           "https://www.thehotelguru.com/en-us/hotel/doubletree-by-hilton-mangroovy-el-gouna-resort-el-gouna"
         ],
-        "note": "approximate, single listing"
+        "note": "approximate, single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -24,7 +26,9 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/doubletree-by-hilton-mangroovy-el-gouna-resort",
           "https://www.thehotelguru.com/en-us/hotel/doubletree-by-hilton-mangroovy-el-gouna-resort-el-gouna"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -37,7 +41,9 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/doubletree-by-hilton-mangroovy-el-gouna-resort"
         ],
-        "note": "easyJet: buffet plus a la carte restaurant and 4 bars (some extra charges); Hilton dining page describes a single restaurant, so restaurant count left out"
+        "note": "easyJet: buffet plus a la carte restaurant and 4 bars (some extra charges); Hilton dining page describes a single restaurant, so restaurant count left out",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -100,7 +106,9 @@
           "https://www.elgouna.com/hotels/the-three-corners-ocean-view-hotel",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"
         ],
-        "note": "listings give 162, 160 and 155 rooms"
+        "note": "listings give 162, 160 and 155 rooms",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "guest_profile": {
         "v": [
@@ -177,7 +185,9 @@
         "src": [
           "https://uk.hotels.com/ho248695/sheraton-miramar-resort-el-gouna-el-gouna-egypt"
         ],
-        "note": "single listing"
+        "note": "single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -252,22 +262,54 @@
         "src": [
           "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
         ],
-        "note": "single listing"
+        "note": "single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
-        "lvl": "B",
+        "lvl": "A",
         "src": [
           "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
-          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
-        ]
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "gym": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+          "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+        ],
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 5,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
         ]
+      },
+      "kite_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -320,7 +362,9 @@
         "src": [
           "https://www.expedia.com/El-Gouna-Hotels-Labranda-Club-Paradisio-El-Gouna.h7368416.Hotel-Information"
         ],
-        "note": "single listing"
+        "note": "single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -379,7 +423,9 @@
           "https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort",
           "https://hotels.com/ho342909/three-corners-sunny-beach-resort-hurghada-egypt"
         ],
-        "note": "Trip.com says 262, Expedia/Hotels.com say 303"
+        "note": "Trip.com says 262, Expedia/Hotels.com say 303",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -387,7 +433,9 @@
         "src": [
           "https://hotels.com/ho342909/three-corners-sunny-beach-resort-hurghada-egypt",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/three-corners-sunny-beach"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -516,7 +564,9 @@
         "lvl": "C",
         "src": [
           "https://hotels.com/ho3741389824/rewaya-majestic-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -525,7 +575,9 @@
           "https://hotels.com/ho3741389824/rewaya-majestic-resort",
           "https://www.expedia.com/es/Hurghada-Hoteles-Rewaya-Majestic-Resort.h116887182.Informacion-Hotel"
         ],
-        "note": "Expedia-group listings share one data feed"
+        "note": "Expedia-group listings share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -537,14 +589,18 @@
         "lvl": "C",
         "src": [
           "https://hotels.com/ho3741389824/rewaya-majestic-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://hotels.com/ho3741389824/rewaya-majestic-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -552,7 +608,9 @@
         "src": [
           "https://hotels.com/ho3741389824/rewaya-majestic-resort"
         ],
-        "note": "listing says free water park"
+        "note": "listing says free water park",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "gym": {
         "v": true,
@@ -624,7 +682,9 @@
           "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive",
           "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"
         ],
-        "note": "listings give 634 and 456 rooms"
+        "note": "listings give 634 and 456 rooms",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -633,7 +693,9 @@
           "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive",
           "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"
         ],
-        "note": "Expedia-group listings share one data feed"
+        "note": "Expedia-group listings share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -650,14 +712,18 @@
         "src": [
           "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
         ],
-        "note": "most listings say 7 restaurants and 8 bars; Booking.com names only two"
+        "note": "most listings say 7 restaurants and 8 bars; Booking.com names only two",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [

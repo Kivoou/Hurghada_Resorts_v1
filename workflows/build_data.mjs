@@ -147,8 +147,8 @@ const resorts = pinned.flatMap((p) => {
   // Tripadvisor estimate for resorts that have a research record (an unresearched resort would otherwise count as researched).
   if (ta && record && !facts.ta) facts.ta = { v: { rating: ta.rating, count: ta.count }, lvl: 'C', src: [], at: ta.checked_at, note: 'search snippet only' };
   const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
-  // No sourced price tier: estimate from OSM stars (level C = shown as "est.", never in a score).
-  if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'C' };
+  // No sourced price tier: estimate from OSM stars (level E = shown as "Estimate", never in a score).
+  if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'E' };
   const levels = Object.fromEntries(TAG_KEYS.map((k) => [k, t[k].lvl]));
   const known = TAG_KEYS.filter((k) => t[k].lvl);
   const verified = known.filter((k) => ['A', 'B'].includes(t[k].lvl));

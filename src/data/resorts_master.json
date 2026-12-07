@@ -82,7 +82,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
           ],
-          "note": "other listings give no count"
+          "note": "other listings give no count",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -99,7 +101,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
           ],
-          "note": "board plan (half board) not confirmed"
+          "note": "board plan (half board) not confirmed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kite_centre": {
           "v": true,
@@ -230,7 +234,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -255,7 +259,9 @@
           "src": [
             "https://www.thehotelguru.com/en-us/hotel/doubletree-by-hilton-mangroovy-el-gouna-resort-el-gouna"
           ],
-          "note": "approximate, single listing"
+          "note": "approximate, single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -263,7 +269,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/doubletree-by-hilton-mangroovy-el-gouna-resort",
             "https://www.thehotelguru.com/en-us/hotel/doubletree-by-hilton-mangroovy-el-gouna-resort-el-gouna"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -276,7 +284,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/doubletree-by-hilton-mangroovy-el-gouna-resort"
           ],
-          "note": "easyJet: buffet plus a la carte restaurant and 4 bars (some extra charges); Hilton dining page describes a single restaurant, so restaurant count left out"
+          "note": "easyJet: buffet plus a la carte restaurant and 4 bars (some extra charges); Hilton dining page describes a single restaurant, so restaurant count left out",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -409,7 +419,9 @@
             "https://www.elgouna.com/hotels/the-three-corners-ocean-view-hotel",
             "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/three-corners-ocean-view"
           ],
-          "note": "listings give 162, 160 and 155 rooms"
+          "note": "listings give 162, 160 and 155 rooms",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "guest_profile": {
           "v": [
@@ -551,7 +563,9 @@
           "src": [
             "https://uk.hotels.com/ho248695/sheraton-miramar-resort-el-gouna-el-gouna-egypt"
           ],
-          "note": "single listing"
+          "note": "single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -691,22 +705,54 @@
           "src": [
             "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
           ],
-          "note": "single listing"
+          "note": "single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
-          "lvl": "B",
+          "lvl": "A",
           "src": [
             "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
-            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
-          ]
+            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "gym": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information"
+            "https://expedia.com/El-Gouna-hotels-Mövenpick-Resort-&-Spa-El-Gouna.h34532.Hotel-information",
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "dining": {
+          "v": {
+            "restaurants": {
+              "n": 5,
+              "ai": "n/a"
+            }
+          },
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
           ]
+        },
+        "kite_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://movenpick.accor.com/en/hotels/el-gouna/B4L7.html"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -804,7 +850,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -821,7 +867,9 @@
           "src": [
             "https://www.expedia.com/El-Gouna-Hotels-Labranda-Club-Paradisio-El-Gouna.h7368416.Hotel-Information"
           ],
-          "note": "single listing"
+          "note": "single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -905,7 +953,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -942,7 +990,9 @@
             "https://uk.trip.com/hotels/hurghada-hotel-detail-8689955/the-three-corners-sunny-beach-resort",
             "https://hotels.com/ho342909/three-corners-sunny-beach-resort-hurghada-egypt"
           ],
-          "note": "Trip.com says 262, Expedia/Hotels.com say 303"
+          "note": "Trip.com says 262, Expedia/Hotels.com say 303",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -950,7 +1000,9 @@
           "src": [
             "https://hotels.com/ho342909/three-corners-sunny-beach-resort-hurghada-egypt",
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/three-corners-sunny-beach"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -1093,7 +1145,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -1229,7 +1281,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -1245,7 +1297,9 @@
           "lvl": "C",
           "src": [
             "https://hotels.com/ho3741389824/rewaya-majestic-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -1254,7 +1308,9 @@
             "https://hotels.com/ho3741389824/rewaya-majestic-resort",
             "https://www.expedia.com/es/Hurghada-Hoteles-Rewaya-Majestic-Resort.h116887182.Informacion-Hotel"
           ],
-          "note": "Expedia-group listings share one data feed"
+          "note": "Expedia-group listings share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -1266,14 +1322,18 @@
           "lvl": "C",
           "src": [
             "https://hotels.com/ho3741389824/rewaya-majestic-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://hotels.com/ho3741389824/rewaya-majestic-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -1281,7 +1341,9 @@
           "src": [
             "https://hotels.com/ho3741389824/rewaya-majestic-resort"
           ],
-          "note": "listing says free water park"
+          "note": "listing says free water park",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -1415,7 +1477,9 @@
             "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive",
             "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"
           ],
-          "note": "listings give 634 and 456 rooms"
+          "note": "listings give 634 and 456 rooms",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -1424,7 +1488,9 @@
             "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive",
             "https://www.expedia.com/Hurghada-Hotels-GOLDEN-BEACH-RESORT-Ex-Movie-Gate.h9713989.Hotel-Information"
           ],
-          "note": "Expedia-group listings share one data feed"
+          "note": "Expedia-group listings share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -1441,14 +1507,18 @@
           "src": [
             "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
           ],
-          "note": "most listings say 7 restaurants and 8 bars; Booking.com names only two"
+          "note": "most listings say 7 restaurants and 8 bars; Booking.com names only two",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho486593/golden-beach-resort-all-inclusive"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -1570,7 +1640,9 @@
           "src": [
             "https://in.hotels.com/ho534831/bellagio-beach-resort-hurghada-egypt"
           ],
-          "note": "all-inclusive rates offered; some premium items may cost extra"
+          "note": "all-inclusive rates offered; some premium items may cost extra",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "renovation": {
           "v": 2021,
@@ -1676,7 +1748,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -1703,7 +1775,7 @@
             "https://joinup.md/media/2022/10/9.1-ALO-Factsheet-February-2025-2.pdf",
             "https://1atravel.rs/putovanje/caesar-palace-hotel-aqua-park-ex-mirage-aqua/fact-sheet-2025-86"
           ],
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "board": {
@@ -1757,7 +1829,7 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alora-aqua-park-resort"
           ],
           "note": "complimentary children's club per listing",
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         }
       },
@@ -1871,7 +1943,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.co.th/Hurghada-Hotels-Le-Jardin-Aqua-Park-Resort.h115695439.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -1879,14 +1953,18 @@
           "src": [
             "https://www.expedia.co.th/Hurghada-Hotels-Le-Jardin-Aqua-Park-Resort.h115695439.Hotel-Information"
           ],
-          "note": "some rate plans all-inclusive"
+          "note": "some rate plans all-inclusive",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-azalea-aqua-park"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -1977,7 +2055,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -2029,7 +2107,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -2051,7 +2129,9 @@
             "https://www.expedia.com/Hurghada-Hotels-Sea-Star-Beau-Rivage.h58174928.Hotel-Information",
             "https://au.hotels.com/ho465128/sea-star-beau-rivage-hurghada-egypt"
           ],
-          "note": "listings give 290, 293 and 200 rooms"
+          "note": "listings give 290, 293 and 200 rooms",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -2060,7 +2140,9 @@
             "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html",
             "https://au.hotels.com/ho465128/sea-star-beau-rivage-hurghada-egypt"
           ],
-          "note": "alcohol excluded from the all-inclusive rate per Booking.com"
+          "note": "alcohol excluded from the all-inclusive rate per Booking.com",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -2074,14 +2156,18 @@
             "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html",
             "https://au.hotels.com/ho465128/sea-star-beau-rivage-hurghada-egypt"
           ],
-          "note": "Booking.com and Hotels.com list 5; another listing says 4 restaurants and 6 bars"
+          "note": "Booking.com and Hotels.com list 5; another listing says 4 restaurants and 6 bars",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.booking.com/hotel/eg/sea-star-beau-rivage.en-gb.html"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -2292,7 +2378,9 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/hilton-hurghada-plaza-hotel",
             "https://www.hotels.com/ho120261/hilton-hurghada-plaza-hurghada-egypt/"
           ],
-          "note": "easyJet describes the 3 as a la carte (Turkish, Asian, seafood), plus 2 snack bars and 1 cafe"
+          "note": "easyJet describes the 3 as a la carte (Turkish, Asian, seafood), plus 2 snack bars and 1 cafe",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -2394,7 +2482,7 @@
       ]
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": "B"
@@ -2410,14 +2498,18 @@
           "lvl": "C",
           "src": [
             "https://www.hotels.com/ho3986918880/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://www.hotels.com/ho3986918880/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "guest_profile": {
           "v": [
@@ -2577,7 +2669,7 @@
             "https://in.hotels.com/ho481705/sunny-days-el-palacio-resort-spa-all-inclusive-hurghada-egypt/",
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-el-palacio-resort-spa-all-inclusive-100790/"
           ],
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "dining": {
@@ -2722,14 +2814,18 @@
           "src": [
             "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
           ],
-          "note": "listed as Sunny Days Mirette Family Resort"
+          "note": "listed as Sunny Days Mirette Family Resort",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-mirette-family-resort-all-inclusive-371549/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -2741,14 +2837,18 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [],
@@ -2851,12 +2951,12 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
-      "food_concept": "C",
+      "price_tier": "E",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -2884,15 +2984,22 @@
           "src": [
             "https://bh.trip.com/hotels/hurghada-hotel-detail-3153645/arabia-azur-resort",
             "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt"
+            "https://za.hotels.com/ho254595/arabia-azur-resort-all-inclusive-hurghada-egypt",
+            "https://www.azurhospitality.com/"
           ],
-          "note": "listing name says all inclusive"
+          "note": "listing name says all inclusive",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -2905,21 +3012,51 @@
           "src": [
             "https://www.frommers.com/destinations/hurghada/hotels/arabia-azur-resort"
           ],
-          "note": "bar counts differ across listings, not recorded"
+          "note": "bar counts differ across listings, not recorded",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-          ]
+            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+            "https://www.azurhospitality.com/"
+          ],
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews"
-          ]
+            "https://www.travelocity.com/Hurghada-Hotels-Arabia-Azur-Resort-All-Inclusive.h1661757.Hotel-Reviews",
+            "https://www.azurhospitality.com/"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "dive_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.azurhospitality.com/"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.azurhospitality.com/"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -3010,7 +3147,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -3055,7 +3192,7 @@
             "https://www.lastminute.com/hotels/egypt/hurghada/arabella-azur-resort-all-inclusive_hid-396265"
           ],
           "note": "listing name says all inclusive",
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "dining": {
@@ -3186,7 +3323,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -3208,14 +3345,18 @@
           "src": [
             "https://www.booking.com/hotel/eg/moreno-horizon-spa-and-resort.html"
           ],
-          "note": "all-inclusive status not confirmed"
+          "note": "all-inclusive status not confirmed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.tripadvisor.com/Hotel_Review-d27425616"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -3317,7 +3458,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -3334,14 +3475,18 @@
           "src": [
             "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
           ],
-          "note": "an older listing gives 336"
+          "note": "an older listing gives 336",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://www.wotif.com/Hurghada-Hotels-Regina-Swiss-Inn-Resort-And-Aqua-Park.h1683749.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -3359,21 +3504,27 @@
             "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt",
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/regina-resort-aqua-park-hurghada-100291/"
           ],
-          "note": "bar counts differ (3 to 4)"
+          "note": "bar counts differ (3 to 4)",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/regina-resort-aqua-park-hurghada-100291/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://th.hotels.com/en/ho573061/zya-regina-resort-and-aqua-park-hurghada-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -3478,7 +3629,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -3494,7 +3645,9 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho560057/le-pacha-resort-hurghada-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -3511,7 +3664,9 @@
           "src": [
             "https://uk.hotels.com/ho560057/le-pacha-resort-hurghada-egypt"
           ],
-          "note": "listing name is Le Pacha Resort; 2 bars/lounges plus beach bar and pool bar; counts vary by site; all-inclusive only on some rates"
+          "note": "listing name is Le Pacha Resort; 2 bars/lounges plus beach bar and pool bar; counts vary by site; all-inclusive only on some rates",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -3629,14 +3784,18 @@
           "src": [
             "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
           ],
-          "note": "listing 'Families & Couples Only - All Inclusive'"
+          "note": "listing 'Families & Couples Only - All Inclusive'",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -3644,14 +3803,18 @@
           "src": [
             "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
           ],
-          "note": "free water park per listing"
+          "note": "free water park per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://in.hotels.com/ho235834/seagull-beach-resort-all-inclusive-hurghada-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -3794,7 +3957,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -3811,7 +3974,9 @@
           "src": [
             "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
             "https://www.travelocity.com/Hurghada-Hotels-Serry-Beach-Resort.h94616534.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -3833,10 +3998,33 @@
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://preferredhotels.com/hotels/egypt/serry-beach-resort"
-          ]
+            "https://preferredhotels.com/hotels/egypt/serry-beach-resort",
+            "https://www.theserry.com/en"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.theserry.com/en"
+          ],
+          "note": "official hotel page"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.theserry.com/en"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -3919,7 +4107,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -3935,14 +4123,18 @@
           "lvl": "C",
           "src": [
             "https://www.hotels.com/ho2854164704/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://www.hotels.com/ho2854164704/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -4047,7 +4239,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -4065,7 +4257,9 @@
             "https://www.expedia.com/Hurghada-Hotels-Giftun-Azur-Resort.h1661755.Hotel-Information",
             "https://in.hotels.com/ho254553/giftun-azur-resort-hurghada-egypt"
           ],
-          "note": "Expedia-group listings share one data feed"
+          "note": "Expedia-group listings share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -4079,7 +4273,9 @@
             "https://booking.com/hotel/eg/giftun-azur-resort.html",
             "https://in.hotels.com/ho254553/giftun-azur-resort-hurghada-egypt"
           ],
-          "note": "Booking lists 7 restaurants and 7 bars; Hotels.com lists 4 restaurants, so restaurant count not recorded"
+          "note": "Booking lists 7 restaurants and 7 bars; Hotels.com lists 4 restaurants, so restaurant count not recorded",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -4087,7 +4283,9 @@
           "src": [
             "https://booking.com/hotel/eg/giftun-azur-resort.html"
           ],
-          "note": "charges may apply per Booking listing"
+          "note": "charges may apply per Booking listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -4196,7 +4394,7 @@
     },
     "levels": {
       "price_tier": "C",
-      "food_concept": "B",
+      "food_concept": "A",
       "beach_type": "C",
       "guest_profile": "C"
     },
@@ -4226,39 +4424,68 @@
         },
         "board": {
           "v": "Ultra All Inclusive",
-          "lvl": "B",
+          "lvl": "A",
           "src": [
             "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
             "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html",
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/",
-            "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642"
+            "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642",
+            "https://www.pickalbatros.com/"
           ],
-          "audit": "agree",
-          "audited_at": "2026-12-07"
+          "audit": "unclear",
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
             "restaurants": {
-              "n": 4,
+              "n": 30,
               "ai": "n/a"
             }
           },
-          "lvl": "B",
+          "lvl": "A",
           "src": [
             "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
-            "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort"
+            "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort",
+            "https://www.pickalbatros.com/"
           ],
-          "note": "bar count unclear in listing",
-          "audit": "agree",
-          "audited_at": "2026-12-07"
+          "note": "bar count unclear in listing; official page counts override earlier listings ({\"restaurants\":{\"n\":4,\"ai\":\"n/a\"}})",
+          "audit": "unclear",
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+            "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada",
+            "https://www.pickalbatros.com/"
           ],
-          "note": "modern spa mentioned in review summary"
+          "note": "modern spa mentioned in review summary",
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/"
+          ],
+          "note": "official hotel page"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -4408,7 +4635,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -4425,7 +4652,9 @@
           "src": [
             "https://www.travelocity.com/Hurghada-Hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-Information"
           ],
-          "note": "single source; hotel now described as all-suite"
+          "note": "single source; hotel now described as all-suite",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -4443,14 +4672,18 @@
             "https://hotels.com/ho256230/steigenberger-aldau-beach-hotel-hurghada-egypt",
             "https://www.frommers.com/destinations/hurghada/hotels/steigenberger-al-dau-beach-hotel"
           ],
-          "note": "booking sites list 3 restaurants and 5 bars/lounges; Frommers counts 4 dining outlets"
+          "note": "booking sites list 3 restaurants and 5 bars/lounges; Frommers counts 4 dining outlets",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/steigenberger-al-dau-beach-hotel-470368"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -4475,7 +4708,9 @@
           "src": [
             "https://expedia.com/Red-Sea-Governorate-hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-information"
           ],
-          "note": "free water park per listing"
+          "note": "free water park per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -4606,7 +4841,9 @@
             "https://www.expedia.com.au/Hurghada-Hotels-Steigenberger-Aqua-Magic-Hotel.h2392023.Hotel-Information",
             "https://uk.hotels.com/ho3865992384/"
           ],
-          "note": "Expedia-group listings share one data feed"
+          "note": "Expedia-group listings share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -4614,7 +4851,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/steigenberger-aqua-magic"
           ],
-          "note": "free water park with slides and lazy river"
+          "note": "free water park with slides and lazy river",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -4622,7 +4861,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/steigenberger-aqua-magic"
           ],
-          "note": "Magic Tots and Magic Teens clubs named"
+          "note": "Magic Tots and Magic Teens clubs named",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -4727,7 +4968,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -4743,7 +4984,9 @@
           "lvl": "C",
           "src": [
             "https://sp.booking.com/hotel/eg/swiss-inn-resort-hurghada-eg.html"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -4849,7 +5092,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -4871,7 +5114,9 @@
           "src": [
             "https://hotels.com/ho367508/jaz-casa-del-mar-beach-hurghada-egypt"
           ],
-          "note": "three restaurants named in listing; board plan conflicts between sources"
+          "note": "three restaurants named in listing; board plan conflicts between sources",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -4879,7 +5124,9 @@
           "src": [
             "https://booking.com/hotel/eg/grand-plaza.html"
           ],
-          "note": "charges may apply"
+          "note": "charges may apply",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -5002,7 +5249,9 @@
             "https://www.tripadvisor.com/Hotel_Review-d11915757",
             "https://sg.hotels.com/ho650560/samra-bay-hotel-resort-hurghada-egypt"
           ],
-          "note": "listing title and description mention an aqua/water park; former name Samra Bay"
+          "note": "listing title and description mention an aqua/water park; former name Samra Bay",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -5079,7 +5328,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -5096,7 +5345,9 @@
           "src": [
             "https://www.travelocity.com/Hurghada-Hotels-Mercure-Hurghada-Hotel.h28208.Hotel-Information"
           ],
-          "note": "single listing"
+          "note": "single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -5114,7 +5365,9 @@
             "https://www.travelocity.com/Hurghada-Hotels-Mercure-Hurghada-Hotel.h28208.Hotel-Information",
             "https://www.booking.com/hotel/eg/hurghada-red-sea.html"
           ],
-          "note": "Travelocity: 3 restaurants, beach bar, poolside bar, bar/lounge; Booking also says 3 restaurants but names two"
+          "note": "Travelocity: 3 restaurants, beach bar, poolside bar, bar/lounge; Booking also says 3 restaurants but names two",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -5212,7 +5465,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -5229,7 +5482,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
           ],
-          "note": "single listing"
+          "note": "single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -5238,7 +5493,9 @@
             "https://hotels.com/ho236065/beach-albatros-resort-all-inclusive-families-couples-only-hurghada-egypt",
             "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
           ],
-          "note": "Expedia-group listings share one data feed"
+          "note": "Expedia-group listings share one data feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -5247,7 +5504,9 @@
             "https://booking.com/hotel/eg/beach-albatros-resort.html",
             "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
           ],
-          "note": "free water park"
+          "note": "free water park",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -5256,7 +5515,9 @@
             "https://booking.com/hotel/eg/beach-albatros-resort.html",
             "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
           ],
-          "note": "free children club"
+          "note": "free children club",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -5347,12 +5608,12 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
-      "food_concept": "C",
+      "price_tier": "E",
+      "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -5360,12 +5621,16 @@
       "facts": {
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "B",
           "src": [
             "https://www.oyster.com/?p=89368",
-            "https://www.expedia.com/Hurghada-Hotels-Albatros-Palace-Resort-Hurghada-All-Inclusive-Families-Couples-Only.h2233323.Hotel-Information"
+            "https://www.expedia.com/Hurghada-Hotels-Albatros-Palace-Resort-Hurghada-All-Inclusive-Families-Couples-Only.h2233323.Hotel-Information",
+            "https://www.pickalbatros.com/destinations/hurghada",
+            "https://www.booking.com/hotel/ma/pickalbatros-palais-des-roses.html?msockid=3bad36652a84663c28b72e4d2bbe6740"
           ],
-          "note": "Oyster lists restaurants and bars as included; Expedia listing name says all-inclusive"
+          "note": "Oyster lists restaurants and bars as included; Expedia listing name says all-inclusive",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -5374,31 +5639,58 @@
               "ai": "included"
             },
             "bars": {
-              "n": 8,
+              "n": 10,
               "ai": "included"
             }
           },
-          "lvl": "C",
+          "lvl": "A",
           "src": [
             "https://www.oyster.com/?p=89368",
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+            "https://www.pickalbatros.com/destinations/hurghada"
           ],
-          "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated"
+          "note": "Oyster: six restaurants and eight bars; another listing gives 5 bars/lounges; buffet vs a la carte split not stated; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"included\"},\"bars\":{\"n\":8,\"ai\":\"included\"}})",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
-          ]
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+            "https://www.pickalbatros.com/destinations/hurghada"
+          ],
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada"
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-palace-resort-hurghada",
+            "https://www.pickalbatros.com/destinations/hurghada",
+            "https://www.booking.com/hotel/eg/albatros-palace.html?msockid=3bad36652a84663c28b72e4d2bbe6740",
+            "https://www.booking.com/hotel/eg/albatros-palace.html?msockid=3f7b8fce9b9b63132a2b97e69a7d6243"
           ],
-          "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort"
+          "note": "listed in easyJet entertainment; some listings mix this with the sister Aqua Park resort",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "agree",
+          "audited_at": "2026-12-07"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/destinations/hurghada"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -5503,7 +5795,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -5519,7 +5811,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.co.uk/Hurghada-Hotels-SUNRISE-Alma-Bay-Resort.h76521087.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -5528,14 +5822,18 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort",
             "https://uk.trip.com/hotels/hurghada-hotel-detail-3029924/grand-seas-resort-hostmark"
           ],
-          "note": "ages 3-12 per easyJet; extra charges may apply"
+          "note": "ages 3-12 per easyJet; extra charges may apply",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/sunrise-alma-bay-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -5612,7 +5910,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -5628,7 +5926,9 @@
           "lvl": "C",
           "src": [
             "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -5650,7 +5950,9 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/titanic-royal-resort-and-aquapark",
             "https://bluebaytravel.co.uk/holidays/egypt/hurghada/titanic-royal-resort"
           ],
-          "note": "easyJet: 1 buffet, 4 a la carte, 5 bars; Bluebay: 4 restaurants and 6 bars"
+          "note": "easyJet: 1 buffet, 4 a la carte, 5 bars; Bluebay: 4 restaurants and 6 bars",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": false,
@@ -5746,7 +6048,9 @@
           "src": [
             "https://www.frommers.com/destinations/hurghada/hotels/jasmine-village"
           ],
-          "note": "listed as Jasmine Village; single source; other listings mention only one on-site restaurant"
+          "note": "listed as Jasmine Village; single source; other listings mention only one on-site restaurant",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -5804,7 +6108,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -5821,7 +6125,9 @@
           "src": [
             "https://www.hotels.com/ho4032608288/",
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -5838,7 +6144,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"
           ],
-          "note": "another easyJet listing gives 5 a la carte; also buffet restaurants and a snack bar"
+          "note": "another easyJet listing gives 5 a la carte; also buffet restaurants and a snack bar",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -5846,7 +6154,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort",
             "https://www.hotels.com/ho4032608288/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -5854,7 +6164,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/aladdin-beach-resort"
           ],
-          "note": "may be shared with neighbouring Ali Baba"
+          "note": "may be shared with neighbouring Ali Baba",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -5931,7 +6243,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -5947,14 +6259,18 @@
           "lvl": "C",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ali-baba-palace"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/ali-baba-palace"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -6064,7 +6380,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-SUNRISE-Crystal-Bay-Resort-Grand-Select.h3164164.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "beach_type": {
           "v": "lagoon",
@@ -6086,7 +6404,9 @@
             "https://www.hotels.com/ho341091/sunrise-crystal-bay-resort-grand-select-hurghada-egypt/",
             "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
           ],
-          "note": "bars reported as 7 and 9 by different listings, not recorded"
+          "note": "bars reported as 7 and 9 by different listings, not recorded",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -6094,7 +6414,9 @@
           "src": [
             "https://www.hotels.com/ho341091/sunrise-crystal-bay-resort-grand-select-hurghada-egypt/",
             "https://www.oyster.com/egypt/hotels/sunrise-grand-select-crystal-bay-resort/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -6193,7 +6515,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -6216,7 +6538,9 @@
             "https://hotels.com/ho309700/sentido-mamlouk-palace-resort-select-hurghada-egypt",
             "https://www.ebookers.ie/Hurghada-Hotels-Sentido-Mamlouk-Palace-Resort-Select.h2459412.Hotel-Information"
           ],
-          "note": "Expedia-group feed counts as one provider"
+          "note": "Expedia-group feed counts as one provider",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -6354,7 +6678,9 @@
           "lvl": "C",
           "src": [
             "https://www.oyster.com/egypt/hotels/sunrise-select-garden-beach-resort-and-spa/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -6438,7 +6764,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": "C",
       "guest_profile": null
@@ -6468,7 +6794,9 @@
           "lvl": "C",
           "src": [
             "https://uk.trip.com/hotels/hurghada-hotel-detail-751297/dana-beach-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "beach_type": {
           "v": "sandy",
@@ -6489,7 +6817,9 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada",
             "https://www.hotels.com/ho259161"
           ],
-          "note": "Oyster says 5 restaurants; bars given as 8, 10 and 11 by different sources, not recorded"
+          "note": "Oyster says 5 restaurants; bars given as 8, 10 and 11 by different sources, not recorded",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -6497,7 +6827,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada",
             "https://www.hotels.com/ho259161"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -6505,7 +6837,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/pickalbatros-dana-beach-resort-aqua-park-hurghada",
             "https://www.oyster.com/egypt/hotels/dana-beach-resort/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -6627,7 +6961,9 @@
           "src": [
             "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
           ],
-          "note": "six slides and a toddler pool"
+          "note": "six slides and a toddler pool",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -6658,7 +6994,9 @@
           "src": [
             "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
           ],
-          "note": "à la carte venues need booking 24 h ahead; supervised kids activities and babysitting, but no separate kids club found"
+          "note": "à la carte venues need booking 24 h ahead; supervised kids activities and babysitting, but no separate kids club found",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -6854,7 +7192,7 @@
             "https://www.tripadvisor.com/Hotel_Review-d638104"
           ],
           "note": "listings give 671 and 700 units",
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "board": {
@@ -6900,7 +7238,7 @@
             "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt",
             "https://holidays.eurowings.com/en-de/hotel/all-destinations/egypt/hurghada/mirage-bay-resort-and-aquapark-16351"
           ],
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "aqua_park": {
@@ -7027,7 +7365,9 @@
           "src": [
             "https://www.wakacje.pl/opinie/hotele/reemyvera-resort-marina-h2186.html"
           ],
-          "note": "Polish listing: all inclusive, breakfast and dinner"
+          "note": "Polish listing: all inclusive, breakfast and dinner",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [],
@@ -7078,7 +7418,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -7103,7 +7443,9 @@
           "src": [
             "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
           ],
-          "note": "listing title; Expedia-group sites share one feed"
+          "note": "listing title; Expedia-group sites share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7128,7 +7470,9 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -7137,7 +7481,9 @@
             "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/",
             "https://www.tripadvisor.com/Hotel_Review-d1557730"
           ],
-          "note": "8 kids' and 14 adult slides; min. 1.2 m and 10 years"
+          "note": "8 kids' and 14 adult slides; min. 1.2 m and 10 years",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -7261,7 +7607,9 @@
           "src": [
             "https://www.oyster.com/egypt/hotels/titanic-palace/"
           ],
-          "note": "some food and drinks not covered"
+          "note": "some food and drinks not covered",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -7359,7 +7707,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -7377,7 +7725,9 @@
             "https://www.tripadvisor.com/Hotel_Review-d583951.html",
             "https://wanderlog.com/place/details/1745187/titanic-beach-spa-and-aqua-park"
           ],
-          "note": "named in hotel title; reviews mention aquapark and wave pool"
+          "note": "named in hotel title; reviews mention aquapark and wave pool",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -7489,7 +7839,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -7511,7 +7861,9 @@
             "https://www.hotels.com/ho2842544192",
             "https://www.trip.com/hotels/hurghada-hotel-detail-6260844/pharaoh-azur-resort/review.html"
           ],
-          "note": "Tripadvisor and Hotels.com give 360; Trip.com gives 43"
+          "note": "Tripadvisor and Hotels.com give 360; Trip.com gives 43",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7525,7 +7877,9 @@
             "https://www.expedia.com/Hurghada-Hotels-Pharaoh-Azur-Resort.h22699695.Hotel-Information",
             "https://www.travelocity.com/es/Hurghada-Hoteles-Pharaoh-Azur-Resort.h22699695.Opiniones-Hotel"
           ],
-          "note": "two listings state 3 restaurants; all-inclusive terms vary by rate plan"
+          "note": "two listings state 3 restaurants; all-inclusive terms vary by rate plan",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -7608,7 +7962,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -7624,7 +7978,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Jasmine-Palace-Resort-Spa.h9714158.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7637,7 +7993,9 @@
           "src": [
             "https://www.tripadvisor.com/Hotel_Review-d6495343"
           ],
-          "note": "Tripadvisor says 5 restaurants and 7 bars; Travelocity says 6 restaurants; restaurant count omitted"
+          "note": "Tripadvisor says 5 restaurants and 7 bars; Travelocity says 6 restaurants; restaurant count omitted",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -7729,7 +8087,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -7746,7 +8104,9 @@
           "src": [
             "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"
           ],
-          "note": "single listing"
+          "note": "single listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7767,7 +8127,9 @@
             "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/",
             "https://www.hotels.com/ho220701/long-beach-resort-hurghada-egypt/"
           ],
-          "note": "Oyster: 4 restaurants; Hotels.com: 8. Also 3 beach bars per Hotels.com"
+          "note": "Oyster: 4 restaurants; Hotels.com: 8. Also 3 beach bars per Hotels.com",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -7858,7 +8220,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": "C",
       "guest_profile": null
@@ -7930,18 +8292,18 @@
     "ratings_status": "partial",
     "ratings_updated": "2026-12-07",
     "price_tier": 3,
-    "food_concept": "All Inclusive",
+    "food_concept": "Ultra All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
-      "food_concept": "C",
+      "price_tier": "E",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -7952,15 +8314,22 @@
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/es/Sahl-Hasheeh-Hoteles-Pickalbatros-Citadel-Resort-Sahl-Hasheesh.h2173600.Opiniones-Hotel"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
-          "v": "All Inclusive",
-          "lvl": "C",
+          "v": "Ultra All Inclusive",
+          "lvl": "A",
           "src": [
-            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
+            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
           ],
-          "note": "Ultra All Inclusive not confirmed"
+          "note": "Ultra All Inclusive not confirmed; official page says \"Ultra All Inclusive\"; earlier listing said \"All Inclusive\"",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -7973,33 +8342,67 @@
               "ai": "n/a"
             },
             "bars": {
-              "n": 11,
+              "n": 12,
               "ai": "n/a"
             }
           },
-          "lvl": "C",
-          "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
-          ],
-          "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars"
-        },
-        "kids_club": {
-          "v": true,
           "lvl": "B",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
-            "https://booking.com/hotel/eg/citadel-azur-resort.html"
+            "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
           ],
-          "note": "Booking.com lists an additional charge"
+          "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"a_la_carte\":{\"n\":2,\"ai\":\"n/a\"},\"bars\":{\"n\":11,\"ai\":\"n/a\"}})",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "src": [
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+            "https://booking.com/hotel/eg/citadel-azur-resort.html",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+          ],
+          "note": "Booking.com lists an additional charge",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": false,
-          "lvl": "C",
+          "lvl": "X",
           "src": [
-            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh"
+            "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
           ],
-          "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park"
+          "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park; official page mentions it (may be a shared or nearby facility); official page mentions it (may be a shared or nearby facility)",
+          "alt": [
+            true
+          ]
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -8095,7 +8498,9 @@
             "https://www.travelocity.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews",
             "https://www.orbitz.com/Sahl-Hasheeh-Hotels-KaiSol-Romance-Resort.h24124758.Hotel-Reviews"
           ],
-          "note": "Expedia-group feed"
+          "note": "Expedia-group feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -8108,7 +8513,9 @@
           "src": [
             "https://www.hotels.com/ho772992256/sunrise-romance-resort-grand-select-adults-only-sahl-hasheeh-egypt/"
           ],
-          "note": "also pool bar, lounge bar and cafe mentioned"
+          "note": "also pool bar, lounge bar and cafe mentioned",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -8200,7 +8607,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -8213,7 +8622,9 @@
           "src": [
             "https://www.expedia.com/Sahl-Hasheeh-Hotels-Serenity-Sky-Arc.h113227738.Hotel-Information"
           ],
-          "note": "listed consistently across listings; now renamed SRNTY Sahl Hasheesh"
+          "note": "listed consistently across listings; now renamed SRNTY Sahl Hasheesh",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -8289,7 +8700,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -8305,7 +8716,9 @@
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/Sahl-Hasheeh-Hotels-Old-Palace-Resort-Sahl-Hasheesh.h5648551.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -8319,7 +8732,9 @@
             "https://www.expedia.com/Sahl-Hasheeh-Hotels-Old-Palace.h5648551.Hotel-Information",
             "https://in.hotels.com/ho424979/old-palace-resort-sahl-hasheesh-sahl-hasheeh-egypt"
           ],
-          "note": "EasyJet instead describes 2 a la carte restaurants and 5 bars with extra charges for some facilities"
+          "note": "EasyJet instead describes 2 a la carte restaurants and 5 bars with extra charges for some facilities",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -8385,7 +8800,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -8415,7 +8830,7 @@
             "https://www.booking.com/hotel/eg/dessole-pyramisa-sahl-hasheesh.html"
           ],
           "note": "Booking.com says a soft version without alcohol",
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "dining": {
@@ -8579,7 +8994,9 @@
             "https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh",
             "https://www.expedia.com/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information"
           ],
-          "note": "Expedia-group listings share one feed"
+          "note": "Expedia-group listings share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "Ultra All Inclusive",
@@ -8588,7 +9005,9 @@
             "https://www.expedia.com.au/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information",
             "https://www.trip.com/hotels/hurghada-hotel-detail-132687525/al-kasr-sahl-hasheesh-ultra-all-inclusive/"
           ],
-          "note": "listing names say Ultra All-Inclusive"
+          "note": "listing names say Ultra All-Inclusive",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -8606,14 +9025,18 @@
             "https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh",
             "https://www.expedia.com/Sahl-Hasheeh-Hotels-AL-Kasr-Sahl-Hasheesh.h122414325.Hotel-Information"
           ],
-          "note": "per most listings; bars include a beach bar"
+          "note": "per most listings; bars include a beach bar",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho3918258400/al-kasr-sahl-hasheesh"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -8738,7 +9161,9 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -8746,7 +9171,9 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/baron-palace-sahl-hasheesh",
             "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -8754,7 +9181,9 @@
           "src": [
             "https://uk.hotels.com/ho484763/baron-palace-sahl-hasheesh-sahl-hasheeh-egypt/"
           ],
-          "note": "free water park with a slide"
+          "note": "free water park with a slide",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -8990,7 +9419,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -9008,7 +9437,9 @@
             "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt",
             "https://www.expedia.com/es/Hurghada-Hoteles-Gravity-Sahl-Hasheesh.h35269729.Informacion-Hotel"
           ],
-          "note": "Expedia-group listings share one feed"
+          "note": "Expedia-group listings share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -9016,7 +9447,9 @@
           "src": [
             "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"
           ],
-          "note": "some listings show breakfast only"
+          "note": "some listings show breakfast only",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9034,14 +9467,18 @@
             "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt",
             "https://www.expedia.com/es/Hurghada-Hoteles-Gravity-Sahl-Hasheesh.h35269729.Informacion-Hotel"
           ],
-          "note": "several restaurants are dinner-only themed venues; also a nightclub and beach bar"
+          "note": "several restaurants are dinner-only themed venues; also a nightclub and beach bar",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -9049,7 +9486,9 @@
           "src": [
             "https://au.hotels.com/ho1129631328/gravity-sahl-hasheesh-sahl-hasheeh-egypt"
           ],
-          "note": "named Gravity Hotel & Aqua Park"
+          "note": "named Gravity Hotel & Aqua Park",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -9139,7 +9578,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -9155,7 +9594,9 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9169,7 +9610,9 @@
             "https://uk.hotels.com/ho3243579840/jaz-asteria-beach-safaga-egypt/",
             "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/jaz-elite-asteria"
           ],
-          "note": "easyJet describes 1 buffet plus 5 a la carte; bar counts differ (3 vs 5) so not recorded"
+          "note": "easyJet describes 1 buffet plus 5 a la carte; bar counts differ (3 vs 5) so not recorded",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -9275,12 +9718,12 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
-      "food_concept": "C",
+      "price_tier": "E",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -9288,12 +9731,15 @@
       "facts": {
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/ho487969/"
+            "https://www.hotels.com/ho487969/",
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
           ],
           "audit": "unclear",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9302,28 +9748,74 @@
               "ai": "n/a"
             },
             "bars": {
-              "n": 3,
+              "n": 1,
               "ai": "n/a"
             }
           },
-          "lvl": "C",
+          "lvl": "B",
           "src": [
             "https://www.hotels.com/ho487969/",
-            "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information"
+            "https://www.expedia.com/Makadi-Bay-Hotels-Grand-Makadi-Couples-And-Families-Only.h9746032.Hotel-Information",
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
           ],
-          "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed",
+          "note": "plus a poolside bar and snack bar; Expedia-group listings share one feed; official page counts override earlier listings ({\"restaurants\":{\"n\":6,\"ai\":\"n/a\"},\"bars\":{\"n\":3,\"ai\":\"n/a\"}})",
           "audit": "unclear",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
             "https://www.hotels.com/ho487969/",
-            "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661"
+            "https://www.lastminute.com/hotels/egypt/makadi-bay/the-grand-makadi-hotel_hid-2366661",
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
           ],
-          "audit": "agree",
-          "audited_at": "2026-12-07"
+          "audit": "unclear",
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
+        },
+        "dive_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/"
+          ],
+          "note": "official hotel page"
         }
       },
       "upsides": [
@@ -9418,7 +9910,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -9439,7 +9931,9 @@
             "https://www.oyster.com/egypt/hotels/makadi-palace/",
             "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
           ],
-          "note": "listings differ: 511 vs 512 rooms"
+          "note": "listings differ: 511 vs 512 rooms",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -9448,7 +9942,9 @@
             "https://www.oyster.com/egypt/hotels/makadi-palace/",
             "https://nz.trip.com/hotels/hurghada-hotel-detail-22872727/makadi-palace-all-inclusive"
           ],
-          "note": "guests report not all food and drink is covered"
+          "note": "guests report not all food and drink is covered",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9461,7 +9957,9 @@
           "src": [
             "https://nz.hotels.com/ho487961/the-makadi-palace-hotel"
           ],
-          "note": "one Booking.com listing gives 11; Thai and Mediterranean a la carte mentioned, counts not found"
+          "note": "one Booking.com listing gives 11; Thai and Mediterranean a la carte mentioned, counts not found",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -9585,7 +10083,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -9593,7 +10093,9 @@
           "src": [
             "https://redseahotels.com/resorts/makadi-bay/family-star-makadi",
             "https://www.expedia.co.uk/Makadi-Bay-Hotels-Makadi-Family-Star-Hotel.h89274426.Hotel-Reviews"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -9657,11 +10159,11 @@
     },
     "levels": {
       "price_tier": "C",
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": "C",
       "guest_profile": "C"
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -9674,15 +10176,23 @@
             "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
             "https://www.expedia.com/Hurghada-Hotels-Prima-Life-Makadi-Hotel.h2933586.Hotel-Information"
           ],
-          "note": "one Travelocity listing says 333; Expedia-group listings share one feed"
+          "note": "one Travelocity listing says 333; Expedia-group listings share one feed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"
+            "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
+            "https://primalife-egypt.com/",
+            "https://primalife-egypt.com/"
           ],
-          "note": "extra charges for some restaurants and drinks"
+          "note": "extra charges for some restaurants and drinks",
+          "official": true,
+          "official_at": "2026-12-07",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9700,7 +10210,9 @@
             "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt",
             "https://www.expedia.com/Hurghada-Hotels-Prima-Life-Makadi-Hotel.h2933586.Hotel-Information"
           ],
-          "note": "bars: 2 beach, 2 poolside, 2 lounge bars"
+          "note": "bars: 2 beach, 2 poolside, 2 lounge bars",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -9708,7 +10220,9 @@
           "src": [
             "https://www.hotels.com/ho94874752/prima-life-makadi-hotel-all-inclusive-makadi-bay-egypt"
           ],
-          "note": "free water park per listing"
+          "note": "free water park per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -9846,7 +10360,9 @@
           "lvl": "C",
           "src": [
             "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -9855,7 +10371,9 @@
             "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
             "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
           ],
-          "note": "a guest review mentions limited time windows"
+          "note": "a guest review mentions limited time windows",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -9873,7 +10391,9 @@
             "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
             "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
           ],
-          "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found"
+          "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -9980,11 +10500,11 @@
     },
     "levels": {
       "price_tier": null,
-      "food_concept": "C",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -10003,13 +10523,16 @@
         },
         "board": {
           "v": "All Inclusive",
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/es/ho3893865632/"
+            "https://www.hotels.com/es/ho3893865632/",
+            "https://www.xanaduhotels.com.tr/tr"
           ],
           "note": "listed as High Class All Inclusive",
           "audit": "unclear",
-          "audited_at": "2026-12-07"
+          "audited_at": "2026-12-07",
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -10038,15 +10561,18 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/xanadu-club-makadi-bay",
             "https://au.hotels.com/ho3893865632/xanadu-club-makadi-bay"
           ],
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
-          "lvl": "C",
+          "lvl": "A",
           "src": [
-            "https://www.hotels.com/es/ho3893865632/"
-          ]
+            "https://www.hotels.com/es/ho3893865632/",
+            "https://www.xanaduhotels.com.tr/tr"
+          ],
+          "official": true,
+          "official_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -10164,7 +10690,9 @@
           "lvl": "C",
           "src": [
             "https://hotels.com/ho234403/iberotel-makadi-beach-makadi-bay-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -10173,7 +10701,9 @@
             "https://www.travelocity.com/Hurghada-Hotels-Iberotel-Makadi-Beach.h980087.Hotel-Information",
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/makadi-bay/iberotel-makadi-beach-by-jaz-all-inclusive-100108/"
           ],
-          "note": "Thomas Cook says selected drinks only at designated bars during set hours"
+          "note": "Thomas Cook says selected drinks only at designated bars during set hours",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -10194,7 +10724,9 @@
           "src": [
             "https://www.easyjet.com/En/Holidays/egypt/hurghada/makadi-bay/iberotel-makadi-beach"
           ],
-          "note": "easyJet also lists 1 set-menu restaurant; Booking.com names 4 restaurants"
+          "note": "easyJet also lists 1 set-menu restaurant; Booking.com names 4 restaurants",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -10310,7 +10842,9 @@
           "lvl": "C",
           "src": [
             "https://in.hotels.com/ho238972/jaz-makadi-saraya-resort-makadi-bay-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -10319,7 +10853,9 @@
             "https://www.travelocity.com/Makadi-Bay-Hotels-Jaz-Makadi-Saraya-Resort-All-Inclusive.h1400412.Hotel-Information",
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/makadi-bay/jaz-makadi-saraya-resort-all-inclusive-100143/"
           ],
-          "note": "extra charges apply at some restaurants and for some drinks"
+          "note": "extra charges apply at some restaurants and for some drinks",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -10340,14 +10876,18 @@
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/jaz-makadi-saraya-resort"
           ],
-          "note": "Thomas Cook lists 5 restaurants in total"
+          "note": "Thomas Cook lists 5 restaurants in total",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/jaz-makadi-saraya-resort"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -10445,7 +10985,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -10461,7 +11001,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/es/Makadi-Bay-Hoteles-Jaz-Makadi-Oasis-Resort-All-Inclusive.h980095.Informacion-Hotel"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -10582,7 +11124,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -10598,7 +11140,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Cleopatra-Luxury-Resort-Makadi-Bay.h6415691.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -10607,14 +11151,18 @@
             "https://uk.hotels.com/ho438323/cleopatra-luxury-resort-makadi-bay-makadi-bay-egypt",
             "https://www.oyster.com/egypt/hotels/cleopatra-makadi-bay/"
           ],
-          "note": "some rates are all-inclusive"
+          "note": "some rates are all-inclusive",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho438323/cleopatra-luxury-resort-makadi-bay-makadi-bay-egypt"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -10742,7 +11290,9 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho534255/stella-di-mare-beach-resort-spa-makadi-bay-makadi-bay-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -10750,14 +11300,18 @@
           "src": [
             "https://uk.hotels.com/ho534255/stella-di-mare-beach-resort-spa-makadi-bay-makadi-bay-egypt/"
           ],
-          "note": "only soft drinks for Egyptian and resident guests per one listing"
+          "note": "only soft drinks for Egyptian and resident guests per one listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho534255/stella-di-mare-beach-resort-spa-makadi-bay-makadi-bay-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -10825,7 +11379,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -10843,7 +11397,7 @@
             "https://www.expedia.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Information",
             "https://www.tripadvisor.com/Hotel_Review-d651120"
           ],
-          "audit": "agree",
+          "audit": "unclear",
           "audited_at": "2026-12-07"
         },
         "board": {
@@ -10960,7 +11514,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -10977,7 +11531,9 @@
           "src": [
             "https://www.hotels.com/ho3579778304/"
           ],
-          "note": "another listing disputes free breakfast"
+          "note": "another listing disputes free breakfast",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -10990,14 +11546,18 @@
           "src": [
             "https://www.hotels.com/ho3579778304/"
           ],
-          "note": "15 outdoor pools; water park access included per Expedia listing"
+          "note": "15 outdoor pools; water park access included per Expedia listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://www.expedia.com/es/Makadi-Bay-Hoteles-Albatros-Makadi-Resort.h111836822.Informacion-Hotel"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -11100,14 +11660,18 @@
           "src": [
             "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
           ],
-          "note": "listings disagree on counts"
+          "note": "listings disagree on counts",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -11120,14 +11684,18 @@
           "src": [
             "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
           ],
-          "note": "Bedouin Cafe, Monalisa, Rossini; bar counts differ between listings"
+          "note": "Bedouin Cafe, Monalisa, Rossini; bar counts differ between listings",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -11240,7 +11808,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": null,
       "beach_type": null,
       "guest_profile": null
@@ -11256,7 +11824,9 @@
           "lvl": "C",
           "src": [
             "https://uk.hotels.com/ho484773/serenity-fun-city-makadi-bay-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -11274,7 +11844,9 @@
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/makadi-bay/serenity-alma-heights-622311/",
             "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/serenity-alma-heights-ex-serenity-fun-city-resort"
           ],
-          "note": "also several a la carte venues (Serenity Gourmet) and a food court; additional charges may apply; renamed SRNTY Sun Ray from 2026-11-01"
+          "note": "also several a la carte venues (Serenity Gourmet) and a food court; additional charges may apply; renamed SRNTY Sun Ray from 2026-11-01",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         }
       },
       "upsides": [
@@ -11327,18 +11899,18 @@
     "ratings_status": "partial",
     "ratings_updated": "2026-12-07",
     "price_tier": 2,
-    "food_concept": null,
+    "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
-      "food_concept": null,
+      "price_tier": "E",
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "estimated",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -11349,7 +11921,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.co.uk/Makadi-Bay-Hotels-Siva-Golden-Bay-Makadi.h122403801.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -11363,7 +11937,69 @@
             "https://www.expedia.co.uk/Makadi-Bay-Hotels-Siva-Golden-Bay-Makadi.h122403801.Hotel-Information",
             "https://www.lastminute.com/hotels/egypt/makadi-bay/siva-golden-bay-makadi_hid-101113118"
           ],
-          "note": "also 3 bars/lounges and 3 beach bars per listings"
+          "note": "also 3 bars/lounges and 3 beach bars per listings",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "dive_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
+        },
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -11434,18 +12070,18 @@
     "ratings_status": "partial",
     "ratings_updated": "2026-12-07",
     "price_tier": null,
-    "food_concept": null,
+    "food_concept": "All Inclusive",
     "decision_tags": {
       "beach_type": null,
       "guest_profile": []
     },
     "levels": {
       "price_tier": null,
-      "food_concept": null,
+      "food_concept": "A",
       "beach_type": null,
       "guest_profile": null
     },
-    "tags_confidence": "untagged",
+    "tags_confidence": "partly_sourced",
     "sources": [],
     "research": {
       "checked_at": "2026-12-07",
@@ -11456,7 +12092,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.co.nz/Soma-Bay-Hotels-Aldiana-Club-Naga-Bay.h128805184.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -11473,7 +12111,9 @@
           "src": [
             "https://www.expedia.co.nz/Soma-Bay-Hotels-Aldiana-Club-Naga-Bay.h128805184.Hotel-Information"
           ],
-          "note": "also a beach club"
+          "note": "also a beach club",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dive_centre": {
           "v": true,
@@ -11483,6 +12123,46 @@
             "https://www.aldiana.com/en/reise-finden/reiseland/aegypten"
           ],
           "note": "Coraya Divers on the lagoon, house reef access"
+        },
+        "aqua_park": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
+        },
+        "spa": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
+        },
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
+        },
+        "kite_centre": {
+          "v": true,
+          "lvl": "A",
+          "official": true,
+          "official_at": "2026-12-07",
+          "src": [
+            "https://www.aldiana.com/clubs/naga-bay"
+          ],
+          "note": "official hotel page"
         },
         "ta": {
           "v": {
@@ -11595,7 +12275,9 @@
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -11613,7 +12295,9 @@
             "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
             "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
           ],
-          "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed"
+          "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -11621,7 +12305,9 @@
           "src": [
             "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
             "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dive_centre": {
           "v": true,
@@ -11760,7 +12446,9 @@
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/Hurghada-Hotels-SENTIDO-Palm-Royale.h1178537.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -11774,7 +12462,9 @@
             "https://www.hotels.com/es/ho264771/sentido-palm-royale-soma-bay-egipto/",
             "https://www.easyjet.com/en/holidays/egypt/hurghada/soma-bay/palm-royale-resort"
           ],
-          "note": "5 restaurants in total per listing; easyJet names a main buffet restaurant; all-inclusive terms not stated"
+          "note": "5 restaurants in total per listing; easyJet names a main buffet restaurant; all-inclusive terms not stated",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -11782,7 +12472,9 @@
           "src": [
             "https://www.travelocity.com/Hurghada-Hotels-SENTIDO-Palm-Royale.h1178537.Hotel-Information"
           ],
-          "note": "complimentary children's club per listing"
+          "note": "complimentary children's club per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -11890,7 +12582,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Solymar-Soma-Beach.h57347738.Hotel-Information"
           ],
-          "note": "listed as JAZ Soma Beach (formerly Solymar Soma Beach), Soma Bay"
+          "note": "listed as JAZ Soma Beach (formerly Solymar Soma Beach), Soma Bay",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -12016,14 +12710,18 @@
           "note": "listings give 528 and 529 rooms",
           "alt": [
             529
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
           "lvl": "C",
           "src": [
             "https://www.travelocity.com/Soma-Bay-Hotels-Caribbean-World.h9791537.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -12041,7 +12739,9 @@
             "https://uk.hotels.com/ho488846/unknown-soma-bay-egypt",
             "https://www.expedia.co.uk/Soma-Bay-Hotels-Caribbean-World.h9791537.Hotel-Information"
           ],
-          "note": "5 dining venues and 6 bars/lounges per listings"
+          "note": "5 dining venues and 6 bars/lounges per listings",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -12049,7 +12749,9 @@
           "src": [
             "https://uk.hotels.com/ho488846/unknown-soma-bay-egypt"
           ],
-          "note": "free children's club per listing"
+          "note": "free children's club per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -12143,7 +12845,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Movenpick-Resort-Soma-Bay.h6173319.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -12161,7 +12865,9 @@
             "https://www.expedia.com/Hurghada-Hotels-Movenpick-Resort-Soma-Bay.h6173319.Hotel-Information",
             "https://uk.hotels.com/ho434444/movenpick-resort-soma-bay-soma-bay-egypt"
           ],
-          "note": "beach and poolside bars also listed; some rate plans all-inclusive"
+          "note": "beach and poolside bars also listed; some rate plans all-inclusive",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -12170,7 +12876,9 @@
             "https://www.easyjet.com/en/holidays/egypt/hurghada/soma-bay/movenpick-waterpark-resort-and-spa",
             "https://movenpick.accor.com/en/africa/egypt/soma-bay/resort-soma-bay.html"
           ],
-          "note": "waterpark included in room rate"
+          "note": "waterpark included in room rate",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -12292,7 +13000,9 @@
           "lvl": "C",
           "src": [
             "https://www.hotels.com/ho492861/albatros-beach-club-families-couples-only-safaga-egypt/"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -12300,7 +13010,9 @@
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/safaga/amwaj-beach-club-abu-soma-all-inclusive-622182/",
             "https://www.orbitz.com/Hurghada-Hotels-Albatros-Beach-Club-Families-Couples-Only.h9553260.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -12318,7 +13030,9 @@
             "https://www.hotels.com/ho492861/albatros-beach-club-families-couples-only-safaga-egypt/",
             "https://www.tripadvisor.com/Hotel_Review-d1861701.html"
           ],
-          "note": "3 restaurants and 6 bars per listings; Italian cuisine mentioned"
+          "note": "3 restaurants and 6 bars per listings; Italian cuisine mentioned",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -12442,7 +13156,9 @@
           "lvl": "C",
           "src": [
             "https://travelocity.ca/Hurghada-Hotels-Shams-Safaga-Resort.h7234667.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -12450,7 +13166,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Shams-Safaga-Resort.h7234667.Hotel-Information"
           ],
-          "note": "Expedia-group listings share one feed; some restrictions may apply"
+          "note": "Expedia-group listings share one feed; some restrictions may apply",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -12468,7 +13186,9 @@
             "https://www.expedia.com/Hurghada-Hotels-Shams-Safaga-Resort.h7234667.Hotel-Information",
             "https://hotels.com/ho448315/shams-safaga-resort-safaga-egypt"
           ],
-          "note": "2 restaurants plus snack bar; poolside bar and a bar/lounge"
+          "note": "2 restaurants plus snack bar; poolside bar and a bar/lounge",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -12566,7 +13286,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "B",
       "beach_type": null,
       "guest_profile": null
@@ -12582,7 +13302,9 @@
           "lvl": "C",
           "src": [
             "https://expedia.com/Safaga-hotels-Seven-Seas-Hotel-Jolie-Bay-Ultra-All-Inclusive.h94928183.Hotel-information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "Ultra All Inclusive",
@@ -12590,7 +13312,9 @@
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/safaga/seven-seas-jolie-bay-ultra-all-inclusive-4589476/",
             "https://expedia.com/Safaga-hotels-Seven-Seas-Hotel-Jolie-Bay-Ultra-All-Inclusive.h94928183.Hotel-information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -12620,7 +13344,9 @@
             "https://www.jet2holidays.com/egypt/hurghada/soma-bay/seven-seas-jolie-bay",
             "https://expedia.com/Safaga-hotels-Seven-Seas-Hotel-Jolie-Bay-Ultra-All-Inclusive.h94928183.Hotel-information"
           ],
-          "note": "Jet2 lists 1 buffet + 5 a la carte restaurants and 5 bars; another listing says 8 restaurants"
+          "note": "Jet2 lists 1 buffet + 5 a la carte restaurants and 5 bars; another listing says 8 restaurants",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -12628,7 +13354,9 @@
           "src": [
             "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/safaga/seven-seas-jolie-bay-ultra-all-inclusive-4589476/"
           ],
-          "note": "marketed with aqua park; no details found"
+          "note": "marketed with aqua park; no details found",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "ta": {
           "v": {
@@ -12712,7 +13440,7 @@
       "guest_profile": []
     },
     "levels": {
-      "price_tier": "C",
+      "price_tier": "E",
       "food_concept": "C",
       "beach_type": null,
       "guest_profile": null
@@ -12728,7 +13456,9 @@
           "lvl": "C",
           "src": [
             "https://expedia.com/Safaga-hotels-Amarina-Abu-Soma-Resort-&-Aquapark.h38634790.Hotel-information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -12736,7 +13466,9 @@
           "src": [
             "https://za.hotels.com/ho1237313280/amarina-abu-soma-resort-aquapark-safaga-egypt"
           ],
-          "note": "some premium items such as fresh juice and branded ice cream not included"
+          "note": "some premium items such as fresh juice and branded ice cream not included",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "dining": {
           "v": {
@@ -12757,7 +13489,9 @@
           "src": [
             "https://expedia.com/Safaga-hotels-Amarina-Abu-Soma-Resort-&-Aquapark.h38634790.Hotel-information"
           ],
-          "note": "listing: 4 restaurants, 10 bars/lounges plus 2 poolside bars, 2 coffee shops; bars figure may exclude poolside bars"
+          "note": "listing: 4 restaurants, 10 bars/lounges plus 2 poolside bars, 2 coffee shops; bars figure may exclude poolside bars",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "aqua_park": {
           "v": true,
@@ -12766,7 +13500,9 @@
             "https://za.hotels.com/ho1237313280/amarina-abu-soma-resort-aquapark-safaga-egypt",
             "https://www.tripadvisor.com/Hotel_Review-d16880788"
           ],
-          "note": "free water park per listing"
+          "note": "free water park per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,
@@ -12899,7 +13635,9 @@
           "note": "listings give 236 and 190 rooms",
           "alt": [
             190
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -12907,7 +13645,9 @@
           "src": [
             "https://nz.hotels.com/ho1354205568/balina-abu-soma-beach-resort-safaga-egypt"
           ],
-          "note": "extras such as some drinks and ice cream cost extra per a guest"
+          "note": "extras such as some drinks and ice cream cost extra per a guest",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "gym": {
           "v": true,
@@ -13039,7 +13779,9 @@
           "lvl": "C",
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Lotus-Bay-Resort.h1705908.Hotel-Information"
-          ]
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "board": {
           "v": "All Inclusive",
@@ -13047,7 +13789,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Lotus-Bay-Resort.h1705908.Hotel-Information"
           ],
-          "note": "a guest says cocktails cost extra"
+          "note": "a guest says cocktails cost extra",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "kids_club": {
           "v": true,
@@ -13055,7 +13799,9 @@
           "src": [
             "https://www.expedia.com/Hurghada-Hotels-Lotus-Bay-Resort.h1705908.Hotel-Information"
           ],
-          "note": "complimentary children's club per listing"
+          "note": "complimentary children's club per listing",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
         },
         "spa": {
           "v": true,

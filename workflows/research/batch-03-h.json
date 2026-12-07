@@ -7,7 +7,9 @@
         "lvl": "C",
         "src": [
           "https://hotels.com/ho234403/iberotel-makadi-beach-makadi-bay-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -16,7 +18,9 @@
           "https://www.travelocity.com/Hurghada-Hotels-Iberotel-Makadi-Beach.h980087.Hotel-Information",
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/makadi-bay/iberotel-makadi-beach-by-jaz-all-inclusive-100108/"
         ],
-        "note": "Thomas Cook says selected drinks only at designated bars during set hours"
+        "note": "Thomas Cook says selected drinks only at designated bars during set hours",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -37,7 +41,9 @@
         "src": [
           "https://www.easyjet.com/En/Holidays/egypt/hurghada/makadi-bay/iberotel-makadi-beach"
         ],
-        "note": "easyJet also lists 1 set-menu restaurant; Booking.com names 4 restaurants"
+        "note": "easyJet also lists 1 set-menu restaurant; Booking.com names 4 restaurants",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -89,7 +95,9 @@
         "lvl": "C",
         "src": [
           "https://in.hotels.com/ho238972/jaz-makadi-saraya-resort-makadi-bay-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -98,7 +106,9 @@
           "https://www.travelocity.com/Makadi-Bay-Hotels-Jaz-Makadi-Saraya-Resort-All-Inclusive.h1400412.Hotel-Information",
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/makadi-bay/jaz-makadi-saraya-resort-all-inclusive-100143/"
         ],
-        "note": "extra charges apply at some restaurants and for some drinks"
+        "note": "extra charges apply at some restaurants and for some drinks",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -119,14 +129,18 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/jaz-makadi-saraya-resort"
         ],
-        "note": "Thomas Cook lists 5 restaurants in total"
+        "note": "Thomas Cook lists 5 restaurants in total",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/jaz-makadi-saraya-resort"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -178,7 +192,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/es/Makadi-Bay-Hoteles-Jaz-Makadi-Oasis-Resort-All-Inclusive.h980095.Informacion-Hotel"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -263,7 +279,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Cleopatra-Luxury-Resort-Makadi-Bay.h6415691.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -272,14 +290,18 @@
           "https://uk.hotels.com/ho438323/cleopatra-luxury-resort-makadi-bay-makadi-bay-egypt",
           "https://www.oyster.com/egypt/hotels/cleopatra-makadi-bay/"
         ],
-        "note": "some rates are all-inclusive"
+        "note": "some rates are all-inclusive",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho438323/cleopatra-luxury-resort-makadi-bay-makadi-bay-egypt"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -345,7 +367,9 @@
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho534255/stella-di-mare-beach-resort-spa-makadi-bay-makadi-bay-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -353,14 +377,18 @@
         "src": [
           "https://uk.hotels.com/ho534255/stella-di-mare-beach-resort-spa-makadi-bay-makadi-bay-egypt/"
         ],
-        "note": "only soft drinks for Egyptian and resident guests per one listing"
+        "note": "only soft drinks for Egyptian and resident guests per one listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho534255/stella-di-mare-beach-resort-spa-makadi-bay-makadi-bay-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -384,7 +412,7 @@
           "https://www.expedia.com/Makadi-Bay-Hotels-JAZ-Palmariva-Beach.h1661752.Hotel-Information",
           "https://www.tripadvisor.com/Hotel_Review-d651120"
         ],
-        "audit": "agree",
+        "audit": "unclear",
         "audited_at": "2026-12-07"
       },
       "board": {
@@ -464,14 +492,18 @@
         "src": [
           "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
         ],
-        "note": "listings disagree on counts"
+        "note": "listings disagree on counts",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -484,14 +516,18 @@
         "src": [
           "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
         ],
-        "note": "Bedouin Cafe, Monalisa, Rossini; bar counts differ between listings"
+        "note": "Bedouin Cafe, Monalisa, Rossini; bar counts differ between listings",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho322803/serenity-makadi-beach-makadi-bay-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -558,7 +594,9 @@
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho484773/serenity-fun-city-makadi-bay-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -576,7 +614,9 @@
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/makadi-bay/serenity-alma-heights-622311/",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/makadi-bay/serenity-alma-heights-ex-serenity-fun-city-resort"
         ],
-        "note": "also several a la carte venues (Serenity Gourmet) and a food court; additional charges may apply; renamed SRNTY Sun Ray from 2026-11-01"
+        "note": "also several a la carte venues (Serenity Gourmet) and a food court; additional charges may apply; renamed SRNTY Sun Ray from 2026-11-01",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -599,7 +639,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.co.uk/Makadi-Bay-Hotels-Siva-Golden-Bay-Makadi.h122403801.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -613,7 +655,69 @@
           "https://www.expedia.co.uk/Makadi-Bay-Hotels-Siva-Golden-Bay-Makadi.h122403801.Hotel-Information",
           "https://www.lastminute.com/hotels/egypt/makadi-bay/siva-golden-bay-makadi_hid-101113118"
         ],
-        "note": "also 3 bars/lounges and 3 beach bars per listings"
+        "note": "also 3 bars/lounges and 3 beach bars per listings",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -644,7 +748,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.co.nz/Soma-Bay-Hotels-Aldiana-Club-Naga-Bay.h128805184.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -661,7 +767,9 @@
         "src": [
           "https://www.expedia.co.nz/Soma-Bay-Hotels-Aldiana-Club-Naga-Bay.h128805184.Hotel-Information"
         ],
-        "note": "also a beach club"
+        "note": "also a beach club",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dive_centre": {
         "v": true,
@@ -671,6 +779,46 @@
           "https://www.aldiana.com/en/reise-finden/reiseland/aegypten"
         ],
         "note": "Coraya Divers on the lagoon, house reef access"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
+      },
+      "spa": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
+      },
+      "kite_centre": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.aldiana.com/clubs/naga-bay"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [

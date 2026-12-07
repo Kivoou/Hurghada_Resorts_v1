@@ -7,7 +7,9 @@
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/Hurghada-Hotels-SENTIDO-Palm-Royale.h1178537.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -21,7 +23,9 @@
           "https://www.hotels.com/es/ho264771/sentido-palm-royale-soma-bay-egipto/",
           "https://www.easyjet.com/en/holidays/egypt/hurghada/soma-bay/palm-royale-resort"
         ],
-        "note": "5 restaurants in total per listing; easyJet names a main buffet restaurant; all-inclusive terms not stated"
+        "note": "5 restaurants in total per listing; easyJet names a main buffet restaurant; all-inclusive terms not stated",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -29,7 +33,9 @@
         "src": [
           "https://www.travelocity.com/Hurghada-Hotels-SENTIDO-Palm-Royale.h1178537.Hotel-Information"
         ],
-        "note": "complimentary children's club per listing"
+        "note": "complimentary children's club per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -79,14 +85,18 @@
         "note": "listings give 528 and 529 rooms",
         "alt": [
           529
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
         "lvl": "C",
         "src": [
           "https://www.travelocity.com/Soma-Bay-Hotels-Caribbean-World.h9791537.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -104,7 +114,9 @@
           "https://uk.hotels.com/ho488846/unknown-soma-bay-egypt",
           "https://www.expedia.co.uk/Soma-Bay-Hotels-Caribbean-World.h9791537.Hotel-Information"
         ],
-        "note": "5 dining venues and 6 bars/lounges per listings"
+        "note": "5 dining venues and 6 bars/lounges per listings",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -112,7 +124,9 @@
         "src": [
           "https://uk.hotels.com/ho488846/unknown-soma-bay-egypt"
         ],
-        "note": "free children's club per listing"
+        "note": "free children's club per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -144,7 +158,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Movenpick-Resort-Soma-Bay.h6173319.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -162,7 +178,9 @@
           "https://www.expedia.com/Hurghada-Hotels-Movenpick-Resort-Soma-Bay.h6173319.Hotel-Information",
           "https://uk.hotels.com/ho434444/movenpick-resort-soma-bay-soma-bay-egypt"
         ],
-        "note": "beach and poolside bars also listed; some rate plans all-inclusive"
+        "note": "beach and poolside bars also listed; some rate plans all-inclusive",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -171,7 +189,9 @@
           "https://www.easyjet.com/en/holidays/egypt/hurghada/soma-bay/movenpick-waterpark-resort-and-spa",
           "https://movenpick.accor.com/en/africa/egypt/soma-bay/resort-soma-bay.html"
         ],
-        "note": "waterpark included in room rate"
+        "note": "waterpark included in room rate",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -231,7 +251,9 @@
         "lvl": "C",
         "src": [
           "https://www.hotels.com/ho492861/albatros-beach-club-families-couples-only-safaga-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -239,7 +261,9 @@
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/safaga/amwaj-beach-club-abu-soma-all-inclusive-622182/",
           "https://www.orbitz.com/Hurghada-Hotels-Albatros-Beach-Club-Families-Couples-Only.h9553260.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -257,7 +281,9 @@
           "https://www.hotels.com/ho492861/albatros-beach-club-families-couples-only-safaga-egypt/",
           "https://www.tripadvisor.com/Hotel_Review-d1861701.html"
         ],
-        "note": "3 restaurants and 6 bars per listings; Italian cuisine mentioned"
+        "note": "3 restaurants and 6 bars per listings; Italian cuisine mentioned",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -316,7 +342,9 @@
         "lvl": "C",
         "src": [
           "https://travelocity.ca/Hurghada-Hotels-Shams-Safaga-Resort.h7234667.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -324,7 +352,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Shams-Safaga-Resort.h7234667.Hotel-Information"
         ],
-        "note": "Expedia-group listings share one feed; some restrictions may apply"
+        "note": "Expedia-group listings share one feed; some restrictions may apply",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -342,7 +372,9 @@
           "https://www.expedia.com/Hurghada-Hotels-Shams-Safaga-Resort.h7234667.Hotel-Information",
           "https://hotels.com/ho448315/shams-safaga-resort-safaga-egypt"
         ],
-        "note": "2 restaurants plus snack bar; poolside bar and a bar/lounge"
+        "note": "2 restaurants plus snack bar; poolside bar and a bar/lounge",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -394,7 +426,9 @@
         "lvl": "C",
         "src": [
           "https://expedia.com/Safaga-hotels-Seven-Seas-Hotel-Jolie-Bay-Ultra-All-Inclusive.h94928183.Hotel-information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "Ultra All Inclusive",
@@ -402,7 +436,9 @@
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/safaga/seven-seas-jolie-bay-ultra-all-inclusive-4589476/",
           "https://expedia.com/Safaga-hotels-Seven-Seas-Hotel-Jolie-Bay-Ultra-All-Inclusive.h94928183.Hotel-information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -432,7 +468,9 @@
           "https://www.jet2holidays.com/egypt/hurghada/soma-bay/seven-seas-jolie-bay",
           "https://expedia.com/Safaga-hotels-Seven-Seas-Hotel-Jolie-Bay-Ultra-All-Inclusive.h94928183.Hotel-information"
         ],
-        "note": "Jet2 lists 1 buffet + 5 a la carte restaurants and 5 bars; another listing says 8 restaurants"
+        "note": "Jet2 lists 1 buffet + 5 a la carte restaurants and 5 bars; another listing says 8 restaurants",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -440,7 +478,9 @@
         "src": [
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/safaga/seven-seas-jolie-bay-ultra-all-inclusive-4589476/"
         ],
-        "note": "marketed with aqua park; no details found"
+        "note": "marketed with aqua park; no details found",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -478,7 +518,9 @@
         "lvl": "C",
         "src": [
           "https://expedia.com/Safaga-hotels-Amarina-Abu-Soma-Resort-&-Aquapark.h38634790.Hotel-information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -486,7 +528,9 @@
         "src": [
           "https://za.hotels.com/ho1237313280/amarina-abu-soma-resort-aquapark-safaga-egypt"
         ],
-        "note": "some premium items such as fresh juice and branded ice cream not included"
+        "note": "some premium items such as fresh juice and branded ice cream not included",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -507,7 +551,9 @@
         "src": [
           "https://expedia.com/Safaga-hotels-Amarina-Abu-Soma-Resort-&-Aquapark.h38634790.Hotel-information"
         ],
-        "note": "listing: 4 restaurants, 10 bars/lounges plus 2 poolside bars, 2 coffee shops; bars figure may exclude poolside bars"
+        "note": "listing: 4 restaurants, 10 bars/lounges plus 2 poolside bars, 2 coffee shops; bars figure may exclude poolside bars",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -516,7 +562,9 @@
           "https://za.hotels.com/ho1237313280/amarina-abu-soma-resort-aquapark-safaga-egypt",
           "https://www.tripadvisor.com/Hotel_Review-d16880788"
         ],
-        "note": "free water park per listing"
+        "note": "free water park per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -587,7 +635,9 @@
         "note": "listings give 236 and 190 rooms",
         "alt": [
           190
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -595,7 +645,9 @@
         "src": [
           "https://nz.hotels.com/ho1354205568/balina-abu-soma-beach-resort-safaga-egypt"
         ],
-        "note": "extras such as some drinks and ice cream cost extra per a guest"
+        "note": "extras such as some drinks and ice cream cost extra per a guest",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "gym": {
         "v": true,
@@ -661,7 +713,9 @@
         "lvl": "C",
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Lotus-Bay-Resort.h1705908.Hotel-Information"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -669,7 +723,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Lotus-Bay-Resort.h1705908.Hotel-Information"
         ],
-        "note": "a guest says cocktails cost extra"
+        "note": "a guest says cocktails cost extra",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -677,7 +733,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Lotus-Bay-Resort.h1705908.Hotel-Information"
         ],
-        "note": "complimentary children's club per listing"
+        "note": "complimentary children's club per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,

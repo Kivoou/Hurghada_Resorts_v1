@@ -9,7 +9,9 @@
           "https://www.expedia.com/Hurghada-Hotels-Giftun-Azur-Resort.h1661755.Hotel-Information",
           "https://in.hotels.com/ho254553/giftun-azur-resort-hurghada-egypt"
         ],
-        "note": "Expedia-group listings share one data feed"
+        "note": "Expedia-group listings share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -23,7 +25,9 @@
           "https://booking.com/hotel/eg/giftun-azur-resort.html",
           "https://in.hotels.com/ho254553/giftun-azur-resort-hurghada-egypt"
         ],
-        "note": "Booking lists 7 restaurants and 7 bars; Hotels.com lists 4 restaurants, so restaurant count not recorded"
+        "note": "Booking lists 7 restaurants and 7 bars; Hotels.com lists 4 restaurants, so restaurant count not recorded",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -31,7 +35,9 @@
         "src": [
           "https://booking.com/hotel/eg/giftun-azur-resort.html"
         ],
-        "note": "charges may apply per Booking listing"
+        "note": "charges may apply per Booking listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -99,39 +105,68 @@
       },
       "board": {
         "v": "Ultra All Inclusive",
-        "lvl": "B",
+        "lvl": "A",
         "src": [
           "https://www.booking.com/hotel/eg/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus.html?aid=828431",
           "https://au.trip.com/hotels/hurghada-hotel-detail-99803536/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive/review.html",
           "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-couples-only-ultra-all-inclusive-4142644/",
-          "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642"
+          "https://www.lastminute.com/hotels/egypt/hurghada/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-ultra-all-inclusive_hid-9881642",
+          "https://www.pickalbatros.com/"
         ],
-        "audit": "agree",
-        "audited_at": "2026-12-07"
+        "audit": "unclear",
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "dining": {
         "v": {
           "restaurants": {
-            "n": 4,
+            "n": 30,
             "ai": "n/a"
           }
         },
-        "lvl": "B",
+        "lvl": "A",
         "src": [
           "https://uk.hotels.com/ho2778081344/pickalbatros-blu-spa-resort-adults-friendly-16-years-plus-hurghada-egypt/",
-          "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort"
+          "https://www.jet2holidays.com/egypt/hurghada/hurghada/pickalbatros-blu-spa-resort",
+          "https://www.pickalbatros.com/"
         ],
-        "note": "bar count unclear in listing",
-        "audit": "agree",
-        "audited_at": "2026-12-07"
+        "note": "bar count unclear in listing; official page counts override earlier listings ({\"restaurants\":{\"n\":4,\"ai\":\"n/a\"}})",
+        "audit": "unclear",
+        "audited_at": "2026-12-07",
+        "official": true,
+        "official_at": "2026-12-07"
       },
       "spa": {
         "v": true,
-        "lvl": "C",
+        "lvl": "A",
         "src": [
-          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada"
+          "https://wanderlog.com/place/details/6629176/pickalbatros-blu-spa-resort-hurghada",
+          "https://www.pickalbatros.com/"
         ],
-        "note": "modern spa mentioned in review summary"
+        "note": "modern spa mentioned in review summary",
+        "official": true,
+        "official_at": "2026-12-07"
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/"
+        ],
+        "note": "official hotel page"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "A",
+        "official": true,
+        "official_at": "2026-12-07",
+        "src": [
+          "https://www.pickalbatros.com/"
+        ],
+        "note": "official hotel page"
       }
     },
     "upsides": [
@@ -184,7 +219,9 @@
         "src": [
           "https://www.travelocity.com/Hurghada-Hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-Information"
         ],
-        "note": "single source; hotel now described as all-suite"
+        "note": "single source; hotel now described as all-suite",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -202,14 +239,18 @@
           "https://hotels.com/ho256230/steigenberger-aldau-beach-hotel-hurghada-egypt",
           "https://www.frommers.com/destinations/hurghada/hotels/steigenberger-al-dau-beach-hotel"
         ],
-        "note": "booking sites list 3 restaurants and 5 bars/lounges; Frommers counts 4 dining outlets"
+        "note": "booking sites list 3 restaurants and 5 bars/lounges; Frommers counts 4 dining outlets",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://fodors.com/world/africa-and-middle-east/egypt/the-sinai-peninsula-and-red-sea-coast/hotels/reviews/steigenberger-al-dau-beach-hotel-470368"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -234,7 +275,9 @@
         "src": [
           "https://expedia.com/Red-Sea-Governorate-hotels-Steigenberger-ALDAU-Beach-Hotel.h1680003.Hotel-information"
         ],
-        "note": "free water park per listing"
+        "note": "free water park per listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -295,7 +338,9 @@
           "https://www.expedia.com.au/Hurghada-Hotels-Steigenberger-Aqua-Magic-Hotel.h2392023.Hotel-Information",
           "https://uk.hotels.com/ho3865992384/"
         ],
-        "note": "Expedia-group listings share one data feed"
+        "note": "Expedia-group listings share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -303,7 +348,9 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/steigenberger-aqua-magic"
         ],
-        "note": "free water park with slides and lazy river"
+        "note": "free water park with slides and lazy river",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -311,7 +358,9 @@
         "src": [
           "https://www.easyjet.com/en/holidays/egypt/hurghada/hurghada-area/steigenberger-aqua-magic"
         ],
-        "note": "Magic Tots and Magic Teens clubs named"
+        "note": "Magic Tots and Magic Teens clubs named",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -370,7 +419,9 @@
         "lvl": "C",
         "src": [
           "https://sp.booking.com/hotel/eg/swiss-inn-resort-hurghada-eg.html"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -436,7 +487,9 @@
         "src": [
           "https://hotels.com/ho367508/jaz-casa-del-mar-beach-hurghada-egypt"
         ],
-        "note": "three restaurants named in listing; board plan conflicts between sources"
+        "note": "three restaurants named in listing; board plan conflicts between sources",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -444,7 +497,9 @@
         "src": [
           "https://booking.com/hotel/eg/grand-plaza.html"
         ],
-        "note": "charges may apply"
+        "note": "charges may apply",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -504,7 +559,9 @@
         "src": [
           "https://www.travelocity.com/Hurghada-Hotels-Mercure-Hurghada-Hotel.h28208.Hotel-Information"
         ],
-        "note": "single listing"
+        "note": "single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -522,7 +579,9 @@
           "https://www.travelocity.com/Hurghada-Hotels-Mercure-Hurghada-Hotel.h28208.Hotel-Information",
           "https://www.booking.com/hotel/eg/hurghada-red-sea.html"
         ],
-        "note": "Travelocity: 3 restaurants, beach bar, poolside bar, bar/lounge; Booking also says 3 restaurants but names two"
+        "note": "Travelocity: 3 restaurants, beach bar, poolside bar, bar/lounge; Booking also says 3 restaurants but names two",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -575,7 +634,9 @@
         "src": [
           "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
         ],
-        "note": "single listing"
+        "note": "single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "board": {
         "v": "All Inclusive",
@@ -584,7 +645,9 @@
           "https://hotels.com/ho236065/beach-albatros-resort-all-inclusive-families-couples-only-hurghada-egypt",
           "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
         ],
-        "note": "Expedia-group listings share one data feed"
+        "note": "Expedia-group listings share one data feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -593,7 +656,9 @@
           "https://booking.com/hotel/eg/beach-albatros-resort.html",
           "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
         ],
-        "note": "free water park"
+        "note": "free water park",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "kids_club": {
         "v": true,
@@ -602,7 +667,9 @@
           "https://booking.com/hotel/eg/beach-albatros-resort.html",
           "https://www.expedia.com/Hurghada-Hotels-Beach-Albatros-Resort-All-Inclusive-Families-Couples-Only.h1331132.Hotel-Information"
         ],
-        "note": "free children club"
+        "note": "free children club",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [

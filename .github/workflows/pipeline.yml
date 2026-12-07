@@ -78,6 +78,9 @@ jobs:
       - name: Selection report
         run: cat SELECTION.md >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Architecture guard (boundaries, colours, tokens + contrast)
+        run: npm run guard
+
       - name: Unit tests
         run: npm run test:unit
 

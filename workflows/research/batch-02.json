@@ -8,7 +8,9 @@
         "src": [
           "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/"
         ],
-        "note": "single listing"
+        "note": "single listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -29,7 +31,9 @@
           "https://www.oyster.com/egypt/hotels/hilton-hurghada-long-beach-resort/",
           "https://www.hotels.com/ho220701/long-beach-resort-hurghada-egypt/"
         ],
-        "note": "Oyster: 4 restaurants; Hotels.com: 8. Also 3 beach bars per Hotels.com"
+        "note": "Oyster: 4 restaurants; Hotels.com: 8. Also 3 beach bars per Hotels.com",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -75,7 +79,9 @@
         "src": [
           "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
         ],
-        "note": "six slides and a toddler pool"
+        "note": "six slides and a toddler pool",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "spa": {
         "v": true,
@@ -106,7 +112,9 @@
         "src": [
           "https://www.oyster.com/egypt/hotels/desert-rose-resort-egypt/"
         ],
-        "note": "à la carte venues need booking 24 h ahead; supervised kids activities and babysitting, but no separate kids club found"
+        "note": "à la carte venues need booking 24 h ahead; supervised kids activities and babysitting, but no separate kids club found",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -181,7 +189,9 @@
         "src": [
           "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
         ],
-        "note": "listing title; Expedia-group sites share one feed"
+        "note": "listing title; Expedia-group sites share one feed",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -206,7 +216,9 @@
         "lvl": "C",
         "src": [
           "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
@@ -215,7 +227,9 @@
           "https://uk.hotels.com/ho333232/jaz-aquamarine-resort-all-inclusive-hurghada-egypt/",
           "https://www.tripadvisor.com/Hotel_Review-d1557730"
         ],
-        "note": "8 kids' and 14 adult slides; min. 1.2 m and 10 years"
+        "note": "8 kids' and 14 adult slides; min. 1.2 m and 10 years",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [
@@ -268,7 +282,9 @@
         "src": [
           "https://www.hotels.com/ho3579778304/"
         ],
-        "note": "another listing disputes free breakfast"
+        "note": "another listing disputes free breakfast",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "dining": {
         "v": {
@@ -281,14 +297,18 @@
         "src": [
           "https://www.hotels.com/ho3579778304/"
         ],
-        "note": "15 outdoor pools; water park access included per Expedia listing"
+        "note": "15 outdoor pools; water park access included per Expedia listing",
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       },
       "aqua_park": {
         "v": true,
         "lvl": "C",
         "src": [
           "https://www.expedia.com/es/Makadi-Bay-Hoteles-Albatros-Makadi-Resort.h111836822.Informacion-Hotel"
-        ]
+        ],
+        "audit": "unclear",
+        "audited_at": "2026-12-07"
       }
     },
     "upsides": [

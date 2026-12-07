@@ -32,6 +32,16 @@ test.describe('PWA — installable & offline', () => {
     await expect(page.locator('meta[name="viewport"]')).toHaveAttribute('content', /viewport-fit=cover/);
   });
 
+  test('production build styles every map marker (class applied at creation)', async ({ page }) => {
+    await page.route(/tile\.openstreetmap\.org/, (route) => route.fulfill({ status: 200, contentType: 'image/png', body: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=', 'base64') }));
+    await page.goto('./');
+    await page.getByTestId('resort-card').first().waitFor();
+    // Dev runs under StrictMode, which masked a missing class in production builds.
+    await expect(page.locator('path.resort-marker')).toHaveCount(TOTAL);
+    const strokeWidth = await page.locator('path.resort-marker').first().evaluate((el) => getComputedStyle(el).strokeWidth);
+    expect(strokeWidth).toBe('2px'); // ours, not Leaflet's default 3px blue
+  });
+
   test('works offline after first visit: list, search and detail', async ({ page, context }) => {
     await page.goto('./');
     // Wait until the service worker controls the page (precache complete).
