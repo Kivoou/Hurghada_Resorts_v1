@@ -3,9 +3,12 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 const THEME = '#f4f1ec';
+// GitHub Pages serves the app under /<repo>/; CI sets BASE_PATH. Local dev stays at '/'.
+const BASE = process.env.BASE_PATH || '/';
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: BASE,
   plugins: [
     react(),
     VitePWA({
@@ -15,12 +18,12 @@ export default defineConfig({
       injectRegister: 'script',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
-        id: '/',
+        id: BASE,
         name: 'Hurghada Resorts',
         short_name: 'Hurghada',
         description: 'Compare Hurghada resorts by location, beach, board and guest type.',
-        start_url: '/',
-        scope: '/',
+        start_url: BASE,
+        scope: BASE,
         display: 'standalone',
         orientation: 'portrait',
         background_color: THEME,

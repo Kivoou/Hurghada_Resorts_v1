@@ -1,6 +1,9 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
 
+// PWA project mirrors the deployed base path (GitHub Pages: /<repo>/) when BASE_PATH is set.
+const PWA_BASE = process.env.BASE_PATH || '/';
+
 export default defineConfig({
   testDir: './tests',
   fullyParallel: true,
@@ -22,7 +25,7 @@ export default defineConfig({
       // Service worker only exists in the production build → separate server.
       name: 'iphone-pwa',
       testMatch: /pwa\.spec\.js/,
-      use: { ...devices['iPhone 13 Pro Max'], browserName: 'chromium', baseURL: 'http://localhost:4173' },
+      use: { ...devices['iPhone 13 Pro Max'], browserName: 'chromium', baseURL: `http://localhost:4173${PWA_BASE}` },
     },
   ],
   webServer: [

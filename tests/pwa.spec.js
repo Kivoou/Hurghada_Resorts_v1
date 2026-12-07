@@ -8,17 +8,20 @@ const TOTAL = RESORTS.length;
 
 test.describe('PWA — installable & offline', () => {
   test('manifest is installable and all icons resolve', async ({ page, request }) => {
-    await page.goto('/');
+    await page.goto('./');
     const href = await page.locator('link[rel="manifest"]').getAttribute('href');
     expect(href).toBeTruthy();
 
-    const manifest = await (await request.get(href)).json();
-    expect(manifest).toMatchObject({ name: 'Hurghada Resorts', short_name: 'Hurghada', display: 'standalone', start_url: '/' });
+    const manifestUrl = new URL(href, page.url()).href;
+    const manifest = await (await request.get(manifestUrl)).json();
+    const appPath = new URL(page.url()).pathname;
+    expect(manifest).toMatchObject({ name: 'Hurghada Resorts', short_name: 'Hurghada', display: 'standalone', start_url: appPath, scope: appPath });
     const sizes = manifest.icons.map((i) => i.sizes);
     expect(sizes).toEqual(expect.arrayContaining(['192x192', '512x512']));
     expect(manifest.icons.some((i) => i.purpose === 'maskable')).toBe(true);
 
-    const iconUrls = [...manifest.icons.map((i) => `/${i.src}`), await page.locator('link[rel="apple-touch-icon"]').getAttribute('href')];
+    const appleIcon = await page.locator('link[rel="apple-touch-icon"]').getAttribute('href');
+    const iconUrls = [...manifest.icons.map((i) => new URL(i.src, manifestUrl).href), new URL(appleIcon, page.url()).href];
     for (const url of iconUrls) {
       const res = await request.get(url);
       expect(res.status(), url).toBe(200);
@@ -30,7 +33,7 @@ test.describe('PWA — installable & offline', () => {
   });
 
   test('works offline after first visit: list, search and detail', async ({ page, context }) => {
-    await page.goto('/');
+    await page.goto('./');
     // Wait until the service worker controls the page (precache complete).
     await page.evaluate(async () => {
       await navigator.serviceWorker.ready;
