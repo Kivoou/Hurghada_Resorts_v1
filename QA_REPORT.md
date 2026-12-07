@@ -49,6 +49,7 @@ _2026-12-07 · data version in `src/data/meta.json` · automated checks re-run o
 6. **Unit-level only** for the research second-source check: the pilot values were not independently re-researched.
 7. **Language:** English only. German UI and an operator/legal notice are not included.
 8. **Golden 5 City** could not be researched reliably (search returned other properties).
+9. **Google key not available to the workflow.** Three manual refresh runs were executed. The OSM refresh works (it exposed and fixed two real problems: a pinned resort that fell out of the rules, and one re-drawn in OSM under a new id). Every run logged `GOOGLE_PLACES_API_KEY:` empty, so **no Google rating has been fetched yet**. The secret must be a *repository* Actions secret named exactly `GOOGLE_PLACES_API_KEY` (not an environment, Codespaces or Dependabot secret, and not a variable).
 
 ## Recommended next steps
 
