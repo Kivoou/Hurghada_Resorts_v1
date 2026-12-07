@@ -1,0 +1,487 @@
+{
+  "relation/5311593": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "year_built": {
+        "v": 1997,
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt"
+        ],
+        "note": "single listing"
+      },
+      "rooms": {
+        "v": 490,
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "B",
+        "src": [
+          "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
+          "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
+        ],
+        "note": "a guest review mentions limited time windows"
+      },
+      "dining": {
+        "v": {
+          "buffet": {
+            "n": 2,
+            "ai": "included"
+          },
+          "bars": {
+            "n": 8,
+            "ai": "included"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt",
+          "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
+        ],
+        "note": "5 restaurants in total per listing; 2 main buffet restaurants (east/west wing) per a guest review; à la carte count not found"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Reef starts right at the beach",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d602621",
+          "https://loudavymkrokem.cz/en/best-hotels-hurghada-egypt/"
+        ]
+      },
+      {
+        "t": "Several pools and spacious rooms",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d602621"
+        ]
+      },
+      {
+        "t": "Management praised for professional service",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d602621"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Older hotel with dated interiors",
+        "n": 1,
+        "src": [
+          "https://www.oyster.com/egypt/hotels/fort-arabesque-resort-spa-and-villas/"
+        ]
+      },
+      {
+        "t": "House reef can get crowded",
+        "n": 1,
+        "src": [
+          "https://loudavymkrokem.cz/en/best-hotels-hurghada-egypt/"
+        ]
+      },
+      {
+        "t": "All-inclusive limited to time windows at venues",
+        "n": 1,
+        "src": [
+          "https://hotels.com/ho427508/fort-arabesque-resort-spa-villas-makadi-bay-egypt"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/752990050": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "min_age": {
+        "v": 16,
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/el-gouna/casa-cook-el-gouna",
+          "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
+        ]
+      },
+      "rooms": {
+        "v": 100,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
+        ],
+        "note": "other listings give no count"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 2,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 2,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
+        ],
+        "note": "board plan (half board) not confirmed"
+      },
+      "kite_centre": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.elgouna.com/things-to-do/activities/kite-centres",
+          "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
+        ]
+      },
+      "spa": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
+        ],
+        "note": "may be extra charge"
+      },
+      "gym": {
+        "v": true,
+        "lvl": "C",
+        "src": [
+          "https://www.expedia.com/Hurghada-Hoteles-Casa-Cook-El-Gouna.h35380434.Informacion-Hotel"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Warm, attentive service",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d18976671.html",
+          "https://app.wanderlog.com/place/details/784774"
+        ]
+      },
+      {
+        "t": "Food praised as high quality",
+        "n": 2,
+        "src": [
+          "https://www.booking.com/hotel/eg/casa-cook.html",
+          "https://app.wanderlog.com/place/details/784774"
+        ]
+      },
+      {
+        "t": "Calm, stylish design for relaxing",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d18976671.html",
+          "https://guide.michelin.com/en/hotels-stays/El%20Gouna/casa-cook-el-gouna-126627-15566"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Occasional room-service and maintenance slips",
+        "n": 1,
+        "src": [
+          "https://app.wanderlog.com/place/details/784774"
+        ]
+      },
+      {
+        "t": "Beach area closes in the evening",
+        "n": 1,
+        "src": [
+          "https://ph.trip.com/hotels/hurghada-hotel-detail-47401400/casa-cook-el-gouna/review.html"
+        ]
+      },
+      {
+        "t": "Insects can get into rooms",
+        "n": 1,
+        "src": [
+          "https://ph.trip.com/hotels/hurghada-hotel-detail-47401400/casa-cook-el-gouna/review.html"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99861829": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "year_built": {
+        "v": 1998,
+        "lvl": "B",
+        "src": [
+          "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
+          "https://www.tripadvisor.com/Hotel_Review-d807261"
+        ],
+        "note": "'Robinson since 1998' on the club page; a guest review calls it 28 years old"
+      },
+      "rooms": {
+        "v": 348,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
+        ]
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 4,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 6,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "B",
+        "src": [
+          "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
+          "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
+        ],
+        "note": "plus beach bar and nightclub; buffet breakfast daily; all-inclusive terms not confirmed"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
+          "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
+        ]
+      },
+      "dive_centre": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
+          "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
+        ]
+      },
+      "kite_centre": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details"
+        ],
+        "note": "kite, wind and sailing base listed"
+      }
+    },
+    "upsides": [
+      {
+        "t": "Food described as delicious and varied",
+        "n": 2,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d807261",
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-3452246/robinson-soma-bay"
+        ]
+      },
+      {
+        "t": "Large dive centre with house reef access",
+        "n": 2,
+        "src": [
+          "https://robinson.com/en/en/resort-holiday/egypt/soma-bay/club-details",
+          "https://www.travelocity.com/Hurghada-Hotels-Robinson-Club-Soma-Bay.h3767342.Hotel-Information"
+        ]
+      },
+      {
+        "t": "Friendly, respectful staff",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d807261"
+        ]
+      },
+      {
+        "t": "Shallow, clear water suits toddlers",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d807261"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Property feels dated for its age",
+        "n": 1,
+        "src": [
+          "https://www.tripadvisor.com/Hotel_Review-d807261"
+        ]
+      },
+      {
+        "t": "Seen as pricey by some guests",
+        "n": 1,
+        "src": [
+          "https://uk.trip.com/hotels/hurghada-hotel-detail-3452246/robinson-soma-bay"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "way/99750723": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 671,
+        "lvl": "X",
+        "alt": [
+          700
+        ],
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
+          "https://www.lastminute.com/hotels/egypt/hurghada/mirage-bay-resort-aqua-park-lilly-land_hid-437417"
+        ],
+        "note": "listings give 671 and 700 units"
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/es/Hurghada-Hoteles-Mirage-Bay-Resort-Aqua-Park-Lilly-Land.h4884477.Informacion-Hotel",
+          "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
+        ],
+        "note": "Expedia-group listings (Travelocity, Hotels.com) share one data feed"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 2,
+            "ai": "included"
+          },
+          "bars": {
+            "n": 5,
+            "ai": "included"
+          },
+          "cafes": {
+            "n": 1,
+            "ai": "included"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
+          "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
+        ],
+        "note": "buffet vs à la carte not stated; listings feed may be shared"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
+          "https://hotels.com/ho401336/mirage-bay-resort-aqua-park-lilly-land-hurghada-egypt"
+        ]
+      },
+      "aqua_park": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/",
+          "https://www.broadwaytravel.com/blog/the-10-best-family-hotels-in-hurghada/"
+        ]
+      }
+    },
+    "upsides": [
+      {
+        "t": "Large water park with many slides",
+        "n": 2,
+        "src": [
+          "https://www.broadwaytravel.com/blog/the-10-best-family-hotels-in-hurghada/",
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H27593606/mirage-bay-resort-aqua-park.ssp"
+        ]
+      },
+      {
+        "t": "Spacious grounds close to the beach",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H27593606/mirage-bay-resort-aqua-park.ssp"
+        ]
+      },
+      {
+        "t": "Kids' club with daily animation programme",
+        "n": 1,
+        "src": [
+          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/mirage-bay-resort-aqua-park-100234/"
+        ]
+      }
+    ],
+    "downsides": [
+      {
+        "t": "Resort feels old and dated",
+        "n": 1,
+        "src": [
+          "https://us.trip.com/hotels/hurghada-hotel-detail-3462303/mirage-bay-resort-and-aqua-park/review.html"
+        ]
+      },
+      {
+        "t": "Food rated below other Hurghada resorts",
+        "n": 1,
+        "src": [
+          "https://www.priceline.com/hotel-deals/en-us/P3000080000/H27593606/mirage-bay-resort-aqua-park.ssp"
+        ]
+      }
+    ],
+    "period": "undated (current listings)"
+  },
+  "relation/12758433": {
+    "checked_at": "2026-12-07",
+    "facts": {
+      "rooms": {
+        "v": 514,
+        "lvl": "C",
+        "src": [
+          "https://www.travelocity.com/es/Sahl-Hasheeh-Hoteles-Pickalbatros-Citadel-Resort-Sahl-Hasheesh.h2173600.Opiniones-Hotel"
+        ]
+      },
+      "board": {
+        "v": "All Inclusive",
+        "lvl": "C",
+        "src": [
+          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
+        ],
+        "note": "Ultra All Inclusive not confirmed"
+      },
+      "dining": {
+        "v": {
+          "restaurants": {
+            "n": 6,
+            "ai": "n/a"
+          },
+          "a_la_carte": {
+            "n": 2,
+            "ai": "n/a"
+          },
+          "bars": {
+            "n": 11,
+            "ai": "n/a"
+          }
+        },
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+          "https://uk.hotels.com/ho272348/albatros-citadel-sahl-hashsih-families-couples-only-sahl-hasheeh-egypt/"
+        ],
+        "note": "EasyJet: 6 theme restaurants incl. 2 à la carte, 11 bars; another listing says 5 bars"
+      },
+      "kids_club": {
+        "v": true,
+        "lvl": "B",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh",
+          "https://booking.com/hotel/eg/citadel-azur-resort.html"
+        ],
+        "note": "Booking.com lists an additional charge"
+      },
+      "aqua_park": {
+        "v": false,
+        "lvl": "C",
+        "src": [
+          "https://www.easyjet.com/en/holidays/egypt/hurghada/sahl-hasheesh/pickalbatros-citadel-resort-sahl-hasheesh"
+        ],
+        "note": "no on-site park; guests pay a supplement for the neighbouring Jungle Aqua Park"
+      }
+    },
+    "upsides": [],
+    "downsides": [],
+    "period": null
+  }
+}
