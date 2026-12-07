@@ -15,117 +15,157 @@ Rules live in `workflows/select_resorts.mjs` (`RULES`).
 | 3 | R3 resort-sized (site ≥ 1.5 ha, or 4+ stars if no outline) | 163 | 87 |
 | 4 | R4 not a hostel / apartment / villa complex | 159 | 4 |
 | 5 | R5 duplicates merged (≤ 100 m, or same name ≤ 1000 m) | 144 | 15 |
-| 6 | R7 largest 8 per zone | 62 | 82 |
+| 6 | R7 top 100: each zone's 6 largest, then largest overall | 100 | 44 |
 
-Ranking (R7) uses the size of the resort's site from its OSM outline (bounding box) as a stand-in
+R7 keeps each zone's 6 largest resorts (all, if fewer qualify) so every area is represented,
+then fills the remaining places up to 100 with the largest sites overall.
+Ranking uses the size of the resort's site from its OSM outline (bounding box) as a stand-in
 for resort size until review counts are available. Point-only entries without an outline rank
 after outlined ones, by star rating.
 
-## Selected resorts (62)
+## Selected resorts (100)
 
 ### El Gouna — 6 of 6 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Mövenpick Resort & Spa](https://www.openstreetmap.org/way/1381240491) | 35 ha | 58 m | – | estimated |
-| 2 | [Casa Cook El Gouna](https://www.openstreetmap.org/way/752990050) | 15.6 ha | 93 m | 5 | partly_sourced |
-| 3 | [Three Corners Ocean View](https://www.openstreetmap.org/way/258689867) | 3.4 ha | 22 m | 4 | partly_sourced |
-| 4 | [DoubleTree by Hilton Mangroovy El Gouna Resort](https://www.openstreetmap.org/node/13260209996) | – ha | 272 m | 5 | untagged |
-| 5 | [Sheraton Miramar Resort El Gouna](https://www.openstreetmap.org/node/493161457) | – ha | 272 m | 5 | estimated |
-| 6 | [Labranda Club Paradisio](https://www.openstreetmap.org/node/493160294) | – ha | 196 m | 4 | untagged |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 20 | [Mövenpick Resort & Spa](https://www.openstreetmap.org/way/1381240491) | 35 ha | 58 m | – | area minimum | estimated |
+| 2 | 53 | [Casa Cook El Gouna](https://www.openstreetmap.org/way/752990050) | 15.6 ha | 93 m | 5 | area minimum | partly_sourced |
+| 3 | 114 | [Three Corners Ocean View](https://www.openstreetmap.org/way/258689867) | 3.4 ha | 22 m | 4 | area minimum | partly_sourced |
+| 4 | 135 | [DoubleTree by Hilton Mangroovy El Gouna Resort](https://www.openstreetmap.org/node/13260209996) | – ha | 272 m | 5 | area minimum | untagged |
+| 5 | 138 | [Sheraton Miramar Resort El Gouna](https://www.openstreetmap.org/node/493161457) | – ha | 272 m | 5 | area minimum | estimated |
+| 6 | 142 | [Labranda Club Paradisio](https://www.openstreetmap.org/node/493160294) | – ha | 196 m | 4 | area minimum | untagged |
 
-### Hurghada North — 8 of 35 candidates
+### Hurghada North — 19 of 35 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Golden Beach Resort](https://www.openstreetmap.org/way/99905056) | 27 ha | 33 m | – | untagged |
-| 2 | [Three Corners Sunny Beach](https://www.openstreetmap.org/way/171504386) | 27 ha | 12 m | 4 | untagged |
-| 3 | [Arabia Azur](https://www.openstreetmap.org/way/30685556) | 24.7 ha | 14 m | 4 | untagged |
-| 4 | [Selena Bay beach resort](https://www.openstreetmap.org/way/761701735) | 23.4 ha | 46 m | – | untagged |
-| 5 | [Bellagio Beach Resort and Spa](https://www.openstreetmap.org/way/171504392) | 19.7 ha | 4 m | – | untagged |
-| 6 | [Rewaya Inn Resort](https://www.openstreetmap.org/way/99905044) | 19.7 ha | 110 m | 5 | untagged |
-| 7 | [Arabella Azur](https://www.openstreetmap.org/way/30685555) | 19.2 ha | 31 m | 4 | untagged |
-| 8 | [Hilton Hurghada Plaza](https://www.openstreetmap.org/way/99870854) | 17.9 ha | 24 m | 5 | estimated |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 26 | [Golden Beach Resort](https://www.openstreetmap.org/way/99905056) | 27 ha | 33 m | – | area minimum | untagged |
+| 2 | 27 | [Three Corners Sunny Beach](https://www.openstreetmap.org/way/171504386) | 27 ha | 12 m | 4 | area minimum | untagged |
+| 3 | 31 | [Arabia Azur](https://www.openstreetmap.org/way/30685556) | 24.7 ha | 14 m | 4 | area minimum | untagged |
+| 4 | 33 | [Selena Bay beach resort](https://www.openstreetmap.org/way/761701735) | 23.4 ha | 46 m | – | area minimum | untagged |
+| 5 | 36 | [Bellagio Beach Resort and Spa](https://www.openstreetmap.org/way/171504392) | 19.7 ha | 4 m | – | area minimum | untagged |
+| 6 | 37 | [Rewaya Inn Resort](https://www.openstreetmap.org/way/99905044) | 19.7 ha | 110 m | 5 | area minimum | untagged |
+| 7 | 41 | [Arabella Azur](https://www.openstreetmap.org/way/30685555) | 19.2 ha | 31 m | 4 | size overall | untagged |
+| 8 | 47 | [Hilton Hurghada Plaza](https://www.openstreetmap.org/way/99870854) | 17.9 ha | 24 m | 5 | size overall | estimated |
+| 9 | 51 | [Sunny Days El Palacio Resort & Spa](https://www.openstreetmap.org/way/146215119) | 16.3 ha | 14 m | – | size overall | untagged |
+| 10 | 64 | [SUNRISE Alora Aqua Park Resort](https://www.openstreetmap.org/way/666242436) | 12.1 ha | 24 m | 5 | size overall | untagged |
+| 11 | 71 | [Rewaya Majestic Resort](https://www.openstreetmap.org/way/99905048) | 10.2 ha | 17 m | 5 | size overall | untagged |
+| 12 | 73 | [SUNRISE Azalea Aqua Park Resort](https://www.openstreetmap.org/way/171504380) | 10 ha | 9 m | – | size overall | estimated |
+| 13 | 79 | [Shedwan Golden Beach Hotel](https://www.openstreetmap.org/way/99870842) | 8.2 ha | 5 m | – | size overall | untagged |
+| 14 | 82 | [Ananea Hurghada](https://www.openstreetmap.org/way/99870848) | 7.9 ha | 33 m | 5 | size overall | untagged |
+| 15 | 89 | [Zahbia Beach Resort](https://www.openstreetmap.org/way/99870835) | 7.2 ha | 165 m | – | size overall | untagged |
+| 16 | 90 | [Sea Star Beau Rivage Hotel](https://www.openstreetmap.org/way/99870856) | 7 ha | 24 m | 4 | size overall | untagged |
+| 17 | 91 | [Sunny Days Mirette Resort](https://www.openstreetmap.org/way/99870838) | 7 ha | 98 m | – | size overall | untagged |
+| 18 | 93 | [Moreno Horizon Spa & Resort](https://www.openstreetmap.org/way/99872508) | 6.5 ha | 0 m | 4 | size overall | untagged |
+| 19 | 94 | [Nefertiti Aqua Park Beach Resort](https://www.openstreetmap.org/way/99870845) | 6.4 ha | 21 m | 3 | size overall | untagged |
 
-### Hurghada Downtown — 8 of 20 candidates
+### Hurghada Downtown — 9 of 20 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Serry Beach Resort](https://www.openstreetmap.org/way/99771290) | 18.6 ha | 41 m | 5 | untagged |
-| 2 | [Siva Grand Beach](https://www.openstreetmap.org/way/99771315) | 18.2 ha | 54 m | 4 | untagged |
-| 3 | [Giftun Azur Resort](https://www.openstreetmap.org/way/99771311) | 18 ha | 148 m | 3 | untagged |
-| 4 | [Old Vic Village Hotel](https://www.openstreetmap.org/way/171375107) | 13.7 ha | 39 m | – | untagged |
-| 5 | [Pickalbatros Blu Spa Resort](https://www.openstreetmap.org/way/99771306) | 10 ha | 18 m | – | partly_sourced |
-| 6 | [The Grand Hotel](https://www.openstreetmap.org/way/99756104) | 9.4 ha | 1 m | – | untagged |
-| 7 | [Seagull Beach Resort](https://www.openstreetmap.org/way/99799889) | 8.5 ha | 0 m | – | estimated |
-| 8 | [Regina Resort](https://www.openstreetmap.org/way/99799883) | 7.5 ha | 31 m | 4 | untagged |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 42 | [Serry Beach Resort](https://www.openstreetmap.org/way/99771290) | 18.6 ha | 41 m | 5 | area minimum | untagged |
+| 2 | 45 | [Siva Grand Beach](https://www.openstreetmap.org/way/99771315) | 18.2 ha | 54 m | 4 | area minimum | untagged |
+| 3 | 46 | [Giftun Azur Resort](https://www.openstreetmap.org/way/99771311) | 18 ha | 148 m | 3 | area minimum | untagged |
+| 4 | 60 | [Old Vic Village Hotel](https://www.openstreetmap.org/way/171375107) | 13.7 ha | 39 m | – | area minimum | untagged |
+| 5 | 72 | [Pickalbatros Blu Spa Resort](https://www.openstreetmap.org/way/99771306) | 10 ha | 18 m | – | area minimum | partly_sourced |
+| 6 | 74 | [The Grand Hotel](https://www.openstreetmap.org/way/99756104) | 9.4 ha | 1 m | – | area minimum | untagged |
+| 7 | 77 | [Seagull Beach Resort](https://www.openstreetmap.org/way/99799889) | 8.5 ha | 0 m | – | size overall | estimated |
+| 8 | 85 | [Regina Resort](https://www.openstreetmap.org/way/99799883) | 7.5 ha | 31 m | 4 | size overall | untagged |
+| 9 | 96 | [La Pacha Resort](https://www.openstreetmap.org/way/99799888) | 5.7 ha | 2 m | 4 | size overall | untagged |
 
-### Hurghada South — 8 of 34 candidates
+### Hurghada South — 28 of 34 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Golden 5 City](https://www.openstreetmap.org/way/99750732) | 131.5 ha | 112 m | – | untagged |
-| 2 | [Hurghada Long Beach Resort](https://www.openstreetmap.org/relation/19894180) | 90.1 ha | 42 m | 4 | untagged |
-| 3 | [Desert Rose Resort](https://www.openstreetmap.org/way/754598079) | 86.4 ha | 67 m | – | untagged |
-| 4 | [Mirage Bay Resort & Aqua Park](https://www.openstreetmap.org/way/99750723) | 83.7 ha | 71 m | 3 | partly_sourced |
-| 5 | [Reemyvera Resort](https://www.openstreetmap.org/way/99750703) | 60.8 ha | 17 m | – | untagged |
-| 6 | [Jaz Aquamarine](https://www.openstreetmap.org/way/171247656) | 58.8 ha | 107 m | 5 | untagged |
-| 7 | [Pharaoh Azur Beach Resort](https://www.openstreetmap.org/way/99750697) | 52.4 ha | 67 m | 5 | untagged |
-| 8 | [Mercure](https://www.openstreetmap.org/way/99750730) | 48.9 ha | 57 m | 4 | untagged |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 1 | [Golden 5 City](https://www.openstreetmap.org/way/99750732) | 131.5 ha | 112 m | – | area minimum | untagged |
+| 2 | 3 | [Hurghada Long Beach Resort](https://www.openstreetmap.org/relation/19894180) | 90.1 ha | 42 m | 4 | area minimum | untagged |
+| 3 | 4 | [Desert Rose Resort](https://www.openstreetmap.org/way/754598079) | 86.4 ha | 67 m | – | area minimum | untagged |
+| 4 | 5 | [Mirage Bay Resort & Aqua Park](https://www.openstreetmap.org/way/99750723) | 83.7 ha | 71 m | 3 | area minimum | partly_sourced |
+| 5 | 6 | [Reemyvera Resort](https://www.openstreetmap.org/way/99750703) | 60.8 ha | 17 m | – | area minimum | untagged |
+| 6 | 7 | [Jaz Aquamarine](https://www.openstreetmap.org/way/171247656) | 58.8 ha | 107 m | 5 | area minimum | untagged |
+| 7 | 8 | [Pharaoh Azur Beach Resort](https://www.openstreetmap.org/way/99750697) | 52.4 ha | 67 m | 5 | size overall | untagged |
+| 8 | 11 | [Mercure](https://www.openstreetmap.org/way/99750730) | 48.9 ha | 57 m | 4 | size overall | untagged |
+| 9 | 14 | [Jasmine Palace Resort & Spa](https://www.openstreetmap.org/way/171497288) | 45.5 ha | 136 m | 5 | size overall | untagged |
+| 10 | 16 | [Dana Beach Resort](https://www.openstreetmap.org/relation/19134244) | 39.5 ha | 23 m | 5 | size overall | untagged |
+| 11 | 17 | [Titanic Beach Hotel Spa and Aquapark](https://www.openstreetmap.org/way/99750705) | 39.5 ha | 61 m | 5 | size overall | untagged |
+| 12 | 22 | [Titanic Palace](https://www.openstreetmap.org/way/171497285) | 32.3 ha | 85 m | 5 | size overall | partly_sourced |
+| 13 | 24 | [Coral Beach Hotel Hurghada](https://www.openstreetmap.org/way/99750704) | 30.8 ha | 23 m | 4 | size overall | untagged |
+| 14 | 25 | [Sunrise Select Garden Beach Resort & Spa](https://www.openstreetmap.org/way/99750717) | 28 ha | 15 m | 5 | size overall | estimated |
+| 15 | 30 | [Steigenberger Al Dau Beach](https://www.openstreetmap.org/way/99756110) | 24.9 ha | 59 m | 5 | size overall | untagged |
+| 16 | 32 | [Sunrise Crystal Bay Resort](https://www.openstreetmap.org/way/99750702) | 24.7 ha | 3 m | 5 | size overall | estimated |
+| 17 | 34 | [Gravity Hotel & Aqua Park Hurghada](https://www.openstreetmap.org/way/99756105) | 22.1 ha | 4 m | – | size overall | untagged |
+| 18 | 38 | [Sentido Mamlouk Palace](https://www.openstreetmap.org/way/99750727) | 19.6 ha | 17 m | 5 | size overall | untagged |
+| 19 | 39 | [Ali Baba Palace](https://www.openstreetmap.org/way/99750726) | 19.5 ha | 29 m | 4 | size overall | untagged |
+| 20 | 43 | [Beach Albatros Resort](https://www.openstreetmap.org/way/95099260) | 18.6 ha | 13 m | 5 | size overall | untagged |
+| 21 | 49 | [Jasmin Village Hotel](https://www.openstreetmap.org/way/151935797) | 16.9 ha | 25 m | – | size overall | untagged |
+| 22 | 50 | [Swiss Inn Resort Hurghada](https://www.openstreetmap.org/way/99756107) | 16.6 ha | 7 m | 5 | size overall | untagged |
+| 23 | 63 | [Steigenberger Aqua Magic](https://www.openstreetmap.org/way/99756099) | 12.8 ha | 197 m | 5 | size overall | partly_sourced |
+| 24 | 66 | [Aladdin Beach Resort](https://www.openstreetmap.org/way/99750708) | 12 ha | 17 m | 4 | size overall | untagged |
+| 25 | 70 | [Pickalbatros Palace Resort](https://www.openstreetmap.org/way/171496460) | 10.5 ha | 19 m | 5 | size overall | untagged |
+| 26 | 83 | [JAZ Elite Casa Del Mar Beach](https://www.openstreetmap.org/way/99756101) | 7.7 ha | 1 m | 4 | size overall | untagged |
+| 27 | 87 | [SUNRISE Alma Bay Resort](https://www.openstreetmap.org/way/99750710) | 7.3 ha | 12 m | 4 | size overall | untagged |
+| 28 | 95 | [Titanic Royal](https://www.openstreetmap.org/way/171496463) | 5.7 ha | 28 m | 5 | size overall | untagged |
 
-### Sahl Hasheesh — 8 of 13 candidates
+### Sahl Hasheesh — 10 of 13 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Pickalbatros Citadel Resort](https://www.openstreetmap.org/relation/12758433) | 108.7 ha | 3 m | 5 | untagged |
-| 2 | [Al Kasr](https://www.openstreetmap.org/way/99750731) | 34.2 ha | 200 m | – | partly_sourced |
-| 3 | [JAZ Elite Asteria](https://www.openstreetmap.org/way/673422372) | 18.5 ha | 27 m | 5 | untagged |
-| 4 | [Old Palace Resort Sahl Hashesh](https://www.openstreetmap.org/relation/12767287) | 14.8 ha | 106 m | 5 | untagged |
-| 5 | [Tropitel Sahl Hasheesh](https://www.openstreetmap.org/way/99751367) | 14.6 ha | 27 m | 5 | partly_sourced |
-| 6 | [Gravity Sahl Hasheesh](https://www.openstreetmap.org/way/99751363) | 14.5 ha | 58 m | 5 | untagged |
-| 7 | [Baron Palace Sahl Hasheesh](https://www.openstreetmap.org/way/99756095) | 13.9 ha | 98 m | 5 | partly_sourced |
-| 8 | [Serenity Sky Arc Sahl Hasheesh](https://www.openstreetmap.org/way/902067823) | 9.4 ha | 1 m | – | untagged |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 2 | [Pickalbatros Citadel Resort](https://www.openstreetmap.org/relation/12758433) | 108.7 ha | 3 m | 5 | area minimum | untagged |
+| 2 | 21 | [Al Kasr](https://www.openstreetmap.org/way/99750731) | 34.2 ha | 200 m | – | area minimum | partly_sourced |
+| 3 | 44 | [JAZ Elite Asteria](https://www.openstreetmap.org/way/673422372) | 18.5 ha | 27 m | 5 | area minimum | untagged |
+| 4 | 55 | [Old Palace Resort Sahl Hashesh](https://www.openstreetmap.org/relation/12767287) | 14.8 ha | 106 m | 5 | area minimum | untagged |
+| 5 | 56 | [Tropitel Sahl Hasheesh](https://www.openstreetmap.org/way/99751367) | 14.6 ha | 27 m | 5 | area minimum | partly_sourced |
+| 6 | 58 | [Gravity Sahl Hasheesh](https://www.openstreetmap.org/way/99751363) | 14.5 ha | 58 m | 5 | area minimum | untagged |
+| 7 | 59 | [Baron Palace Sahl Hasheesh](https://www.openstreetmap.org/way/99756095) | 13.9 ha | 98 m | 5 | size overall | partly_sourced |
+| 8 | 75 | [Serenity Sky Arc Sahl Hasheesh](https://www.openstreetmap.org/way/902067823) | 9.4 ha | 1 m | – | size overall | untagged |
+| 9 | 76 | [Pyramisa Beach Resort Sahl Hasheesh](https://www.openstreetmap.org/way/1412981715) | 9.1 ha | 14 m | 5 | size overall | untagged |
+| 10 | 78 | [KaiSol Romance Resort](https://www.openstreetmap.org/way/99750728) | 8.4 ha | 69 m | 5 | size overall | partly_sourced |
 
-### Makadi Bay — 8 of 20 candidates
+### Makadi Bay — 16 of 20 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Fort Arabesque](https://www.openstreetmap.org/relation/5311593) | 51.2 ha | 85 m | 4 | partly_sourced |
-| 2 | [Albatros Makadi Resort](https://www.openstreetmap.org/way/99751804) | 49 ha | 164 m | 5 | untagged |
-| 3 | [Stella Beach Resort & Spa](https://www.openstreetmap.org/way/216979489) | 48.5 ha | 23 m | – | untagged |
-| 4 | [Cleopatra Luxury Resort Makadi Bay](https://www.openstreetmap.org/way/99751800) | 45.9 ha | 139 m | 5 | untagged |
-| 5 | [Siva Golden Bay Makadi](https://www.openstreetmap.org/way/777125436) | 37.7 ha | 78 m | 4 | untagged |
-| 6 | [Serenity Alma Heights](https://www.openstreetmap.org/way/216979474) | 37.6 ha | 276 m | 5 | untagged |
-| 7 | [JAZ Palmariva Beach](https://www.openstreetmap.org/way/99751798) | 30.8 ha | 45 m | 4 | untagged |
-| 8 | [Makadi Palace Family Star](https://www.openstreetmap.org/way/327116904) | 25.1 ha | 8 m | – | estimated |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 9 | [Fort Arabesque](https://www.openstreetmap.org/relation/5311593) | 51.2 ha | 85 m | 4 | area minimum | partly_sourced |
+| 2 | 10 | [Albatros Makadi Resort](https://www.openstreetmap.org/way/99751804) | 49 ha | 164 m | 5 | area minimum | untagged |
+| 3 | 12 | [Stella Beach Resort & Spa](https://www.openstreetmap.org/way/216979489) | 48.5 ha | 23 m | – | area minimum | untagged |
+| 4 | 13 | [Cleopatra Luxury Resort Makadi Bay](https://www.openstreetmap.org/way/99751800) | 45.9 ha | 139 m | 5 | area minimum | untagged |
+| 5 | 18 | [Siva Golden Bay Makadi](https://www.openstreetmap.org/way/777125436) | 37.7 ha | 78 m | 4 | area minimum | untagged |
+| 6 | 19 | [Serenity Alma Heights](https://www.openstreetmap.org/way/216979474) | 37.6 ha | 276 m | 5 | area minimum | untagged |
+| 7 | 23 | [JAZ Palmariva Beach](https://www.openstreetmap.org/way/99751798) | 30.8 ha | 45 m | 4 | size overall | untagged |
+| 8 | 29 | [Makadi Palace Family Star](https://www.openstreetmap.org/way/327116904) | 25.1 ha | 8 m | – | size overall | estimated |
+| 9 | 35 | [Serenity Alpha Beach](https://www.openstreetmap.org/way/99751805) | 20.9 ha | 22 m | 5 | size overall | estimated |
+| 10 | 40 | [Prima Life Makadi Resort](https://www.openstreetmap.org/way/99751364) | 19.2 ha | 16 m | 5 | size overall | estimated |
+| 11 | 52 | [Iberotel Makadi Beach](https://www.openstreetmap.org/relation/5312134) | 15.6 ha | 98 m | 5 | size overall | estimated |
+| 12 | 57 | [The Grand Makadi](https://www.openstreetmap.org/way/327114918) | 14.6 ha | 65 m | 5 | size overall | untagged |
+| 13 | 61 | [Jaz Makadi Oasis](https://www.openstreetmap.org/relation/5312140) | 13.6 ha | 160 m | 4 | size overall | untagged |
+| 14 | 65 | [The Makadi Palace](https://www.openstreetmap.org/way/327114916) | 12 ha | 19 m | 4 | size overall | untagged |
+| 15 | 68 | [Jaz Makadi Saraya Resort](https://www.openstreetmap.org/relation/5313832) | 11.5 ha | 237 m | – | size overall | estimated |
+| 16 | 92 | [Xanadu Club Makadi Bay](https://www.openstreetmap.org/way/164688608) | 6.7 ha | 65 m | – | size overall | untagged |
 
-### Soma Bay — 8 of 8 candidates
+### Soma Bay — 6 of 8 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Palm Royale Resort Soma Bay](https://www.openstreetmap.org/way/99861808) | 42.6 ha | 28 m | – | untagged |
-| 2 | [Robinson Club Soma Bay](https://www.openstreetmap.org/way/99861829) | 27 ha | 34 m | – | estimated |
-| 3 | [Caribbean World Resort](https://www.openstreetmap.org/way/99861820) | 17.8 ha | 78 m | – | untagged |
-| 4 | [Mövenpick Waterpark Resort & Spa Soma Bay](https://www.openstreetmap.org/way/633514934) | 15.5 ha | 6 m | – | untagged |
-| 5 | [Aldiana Club Naga Bay](https://www.openstreetmap.org/way/1446669589) | 11.7 ha | 83 m | – | untagged |
-| 6 | [Jaz Soma Bay](https://www.openstreetmap.org/way/633514933) | 7.3 ha | 3 m | – | untagged |
-| 7 | [Sentido Naga Bay](https://www.openstreetmap.org/way/1446667926) | 5.6 ha | 20 m | – | untagged |
-| 8 | [Sharm El Naga Resort Bungalows](https://www.openstreetmap.org/way/103697116) | 1.5 ha | 67 m | – | untagged |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 15 | [Palm Royale Resort Soma Bay](https://www.openstreetmap.org/way/99861808) | 42.6 ha | 28 m | – | area minimum | untagged |
+| 2 | 28 | [Robinson Club Soma Bay](https://www.openstreetmap.org/way/99861829) | 27 ha | 34 m | – | area minimum | estimated |
+| 3 | 48 | [Caribbean World Resort](https://www.openstreetmap.org/way/99861820) | 17.8 ha | 78 m | – | area minimum | untagged |
+| 4 | 54 | [Mövenpick Waterpark Resort & Spa Soma Bay](https://www.openstreetmap.org/way/633514934) | 15.5 ha | 6 m | – | area minimum | untagged |
+| 5 | 67 | [Aldiana Club Naga Bay](https://www.openstreetmap.org/way/1446669589) | 11.7 ha | 83 m | – | area minimum | untagged |
+| 6 | 88 | [Jaz Soma Bay](https://www.openstreetmap.org/way/633514933) | 7.3 ha | 3 m | – | area minimum | untagged |
 
-### Safaga — 8 of 8 candidates
+### Safaga — 6 of 8 candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-| 1 | [Eagle Paradise Abu Soma](https://www.openstreetmap.org/way/99861813) | 12.9 ha | 34 m | – | untagged |
-| 2 | [Amarina Abu Soma Resort & Aquapark](https://www.openstreetmap.org/way/99861803) | 10.9 ha | 67 m | 5 | untagged |
-| 3 | [Shams Safaga Resort](https://www.openstreetmap.org/way/99861776) | 8 ha | 3 m | 4 | estimated |
-| 4 | [Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort](https://www.openstreetmap.org/way/99861827) | 8 ha | 76 m | 5 | untagged |
-| 5 | [Lotus Bay Hotel](https://www.openstreetmap.org/way/99861785) | 7.5 ha | 12 m | – | estimated |
-| 6 | [Amwaj Beach Club Abu Soma](https://www.openstreetmap.org/way/633514935) | 7.4 ha | 17 m | – | untagged |
-| 7 | [Shams Prestige Abu Soma](https://www.openstreetmap.org/way/99861812) | 4 ha | 47 m | – | untagged |
-| 8 | [Imperial Shams Abu Soma](https://www.openstreetmap.org/way/148332396) | 3.3 ha | 25 m | – | untagged |
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+| 1 | 62 | [Eagle Paradise Abu Soma](https://www.openstreetmap.org/way/99861813) | 12.9 ha | 34 m | – | area minimum | untagged |
+| 2 | 69 | [Amarina Abu Soma Resort & Aquapark](https://www.openstreetmap.org/way/99861803) | 10.9 ha | 67 m | 5 | area minimum | untagged |
+| 3 | 80 | [Shams Safaga Resort](https://www.openstreetmap.org/way/99861776) | 8 ha | 3 m | 4 | area minimum | estimated |
+| 4 | 81 | [Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort](https://www.openstreetmap.org/way/99861827) | 8 ha | 76 m | 5 | area minimum | untagged |
+| 5 | 84 | [Lotus Bay Hotel](https://www.openstreetmap.org/way/99861785) | 7.5 ha | 12 m | – | area minimum | estimated |
+| 6 | 86 | [Amwaj Beach Club Abu Soma](https://www.openstreetmap.org/way/633514935) | 7.4 ha | 17 m | – | area minimum | untagged |
 
-## Curated tags applied (16)
+## Curated tags applied (26)
 
 | Curated entry | Applied to | Match |
 |---|---|---|
@@ -133,20 +173,30 @@ after outlined ones, by star rating.
 | Three Corners Ocean View | Three Corners Ocean View | same OSM element |
 | Sheraton Miramar Resort El Gouna | Sheraton Miramar Resort El Gouna | nearby + name |
 | Mövenpick Resort & Spa El Gouna | Mövenpick Resort & Spa | nearby + name |
+| SUNRISE Azalea Aqua Park Resort | SUNRISE Azalea Aqua Park Resort | same OSM element |
 | Hilton Hurghada Plaza | Hilton Hurghada Plaza | same OSM element |
 | Seagull Beach Resort | Seagull Beach Resort | same OSM element |
 | Pickalbatros Blu Spa Resort | Pickalbatros Blu Spa Resort | same OSM element |
+| Steigenberger Aqua Magic | Steigenberger Aqua Magic | same OSM element |
+| SUNRISE Crystal Bay Resort | Sunrise Crystal Bay Resort | same OSM element |
+| SUNRISE Select Garden Beach Resort & Spa | Sunrise Select Garden Beach Resort & Spa | same OSM element |
 | Mirage Bay Resort & Aqua Park | Mirage Bay Resort & Aqua Park | same OSM element |
+| Titanic Palace | Titanic Palace | same OSM element |
+| KaiSol Romance Resort | KaiSol Romance Resort | same OSM element |
 | Al Kasr Sahl Hasheesh | Al Kasr | same OSM element |
 | Baron Palace Sahl Hasheesh | Baron Palace Sahl Hasheesh | same OSM element |
 | Tropitel Sahl Hasheesh | Tropitel Sahl Hasheesh | same OSM element |
 | Makadi Palace | Makadi Palace Family Star | same OSM element |
+| Prima Life Makadi Resort | Prima Life Makadi Resort | same OSM element |
 | Fort Arabesque Resort | Fort Arabesque | same OSM element |
+| Iberotel Makadi Beach | Iberotel Makadi Beach | same OSM element |
+| Jaz Makadi Saraya Resort | Jaz Makadi Saraya Resort | same OSM element |
+| Serenity Alpha Beach | Serenity Alpha Beach | same OSM element |
 | Robinson Club Soma Bay | Robinson Club Soma Bay | same OSM element |
 | Shams Safaga Resort | Shams Safaga Resort | same OSM element |
 | Lotus Bay Resort Safaga | Lotus Bay Hotel | same OSM element |
 
-## Curated tags not used (34)
+## Curated tags not used (24)
 
 These resorts have curated tags in `workflows/curated_tags.json` but did not pass the rules
 (or are not tagged as a hotel in OSM). Their tags are kept for when the rules change.
@@ -156,30 +206,20 @@ These resorts have curated tags in `workflows/curated_tags.json` but did not pas
 - Creek Hotel & Residences El Gouna
 - Caves Beach Resort
 - El Karma Aqua Beach Resort
-- SUNRISE Azalea Aqua Park Resort
 - Meraki Resort
 - SUNRISE Holidays Resort
 - Hurghada Marriott Beach Resort
-- Steigenberger Aqua Magic
 - Rixos Premium Magawish Suites & Villas
 - Pickalbatros Aqua Park Resort
-- SUNRISE Crystal Bay Resort
-- SUNRISE Select Garden Beach Resort & Spa
 - Al Mas Palace
-- Titanic Palace
 - Pickalbatros Jungle Aqua Park – Neverland
 - The Oberoi Beach Resort Sahl Hasheesh
-- KaiSol Romance Resort
 - Premier Le Rêve Hotel & Spa
-- Prima Life Makadi Resort
 - The Makadi Spa Hotel
 - TUI BLUE Makadi Gardens
-- Iberotel Makadi Beach
-- Jaz Makadi Saraya Resort
 - Steigenberger Makadi
 - Stella Gardens Resort & Spa
 - Lemon & Soul Makadi Bay
-- Serenity Alpha Beach
 - Steigenberger Resort Ras Soma
 - Kempinski Hotel Soma Bay
 - The Breakers Diving & Surfing Lodge

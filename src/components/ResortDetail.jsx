@@ -197,7 +197,11 @@ export function ResortDetail({ resortId }) {
               <ul className="space-y-1 text-[14px] text-zinc-600 dark:text-zinc-300">
                 <li>Beachfront: {selection.coast_distance_m} m from the coastline</li>
                 <li>{selection.footprint_ha != null ? `Site size: ${selection.footprint_ha} ha` : `No site outline; ${resort.stars}★ in OpenStreetMap`}</li>
-                <li>#{selection.zone_rank} by size of {selection.zone_candidates} qualifying resorts in {resort.zone}</li>
+                <li>
+                  {selection.selected_by === 'area_minimum'
+                    ? `Among the ${resort.zone} area's largest: #${selection.zone_rank} of ${selection.zone_candidates} qualifying`
+                    : `#${selection.overall_rank} by site size across all areas`}
+                </li>
               </ul>
             </section>
 

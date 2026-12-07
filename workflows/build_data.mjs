@@ -84,13 +84,24 @@ const snapshot = loadSnapshot();
 const { selected, steps, zoneCandidates } = selectResorts(snapshot);
 const used = new Set();
 
-const matches = [];
+// Two passes so an exact OSM match can never be claimed first by a similarly named neighbour.
+const tagsFor = new Map();
+for (const s of selected) {
+  const exact = curated.find((c) => !used.has(c) && c.osm_ref === s.osm_ref);
+  if (exact) { used.add(exact); tagsFor.set(s.osm_ref, exact); }
+}
+for (const s of selected) {
+  if (tagsFor.has(s.osm_ref)) continue;
+  const near = matchCurated(s, used);
+  if (near) { used.add(near); tagsFor.set(s.osm_ref, near); }
+}
+const matches = selected.filter((s) => tagsFor.has(s.osm_ref)).map((s) => {
+  const t = tagsFor.get(s.osm_ref);
+  return { curated: t.name, selected: s.name, how: t.osm_ref === s.osm_ref ? 'same OSM element' : 'nearby + name' };
+});
+
 const resorts = selected.map((s, i) => {
-  const tags = matchCurated(s, used);
-  if (tags) {
-    used.add(tags);
-    matches.push({ curated: tags.name, selected: s.name, how: tags.osm_ref === s.osm_ref ? 'same OSM element' : 'nearby + name' });
-  }
+  const tags = tagsFor.get(s.osm_ref) ?? null;
   return {
     id: `hrg-${String(i + 1).padStart(3, '0')}`,
     name: s.name,
@@ -103,6 +114,8 @@ const resorts = selected.map((s, i) => {
       footprint_ha: s.footprintHa == null ? null : Math.round(s.footprintHa * 10) / 10,
       zone_rank: s.zoneRank,
       zone_candidates: zoneCandidates[s.zone],
+      overall_rank: s.overallRank,
+      selected_by: s.selectedBy,
     },
     ...buildRatings(s.osm_ref),
     price_tier: tags?.price_tier ?? null,
@@ -139,7 +152,9 @@ Rules live in \`workflows/select_resorts.mjs\` (\`RULES\`).
 |---|---|---:|---:|
 ${steps.map((s, i) => `| ${i} | ${s.rule} | ${s.remaining} | ${s.removed.length} |`).join('\n')}
 
-Ranking (R7) uses the size of the resort's site from its OSM outline (bounding box) as a stand-in
+R7 keeps each zone's ${RULES.minPerZone} largest resorts (all, if fewer qualify) so every area is represented,
+then fills the remaining places up to ${RULES.total} with the largest sites overall.
+Ranking uses the size of the resort's site from its OSM outline (bounding box) as a stand-in
 for resort size until review counts are available. Point-only entries without an outline rank
 after outlined ones, by star rating.
 
@@ -147,9 +162,9 @@ after outlined ones, by star rating.
 
 ${Object.entries(byZone).map(([zone, list]) => `### ${zone} — ${list.length} of ${zoneCandidates[zone]} candidates
 
-| # | Resort | Site | To coast | Stars | Tags |
-|---:|---|---:|---:|---:|---|
-${[...list].sort((a, b) => a.selection.zone_rank - b.selection.zone_rank).map((r) => `| ${r.selection.zone_rank} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${r.tags_confidence} |`).join('\n')}`).join('\n\n')}
+| # in zone | # overall | Resort | Site | To coast | Stars | Selected by | Tags |
+|---:|---:|---|---:|---:|---:|---|---|
+${[...list].sort((a, b) => a.selection.zone_rank - b.selection.zone_rank).map((r) => `| ${r.selection.zone_rank} | ${r.selection.overall_rank} | [${r.name}](https://www.openstreetmap.org/${r.osm_ref}) | ${r.selection.footprint_ha ?? '–'} ha | ${r.selection.coast_distance_m} m | ${r.stars ?? '–'} | ${r.selection.selected_by === 'area_minimum' ? 'area minimum' : 'size overall'} | ${r.tags_confidence} |`).join('\n')}`).join('\n\n')}
 
 ## Curated tags applied (${matches.length})
 
@@ -169,7 +184,7 @@ Data © OpenStreetMap contributors, ODbL.
 fs.writeFileSync(REPORT_PATH, report);
 
 const countBy = (fn) => resorts.reduce((acc, r) => ((acc[fn(r)] = (acc[fn(r)] ?? 0) + 1), acc), {});
-console.log(`✓ ${resorts.length} resorts → ${path.relative(ROOT, OUT_PATH)} (schema-valid) · rules: ${RULES.perZone}/zone`);
+console.log(`✓ ${resorts.length} resorts → ${path.relative(ROOT, OUT_PATH)} (schema-valid) · rules: top ${RULES.total}, ≥${RULES.minPerZone}/zone`);
 console.log('  zones  :', countBy((r) => r.zone));
 console.log('  tags   :', countBy((r) => r.tags_confidence));
 console.log('  ratings:', countBy((r) => r.ratings_status));

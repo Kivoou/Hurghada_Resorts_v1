@@ -92,7 +92,9 @@
         "coast_distance_m",
         "footprint_ha",
         "zone_rank",
-        "zone_candidates"
+        "zone_candidates",
+        "overall_rank",
+        "selected_by"
       ],
       "description": "Why this resort passed the selection rules",
       "properties": {
@@ -114,6 +116,17 @@
         "zone_candidates": {
           "type": "integer",
           "minimum": 1
+        },
+        "overall_rank": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "selected_by": {
+          "type": "string",
+          "enum": [
+            "area_minimum",
+            "overall_size"
+          ]
         }
       }
     },

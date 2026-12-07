@@ -18,7 +18,8 @@ export const RULES = {
   unlessName: /hotel|resort|club|palace|lodge/i, // R4 exception
   duplicateWithinM: 100, // R5 entries this close are the same site
   sameNameWithinM: 1000, // R5 identical names this close are the same resort
-  perZone: 8, // R7 keep the N largest sites per zone
+  total: 100, // R7 size of the final list
+  minPerZone: 6, // R7 every zone keeps its N largest (or all, if fewer) before the rest is filled by size
 };
 
 /** Latitude bands, north → south (R6). */
@@ -108,22 +109,35 @@ export function selectResorts({ hotels, coastline }, rules = RULES) {
   steps.push({ rule: `R5 duplicates merged (≤ ${rules.duplicateWithinM} m, or same name ≤ ${rules.sameNameWithinM} m)`, remaining: unique.length,
     removed: bySize.filter((h) => !unique.includes(h)).map((h) => h.name) });
 
-  // R6 zone, R7 top N per zone by site size (point-only entries rank after outlines, by stars)
+  // R6 zone. R7: each zone's largest `minPerZone` are guaranteed; remaining slots up to
+  // `total` go to the largest sites overall. Point-only entries rank after outlines, by stars.
+  const bySizeDesc = (a, b) => (b.footprintHa ?? -1) - (a.footprintHa ?? -1) || (b.stars ?? 0) - (a.stars ?? 0) || a.name.localeCompare(b.name);
+  const zoned = unique.map((h) => ({ ...h, zone: zoneFor(h.center.lat) }));
+  const overall = [...zoned].sort(bySizeDesc);
+  const overallRank = new Map(overall.map((h, i) => [h.osm_ref, i + 1]));
   const byZone = new Map();
-  for (const h of unique) {
-    const zone = zoneFor(h.center.lat);
-    if (!byZone.has(zone)) byZone.set(zone, []);
-    byZone.get(zone).push({ ...h, zone });
+  for (const h of zoned) {
+    if (!byZone.has(h.zone)) byZone.set(h.zone, []);
+    byZone.get(h.zone).push(h);
   }
   const zoneCandidates = {};
-  const selected = [];
+  const zoneRank = new Map();
+  const picked = new Map(); // osm_ref → selected_by
   for (const [zone, list] of byZone) {
-    list.sort((a, b) => (b.footprintHa ?? -1) - (a.footprintHa ?? -1) || (b.stars ?? 0) - (a.stars ?? 0) || a.name.localeCompare(b.name));
+    list.sort(bySizeDesc);
     zoneCandidates[zone] = list.length;
-    list.slice(0, rules.perZone).forEach((h, i) => selected.push({ ...h, zoneRank: i + 1 }));
+    list.forEach((h, i) => zoneRank.set(h.osm_ref, i + 1));
+    list.slice(0, rules.minPerZone).forEach((h) => picked.set(h.osm_ref, 'area_minimum'));
   }
-  steps.push({ rule: `R7 largest ${rules.perZone} per zone`, remaining: selected.length,
-    removed: [...byZone.values()].flatMap((l) => l.slice(rules.perZone).map((h) => h.name)) });
+  for (const h of overall) {
+    if (picked.size >= rules.total) break;
+    if (!picked.has(h.osm_ref)) picked.set(h.osm_ref, 'overall_size');
+  }
+  const selected = overall
+    .filter((h) => picked.has(h.osm_ref))
+    .map((h) => ({ ...h, zoneRank: zoneRank.get(h.osm_ref), overallRank: overallRank.get(h.osm_ref), selectedBy: picked.get(h.osm_ref) }));
+  steps.push({ rule: `R7 top ${rules.total}: each zone's ${rules.minPerZone} largest, then largest overall`, remaining: selected.length,
+    removed: overall.filter((h) => !picked.has(h.osm_ref)).map((h) => h.name) });
 
   selected.sort((a, b) => b.center.lat - a.center.lat); // north → south
   return { selected, steps, zoneCandidates };
