@@ -23,16 +23,21 @@ export const normalizeRating = (rating, { min, max }) => clamp((rating - min) / 
 const shrink = (normalised, count) =>
   (count * normalised + PRIOR_WEIGHT * PRIOR_MEAN) / (count + PRIOR_WEIGHT);
 
-/** Per-platform breakdown used by the detail view and by the composite. */
+/**
+ * Per-platform breakdown used by the detail view and by the composite.
+ * Platforms without a rating yet (null) are omitted.
+ */
 export function platformBreakdown(resort) {
   return [
     { key: 'google', rating: resort.google_rating, count: resort.google_count },
     { key: 'hc', rating: resort.hc_rating, count: resort.hc_count },
     { key: 'ta', rating: resort.ta_rating, count: resort.ta_count },
-  ].map((entry) => {
-    const scale = PLATFORM_SCALES[entry.key];
-    return { ...entry, ...scale, normalised: normalizeRating(entry.rating, scale) };
-  });
+  ]
+    .filter((entry) => entry.rating != null)
+    .map((entry) => {
+      const scale = PLATFORM_SCALES[entry.key];
+      return { ...entry, count: entry.count ?? 0, ...scale, normalised: normalizeRating(entry.rating, scale) };
+    });
 }
 
 /**
@@ -40,9 +45,11 @@ export function platformBreakdown(resort) {
  * single high-traffic platform cannot fully dominate the blend.
  */
 export function computeCompositeScore(resort) {
+  const platforms = platformBreakdown(resort);
+  if (!platforms.length) return null; // not rated yet
   let weightedSum = 0;
   let weightTotal = 0;
-  for (const { normalised, count } of platformBreakdown(resort)) {
+  for (const { normalised, count } of platforms) {
     const weight = Math.log10(count + 10);
     weightedSum += shrink(normalised, count) * weight;
     weightTotal += weight;
@@ -52,7 +59,8 @@ export function computeCompositeScore(resort) {
 
 /**
  * Personal match 0..100 = 60 % quality + 40 % fit with the active preferences.
- * Without preferences it equals the composite score.
+ * Without preferences it equals the composite score. Unrated resorts are
+ * ranked on fit alone; unrated with no preferences → null.
  * @param {object} resort
  * @param {{zones:string[],priceTiers:number[],foodConcepts:string[],beachTypes:string[],guestProfiles:string[]}} prefs
  */
@@ -72,11 +80,13 @@ export function computeMatchScore(resort, prefs) {
   }
   if (!fit.length) return resort.composite_score;
   const fitScore = fit.reduce((a, b) => a + b, 0) / fit.length;
+  if (resort.composite_score == null) return round1(100 * fitScore);
   return round1(0.6 * resort.composite_score + 40 * fitScore);
 }
 
 /** Qualitative band for colour + label. */
 export function scoreTone(score) {
+  if (score == null) return { label: 'Not yet rated', tone: 'unrated' };
   if (score >= 85) return { label: 'Exceptional', tone: 'emerald' };
   if (score >= 75) return { label: 'Excellent', tone: 'teal' };
   if (score >= 65) return { label: 'Very good', tone: 'sky' };

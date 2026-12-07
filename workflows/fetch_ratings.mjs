@@ -1,0 +1,161 @@
+#!/usr/bin/env node
+/**
+ * Fetch real platform ratings into workflows/ratings.json, then run build_data.mjs.
+ *
+ *   GOOGLE_PLACES_API_KEY=… TRIPADVISOR_API_KEY=… node workflows/fetch_ratings.mjs [--only=google|ta] [--limit=N] [--dry-run]
+ *
+ * - Google: Places API (New) Text Search, biased to the resort's OSM position.
+ * - Tripadvisor: Content API location search (lat/long) + location details.
+ * - HolidayCheck has no public API → enter values in workflows/holidaycheck_manual.json.
+ * A match is accepted only if it lies within MAX_MATCH_METRES of the OSM point,
+ * so a same-named hotel elsewhere can never be attached to the wrong resort.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SEED_PATH = path.join(ROOT, 'workflows/resorts_seed.json');
+const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
+
+export const MAX_MATCH_METRES = 1500;
+const REQUEST_GAP_MS = 250;
+
+/** Great-circle distance in metres. */
+export function haversineMetres(a, b) {
+  const rad = (d) => (d * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat);
+  const dLng = rad(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * 6371000 * Math.asin(Math.sqrt(h));
+}
+
+async function getJson(fetchImpl, url, init) {
+  const res = await fetchImpl(url, init);
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${new URL(url).host}${new URL(url).pathname}`);
+  return res.json();
+}
+
+/** Google Places API (New): closest text-search hit within range, or null. */
+export async function fetchGoogle(resort, { apiKey, fetchImpl = fetch }) {
+  const body = {
+    textQuery: `${resort.name}, Red Sea, Egypt`,
+    maxResultCount: 5,
+    locationBias: { circle: { center: { latitude: resort.geo.lat, longitude: resort.geo.lng }, radius: 2000 } },
+  };
+  const data = await getJson(fetchImpl, 'https://places.googleapis.com/v1/places:searchText', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Goog-Api-Key': apiKey,
+      'X-Goog-FieldMask': 'places.id,places.displayName,places.location,places.rating,places.userRatingCount',
+    },
+    body: JSON.stringify(body),
+  });
+  const hit = (data.places ?? [])
+    .map((p) => ({ p, d: haversineMetres(resort.geo, { lat: p.location?.latitude, lng: p.location?.longitude }) }))
+    .filter(({ p, d }) => d <= MAX_MATCH_METRES && typeof p.rating === 'number')
+    .sort((a, b) => a.d - b.d)[0];
+  if (!hit) return null;
+  return {
+    rating: hit.p.rating,
+    count: hit.p.userRatingCount ?? 0,
+    matched_name: hit.p.displayName?.text ?? null,
+    distance_m: Math.round(hit.d),
+    place_id: hit.p.id,
+    fetched_at: new Date().toISOString(),
+  };
+}
+
+/** Tripadvisor Content API: nearest hotel by name + lat/long, then its details. */
+export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
+  const base = 'https://api.content.tripadvisor.com/api/v1/location';
+  const params = new URLSearchParams({
+    key: apiKey, searchQuery: resort.name, category: 'hotels',
+    latLong: `${resort.geo.lat},${resort.geo.lng}`, radius: '2', radiusUnit: 'km', language: 'en',
+  });
+  const search = await getJson(fetchImpl, `${base}/search?${params}`, { headers: { accept: 'application/json' } });
+  const candidate = (search.data ?? [])
+    .map((loc) => ({ loc, d: Number(loc.distance) * 1609.34 })) // TA reports miles
+    .filter(({ d }) => Number.isFinite(d) && d <= MAX_MATCH_METRES)
+    .sort((a, b) => a.d - b.d)[0];
+  if (!candidate) return null;
+
+  const details = await getJson(
+    fetchImpl,
+    `${base}/${candidate.loc.location_id}/details?${new URLSearchParams({ key: apiKey, language: 'en' })}`,
+    { headers: { accept: 'application/json' } },
+  );
+  const rating = Number(details.rating);
+  if (!Number.isFinite(rating)) return null;
+  return {
+    rating,
+    count: Number.parseInt(details.num_reviews ?? '0', 10),
+    matched_name: details.name ?? candidate.loc.name,
+    distance_m: Math.round(candidate.d),
+    location_id: candidate.loc.location_id,
+    fetched_at: new Date().toISOString(),
+  };
+}
+
+const PROVIDERS = {
+  google: { env: 'GOOGLE_PLACES_API_KEY', fetch: fetchGoogle },
+  ta: { env: 'TRIPADVISOR_API_KEY', fetch: fetchTripadvisor },
+};
+
+/**
+ * Fetch ratings for every resort and provider that has a key.
+ * Existing entries are kept when a fetch fails or finds no match.
+ */
+export async function fetchAll({ seed, existing = {}, keys, only, limit, fetchImpl = fetch, log = console.log, gapMs = REQUEST_GAP_MS }) {
+  const ratings = structuredClone(existing);
+  const providers = Object.entries(PROVIDERS).filter(([name]) => (!only || only === name) && keys[name]);
+  const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0 }]));
+
+  for (const resort of seed.slice(0, limit ?? seed.length)) {
+    for (const [name, provider] of providers) {
+      try {
+        const result = await provider.fetch(resort, { apiKey: keys[name], fetchImpl });
+        if (result) {
+          ratings[resort.id] = { ...ratings[resort.id], [name]: result };
+          summary[name].matched += 1;
+          log(`  ✓ ${name.padEnd(6)} ${resort.id} ${resort.name} → ${result.rating} (${result.count}) "${result.matched_name}" ${result.distance_m} m`);
+        } else {
+          summary[name].unmatched += 1;
+          log(`  · ${name.padEnd(6)} ${resort.id} ${resort.name}: no match within ${MAX_MATCH_METRES} m`);
+        }
+      } catch (error) {
+        summary[name].failed += 1;
+        log(`  ✗ ${name.padEnd(6)} ${resort.id} ${resort.name}: ${error.message}`);
+      }
+      if (gapMs) await new Promise((r) => setTimeout(r, gapMs));
+    }
+  }
+  return { ratings, summary };
+}
+
+// ------------------------------------------------------------------- CLI
+const isCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isCli) {
+  const arg = (name) => process.argv.find((a) => a.startsWith(`--${name}`))?.split('=')[1];
+  const dryRun = process.argv.includes('--dry-run');
+  const only = arg('only');
+  const limit = arg('limit') ? Number(arg('limit')) : undefined;
+  const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]]));
+  const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf8'));
+  const existing = fs.existsSync(RATINGS_PATH) ? JSON.parse(fs.readFileSync(RATINGS_PATH, 'utf8')) : {};
+
+  const active = Object.entries(PROVIDERS).filter(([n]) => (!only || only === n) && keys[n]).map(([n]) => n);
+  console.log(`Resorts: ${limit ?? seed.length} · providers with keys: ${active.join(', ') || 'none'}`);
+  for (const [n, p] of Object.entries(PROVIDERS)) if (!keys[n]) console.log(`  (skip ${n}: set ${p.env})`);
+  if (dryRun || !active.length) {
+    console.log(dryRun ? 'Dry run: no requests sent.' : 'Nothing to do.');
+    process.exit(0);
+  }
+
+  const { ratings, summary } = await fetchAll({ seed, existing, keys, only, limit });
+  fs.writeFileSync(RATINGS_PATH, `${JSON.stringify(ratings, null, 2)}\n`);
+  console.log('Summary:', JSON.stringify(summary));
+  console.log(`Wrote ${path.relative(ROOT, RATINGS_PATH)}. Rebuilding data…`);
+  await import('./build_data.mjs');
+}

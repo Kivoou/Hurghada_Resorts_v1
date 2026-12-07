@@ -9,7 +9,9 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "playwright test",
-    "data": "node workflows/generate_data.mjs"
+    "data": "node workflows/build_data.mjs",
+    "ratings": "node workflows/fetch_ratings.mjs",
+    "test:unit": "node --test workflows/fetch_ratings.test.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

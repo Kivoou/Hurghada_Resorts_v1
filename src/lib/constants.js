@@ -1,7 +1,7 @@
 import { Anchor, Baby, Fish, Heart, Shell, Sparkles, Waves, Wallet, Wind, Wine } from 'lucide-react';
 
 export const ZONES = [
-  'El Gouna', 'Hurghada North', 'Hurghada Downtown', 'Sahl Hasheesh', 'Makadi Bay', 'Soma Bay', 'Safaga',
+  'El Gouna', 'Hurghada North', 'Hurghada Downtown', 'Hurghada South', 'Sahl Hasheesh', 'Makadi Bay', 'Soma Bay', 'Safaga',
 ];
 
 export const FOOD_CONCEPTS = [
@@ -55,6 +55,7 @@ export const TONE_HEX = {
   sky: '#0ea5e9',
   amber: '#f59e0b',
   rose: '#f43f5e',
+  unrated: '#a1a1aa',
 };
 
 /** One spring for every morph so the motion language stays consistent. */

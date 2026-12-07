@@ -35,11 +35,13 @@ function matchesFilters(resort, f) {
   return true;
 }
 
-const totalReviews = (r) => r.google_count + r.hc_count + r.ta_count;
+const totalReviews = (r) => (r.google_count ?? 0) + (r.hc_count ?? 0) + (r.ta_count ?? 0);
+/** Descending numeric compare with nulls (unrated) always last. */
+const descNullsLast = (a, b) => (a == null) - (b == null) || (b ?? 0) - (a ?? 0);
 const SORTERS = {
-  match: (a, b) => b.match_score - a.match_score,
-  score: (a, b) => b.composite_score - a.composite_score,
-  price: (a, b) => a.price_tier - b.price_tier || b.composite_score - a.composite_score,
+  match: (a, b) => descNullsLast(a.match_score, b.match_score),
+  score: (a, b) => descNullsLast(a.composite_score, b.composite_score),
+  price: (a, b) => a.price_tier - b.price_tier || descNullsLast(a.composite_score, b.composite_score),
   popular: (a, b) => totalReviews(b) - totalReviews(a),
 };
 
@@ -59,7 +61,7 @@ export function deriveResults({ query, filters, sortBy }) {
     .map((r) => {
       const base = computeMatchScore(r, active);
       const textPenalty = freeText ? 1 - 0.5 * relevance.get(r.id) : 1;
-      return { ...r, match_score: Math.round(base * textPenalty * 10) / 10 };
+      return { ...r, match_score: base == null ? null : Math.round(base * textPenalty * 10) / 10 };
     })
     .sort((a, b) => SORTERS[sortBy](a, b) || a.id.localeCompare(b.id));
 

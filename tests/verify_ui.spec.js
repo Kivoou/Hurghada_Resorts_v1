@@ -1,4 +1,8 @@
+import fs from 'node:fs';
 import { test, expect } from './fixtures.js';
+
+const RESORTS = JSON.parse(fs.readFileSync(new URL('../src/data/resorts_master.json', import.meta.url), 'utf8'));
+const TOTAL = RESORTS.length;
 
 /** Attach before navigation so errors during boot are captured too. */
 function collectConsoleErrors(page) {
@@ -44,15 +48,15 @@ test.describe('Hurghada resorts — iPhone verification', () => {
 
   test('boots with map, virtualised list and zero horizontal scroll', async ({ page }) => {
     await expect(page.locator('.leaflet-container')).toBeVisible();
-    expect(await resultCount(page)).toBe(50);
+    expect(await resultCount(page)).toBe(TOTAL);
 
     // Virtualised: far fewer DOM cards than results.
     const renderedCards = await page.getByTestId('resort-card').count();
     expect(renderedCards).toBeGreaterThan(0);
-    expect(renderedCards).toBeLessThan(50);
+    expect(renderedCards).toBeLessThan(TOTAL);
 
     // One marker per result.
-    await expect(page.locator('path.resort-marker')).toHaveCount(50);
+    await expect(page.locator('path.resort-marker')).toHaveCount(TOTAL);
 
     // Map must not hijack vertical swipes.
     const touchAction = await page.locator('.leaflet-container').evaluate((el) => getComputedStyle(el).touchAction);
@@ -81,7 +85,7 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     const state = await storeState(page);
     expect(state.filters.beachTypes).toEqual(['house_reef']);
     expect(state.results.length).toBeGreaterThan(0);
-    expect(state.results.length).toBeLessThan(50);
+    expect(state.results.length).toBeLessThan(TOTAL);
     expect(state.results.every((r) => r.decision_tags.beach_type === 'house_reef')).toBe(true);
 
     await page.getByTestId('show-results').click();
@@ -105,6 +109,7 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     await expect(page.getByTestId('intent-row')).toContainText('House reef');
 
     const state = await storeState(page);
+    expect(state.results.length).toBeGreaterThan(0);
     expect(state.intents).toMatchObject({ guestProfiles: ['family'], beachTypes: ['house_reef'], priceTiers: [1, 2] });
     for (const r of state.results) {
       expect(r.decision_tags.beach_type).toBe('house_reef');
@@ -114,16 +119,16 @@ test.describe('Hurghada resorts — iPhone verification', () => {
 
     // Reset restores the full set.
     await page.getByTestId('reset-filters').click();
-    await expect(page.getByTestId('show-results')).toContainText('Show 50');
+    await expect(page.getByTestId('show-results')).toContainText(`Show ${TOTAL}`);
     expect((await storeState(page)).query).toBe('');
   });
 
   test('fuzzy name search tolerates typos', async ({ page }) => {
     await page.getByTestId('island-trigger').click();
-    await page.getByTestId('search-input').fill('nubain bay');
+    await page.getByTestId('search-input').fill('kempinsky');
     const { results } = await storeState(page);
     expect(results.length).toBeGreaterThan(0);
-    expect(results.some((r) => r.name === 'Nubian Bay Resort')).toBe(true);
+    expect(results[0].name).toBe('Kempinski Hotel Soma Bay');
   });
 
   test('impossible filter combo shows empty state and recovers', async ({ page }) => {
@@ -133,7 +138,7 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     await expect(page.getByTestId('empty-state')).toBeVisible();
     await expect(page.getByTestId('result-count')).toHaveText('0');
     await page.getByRole('button', { name: 'Clear filters' }).click();
-    await expect(page.getByTestId('result-count')).toHaveText('50');
+    await expect(page.getByTestId('result-count')).toHaveText(String(TOTAL));
   });
 
   test('sort select reorders results', async ({ page }) => {
@@ -168,6 +173,12 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     expect(box.x + box.width).toBeLessThanOrEqual(vw);
     await expectNoHorizontalScroll(page);
 
+    // Real-data provenance: sources + OSM link always shown.
+    await expect(detail.getByTestId('sources')).toBeVisible();
+    const resort = RESORTS.find((r) => r.id === id);
+    await expect(detail.locator(`a[href="https://www.openstreetmap.org/${resort.osm_ref}"]`)).toHaveCount(1);
+    if (resort.ratings_status === 'pending') await expect(detail.getByTestId('ratings-pending')).toBeVisible();
+
     await page.getByTestId('detail-close').click();
     await expect(detail).toHaveCount(0);
     await expect(page.getByTestId('resort-card').first()).toBeVisible();
@@ -178,5 +189,21 @@ test.describe('Hurghada resorts — iPhone verification', () => {
     await expect(page.getByTestId('resort-detail')).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(page.getByTestId('resort-detail')).toHaveCount(0);
+  });
+
+  test('data integrity: unrated resorts are labelled, never shown with numbers', async ({ page }) => {
+    const unrated = RESORTS.filter((r) => r.composite_score == null);
+    test.skip(unrated.length === 0, 'all resorts rated');
+    const firstId = await page.getByTestId('resort-card').first().getAttribute('data-resort-id');
+    if (unrated.some((r) => r.id === firstId)) {
+      const card = page.getByTestId('resort-card').first();
+      await expect(card.getByTestId('rating-pending')).toBeVisible();
+      await expect(card.locator('[data-unrated]')).toHaveCount(1);
+    }
+    // Sorting by rating with unrated entries must not throw and keeps rated ones first.
+    await page.getByTestId('sort-select').selectOption('score');
+    const { results } = await storeState(page);
+    const firstNull = results.findIndex((r) => r.composite_score == null);
+    if (firstNull >= 0) expect(results.slice(firstNull).every((r) => r.composite_score == null)).toBe(true);
   });
 });

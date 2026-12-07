@@ -31,6 +31,7 @@ const LEXICON = [
   [['el gouna', 'gouna'], 'zones', 'El Gouna'],
   [['hurghada north', 'north hurghada', 'north'], 'zones', 'Hurghada North'],
   [['hurghada downtown', 'downtown', 'sakkala', 'dahar', 'city'], 'zones', 'Hurghada Downtown'],
+  [['hurghada south', 'south hurghada', 'south', 'village road', 'magawish'], 'zones', 'Hurghada South'],
   [['sahl hasheesh', 'sahl hashish', 'hasheesh'], 'zones', 'Sahl Hasheesh'],
   [['makadi bay', 'makadi'], 'zones', 'Makadi Bay'],
   [['soma bay', 'soma'], 'zones', 'Soma Bay'],

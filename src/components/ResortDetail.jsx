@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { motion, useDragControls } from 'framer-motion';
-import { MapPin, Utensils, Wallet, Waves, X } from 'lucide-react';
+import { Clock, ExternalLink, MapPin, Utensils, Wallet, Waves, X } from 'lucide-react';
 import { ScoreBadge } from './ScoreBadge';
 import { Chip } from './Chip';
 import { RESORTS_BY_ID, useFilterStore } from '../store/useFilterStore';
@@ -11,11 +11,21 @@ const PRICE_WORDS = { 1: 'Budget', 2: 'Mid-range', 3: 'Upscale', 4: 'Luxury' };
 const DISMISS_OFFSET = 120;
 const DISMISS_VELOCITY = 600;
 
-function Fact({ icon: Icon, label, value }) {
+const CONFIDENCE_COPY = {
+  sourced: 'All tags backed by sources',
+  partly_sourced: 'Some tags backed by sources; others estimated',
+  estimated: 'Tags are editorial estimates, not yet sourced',
+};
+
+const hostOf = (url) => new URL(url).host.replace(/^www\./, '');
+
+/** `estimated` marks a value not backed by any cited source. */
+function Fact({ icon: Icon, label, value, estimated }) {
   return (
     <div className="min-w-0 rounded-2xl bg-zinc-900/[0.04] p-3 dark:bg-white/[0.06]">
       <dt className="flex items-center gap-1.5 text-[12px] font-medium text-zinc-500">
         <Icon className="size-3.5" aria-hidden="true" /> {label}
+        {estimated && <span className="ml-auto text-[10px] uppercase tracking-wide text-zinc-400" title="Estimate, not yet sourced">est.</span>}
       </dt>
       <dd className="mt-1 truncate text-[15px] font-semibold">{value}</dd>
     </div>
@@ -47,6 +57,8 @@ export function ResortDetail({ resortId }) {
   const platforms = platformBreakdown(resort);
   const totalReviews = platforms.reduce((n, p) => n + p.count, 0);
   const beach = BEACH_TYPES[tags.beach_type];
+  const sourcedFields = new Set(resort.sources.map((s) => s.field));
+  const isEstimated = (field) => !sourcedFields.has(field);
 
   return (
     <>
@@ -119,17 +131,24 @@ export function ResortDetail({ resortId }) {
             exit={{ opacity: 0, transition: { duration: 0.1 } }}
             className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-6"
           >
-            <p className="text-[15px]">
-              <span className="font-semibold" style={{ color: TONE_HEX[tone.tone] }}>{tone.label}</span>
-              <span className="text-zinc-500"> · blended from {formatCount(totalReviews)} reviews</span>
-            </p>
+            {platforms.length ? (
+              <p className="text-[15px]">
+                <span className="font-semibold" style={{ color: TONE_HEX[tone.tone] }}>{tone.label}</span>
+                <span className="text-zinc-500"> · blended from {formatCount(totalReviews)} reviews</span>
+              </p>
+            ) : (
+              <p data-testid="ratings-pending" className="flex items-start gap-2 rounded-2xl bg-amber-500/10 p-3 text-[14px] text-amber-800 dark:text-amber-300">
+                <Clock className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+                <span>Ratings pending. Google, HolidayCheck and Tripadvisor scores haven’t been fetched yet.</span>
+              </p>
+            )}
             {matchScore !== undefined && matchScore !== resort.composite_score && (
               <p data-testid="match-score" className="mt-1 text-[14px] text-zinc-500">
                 Your match: <span className="font-semibold text-teal-600 dark:text-teal-400">{Math.round(matchScore)}</span> / 100
               </p>
             )}
 
-            <section aria-label="Ratings by platform" className="mt-5 space-y-3.5">
+            <section aria-label="Ratings by platform" className={platforms.length ? 'mt-5 space-y-3.5' : 'hidden'}>
               {platforms.map((p) => (
                 <div key={p.key}>
                   <div className="flex items-baseline justify-between text-[14px]">
@@ -151,20 +170,48 @@ export function ResortDetail({ resortId }) {
             </section>
 
             <dl className="mt-6 grid grid-cols-2 gap-2.5">
-              <Fact icon={Wallet} label="Price" value={`${priceLabel(resort.price_tier)} · ${PRICE_WORDS[resort.price_tier]}`} />
-              <Fact icon={Utensils} label="Board" value={resort.food_concept} />
-              <Fact icon={beach.icon ?? Waves} label="Beach" value={beach.label} />
+              <Fact icon={Wallet} label="Price" value={`${priceLabel(resort.price_tier)} · ${PRICE_WORDS[resort.price_tier]}`} estimated={isEstimated('price_tier')} />
+              <Fact icon={Utensils} label="Board" value={resort.food_concept} estimated={isEstimated('food_concept')} />
+              <Fact icon={beach.icon ?? Waves} label="Beach" value={beach.label} estimated={isEstimated('beach_type')} />
               <Fact icon={MapPin} label="Area" value={resort.zone} />
             </dl>
 
-            <h3 className="mb-2 mt-6 text-[12px] font-semibold uppercase tracking-[0.08em] text-zinc-500">Ideal for</h3>
+            <h3 className="mb-2 mt-6 flex items-center text-[12px] font-semibold uppercase tracking-[0.08em] text-zinc-500">
+              Ideal for
+              {isEstimated('guest_profile') && <span className="ml-2 text-[10px] font-medium normal-case tracking-normal text-zinc-400">est.</span>}
+            </h3>
             <div className="flex flex-wrap gap-1.5">
               {tags.guest_profile.map((p) => (
                 <Chip key={p} icon={GUEST_PROFILES[p].icon} label={GUEST_PROFILES[p].label} className="h-8 px-3 text-[13px]" />
               ))}
             </div>
 
-            <p className="mt-8 text-center text-[11px] text-zinc-400">Prototype · mock data, not real reviews</p>
+            <section data-testid="sources" aria-label="Sources" className="mt-6">
+              <h3 className="mb-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-zinc-500">Sources</h3>
+              <p className="mb-2 text-[13px] text-zinc-500">{CONFIDENCE_COPY[resort.tags_confidence]}.</p>
+              <ul className="space-y-1.5">
+                {resort.sources.map((source) => (
+                  <li key={`${source.field}-${source.url}`} className="min-w-0">
+                    <a href={source.url} target="_blank" rel="noopener noreferrer"
+                      className="flex min-w-0 items-center gap-1.5 text-[13px] text-teal-700 dark:text-teal-400">
+                      <ExternalLink className="size-3.5 shrink-0" aria-hidden="true" />
+                      <span className="truncate">{source.claim} · {hostOf(source.url)}</span>
+                    </a>
+                  </li>
+                ))}
+                <li className="min-w-0">
+                  <a href={`https://www.openstreetmap.org/${resort.osm_ref}`} target="_blank" rel="noopener noreferrer"
+                    className="flex min-w-0 items-center gap-1.5 text-[13px] text-teal-700 dark:text-teal-400">
+                    <ExternalLink className="size-3.5 shrink-0" aria-hidden="true" />
+                    <span className="truncate">Location · openstreetmap.org</span>
+                  </a>
+                </li>
+              </ul>
+            </section>
+
+            <p className="mt-8 text-center text-[11px] text-zinc-400">
+              {resort.ratings_updated ? `Ratings updated ${resort.ratings_updated} · ` : ''}Map data © OpenStreetMap contributors (ODbL)
+            </p>
           </motion.div>
         </motion.article>
       </div>

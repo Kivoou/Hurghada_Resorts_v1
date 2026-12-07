@@ -45,11 +45,17 @@ export const ResortCard = memo(function ResortCard({ resort, onSelect }) {
           {priceLabel(resort.price_tier)}
           <span className="text-zinc-300 dark:text-zinc-700">{priceLabel(4 - resort.price_tier)}</span>
         </span>
-        <span className="mt-auto flex items-center gap-1 text-[13px] font-medium tabular-nums">
-          <Star className="size-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
-          {resort.google_rating.toFixed(1)}
-        </span>
-        <span className="text-[11px] tabular-nums text-zinc-400">{formatCount(resort.google_count)} reviews</span>
+        {resort.google_rating != null ? (
+          <>
+            <span className="mt-auto flex items-center gap-1 text-[13px] font-medium tabular-nums">
+              <Star className="size-3.5 fill-amber-400 text-amber-400" aria-hidden="true" />
+              {resort.google_rating.toFixed(1)}
+            </span>
+            <span className="text-[11px] tabular-nums text-zinc-400">{formatCount(resort.google_count)} reviews</span>
+          </>
+        ) : (
+          <span data-testid="rating-pending" className="mt-auto text-[11px] text-zinc-400">Ratings pending</span>
+        )}
       </div>
     </motion.button>
   );
