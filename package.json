@@ -13,7 +13,9 @@
     "ratings": "node workflows/fetch_ratings.mjs",
     "test:unit": "node --test workflows/*.test.mjs",
     "osm": "node workflows/fetch_osm.mjs",
-    "research:check": "node workflows/validate_research.mjs"
+    "research:check": "node workflows/validate_research.mjs",
+    "official": "node workflows/read_official.mjs",
+    "second-source": "node workflows/second_source.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
