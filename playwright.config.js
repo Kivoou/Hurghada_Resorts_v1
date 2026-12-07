@@ -15,14 +15,28 @@ export default defineConfig({
       // Playwright has no iPhone 17 Pro Max descriptor; 13 Pro Max is the closest
       // shipped profile (428x926 CSS px, DPR 3, touch, mobile UA).
       name: 'iphone',
+      testIgnore: /pwa\.spec\.js/,
       use: { ...devices['iPhone 13 Pro Max'], browserName: 'chromium' },
     },
+    {
+      // Service worker only exists in the production build → separate server.
+      name: 'iphone-pwa',
+      testMatch: /pwa\.spec\.js/,
+      use: { ...devices['iPhone 13 Pro Max'], browserName: 'chromium', baseURL: 'http://localhost:4173' },
+    },
   ],
-  webServer: {
-    command: 'npm run dev -- --port 5173 --strictPort',
-    port: 5173,
-    reuseExistingServer: !process.env.CI,
-    timeout: 60_000,
-  },
+  webServer: [
+    {
+      command: 'npm run dev -- --port 5173 --strictPort',
+      port: 5173,
+      reuseExistingServer: !process.env.CI,
+      timeout: 60_000,
+    },
+    {
+      command: 'npm run build && npm run preview -- --port 4173 --strictPort',
+      port: 4173,
+      reuseExistingServer: !process.env.CI,
+      timeout: 120_000,
+    },
+  ],
 });
-

@@ -1,6 +1,7 @@
 import { ChevronDown } from 'lucide-react';
 import { useFilterStore } from '../store/useFilterStore';
 import { SORT_OPTIONS } from '../lib/constants';
+import { OfflineBadge } from './OfflineBadge';
 
 /** Sheet header: grabber, result count and a native (iOS picker) sort menu. */
 export function ListHeader() {
@@ -12,10 +13,13 @@ export function ListHeader() {
     <header className="shrink-0 px-5 pb-2 pt-2">
       <div className="mx-auto mb-2 h-1.5 w-9 rounded-full bg-zinc-300 dark:bg-zinc-700" aria-hidden="true" />
       <div className="flex items-center justify-between gap-3">
-        <h1 className="min-w-0 truncate text-[22px] font-bold tracking-tight">
-          <span data-testid="result-count" className="tabular-nums">{count}</span>{' '}
-          {count === 1 ? 'resort' : 'resorts'}
-        </h1>
+        <div className="flex min-w-0 items-center gap-2">
+          <h1 className="min-w-0 truncate text-[22px] font-bold tracking-tight">
+            <span data-testid="result-count" className="tabular-nums">{count}</span>{' '}
+            {count === 1 ? 'resort' : 'resorts'}
+          </h1>
+          <OfflineBadge />
+        </div>
         <label className="relative flex h-9 shrink-0 items-center rounded-full bg-zinc-900/[0.06] pl-3.5 pr-8 text-[14px] font-medium dark:bg-white/10">
           <span className="sr-only">Sort by</span>
           {SORT_OPTIONS[sortBy]}

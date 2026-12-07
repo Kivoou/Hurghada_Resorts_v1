@@ -19,9 +19,9 @@ export async function blockMapTiles(page) {
 
 /** `page` fixture with tiles intercepted automatically. */
 export const test = base.extend({
-  page: async ({ page }, use) => {
+  page: async ({ page }, provide) => {
     await blockMapTiles(page);
-    await use(page);
+    await provide(page);
   },
 });
 
