@@ -1,1 +1,857 @@
-{}
+{
+ "way/752990050": {
+  "rating": 5.8,
+  "count": 400,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-001"
+ },
+ "node/13260209996": {
+  "rating": 5.3,
+  "count": 541,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-002"
+ },
+ "way/258689867": {
+  "rating": 5.7,
+  "count": 1745,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-003"
+ },
+ "node/493161457": {
+  "rating": 5.7,
+  "count": 5611,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-004"
+ },
+ "way/1381240491": {
+  "rating": 5.2,
+  "count": 4397,
+  "recommend_pct": 90,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-005"
+ },
+ "node/493160294": {
+  "rating": 5.8,
+  "count": 8437,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-006"
+ },
+ "way/171504386": {
+  "rating": 5.4,
+  "count": 2165,
+  "recommend_pct": 94,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-007"
+ },
+ "way/99905044": {
+  "rating": 5.4,
+  "count": 647,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-009"
+ },
+ "way/99905048": {
+  "rating": 5.6,
+  "count": 824,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-010"
+ },
+ "way/99905056": {
+  "rating": 5.2,
+  "count": 8936,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-011"
+ },
+ "way/171504392": {
+  "rating": 5.3,
+  "count": 906,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-012"
+ },
+ "way/666242436": {
+  "rating": 5,
+  "count": 1250,
+  "recommend_pct": 87,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-013"
+ },
+ "way/171504380": {
+  "rating": 5.2,
+  "count": 1665,
+  "recommend_pct": 89,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-014"
+ },
+ "way/99870845": {
+  "rating": 3.4,
+  "count": 12,
+  "recommend_pct": 52,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-015"
+ },
+ "way/99870856": {
+  "rating": 4.9,
+  "count": 1444,
+  "recommend_pct": 80,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-016"
+ },
+ "way/99870842": {
+  "rating": 5.6,
+  "count": 3291,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-017"
+ },
+ "way/99870854": {
+  "rating": 5.2,
+  "count": 648,
+  "recommend_pct": 85,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-018"
+ },
+ "way/99870848": {
+  "rating": 5.6,
+  "count": 790,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-019"
+ },
+ "way/146215119": {
+  "rating": 5.2,
+  "count": 2361,
+  "recommend_pct": 90,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-020"
+ },
+ "way/99870838": {
+  "rating": 5.5,
+  "count": 509,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-021"
+ },
+ "way/99870835": {
+  "rating": 4.8,
+  "count": 285,
+  "recommend_pct": 81,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-022"
+ },
+ "way/30685556": {
+  "rating": 5.4,
+  "count": 12074,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-023"
+ },
+ "way/30685555": {
+  "rating": 5.5,
+  "count": 8019,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-024"
+ },
+ "way/99872508": {
+  "rating": 3.8,
+  "count": 585,
+  "recommend_pct": 59,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-025"
+ },
+ "way/99799883": {
+  "rating": 4.9,
+  "count": 1492,
+  "recommend_pct": 85,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-026"
+ },
+ "way/99799888": {
+  "rating": 3.9,
+  "count": 914,
+  "recommend_pct": 64,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-027"
+ },
+ "way/99799889": {
+  "rating": 5.4,
+  "count": 1306,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-028"
+ },
+ "way/99771290": {
+  "rating": 5.6,
+  "count": 1072,
+  "recommend_pct": 95,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-030"
+ },
+ "way/99771315": {
+  "rating": 5.4,
+  "count": 15434,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-031"
+ },
+ "way/99771311": {
+  "rating": 5.4,
+  "count": 8685,
+  "recommend_pct": 94,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-032"
+ },
+ "way/99771306": {
+  "rating": 5.8,
+  "count": 5004,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-033"
+ },
+ "way/99756104": {
+  "rating": 5.2,
+  "count": 5337,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-034"
+ },
+ "way/99756110": {
+  "rating": 5.8,
+  "count": 10087,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-035"
+ },
+ "way/99756099": {
+  "rating": 5.5,
+  "count": 12530,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-036"
+ },
+ "way/99756107": {
+  "rating": 5,
+  "count": 896,
+  "recommend_pct": 83,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-037"
+ },
+ "way/99756101": {
+  "rating": 5.8,
+  "count": 2255,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-038"
+ },
+ "way/99756105": {
+  "rating": 5.5,
+  "count": 4731,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-039"
+ },
+ "way/99750730": {
+  "rating": 5.3,
+  "count": 2988,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-040"
+ },
+ "way/95099260": {
+  "rating": 5.7,
+  "count": 19806,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-041"
+ },
+ "way/171496460": {
+  "rating": 5.5,
+  "count": 18166,
+  "recommend_pct": 94,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-042"
+ },
+ "way/99750710": {
+  "rating": 5.5,
+  "count": 2185,
+  "recommend_pct": 95,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-043"
+ },
+ "way/171496463": {
+  "rating": 5.6,
+  "count": 2835,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-044"
+ },
+ "way/99750708": {
+  "rating": 5.4,
+  "count": 3315,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-046"
+ },
+ "way/99750726": {
+  "rating": 5.3,
+  "count": 6019,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-047"
+ },
+ "way/99750702": {
+  "rating": 5.7,
+  "count": 6626,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-048"
+ },
+ "way/99750727": {
+  "rating": 5.7,
+  "count": 10429,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-049"
+ },
+ "way/99750717": {
+  "rating": 5.7,
+  "count": 10767,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-050"
+ },
+ "relation/19134244": {
+  "rating": 5.6,
+  "count": 28638,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-051"
+ },
+ "way/754598079": {
+  "rating": 5.6,
+  "count": 11922,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-052"
+ },
+ "way/99750723": {
+  "rating": 2.4,
+  "count": 1961,
+  "recommend_pct": 25,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-054"
+ },
+ "way/171247656": {
+  "rating": 5.4,
+  "count": 7130,
+  "recommend_pct": 90,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-056"
+ },
+ "way/171497285": {
+  "rating": 5.1,
+  "count": 4485,
+  "recommend_pct": 86,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-057"
+ },
+ "way/99750705": {
+  "rating": 5.1,
+  "count": 8747,
+  "recommend_pct": 86,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-058"
+ },
+ "way/99750697": {
+  "rating": 5.4,
+  "count": 5012,
+  "recommend_pct": 95,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-059"
+ },
+ "way/171497288": {
+  "rating": 5,
+  "count": 3909,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-060"
+ },
+ "relation/19894180": {
+  "rating": 5.2,
+  "count": 4954,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-061"
+ },
+ "way/99750704": {
+  "rating": 4.6,
+  "count": 2618,
+  "recommend_pct": 80,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-062"
+ },
+ "relation/12758433": {
+  "rating": 5.7,
+  "count": 7600,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-063"
+ },
+ "way/99750728": {
+  "rating": 5.7,
+  "count": 1775,
+  "recommend_pct": 95,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-064"
+ },
+ "way/902067823": {
+  "rating": 5.7,
+  "count": 624,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-065"
+ },
+ "relation/12767287": {
+  "rating": 5.1,
+  "count": 1955,
+  "recommend_pct": 87,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-066"
+ },
+ "way/1412981715": {
+  "rating": 5.2,
+  "count": 1329,
+  "recommend_pct": 86,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-067"
+ },
+ "way/99750731": {
+  "rating": 5.5,
+  "count": 547,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-068"
+ },
+ "way/99756095": {
+  "rating": 5.4,
+  "count": 2955,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-069"
+ },
+ "way/99751367": {
+  "rating": 5.6,
+  "count": 5501,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-070"
+ },
+ "way/99751363": {
+  "rating": 5.5,
+  "count": 4456,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-071"
+ },
+ "way/673422372": {
+  "rating": 5.9,
+  "count": 1020,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-072"
+ },
+ "way/327114918": {
+  "rating": 5.5,
+  "count": 7580,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-073"
+ },
+ "way/327114916": {
+  "rating": 5.1,
+  "count": 9756,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-074"
+ },
+ "way/327116904": {
+  "rating": 3.6,
+  "count": 6,
+  "recommend_pct": 70,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-075"
+ },
+ "way/99751364": {
+  "rating": 5.3,
+  "count": 1967,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-076"
+ },
+ "relation/5311593": {
+  "rating": 5.5,
+  "count": 5530,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-077"
+ },
+ "way/164688608": {
+  "rating": 5.7,
+  "count": 65,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-078"
+ },
+ "relation/5312134": {
+  "rating": 5.8,
+  "count": 10544,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-079"
+ },
+ "relation/5313832": {
+  "rating": 5.7,
+  "count": 7145,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-080"
+ },
+ "relation/5312140": {
+  "rating": 5.8,
+  "count": 10021,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-081"
+ },
+ "way/99751800": {
+  "rating": 5.6,
+  "count": 7092,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-082"
+ },
+ "way/216979489": {
+  "rating": 5.3,
+  "count": 7734,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-083"
+ },
+ "way/99751798": {
+  "rating": 5,
+  "count": 4835,
+  "recommend_pct": 86,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-084"
+ },
+ "way/99751804": {
+  "rating": 5.7,
+  "count": 2922,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-085"
+ },
+ "way/99751805": {
+  "rating": 5.6,
+  "count": 8397,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-086"
+ },
+ "way/216979474": {
+  "rating": 5.6,
+  "count": 2679,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-087"
+ },
+ "way/777125436": {
+  "rating": 5.1,
+  "count": 1893,
+  "recommend_pct": 89,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-088"
+ },
+ "way/1446669589": {
+  "rating": 5.4,
+  "count": 1732,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-089"
+ },
+ "way/99861829": {
+  "rating": 5.5,
+  "count": 4648,
+  "recommend_pct": 94,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-090"
+ },
+ "way/99861808": {
+  "rating": 5.5,
+  "count": 2162,
+  "recommend_pct": 95,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-091"
+ },
+ "way/633514933": {
+  "rating": 5.8,
+  "count": 4719,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-092"
+ },
+ "way/99861820": {
+  "rating": 5.4,
+  "count": 6120,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-093"
+ },
+ "way/633514934": {
+  "rating": 4.9,
+  "count": 1514,
+  "recommend_pct": 80,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-094"
+ },
+ "way/633514935": {
+  "rating": 4.9,
+  "count": 3422,
+  "recommend_pct": 90,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-095"
+ },
+ "way/99861776": {
+  "rating": 5.2,
+  "count": 3562,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-096"
+ },
+ "way/99861827": {
+  "rating": 5.3,
+  "count": 830,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-097"
+ },
+ "way/99861803": {
+  "rating": 5.6,
+  "count": 6817,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-098"
+ },
+ "way/99861813": {
+  "rating": 4.8,
+  "count": 3851,
+  "recommend_pct": 83,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-099"
+ },
+ "way/99861785": {
+  "rating": 4.6,
+  "count": 1741,
+  "recommend_pct": 78,
+  "checked_at": "2026-12-07",
+  "seen_via": "page",
+  "source": "gemini",
+  "id": "hrg-100"
+ }
+}

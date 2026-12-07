@@ -31,6 +31,8 @@ const pinned = readJson('workflows/pinned.json', []);
 const curated = readJson('workflows/curated_tags.json', []);
 const fetched = readJson('workflows/ratings.json', {});
 const holidayCheck = readJson('workflows/holidaycheck_manual.json', {});
+// Tripadvisor values seen in search snippets only: shown as level C ("Est."), never in the score.
+const tripadvisor = readJson('workflows/tripadvisor_manual.json', {});
 
 // ---- research records (all workflows/research/*.json, keyed by OSM element)
 const researchDir = rel('workflows/research');
@@ -140,7 +142,10 @@ const resorts = pinned.flatMap((p) => {
   if (!s) return [];
   const cur = tagsFor.get(s.osm_ref) ?? null;
   const record = research[p.osm_ref] ?? null;
-  const facts = record?.facts ?? {};
+  const ta = tripadvisor[p.osm_ref];
+  const facts = { ...(record?.facts ?? {}) };
+  // Tripadvisor estimate for resorts that have a research record (an unresearched resort would otherwise count as researched).
+  if (ta && record && !facts.ta) facts.ta = { v: { rating: ta.rating, count: ta.count }, lvl: 'C', src: [], at: ta.checked_at, note: 'search snippet only' };
   const t = Object.fromEntries(TAG_KEYS.map((k) => [k, tag(k, cur, facts[RESEARCH_KEY[k]])]));
   // No sourced price tier: estimate from OSM stars (level E = shown as "Estimate", never in a score).
   if (t.price_tier.v == null && estimatePriceTier(s.stars) != null) t.price_tier = { v: estimatePriceTier(s.stars), lvl: 'E' };
