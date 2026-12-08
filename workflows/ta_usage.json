@@ -1,1 +1,71 @@
-{"limit":300,"window_days":7,"calls":[]}
+{
+ "limit": 300,
+ "window_days": 7,
+ "calls": [
+  {
+   "at": "2026-12-07T19:51:53.078Z",
+   "endpoint": "/search",
+   "query": "Casa Cook El Gouna"
+  },
+  {
+   "at": "2026-12-07T19:56:14.181Z",
+   "endpoint": "/search",
+   "query": "Casa Cook El Gouna"
+  },
+  {
+   "at": "2026-12-07T20:31:11.578Z",
+   "endpoint": "/locations/search",
+   "query": "Casa Cook El Gouna"
+  },
+  {
+   "at": "2026-12-07T20:34:06.966Z",
+   "endpoint": "/locations/search",
+   "query": "DoubleTree by Hilton Mangroovy El Gouna Resort"
+  },
+  {
+   "at": "2026-12-07T20:34:29.738Z",
+   "endpoint": "/locations/search",
+   "query": "Three Corners Ocean View"
+  },
+  {
+   "at": "2026-12-07T20:34:59.133Z",
+   "endpoint": "/locations/search",
+   "query": "Sheraton Miramar Resort El Gouna"
+  },
+  {
+   "at": "2026-12-07T20:35:18.897Z",
+   "endpoint": "/locations/search",
+   "query": "Mövenpick Resort & Spa"
+  },
+  {
+   "at": "2026-12-07T20:35:40.757Z",
+   "endpoint": "/locations/search",
+   "query": "Labranda Club Paradisio"
+  },
+  {
+   "at": "2026-12-07T20:35:58.798Z",
+   "endpoint": "/locations/search",
+   "query": "Three Corners Sunny Beach"
+  },
+  {
+   "at": "2026-12-07T20:36:16.601Z",
+   "endpoint": "/locations/search",
+   "query": "Selena Bay beach resort"
+  },
+  {
+   "at": "2026-12-07T20:36:47.911Z",
+   "endpoint": "/locations/search",
+   "query": "Rewaya Inn Resort"
+  },
+  {
+   "at": "2026-12-07T20:37:06.517Z",
+   "endpoint": "/locations/search",
+   "query": "Rewaya Majestic Resort"
+  },
+  {
+   "at": "2026-12-08T13:48:32.192Z",
+   "endpoint": "/locations/search",
+   "query": "Casa Cook El Gouna"
+  }
+ ]
+}
