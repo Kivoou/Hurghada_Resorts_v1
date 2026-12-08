@@ -53,3 +53,32 @@ Screenshots: `docs/redesign/` (iPhone 13 Pro Max profile and 1440×900 desktop, 
 8. **Sort options** show availability reasons but are not disabled, so you can still sort by score while 0 resorts are rated.
 9. **The freshness widget is hidden** until real time-series data exists. Nothing is fabricated.
 10. **New service-worker versions** activate at the next launch, never by reloading mid-session (D5/D6).
+
+## Layout choices (row and detail, 1 + 5 each)
+Pick in **About → Layouts**; the choice is saved on the device. Screenshots: `docs/redesign/layouts-cards.png`, `docs/redesign/layouts-details.png`. Decision record: ADR-0009.
+
+| # | Row layout | Height | Leads with |
+|---|---|---|---|
+| 0 | Classic (current) | 4.75 rem | Completeness ring, tags, top upside; now shows the HolidayCheck rating instead of "Ratings pending" |
+| 1 | Scoreboard | 4 rem | Large score, band, HolidayCheck and review count, stars, price, board, area |
+| 2 | Ledger | 3.25 rem | One line with columns: score, HolidayCheck, price, board, rooms, airport km (header row above the list) |
+| 3 | Verdict | 5.25 rem | Strongest praise and criticism (+N more), score, HolidayCheck |
+| 4 | Fact chips | 4.25 rem | Rooms, restaurants + bars, board, price, six facility icons (yes / struck-through no / faded unknown) |
+| 5 | Place | 4.25 rem | Airport, town, sea distance and site size, with mini bars ranked against all resorts |
+
+| # | Detail layout | Leads with |
+|---|---|---|
+| 0 | Classic (current) | Sections with jump navigation |
+| 1 | Dashboard | Tiles: score and rank, HolidayCheck, stars, price, board, rooms, dining, facilities, distances, praise and criticism |
+| 2 | Spec sheet | Grouped two-column data sheet; each group lists its unknown fields on one "Unknown" line |
+| 3 | Review digest | Score band, rank, platform bars, guest comments weighted by number of sources |
+| 4 | In context | Eight metrics placed against all resorts and against the resort's area |
+| 5 | Checklist | Ten traveller needs answered yes, no, known or unknown, with evidence badges |
+
+**Gates:**
+
+| Gate | Result |
+|---|---|
+| Unit tests | 103 / 103 (adds `profile.test.mjs`) |
+| Playwright | 67 / 67; 192 / 192 on a 3× repeat |
+| Guard | ok, with the new rule that stores don't import features |

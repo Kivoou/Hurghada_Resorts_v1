@@ -9,9 +9,11 @@ import { useFilterStore, RESORTS_BY_ID } from '../../store/useFilterStore.js';
 import { useCollections } from '../../store/useCollections.js';
 import { usePrefs } from '../../store/usePrefs.js';
 import { shareResort } from '../decide/share.js';
+import { cardRowHeight } from '../../domain/layouts.js';
+import { LedgerHeader } from '../variants/cards.jsx';
 
-// --row-h (4.75rem) in px at the current root size; real heights are still measured (Dynamic Type safe).
-const ESTIMATE = () => 4.75 * parseFloat(getComputedStyle(document.documentElement).fontSize || '17');
+// --row-h of the chosen layout in px at the current root size; real heights are still measured (Dynamic Type safe).
+const ESTIMATE = (card) => cardRowHeight(card) * parseFloat(getComputedStyle(document.documentElement).fontSize || '17');
 const GAP = 6;
 
 /**
@@ -31,6 +33,7 @@ export function ResortList() {
   const toggleShortlist = useCollections((s) => s.toggleShortlist);
   const toggleCompare = useCollections((s) => s.toggleCompare);
   const colourMode = usePrefs((s) => s.colourMode);
+  const card = usePrefs((s) => s.card);
   const listRef = useRef(null);
   const [margin, setMargin] = useState(0);
   const [menu, setMenu] = useState(null);
@@ -45,11 +48,14 @@ export function ResortList() {
 
   const virtualizer = useWindowVirtualizer({
     count: results.length,
-    estimateSize: () => ESTIMATE() + GAP,
+    estimateSize: () => ESTIMATE(card) + GAP,
     overscan: 6,
     scrollMargin: margin,
     getItemKey: (i) => results[i].id,
   });
+
+  // A new layout changes every row height: re-estimate, then rows re-measure themselves.
+  useEffect(() => { virtualizer.measure(); }, [card, virtualizer]);
 
   // A new result set starts at its top (only if the user had scrolled past it).
   const firstId = results[0]?.id;
@@ -70,6 +76,7 @@ export function ResortList() {
 
   return (
     <>
+      {card === 'ledger' && <LedgerHeader />}
       <div ref={listRef} data-testid="resort-list" role="feed" aria-label="Resorts" aria-busy="false"
         className="relative px-2.5" style={{ height: virtualizer.getTotalSize() }}>
         {virtualizer.getVirtualItems().map((item) => {
@@ -79,6 +86,7 @@ export function ResortList() {
               aria-posinset={item.index + 1} aria-setsize={results.length}
               className="absolute inset-x-2.5 top-0" style={{ transform: `translateY(${item.start - virtualizer.options.scrollMargin}px)`, paddingBottom: GAP }}>
               <ResortRow
+                variant={card}
                 resort={resort}
                 tone={toneFor(resort, colourMode)}
                 selected={resort.id === selectedId}

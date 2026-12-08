@@ -56,7 +56,7 @@ export function ListHeader({ stuck, compact, onExpandMap }) {
             <span className="font-semibold">{count === 1 ? 'resort' : 'resorts'}</span>
           </h1>
           <OfflineBadge />
-          <button type="button" onClick={openAbout} data-testid="about-open" aria-label="About this data and appearance"
+          <button type="button" onClick={openAbout} data-testid="about-open" aria-label="About, appearance and layouts"
             className="grid size-8 shrink-0 place-items-center rounded-full text-ink-3 hover:bg-raised">
             <Info className="size-[18px]" aria-hidden="true" />
           </button>

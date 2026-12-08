@@ -18,6 +18,8 @@ import { whyMatch } from '../../domain/compare.js';
 import { evidenceDistribution } from '../../domain/insights.js';
 import { BEACH_LABELS, GUEST_LABELS, PRICE_WORDS, SEA_ENTRY, formatCount, priceLabel } from '../../domain/catalog.js';
 import { shareResort } from '../decide/share.js';
+import { usePrefs } from '../../store/usePrefs.js';
+import { DETAIL_BODIES } from '../variants/index.js';
 import { cn } from '../../lib/cn.js';
 
 const CONFIDENCE_COPY = {
@@ -72,6 +74,8 @@ export function ResortDetail({ resortId }) {
   const shortlisted = useCollections((s) => s.shortlist.includes(resortId));
   const comparing = useCollections((s) => s.compare.includes(resortId));
   const { toggleShortlist, toggleCompare } = useCollections.getState();
+  const layout = usePrefs((s) => s.detail);
+  const VariantBody = DETAIL_BODIES[layout] ?? null;
   const scrollRef = useRef(null);
   const [condensed, setCondensed] = useState(false);
   const spy = useScrollSpy(scrollRef);
@@ -137,6 +141,12 @@ export function ResortDetail({ resortId }) {
           </>
         )}
       </div>
+      {VariantBody ? (
+        <div ref={scrollRef} onScroll={(e) => setCondensed(e.currentTarget.scrollTop > 60)}
+          className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pb-8">
+          <VariantBody resort={resort} />
+        </div>
+      ) : (<>
       <nav aria-label="Sections" className="scrollbar-none flex shrink-0 gap-1 overflow-x-auto border-b border-ink/[0.08] px-3 pb-2">
         {JUMPS.map(([target, label]) => (
           <button key={target} type="button" onClick={() => jump(target)} aria-current={spy === target ? 'true' : undefined}
@@ -256,6 +266,7 @@ export function ResortDetail({ resortId }) {
           {research ? `Researched ${research.checked_at} · ` : ''}Map data © OpenStreetMap contributors (ODbL)
         </p>
       </div>
+      </>)}
     </Sheet>
   );
 }
