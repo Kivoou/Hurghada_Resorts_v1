@@ -67,8 +67,9 @@ export function acceptGoogleMatch(resort, place, distanceM) {
   if (typeof place.rating !== 'number') return false;
   if (Array.isArray(place.types) && !place.types.some((t) => LODGING_TYPES.has(t))) return false;
   const name = place.displayName?.text ?? '';
-  if (namesEquivalent(resort.name, name)) return distanceM <= GOOGLE_STRONG_MATCH_METRES;
-  return distanceM <= GOOGLE_MAX_MATCH_METRES && sharesDistinctiveWord(resort.name, name);
+  const names = [resort.name, ...(resort.aliases ?? [])]; // researched renames / spellings (workflows/ta_aliases.json)
+  if (names.some((n) => namesEquivalent(n, name))) return distanceM <= GOOGLE_STRONG_MATCH_METRES;
+  return distanceM <= GOOGLE_MAX_MATCH_METRES && names.some((n) => sharesDistinctiveWord(n, name));
 }
 
 /** Google Places API (New): best text-search hit that passes the match rule, or null (with the rejected candidate). */
@@ -229,7 +230,7 @@ export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
 }
 
 const PROVIDERS = {
-  google: { env: 'GOOGLE_PLACES_API_KEY', fetch: fetchGoogle },
+  google: { env: 'GOOGLE_PLACES_API_KEY', envAlt: 'GOOGLE_MAPS_API_KEY', fetch: fetchGoogle }, // the same key works for Places; either variable name is read
   ta: { env: 'TRIPADVISOR_API_KEY', fetch: fetchTripadvisor },
 };
 
@@ -359,7 +360,7 @@ if (isCli) {
   const recheckRaw = (arg('recheck') ?? process.env.RECHECK ?? '').trim();
   const recheck = recheckRaw === 'all' ? 'all' : recheckRaw.split(/[,\s]+/).filter(Boolean);
   // trim: a secret pasted with a trailing newline/space is a common cause of "API key not valid"
-  const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]?.trim()]));
+  const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, (process.env[p.env] ?? process.env[p.envAlt])?.trim()]));
   const aliases = fs.existsSync(ALIASES_PATH) ? JSON.parse(fs.readFileSync(ALIASES_PATH, 'utf8')) : {};
   const seed = JSON.parse(fs.readFileSync(RESORTS_PATH, 'utf8')).map((r) => (aliases[r.id]?.names?.length ? { ...r, aliases: aliases[r.id].names, location_id: aliases[r.id].location_id } : r));
   const existing = fs.existsSync(RATINGS_PATH) ? JSON.parse(fs.readFileSync(RATINGS_PATH, 'utf8')) : {};

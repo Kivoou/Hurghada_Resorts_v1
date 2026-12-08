@@ -317,3 +317,10 @@ test('tripadvisor: a former name listed in names[] counts as a name match', asyn
   const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
   assert.deepEqual([r.location_id, r.matched_name], ['9', 'V Grand New Brand']);
 });
+
+test('google: a researched alias (renamed hotel) counts as the same name', () => {
+  const place = { displayName: { text: 'SRNTY Sahl Hasheesh' }, rating: 4.8, types: ['lodging'] };
+  const old = { name: 'Serenity Sky Arc Sahl Hasheesh' };
+  assert.equal(acceptGoogleMatch(old, place, 68), false);
+  assert.equal(acceptGoogleMatch({ ...old, aliases: ['SRNTY Sahl Hasheesh'] }, place, 68), true);
+});
