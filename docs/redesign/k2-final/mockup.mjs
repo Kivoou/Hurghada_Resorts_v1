@@ -174,7 +174,7 @@ const cardI=(r,o)=>{NEWSEL=o.nw;
   return `<div class=v2col>${col('up','Top',top(r.research.upsides))}${col('dn','Flop',top(r.research.downsides))}</div>`;};
  const tg=tags(r).slice(r.decision_tags.beach_type?1:0);
  return `<article class="pass h ${o.cls} s-fill ${band(r.composite_score)}"><aside class=stub>${score(r,o)}<div class=rts>${rates(r).map(PILL.seg).join('')}${totalLine(r)}</div>${acts}</aside><div class=perf aria-hidden=true></div>
- <main class=body><header class=hh><h3>${r.name}</h3><div class=hm>${r.stars?`<span class="st chip" role=img aria-label="${r.stars} of 5 stars">${'★'.repeat(r.stars)}<span class=off>${'★'.repeat(5-r.stars)}</span></span>`:'<span class=nostar>Stars unknown</span>'}<span class=zone>${r.zone}</span><span class=air aria-label="${km(r.distances.airport_km)} km to Hurghada airport">✈ ${km(r.distances.airport_km)} km</span></div></header>
+ <main class=body><header class=hh><h3>${r.name}</h3><div class=hm>${r.stars?`<span class="st chip" role=img aria-label="${r.stars} of 5 stars">${'★'.repeat(r.stars)}<span class=off>${'★'.repeat(5-r.stars)}</span></span>`:'<span class="st chip" role=img aria-label="Stars unknown" title="Stars unknown"><span class=off>★★★★★</span></span>'}<span class=zone>${r.zone}</span><span class=air aria-label="${km(r.distances.airport_km)} km to Hurghada airport">✈ ${km(r.distances.airport_km)} km</span></div></header>
  <div class=nine>${facts9(r).map(CELL[o.cell]).join('')}</div>${tg.length?`<p class=tg>${tg.map(x=>`<span>${x}</span>`).join('')}</p>`:''}${ver()}</main></article>`;};
 const V=[['K2 · Family + Wellness (final)',{cls:'j c-cols m-tick',cell:'plain',mark:'tick',nw:['family','wellness']},'Final front box: New 1 Family, New 2 Wellness']];
 const css3=`
