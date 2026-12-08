@@ -8,7 +8,140 @@
       "location_id": "18976671",
       "url": "https://www.tripadvisor.com/Hotel_Review-g297548-d18976671-Reviews-Casa_Cook_El_Gouna-El_Gouna_Hurghada.html?m=70260",
       "status": "OPEN",
-      "fetched_at": "2026-12-08T13:52:44.470Z"
+      "profile": {
+        "id": 18976671,
+        "geo_id": 297548,
+        "geo": "El Gouna",
+        "names": [
+          {
+            "language": "en",
+            "value": "Casa Cook El Gouna",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "This Red Sea oasis houses 129 rooms in buildings that are intricately designed with detailed arches. From deluxe rooms to villas with their own private pool, Casa Cook El Gouna welcomes guests on a bed and breakfast or half-board basis in a family-friendly atmosphere without compromising privacy and seclusion. The fifth award-winning collection of boutique hotels, features earthy grey tones and raw wooden furniture to create a cozy atmosphere. For added relaxation, guests can lounge by the serene pool and unwind with chill-out beats in the background. Guests can also pamper themselves at the available spa with its invigorating offerings. Proving to be an ideal destination for all types of travelers, Casa Cook El Gouna also provides the perfect backdrops and amenities for kitesurfing events and product launches as well as equipped meeting and co-working spaces. The hotel accepts children from 16 years old and above."
+          }
+        ],
+        "photos": {
+          "total_count": 2831
+        },
+        "addresses": [
+          {
+            "street_address": "Kite Center Street",
+            "city": "El Gouna",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84513",
+            "language": "en",
+            "formatted": "Kite Center Street, El Gouna 84513 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.423939,
+          "longitude": 33.666447
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3545163",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297548-d18976671-Reviews-Casa_Cook_El_Gouna-El_Gouna_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297548-d18976671-Reviews-Casa_Cook_El_Gouna-El_Gouna_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297548-d18976671-Casa_Cook_El_Gouna-El_Gouna_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297548-d18976671-Casa_Cook_El_Gouna.html?m=70260"
+          },
+          "official": "https://casacook.com/casa-cook-el-gouna"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 1740,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 29,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 28,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 34,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 113,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1536,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 586,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.8,
+              "count": 590,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 598,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.6,
+              "count": 710,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 711,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 748,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info.elgouna@casacook.com"
+      },
+      "fetched_at": "2026-12-08T13:56:26.827Z"
     }
   }
 }

@@ -116,6 +116,17 @@ export function acceptTripadvisorMatch(resort, name, distanceM) {
   return distanceM <= TA_WEAK_MATCH_METRES && sharesDistinctiveWord(resort.name, name);
 }
 
+/**
+ * Everything Tripadvisor returned for the hotel EXCEPT the per-language review counts
+ * (traveler_ratings.language_counts), which the owner chose not to keep: address, contact, links,
+ * photo count, coordinates, description(s), overall rating + icon, verdict breakdown, sub-ratings, ...
+ */
+export function tripadvisorProfile(loc) {
+  const profile = structuredClone(loc);
+  if (profile.traveler_ratings) delete profile.traveler_ratings.language_counts;
+  return profile;
+}
+
 export const TERRA_BASE = 'https://terra.tripadvisor.com/api';
 /** Terra Location object: the display name is the entry of names[] marked primary (there is no top-level name). */
 const terraName = (loc) => loc?.names?.find((n) => n.primary)?.value ?? loc?.names?.[0]?.value ?? '';
@@ -167,8 +178,9 @@ export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
     matched_name: best.name,
     distance_m: Math.round(best.distanceM),
     location_id: String(best.loc.id),
-    url: loc.urls?.tripadvisor?.main ?? null, // field name per the Terra schema; not confirmed as the page link
+    url: loc.urls?.tripadvisor?.main ?? null, // confirmed by the first real response: the hotel's Tripadvisor page
     status,
+    profile: tripadvisorProfile(loc),
     fetched_at: new Date().toISOString(),
   };
 }

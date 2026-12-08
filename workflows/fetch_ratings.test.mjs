@@ -74,6 +74,33 @@ test('tripadvisor: ONE search call, key in the X-API-Key header only, hotels in 
   assert.deepEqual([q.get('query'), q.get('country_code'), q.get('category'), q.get('search_type'), q.get('size')], ['Test Resort', 'EG', 'HOTEL', 'NAME', '20']);
 });
 
+test('tripadvisor: the full profile is kept, except the per-language review counts', async () => {
+  const rich = loc(42, 'Test Resort', 50, {
+    geo: 'El Gouna', geo_id: 297548, photos: { total_count: 2831 }, official_email: 'a@b.c',
+    phone_numbers: [{ value: '+20 1', type: 'phone' }],
+    addresses: [{ formatted: 'Kite Center Street, El Gouna', country_code: 'EG' }],
+    descriptions: [{ language: 'en', value: '129 rooms' }],
+    traveler_ratings: {
+      overall: { rating: 4.8, count: 1739, icon_url: 'https://ta.example/icon.png' },
+      breakdowns: [{ count: 1535, rating: 5, rating_name: 'Excellent' }],
+      subratings: [{ type: 'SERVICE', type_name: 'Service', rating: 4.8, count: 747 }],
+      language_counts: [{ language: 'en', count: 1077 }],
+    },
+  });
+  const { fetchImpl } = terraFake(searchOf(rich));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.equal(r.profile.photos.total_count, 2831);
+  assert.equal(r.profile.official_email, 'a@b.c');
+  assert.equal(r.profile.addresses[0].formatted, 'Kite Center Street, El Gouna');
+  assert.equal(r.profile.descriptions[0].value, '129 rooms');
+  assert.equal(r.profile.traveler_ratings.overall.icon_url, 'https://ta.example/icon.png');
+  assert.equal(r.profile.traveler_ratings.breakdowns[0].rating_name, 'Excellent');
+  assert.equal(r.profile.traveler_ratings.subratings[0].type_name, 'Service');
+  assert.equal(r.profile.traveler_ratings.language_counts, undefined, 'language counts are not kept');
+  assert.ok(!('language_counts' in r.profile.traveler_ratings));
+  assert.equal(rich.traveler_ratings.language_counts.length, 1, 'the API object itself is not mutated');
+});
+
 test('tripadvisor: the best NAME match wins, not the closest hotel', async () => {
   const { fetchImpl } = terraFake(searchOf(loc(7, 'Neighbour Palace', 100), loc(42, 'Test Resort', 400)));
   assert.equal((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl })).location_id, '42');
