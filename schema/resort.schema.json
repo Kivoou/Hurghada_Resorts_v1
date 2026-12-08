@@ -175,6 +175,135 @@
       ],
       "minimum": 0
     },
+    "hc_detail": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "HolidayCheck hotel page details (scraped): aspect ratings (scale 1-6), ratings per traveller type, feature tags, audiences, languages, award, photo count",
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recommend_pct": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "stars": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "aspects": {
+          "type": "object",
+          "description": "hotel, room, service, location, food, sport: 1-6",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 6
+          }
+        },
+        "by_traveler": {
+          "type": "object",
+          "description": "single, couple, family, friends",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "rating": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 6
+              },
+              "recommend_pct": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "HolidayCheck feature tags (German)"
+        },
+        "tag_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "audiences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "award": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "category": {
+              "type": "string"
+            },
+            "year": {
+              "type": "integer"
+            }
+          }
+        },
+        "photos": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scraped_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
     "ta_rating": {
       "type": [
         "number",
@@ -379,6 +508,77 @@
         "null"
       ],
       "description": "Researched facts, upsides and downsides (see workflows/lib/research.mjs)"
+    },
+    "ta_sub": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Tripadvisor sub-ratings, scale 1-5: cleanliness, value, sleep, rooms, location, service",
+      "additionalProperties": false,
+      "properties": {
+        "cleanliness": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "value": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "sleep": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "rooms": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "location": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "service": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        }
+      }
+    },
+    "ta_spread": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Tripadvisor review counts per star, index 0 = 1 star … index 4 = 5 stars",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "ta_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "match_unverified": {
+      "type": "array",
+      "description": "Platforms whose match is doubtful (workflows/match_review.json): shown, but left out of composite_score",
+      "items": {
+        "enum": [
+          "google",
+          "hc",
+          "ta"
+        ]
+      },
+      "uniqueItems": true
     }
   }
 }

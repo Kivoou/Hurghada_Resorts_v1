@@ -637,55 +637,5 @@
       }
     ],
     "period": "undated (current listings)"
-  },
-  "way/99870838": {
-    "checked_at": "2026-12-07",
-    "facts": {
-      "rooms": {
-        "v": 191,
-        "lvl": "C",
-        "src": [
-          "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
-        ],
-        "note": "listed as Sunny Days Mirette Family Resort",
-        "audit": "unclear",
-        "audited_at": "2026-12-07"
-      },
-      "board": {
-        "v": "All Inclusive",
-        "lvl": "C",
-        "src": [
-          "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-mirette-family-resort-all-inclusive-371549/"
-        ],
-        "audit": "unclear",
-        "audited_at": "2026-12-07"
-      },
-      "dining": {
-        "v": {
-          "restaurants": {
-            "n": 3,
-            "ai": "n/a"
-          }
-        },
-        "lvl": "C",
-        "src": [
-          "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
-        ],
-        "audit": "unclear",
-        "audited_at": "2026-12-07"
-      },
-      "kids_club": {
-        "v": true,
-        "lvl": "C",
-        "src": [
-          "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
-        ],
-        "audit": "unclear",
-        "audited_at": "2026-12-07"
-      }
-    },
-    "upsides": [],
-    "downsides": [],
-    "period": null
   }
 }

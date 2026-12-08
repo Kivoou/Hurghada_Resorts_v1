@@ -74,6 +74,33 @@ test('tripadvisor: ONE search call, key in the X-API-Key header only, hotels in 
   assert.deepEqual([q.get('query'), q.get('country_code'), q.get('category'), q.get('search_type'), q.get('size')], ['Test Resort', 'EG', 'HOTEL', 'NAME', '20']);
 });
 
+test('tripadvisor: the full profile is kept, except the per-language review counts', async () => {
+  const rich = loc(42, 'Test Resort', 50, {
+    geo: 'El Gouna', geo_id: 297548, photos: { total_count: 2831 }, official_email: 'a@b.c',
+    phone_numbers: [{ value: '+20 1', type: 'phone' }],
+    addresses: [{ formatted: 'Kite Center Street, El Gouna', country_code: 'EG' }],
+    descriptions: [{ language: 'en', value: '129 rooms' }],
+    traveler_ratings: {
+      overall: { rating: 4.8, count: 1739, icon_url: 'https://ta.example/icon.png' },
+      breakdowns: [{ count: 1535, rating: 5, rating_name: 'Excellent' }],
+      subratings: [{ type: 'SERVICE', type_name: 'Service', rating: 4.8, count: 747 }],
+      language_counts: [{ language: 'en', count: 1077 }],
+    },
+  });
+  const { fetchImpl } = terraFake(searchOf(rich));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.equal(r.profile.photos.total_count, 2831);
+  assert.equal(r.profile.official_email, 'a@b.c');
+  assert.equal(r.profile.addresses[0].formatted, 'Kite Center Street, El Gouna');
+  assert.equal(r.profile.descriptions[0].value, '129 rooms');
+  assert.equal(r.profile.traveler_ratings.overall.icon_url, 'https://ta.example/icon.png');
+  assert.equal(r.profile.traveler_ratings.breakdowns[0].rating_name, 'Excellent');
+  assert.equal(r.profile.traveler_ratings.subratings[0].type_name, 'Service');
+  assert.equal(r.profile.traveler_ratings.language_counts, undefined, 'language counts are not kept');
+  assert.ok(!('language_counts' in r.profile.traveler_ratings));
+  assert.equal(rich.traveler_ratings.language_counts.length, 1, 'the API object itself is not mutated');
+});
+
 test('tripadvisor: the best NAME match wins, not the closest hotel', async () => {
   const { fetchImpl } = terraFake(searchOf(loc(7, 'Neighbour Palace', 100), loc(42, 'Test Resort', 400)));
   assert.equal((await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl })).location_id, '42');
@@ -183,7 +210,7 @@ test('HTTP errors carry the API explanation but never the key', async () => {
   );
 });
 
-import { acceptGoogleMatch } from './fetch_ratings.mjs';
+import { acceptGoogleMatch, explainMiss } from './fetch_ratings.mjs';
 
 const place = (name, extra = {}) => ({ displayName: { text: name }, rating: 4.5, types: ['lodging', 'hotel'], ...extra });
 
@@ -241,4 +268,59 @@ test('a "no match" is saved too, so it is not asked again', async () => {
   assert.ok(first.ratings['hrg-001'].google_miss.at);
   await fetchAll({ ...base, existing: first.ratings });
   assert.equal(calls, 1);
+});
+
+test('explainMiss: every kind of "not used" gets a plain-English comment', () => {
+  assert.match(explainMiss('no result nearby'), /no hotel for this name/);
+  assert.match(explainMiss('rejected "Selena Bay Resort & beach" at 5077392 m'), /5077 km.*almost certainly wrong/);
+  assert.match(explainMiss('rejected "Rewaya Inn" at 3500 m'), /3500 m.*limit 3000 m/);
+  assert.match(explainMiss('rejected "Zeta Club" at 400 m'), /partly matches.*within 300 m/);
+  assert.match(explainMiss('rejected no similar name among 3 results (first: "X Hostel")'), /none with a similar name.*X Hostel/);
+  assert.match(explainMiss('rejected "Old Hotel": permanently closed on Tripadvisor'), /permanently closed/);
+  assert.match(explainMiss('rejected "New Hotel": no rating published'), /no rating/);
+  assert.match(explainMiss('same place as hrg-012'), /already given to hrg-012/);
+  assert.match(explainMiss('something else'), /^Not used: something else/);
+});
+
+test('a resort that is not used is saved with a reason AND a comment', async () => {
+  const fetchImpl = async () => json({ data: [] });
+  const { ratings } = await fetchAll({ seed: [RESORT], keys: { ta: 'k' }, gapMs: 0, log: () => {}, fetchImpl });
+  assert.equal(ratings['hrg-001'].ta_miss.reason, 'no result nearby');
+  assert.match(ratings['hrg-001'].ta_miss.comment, /no hotel for this name/);
+});
+
+test('tripadvisor: duplicate listings of one hotel → the rated one with most reviews wins, not the unrated twin', async () => {
+  const { fetchImpl, sent } = terraFake(searchOf(
+    loc(1, 'Test Resort', 160, { traveler_ratings: undefined }), // exact name, but no rating (duplicate page)
+    loc(2, 'Test Resort Hurghada', 165, { traveler_ratings: { overall: { rating: 3.9, count: 2563 } } }),
+    loc(3, 'ZYA Test Resort', 160, { traveler_ratings: { overall: { rating: 4.7, count: 34 } } }),
+  ));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.rating, r.count, r.location_id], [3.9, 2563, '2']);
+  assert.equal(sent.length, 1, 'no details call needed');
+});
+
+test('tripadvisor: aliases are searched instead of the OSM name, and an alias name can match', async () => {
+  const { fetchImpl, sent } = terraFake(searchOf(loc(7, 'Brand New Name Resort', 120)));
+  const r = await fetchTripadvisor({ ...RESORT, aliases: ['Brand New Name Resort'] }, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.rating, r.location_id], [4.5, '7']);
+  assert.equal(sent.length, 1);
+  assert.equal(new URL(sent[0].url).searchParams.get('query'), 'Brand New Name Resort');
+  const none = terraFake(searchOf(loc(7, 'Brand New Name Resort', 120)));
+  const r2 = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: none.fetchImpl });
+  assert.ok(r2.rejected, 'without the alias the name does not match');
+});
+
+test('tripadvisor: a former name listed in names[] counts as a name match', async () => {
+  const hotel = loc(9, 'V Grand New Brand', 134, { names: [{ language: 'en', value: 'V Grand New Brand', primary: true }, { language: 'en', value: 'test resort beach hotel', primary: false }] });
+  const { fetchImpl } = terraFake(searchOf(hotel));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.location_id, r.matched_name], ['9', 'V Grand New Brand']);
+});
+
+test('google: a researched alias (renamed hotel) counts as the same name', () => {
+  const place = { displayName: { text: 'SRNTY Sahl Hasheesh' }, rating: 4.8, types: ['lodging'] };
+  const old = { name: 'Serenity Sky Arc Sahl Hasheesh' };
+  assert.equal(acceptGoogleMatch(old, place, 68), false);
+  assert.equal(acceptGoogleMatch({ ...old, aliases: ['SRNTY Sahl Hasheesh'] }, place, 68), true);
 });

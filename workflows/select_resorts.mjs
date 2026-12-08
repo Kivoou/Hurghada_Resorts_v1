@@ -18,7 +18,7 @@ export const RULES = {
   unlessName: /hotel|resort|club|palace|lodge/i, // R4 exception
   duplicateWithinM: 100, // R5 entries this close are the same site
   sameNameWithinM: 1000, // R5 identical names this close are the same resort
-  total: 100, // R7 size of the final list
+  total: 144, // R7 size of the final list (= every candidate that passes R1–R5)
   minPerZone: 6, // R7 every zone keeps its N largest (or all, if fewer) before the rest is filled by size
 };
 

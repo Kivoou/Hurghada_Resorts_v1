@@ -180,15 +180,6 @@
   }
  },
  {
-  "id": "hrg-021",
-  "osm_ref": "way/99870838",
-  "name": "Sunny Days Mirette Resort",
-  "geo": {
-   "lat": 27.24449,
-   "lng": 33.8403
-  }
- },
- {
   "id": "hrg-022",
   "osm_ref": "way/99870835",
   "name": "Zahbia Beach Resort",
@@ -342,15 +333,6 @@
   }
  },
  {
-  "id": "hrg-039",
-  "osm_ref": "way/99756105",
-  "name": "Gravity Hotel & Aqua Park Hurghada",
-  "geo": {
-   "lat": 27.15744,
-   "lng": 33.82909
-  }
- },
- {
   "id": "hrg-040",
   "osm_ref": "way/99750730",
   "name": "Mercure",
@@ -393,15 +375,6 @@
   "geo": {
    "lat": 27.11008,
    "lng": 33.82698
-  }
- },
- {
-  "id": "hrg-045",
-  "osm_ref": "way/151935797",
-  "name": "Jasmin Village Hotel",
-  "geo": {
-   "lat": 27.10788,
-   "lng": 33.82916
   }
  },
  {
@@ -897,6 +870,348 @@
   "geo": {
    "lat": 26.79268,
    "lng": 33.93543
+  }
+ },
+ {
+  "id": "hrg-102",
+  "osm_ref": "way/294907931",
+  "name": "AMC Royal Hotel & Spa",
+  "geo": {
+   "lat": 27.30496,
+   "lng": 33.72871
+  }
+ },
+ {
+  "id": "hrg-103",
+  "osm_ref": "node/13947730532",
+  "name": "Hawaii Le Jardin Aqua Park",
+  "geo": {
+   "lat": 27.30488,
+   "lng": 33.72735
+  }
+ },
+ {
+  "id": "hrg-105",
+  "osm_ref": "way/171504389",
+  "name": "Royal Beach",
+  "geo": {
+   "lat": 27.30262,
+   "lng": 33.74336
+  }
+ },
+ {
+  "id": "hrg-106",
+  "osm_ref": "way/99870852",
+  "name": "Casablanca Beach",
+  "geo": {
+   "lat": 27.27369,
+   "lng": 33.78433
+  }
+ },
+ {
+  "id": "hrg-107",
+  "osm_ref": "node/13950303453",
+  "name": "Magic Beach",
+  "geo": {
+   "lat": 27.26391,
+   "lng": 33.80626
+  }
+ },
+ {
+  "id": "hrg-108",
+  "osm_ref": "way/99870840",
+  "name": "Empire Beach",
+  "geo": {
+   "lat": 27.2616,
+   "lng": 33.82059
+  }
+ },
+ {
+  "id": "hrg-109",
+  "osm_ref": "way/99870832",
+  "name": "Meraki Resort",
+  "geo": {
+   "lat": 27.26122,
+   "lng": 33.81464
+  }
+ },
+ {
+  "id": "hrg-110",
+  "osm_ref": "way/99870853",
+  "name": "El Geisum Village",
+  "geo": {
+   "lat": 27.26081,
+   "lng": 33.82159
+  }
+ },
+ {
+  "id": "hrg-112",
+  "osm_ref": "way/100017173",
+  "name": "King Tut Hotel",
+  "geo": {
+   "lat": 27.25387,
+   "lng": 33.83491
+  }
+ },
+ {
+  "id": "hrg-113",
+  "osm_ref": "way/98933254",
+  "name": "Beirut Hotel",
+  "geo": {
+   "lat": 27.25189,
+   "lng": 33.83709
+  }
+ },
+ {
+  "id": "hrg-114",
+  "osm_ref": "way/146215045",
+  "name": "Sunny Days Palma de Mirette Resort",
+  "geo": {
+   "lat": 27.24547,
+   "lng": 33.84307
+  }
+ },
+ {
+  "id": "hrg-115",
+  "osm_ref": "way/171485824",
+  "name": "Florenza Khamsin Beach Resort",
+  "geo": {
+   "lat": 27.24258,
+   "lng": 33.84181
+  }
+ },
+ {
+  "id": "hrg-116",
+  "osm_ref": "way/236225899",
+  "name": "Bel Air Azur",
+  "geo": {
+   "lat": 27.24173,
+   "lng": 33.84384
+  }
+ },
+ {
+  "id": "hrg-117",
+  "osm_ref": "way/99799882",
+  "name": "Aqua Fun",
+  "geo": {
+   "lat": 27.21411,
+   "lng": 33.84158
+  }
+ },
+ {
+  "id": "hrg-118",
+  "osm_ref": "way/171371044",
+  "name": "Tabia Hotel",
+  "geo": {
+   "lat": 27.21117,
+   "lng": 33.84189
+  }
+ },
+ {
+  "id": "hrg-119",
+  "osm_ref": "relation/5284497",
+  "name": "Sunrise Holidаys Resort",
+  "geo": {
+   "lat": 27.20904,
+   "lng": 33.84592
+  }
+ },
+ {
+  "id": "hrg-120",
+  "osm_ref": "node/13962076109",
+  "name": "The View",
+  "geo": {
+   "lat": 27.20466,
+   "lng": 33.84858
+  }
+ },
+ {
+  "id": "hrg-121",
+  "osm_ref": "way/99799891",
+  "name": "Sea Shell",
+  "geo": {
+   "lat": 27.2009,
+   "lng": 33.85132
+  }
+ },
+ {
+  "id": "hrg-122",
+  "osm_ref": "way/99771307",
+  "name": "Hurghada Marriott Beach Resort",
+  "geo": {
+   "lat": 27.19732,
+   "lng": 33.8445
+  }
+ },
+ {
+  "id": "hrg-123",
+  "osm_ref": "node/13962544584",
+  "name": "Elysees Dream Beach",
+  "geo": {
+   "lat": 27.19634,
+   "lng": 33.84233
+  }
+ },
+ {
+  "id": "hrg-124",
+  "osm_ref": "way/99771305",
+  "name": "Marlin Inn",
+  "geo": {
+   "lat": 27.1918,
+   "lng": 33.83569
+  }
+ },
+ {
+  "id": "hrg-126",
+  "osm_ref": "way/764529606",
+  "name": "The Grand Palace",
+  "geo": {
+   "lat": 27.17562,
+   "lng": 33.82607
+  }
+ },
+ {
+  "id": "hrg-127",
+  "osm_ref": "way/99756985",
+  "name": "El Samaka Beach",
+  "geo": {
+   "lat": 27.17072,
+   "lng": 33.82528
+  }
+ },
+ {
+  "id": "hrg-129",
+  "osm_ref": "way/99756968",
+  "name": "SUNRISE Aqua Joy Resort",
+  "geo": {
+   "lat": 27.16711,
+   "lng": 33.82549
+  }
+ },
+ {
+  "id": "hrg-130",
+  "osm_ref": "node/13977958164",
+  "name": "Continental",
+  "geo": {
+   "lat": 27.16126,
+   "lng": 33.82739
+  }
+ },
+ {
+  "id": "hrg-131",
+  "osm_ref": "node/13977958153",
+  "name": "Gravity",
+  "geo": {
+   "lat": 27.15627,
+   "lng": 33.82692
+  }
+ },
+ {
+  "id": "hrg-133",
+  "osm_ref": "way/375349448",
+  "name": "White Valley",
+  "geo": {
+   "lat": 27.09962,
+   "lng": 33.83984
+  }
+ },
+ {
+  "id": "hrg-134",
+  "osm_ref": "way/1534583086",
+  "name": "Azzurra",
+  "geo": {
+   "lat": 27.05425,
+   "lng": 33.89657
+  }
+ },
+ {
+  "id": "hrg-135",
+  "osm_ref": "way/1412981714",
+  "name": "The V Luxury Resort Sahl Hasheesh",
+  "geo": {
+   "lat": 27.04628,
+   "lng": 33.90095
+  }
+ },
+ {
+  "id": "hrg-136",
+  "osm_ref": "way/123204296",
+  "name": "Premier Le Reve Hotel & Spa",
+  "geo": {
+   "lat": 27.02437,
+   "lng": 33.88778
+  }
+ },
+ {
+  "id": "hrg-137",
+  "osm_ref": "way/327116905",
+  "name": "The Makadi Spa",
+  "geo": {
+   "lat": 27,
+   "lng": 33.90945
+  }
+ },
+ {
+  "id": "hrg-138",
+  "osm_ref": "node/13985550730",
+  "name": "Sunrise Royal Makadi Resort",
+  "geo": {
+   "lat": 26.99675,
+   "lng": 33.89784
+  }
+ },
+ {
+  "id": "hrg-139",
+  "osm_ref": "node/3648496671",
+  "name": "Jaz Makadina",
+  "geo": {
+   "lat": 26.99139,
+   "lng": 33.89885
+  }
+ },
+ {
+  "id": "hrg-140",
+  "osm_ref": "relation/5312138",
+  "name": "Tui Blue Makadi Gardens",
+  "geo": {
+   "lat": 26.98991,
+   "lng": 33.89627
+  }
+ },
+ {
+  "id": "hrg-141",
+  "osm_ref": "way/103697116",
+  "name": "Sharm El Naga Resort Bungalows",
+  "geo": {
+   "lat": 26.90096,
+   "lng": 33.9621
+  }
+ },
+ {
+  "id": "hrg-142",
+  "osm_ref": "way/1446667926",
+  "name": "Sentido Naga Bay",
+  "geo": {
+   "lat": 26.89597,
+   "lng": 33.96216
+  }
+ },
+ {
+  "id": "hrg-143",
+  "osm_ref": "way/99861812",
+  "name": "Shams Prestige Abu Soma",
+  "geo": {
+   "lat": 26.80302,
+   "lng": 33.94628
+  }
+ },
+ {
+  "id": "hrg-144",
+  "osm_ref": "way/148332396",
+  "name": "Imperial Shams Abu Soma",
+  "geo": {
+   "lat": 26.80196,
+   "lng": 33.94497
   }
  }
 ]

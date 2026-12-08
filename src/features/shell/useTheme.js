@@ -15,6 +15,8 @@ export function useResolvedScheme() {
 /** Mirror the appearance onto <html data-theme> and the status-bar colour. */
 export function useApplyTheme() {
   const theme = usePrefs((s) => s.theme);
+  const card = usePrefs((s) => s.card);
+  useEffect(() => { document.documentElement.dataset.card = card; }, [card]); // drives --row-h
   const scheme = useResolvedScheme();
   useEffect(() => {
     document.documentElement.dataset.theme = theme;

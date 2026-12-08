@@ -1,0 +1,56 @@
+[
+  {
+    "osm_ref": "way/99870838",
+    "id": "hrg-021",
+    "name": "Sunny Days Mirette Resort",
+    "reason": "duplicate of hrg-114 (same Tripadvisor listing 'Sunny Days Palma De Mirette Resort')"
+  },
+  {
+    "osm_ref": "way/99756105",
+    "id": "hrg-039",
+    "name": "Gravity Hotel & Aqua Park Hurghada",
+    "reason": "duplicate of hrg-131 (same Tripadvisor listing 'Gravity Hotel & Aqua Park Hurghada')"
+  },
+  {
+    "osm_ref": "way/151935797",
+    "id": "hrg-045",
+    "name": "Jasmin Village Hotel",
+    "reason": "no rating on any source (Tripadvisor listing unrated, possibly closed)"
+  },
+  {
+    "osm_ref": "way/1530335724",
+    "id": "hrg-101",
+    "name": "Majra",
+    "reason": "no rating on any source; probably not a hotel"
+  },
+  {
+    "osm_ref": "way/294907932",
+    "id": "hrg-104",
+    "name": "Palma Resort",
+    "reason": "no rating on any source (Tripadvisor listing unrated)"
+  },
+  {
+    "osm_ref": "way/171487926",
+    "id": "hrg-111",
+    "name": "Sea Breeze Beach Front Studios & Apparments",
+    "reason": "no rating on any source; not on Tripadvisor"
+  },
+  {
+    "osm_ref": "way/99756097",
+    "id": "hrg-125",
+    "name": "Marine Sports Club Red Sea",
+    "reason": "no rating on any source; probably not a hotel"
+  },
+  {
+    "osm_ref": "way/99756976",
+    "id": "hrg-128",
+    "name": "Alhambra",
+    "reason": "no rating on any source (Tripadvisor listing unrated)"
+  },
+  {
+    "osm_ref": "way/99750719",
+    "id": "hrg-132",
+    "name": "Cecelia Resort",
+    "reason": "no rating on any source (Tripadvisor listing unrated)"
+  }
+]

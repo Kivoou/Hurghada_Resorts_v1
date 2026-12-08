@@ -27,6 +27,7 @@ const BOUNDARIES = [
   ['src/domain/', /^(react|react-dom|zustand|framer-motion|leaflet|react-leaflet|lucide-react)(\/|$)|\/(store|features|ui|adapters|design)\//, 'domain must stay pure (Node-testable, no UI or state libraries)'],
   ['src/ui/', /\/features\//, 'ui primitives must not depend on features'],
   ['src/adapters/', /\/features\//, 'adapters must not depend on features'],
+  ['src/store/', /\/features\//, 'stores must not depend on features'],
   ['src/design/', /^(react|zustand)|\/(store|features|ui)\//, 'design tokens are data only'],
 ];
 // Files allowed to hold literal colours: token sources and the pre-React status-bar colour.

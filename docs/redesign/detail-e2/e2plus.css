@@ -1,0 +1,24 @@
+/* ===== E2+ ===== */
+.e2 .tabs{position:sticky;top:0;z-index:4;display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:16px 0 0;padding:0 8px;border-radius:0;background:#1d1e27f2;backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);--i:0}
+.e2{--i:0}.e2 .tabs button{position:relative;height:42px;border:0;background:none;color:var(--ink3);font:600 12px Inter,system-ui;cursor:pointer;border-radius:0;box-shadow:none}
+.e2 .tabs [aria-selected=true]{color:#ecebf3;background:none;box-shadow:none}.e2 .tabs button.empty{color:#6e6e80}.e2 .tabs button.empty:after{content:'';position:absolute;top:13px;right:8px;width:4px;height:4px;border-radius:50%;background:#6e6e80}
+.e2 .tabs button:focus-visible{outline:2px solid var(--ac);outline-offset:-4px;border-radius:8px}
+.e2 .ind{position:absolute;bottom:-1px;left:8px;width:calc((100% - 16px)/5);height:2px;border-radius:2px;background:var(--t);transform:translateX(calc(var(--i)*100%));transition:transform .25s cubic-bezier(.3,.7,.3,1)}
+.e2 [role=tabpanel]{padding:14px 16px 4px}.e2 [role=tabpanel]:focus-visible{outline:none}
+.vd{margin:0 0 14px;font-size:12.5px;line-height:17px;color:var(--ink2)}.vd b{color:#ecebf3}
+.e2 h3.k{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 8px}.e2 [role=tabpanel] h3.k:first-of-type{margin-top:0}.kx{letter-spacing:.3px;text-transform:none;font-weight:500;font-size:10px}
+.awd{margin:0 0 14px;font-size:11px;font-weight:700;color:var(--gold);letter-spacing:.3px}
+.pr{display:grid;grid-template-columns:92px 50px 1fr 54px;align-items:center;column-gap:8px;margin-top:8px}.pr .lk{color:var(--ink2)}.pr b{text-align:right;white-space:nowrap}.pr b small{font-weight:500;color:var(--ink3);font-size:10px}.pr .track{margin:0 5px}.pr .cp{font-size:11px;color:var(--ink3);text-align:right;white-space:nowrap}.pr .cp b{color:var(--ink2);font-weight:600}
+.mx{display:grid;row-gap:0}.mr{display:grid;grid-template-columns:96px 1fr 1fr;column-gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}.mr:last-child{border-bottom:0}.mh{padding:0 0 6px;font-size:10px;letter-spacing:.3px;color:var(--ink3);font-weight:600}.mh small{font-weight:500}
+.mr .lk{color:var(--ink2)}.mc{display:grid;grid-template-columns:auto 1fr;column-gap:4px;row-gap:4px;align-items:baseline}.mc b{font-size:12px}.mc small{font-size:9px;justify-self:start}.mc small.hi{color:var(--up)}.mc small.lo{color:var(--dn)}.mc .sg6{grid-column:1/-1}.mc .sg6 i{height:5px}.mc.none{display:block}
+.tvw{display:grid;row-gap:8px}.tv{display:grid;grid-template-columns:72px 30px 1fr 84px;column-gap:8px;align-items:center;font-size:12px;line-height:15px}.tv .cn{color:var(--ink2)}.tv b{text-align:right}.tv .sg6 i{height:5px}.tv .tc{font-size:10.5px;color:var(--ink3);text-align:right;white-space:nowrap}.tv.top .cn{color:#ecebf3;font-weight:600}.tv.top .cn:after{content:' ●';color:var(--t);font-size:8px;vertical-align:2px}
+.hist{display:grid;row-gap:6px}.hr{display:grid;grid-template-columns:72px 1fr 36px;column-gap:10px;align-items:center;font-size:11.5px}.hr .lk{color:var(--ink2)}.hb{height:6px;border-radius:3px;background:#ffffff0f;overflow:hidden}.hb i{display:block;height:100%;background:var(--t);border-radius:3px}.hr .cp{text-align:right;color:var(--ink3);font-size:11px}
+.fpl{display:flex;flex-wrap:wrap;gap:6px 0;margin:0 0 4px;font-size:12px;font-weight:600}.fpl span:not(:last-child):after{content:'·';margin:0 8px;color:var(--ink3);font-weight:400}
+.e2 .say{margin-top:16px}.e2 .say h3.k{margin:0 0 8px}.e2 .say h3.dn{margin-top:14px}
+.fac .nl{color:var(--ink3)}.fac .nl .mark{color:var(--ink3);font-size:13px}
+.legend2{display:flex;flex-wrap:wrap;gap:4px 12px;margin:14px 0 0;padding-top:10px;border-top:1px dashed #ffffff14;font-size:10px;line-height:12px;color:var(--ink3)}.legend2>span{display:inline-flex;align-items:center;gap:5px}.mark2{font-size:13px;line-height:8px}
+.e2 .axis{margin-left:120px}.e2 .cr{grid-template-columns:56px 56px 1fr}
+.tv .sg6{grid-column:auto}
+.mc{grid-template-columns:26px 10px 1fr;column-gap:4px;align-items:center}.mc .sg6{grid-column:auto}.mc small{justify-self:center}.mr{padding:8px 0}
+.e2 .lr{grid-template-columns:120px 1fr 22px}
+.vs{font-size:10.5px;color:var(--ink3)}

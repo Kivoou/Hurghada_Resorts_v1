@@ -3,6 +3,7 @@ import { Segmented } from '../../ui/Segmented.jsx';
 import { LevelLegend } from '../../ui/Evidence.jsx';
 import { META, useFilterStore } from '../../store/useFilterStore.js';
 import { THEMES, usePrefs } from '../../store/usePrefs.js';
+import { LayoutPicker } from './LayoutPicker.jsx';
 
 const SOURCES = [
   ['OpenStreetMap contributors (ODbL)', 'https://www.openstreetmap.org/copyright', 'Resort locations, outlines, stars, coastline'],
@@ -23,6 +24,11 @@ export function AboutSheet() {
         <div>
           <h3 className="mb-1.5 font-semibold text-ink">Appearance</h3>
           <Segmented label="Appearance" value={theme} options={THEMES} onChange={setTheme} testid="theme-switch" />
+        </div>
+        <div>
+          <h3 className="mb-1.5 font-semibold text-ink">Layouts</h3>
+          <LayoutPicker />
+          <p className="mt-1.5 text-sm text-ink-3">Changes apply at once and are saved on this device.</p>
         </div>
         <p data-testid="data-version" className="rounded-row bg-raised/70 p-3">
           Data version <span className="font-mono font-semibold text-ink">{META.data_version}</span><br />

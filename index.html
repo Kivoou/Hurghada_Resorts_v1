@@ -17,6 +17,7 @@
       try {
         var p = JSON.parse(localStorage.getItem('hr:v1:prefs') || '{}');
         if (p.theme === 'sand' || p.theme === 'system') document.documentElement.dataset.theme = p.theme;
+        if (typeof p.card === 'string' && /^[a-z]+$/.test(p.card)) document.documentElement.dataset.card = p.card; // row height for the skeleton
       } catch (e) {}
     </script>
     <style>

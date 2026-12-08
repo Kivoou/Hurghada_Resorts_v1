@@ -1,0 +1,8 @@
+{
+ "_doc": "Platform matches that are doubtful. A listed platform's rating stays visible but is labelled 'match unverified' and is left out of the composite score until it is checked. Remove an entry once the match is confirmed or corrected.",
+ "hrg-015": { "platforms": ["ta", "hc"], "reason": "Tripadvisor and HolidayCheck matched 'Bella Rose' listings 2.6–2.7 km from our map point; the link between the names is unproven" },
+ "hrg-029": { "platforms": ["ta"], "reason": "Tripadvisor 'Old Vic' matches the name only partly" },
+ "hrg-053": { "platforms": ["ta", "hc"], "reason": "Both platforms matched 'Calimera Blend Paradise', not Golden 5 City" },
+ "hrg-127": { "platforms": ["ta"], "reason": "Tripadvisor matched 'El Samaka Comfort Hotel', a differently named property" },
+ "hrg-134": { "platforms": ["ta"], "reason": "Tripadvisor 'Azzurra Sahl Hasheesh Suites' matches the name only partly" }
+}
