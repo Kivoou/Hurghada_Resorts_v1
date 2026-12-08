@@ -14,14 +14,20 @@ const P={'Friendly, attentive service':'Friendly service','Food described as tas
 'Dining variety and consistency could be better':'Uneven dining','Strict dress code in restaurants and pool areas':'Strict dress code','Guest feedback described as mixed':'Mixed reviews',
 'Warm, attentive service':'Warm service','Food praised as high quality':'Quality food','Calm, stylish design for relaxing':'Calm, stylish design',
 'Occasional room-service and maintenance slips':'Upkeep slips','Beach area closes in the evening':'Beach closes early','Insects can get into rooms':'Insects in rooms'};
-const HCM=JSON.parse(fs.readFileSync('/home/user/Hurghada_Resorts_v1/workflows/holidaycheck_manual.json','utf8'));
-const HC_CATS=['Hotel','Room','Service','Location','Food','Sport & leisure'];
-function hcBlock(m){const {r}=m;const h=HCM[r.osm_ref];const rec=h?.recommend_pct;
- const segs=(v,s)=>`<span class=sg6>${Array.from({length:s},(_,i)=>`<i><u style="width:${v==null?0:Math.max(0,Math.min(1,v-i))*100}%"></u></i>`).join('')}</span>`;
- return `<section class=hcb aria-label="HolidayCheck in detail"><div class=hch><h2 class=k>HolidayCheck in detail</h2><span class=sum>${r.hc_rating!=null?`<b>${r.hc_rating.toFixed(1)}</b> / 6 · ${fmt(r.hc_count)} reviews`:'No rating yet'}</span></div>
- <div class=rec>${rec!=null?`<b>${rec}%</b><span>recommend it</span><span class=rbar role=img aria-label="${rec}% recommend"><i style="width:${rec}%"></i></span>`:'<b class=unk>—</b><span>recommendation rate not available</span><span class="rbar off"></span>'}</div>
- <div class=cats>${HC_CATS.map(c=>`<div class=cat><span class=cn>${c}</span><span class=cv>${'<span class=unk>—</span>'}</span>${segs(null,6)}</div>`).join('')}</div>
- <p class=fn>Category scores are not in our data yet${r.hc_rating!=null?'; they will appear here once fetched from HolidayCheck':''}.${h?` Checked ${date(h.checked_at)}.`:''}</p></section>`;}
+// HolidayCheck page detail: git show origin/claude/loving-gauss-p53ty3:workflows/holidaycheck_scraped.json > hcs.json
+const HCS=Object.fromEntries(Object.values(JSON.parse(fs.readFileSync('/tmp/claude-0/s/405994950103/scratchpad/hcs.json','utf8'))).map(e=>[e.osm_ref,e]));
+const HC_ASP=[['hotel','Hotel'],['room','Room'],['service','Service'],['location','Location'],['food','Food'],['sport','Sport & leisure']];
+const HC_TRV=[['couple','Couples'],['family','Families'],['friends','Friends'],['single','Solo']];
+function hcBlock(m){const {r}=m;const h=HCS[r.osm_ref];const d=h?.detail;const asp=d?.aspects??{};const rec=h?.recommend_pct;
+ const segs=v=>`<span class=sg6 aria-hidden=true>${Array.from({length:6},(_,i)=>`<i><u style="width:${v==null?0:Math.max(0,Math.min(1,v-i))*100}%"></u></i>`).join('')}</span>`;
+ const vals=HC_ASP.map(([k])=>asp[k]).filter(v=>v!=null);const hi=Math.max(...vals),lo=Math.min(...vals);
+ const award=d?.award?`<span class=awd>HolidayCheck Award ${d.award.year}</span>`:'';
+ const trv=HC_TRV.map(([k,l])=>{const t=d?.by_traveler?.[k];return `<div class=tv><span class=cn>${l}</span><b>${t?.rating!=null?t.rating.toFixed(1):'—'}</b><span class=tc>${t?.count?fmt(t.count):'0'}</span><span class=tp>${t?.recommend_pct!=null?t.recommend_pct+'%':'—'}</span></div>`}).join('');
+ return `<section class=hcb aria-label="HolidayCheck in detail"><div class=hch><h2 class=k>HolidayCheck in detail</h2>${award}</div>
+ <div class=rec>${rec!=null?`<b>${rec}%</b><span>recommend it · ${(h.rating).toFixed(1)} / 6 from ${fmt(h.count)} reviews</span><span class=rbar role=img aria-label="${rec}% recommend"><i style="width:${rec}%"></i></span>`:'<b class=unk>—</b><span>No HolidayCheck reviews yet</span><span class="rbar off"></span>'}</div>
+ <div class=cats>${HC_ASP.map(([k,l])=>{const v=asp[k];const f=v==null?'':v===hi?' hi':v===lo?' lo':'';return `<div class="cat${f}"><span class=cn>${l}</span><span class=cv>${v!=null?v.toFixed(1):'<span class=unk>—</span>'}${f===' hi'?'<small>best</small>':f===' lo'?'<small>lowest</small>':''}</span>${segs(v)}</div>`}).join('')}</div>
+ ${d?.by_traveler?`<div class=trv><div class="tv th"><span>Travelled as</span><span>Score</span><span>Reviews</span><span>Rec.</span></div>${trv}</div>`:''}
+ <p class=fn>HolidayCheck page${h?.scraped_at?`, read ${date(h.scraped_at.slice(0,10))}`:''}. Scale 1–6.</p></section>`;}
 const ord=n=>n+(n%100>=11&&n%100<=13?'th':['th','st','nd','rd'][n%10]||'th');
 const cap=s=>s&&s[0].toUpperCase()+s.slice(1);
 

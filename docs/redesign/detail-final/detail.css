@@ -59,3 +59,10 @@
 .cat{display:grid;grid-template-columns:1fr auto;row-gap:4px;font-size:11px;line-height:14px}.cat .cn{color:var(--ink2)}.cat .cv{font-weight:700}
 .sg6{grid-column:1/-1;display:grid;grid-auto-flow:column;gap:2px}.sg6 i{height:6px;border-radius:2px;background:#ffffff14;overflow:hidden}.sg6 u{display:block;height:100%;background:var(--t)}
 .hcb .fn{margin-top:10px}
+.awd{font-size:10px;letter-spacing:.5px;font-weight:700;color:var(--gold,#f2c94c);white-space:nowrap}
+.cat .cv small{margin-left:5px;font-size:9.5px;font-weight:600;color:var(--ink3);letter-spacing:.3px}
+.cat.hi .cv small{color:var(--t)}
+.trv{margin-top:12px;padding-top:10px;border-top:1px dashed #ffffff14;display:grid;row-gap:6px}
+.tv{display:grid;grid-template-columns:1fr 48px 64px 52px;align-items:baseline;font-size:11px;line-height:14px}
+.tv>*:not(:first-child){text-align:right}.tv .cn{color:var(--ink2)}.tv b{font-size:12px}.tv .tc,.tv .tp{color:var(--ink3);font-size:10.5px}
+.tv.th{font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--ink3)}
