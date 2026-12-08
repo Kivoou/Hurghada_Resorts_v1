@@ -22,6 +22,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Resorts come from the rule-based selection; ratings are keyed by OSM element (stable across rebuilds).
 const RESORTS_PATH = path.join(ROOT, 'src/data/resorts_master.json');
 const RATINGS_PATH = path.join(ROOT, 'workflows/ratings.json');
+// Researched alternative names (renames, spelling variants) used as extra Tripadvisor search queries: { "hrg-006": { names: [...], note } }
+const ALIASES_PATH = path.join(ROOT, 'workflows/ta_aliases.json');
 
 export const MAX_MATCH_METRES = 3000; // Tripadvisor: same name; TA's pin can sit far from the OSM centre of a big site
 export const TA_WEAK_MATCH_METRES = 300; // Tripadvisor: weak name evidence (shared distinctive word)
@@ -141,30 +143,62 @@ const terraRating = (loc) => {
  * full Location object, so this normally costs ONE call; if the accepted hit has no rating a
  * second call (Location Details) is made. Returns a result, `{ rejected }` (kept for review) or null.
  */
-export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
-  const headers = { 'X-API-Key': apiKey, accept: 'application/json' };
-  const params = new URLSearchParams({ query: resort.name, search_type: 'NAME', country_code: 'EG', category: 'HOTEL', size: '20', version: '1' });
-  const search = await getJson(fetchImpl, `${TERRA_BASE}/locations/search?${params}`, { headers });
-  const hits = (search.data ?? []).map((h) => h.location).filter(Boolean);
-  if (!hits.length) return null;
-
-  const scored = hits.map((loc) => {
-    const name = terraName(loc);
-    const lat = Number(loc.coordinates?.latitude);
-    const lng = Number(loc.coordinates?.longitude);
-    const distanceM = loc.coordinates && Number.isFinite(lat) && Number.isFinite(lng) ? haversineMetres(resort.geo, { lat, lng }) : NaN;
-    const strength = namesEquivalent(resort.name, name) ? 0 : sharesDistinctiveWord(resort.name, name) ? 1 : 2;
-    return { loc, name, distanceM, strength, ok: acceptTripadvisorMatch(resort, name, distanceM) };
-  });
-  // Tripadvisor often holds several listings for one hotel (old/duplicate/renamed pages). Prefer, in order:
-  // open over closed, a listing that HAS a rating, a stronger name match, then the most reviews, then the nearest.
+/**
+ * Tripadvisor often holds several listings for one hotel (old/duplicate/renamed pages). Prefer, in order:
+ * open over closed, a listing that HAS a rating, a stronger name match, then the most reviews, then the nearest.
+ */
+const pickBest = (scored) => {
   const reviews = (c) => terraRating(c.loc)?.count ?? 0;
-  const best = scored.filter((c) => c.ok).sort((a, b) =>
+  return scored.filter((c) => c.ok).sort((a, b) =>
     (a.loc.status?.value === 'CLOSED') - (b.loc.status?.value === 'CLOSED')
     || (!terraRating(a.loc)) - (!terraRating(b.loc))
     || a.strength - b.strength
     || reviews(b) - reviews(a)
     || a.distanceM - b.distanceM)[0];
+};
+
+export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
+  const headers = { 'X-API-Key': apiKey, accept: 'application/json' };
+  // Names this hotel is known by: its own, plus researched aliases (renamed hotels, spelling variants).
+  // A resort with aliases is searched by those instead of its own name (its own name already found nothing);
+  // the first query that yields an acceptable listing wins, each query costs one call.
+  const names = [resort.name, ...(resort.aliases ?? [])];
+  const queries = resort.aliases?.length ? resort.aliases : [resort.name];
+  let hits = [];
+  let scored = [];
+  let best;
+  if (resort.location_id) { // a Tripadvisor id found by research: read that listing directly (one details call), still distance-checked
+    const loc = await getJson(fetchImpl, `${TERRA_BASE}/locations/${resort.location_id}?version=1`, { headers });
+    const lat = Number(loc.coordinates?.latitude);
+    const lng = Number(loc.coordinates?.longitude);
+    const distanceM = Number.isFinite(lat) && Number.isFinite(lng) ? haversineMetres(resort.geo, { lat, lng }) : NaN;
+    const name = terraName(loc);
+    hits = [loc];
+    scored = [{ loc, name, distanceM, strength: 0, ok: Number.isFinite(distanceM) && distanceM <= MAX_MATCH_METRES }];
+    best = pickBest(scored);
+  }
+  for (const query of best ? [] : queries) {
+    const params = new URLSearchParams({ query, search_type: 'NAME', country_code: 'EG', category: 'HOTEL', size: '20', version: '1' });
+    const search = await getJson(fetchImpl, `${TERRA_BASE}/locations/search?${params}`, { headers });
+    const queryHits = (search.data ?? []).map((h) => h.location).filter(Boolean);
+    if (!queryHits.length) continue;
+    hits = queryHits;
+    scored = queryHits.map((loc) => {
+      const name = terraName(loc);
+      const lat = Number(loc.coordinates?.latitude);
+      const lng = Number(loc.coordinates?.longitude);
+      const distanceM = loc.coordinates && Number.isFinite(lat) && Number.isFinite(lng) ? haversineMetres(resort.geo, { lat, lng }) : NaN;
+      // Tripadvisor keeps former/alternative names in names[] (e.g. "lti pyramisa beach hotel" on the listing now called
+      // "V Grand Sahl Hasheesh"): match against all of them, not only the primary name.
+      const locNames = [...new Set([name, ...(loc.names ?? []).map((n) => n.value).filter(Boolean)])];
+      const strength = Math.min(...names.flatMap((n) => locNames.map((l) => (namesEquivalent(n, l) ? 0 : sharesDistinctiveWord(n, l) ? 1 : 2))));
+      const ok = names.some((n) => locNames.some((l) => acceptTripadvisorMatch({ name: n }, l, distanceM)));
+      return { loc, name, distanceM, strength, ok };
+    });
+    best = pickBest(scored);
+    if (best) break;
+  }
+  if (!hits.length) return null;
   if (!best) {
     const near = scored.filter((c) => c.strength < 2).sort((a, b) => (a.distanceM || 1e9) - (b.distanceM || 1e9))[0];
     return { rejected: near
@@ -225,7 +259,8 @@ const forcedFilter = (recheck) => (recheck === 'all' ? () => true : ((ids) => (r
 export function plannedTaCalls({ seed, existing = {}, limit, recheck = [] }) {
   const forced = forcedFilter(recheck);
   const asked = seed.slice(0, limit ?? seed.length).filter((r) => forced(r) || !(existing[r.id]?.ta || existing[r.id]?.ta_miss));
-  return { resorts: asked.length, calls: asked.length * 2 };
+  const calls = asked.reduce((n, r) => n + (r.aliases?.length || 1) + 1, 0); // every query + one details call
+  return { resorts: asked.length, calls };
 }
 
 /**
@@ -324,7 +359,8 @@ if (isCli) {
   const recheck = recheckRaw === 'all' ? 'all' : recheckRaw.split(/[,\s]+/).filter(Boolean);
   // trim: a secret pasted with a trailing newline/space is a common cause of "API key not valid"
   const keys = Object.fromEntries(Object.entries(PROVIDERS).map(([n, p]) => [n, process.env[p.env]?.trim()]));
-  const seed = JSON.parse(fs.readFileSync(RESORTS_PATH, 'utf8'));
+  const aliases = fs.existsSync(ALIASES_PATH) ? JSON.parse(fs.readFileSync(ALIASES_PATH, 'utf8')) : {};
+  const seed = JSON.parse(fs.readFileSync(RESORTS_PATH, 'utf8')).map((r) => (aliases[r.id]?.names?.length ? { ...r, aliases: aliases[r.id].names, location_id: aliases[r.id].location_id } : r));
   const existing = fs.existsSync(RATINGS_PATH) ? JSON.parse(fs.readFileSync(RATINGS_PATH, 'utf8')) : {};
 
   const active = Object.entries(PROVIDERS).filter(([n]) => (!only || only === n) && keys[n]).map(([n]) => n);

@@ -881,6 +881,141 @@
    "at": "2026-12-08T14:25:01.044Z",
    "endpoint": "/locations/search",
    "query": "Imperial Shams Abu Soma"
+  },
+  {
+   "at": "2026-12-08T14:26:58.546Z",
+   "endpoint": "/locations/search",
+   "query": "Club Paradisio El Gouna Red Sea"
+  },
+  {
+   "at": "2026-12-08T14:26:59.437Z",
+   "endpoint": "/locations/search",
+   "query": "Bellagio Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:26:59.814Z",
+   "endpoint": "/locations/search",
+   "query": "Nefertiti Bella Rose Aqua Park Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:00.180Z",
+   "endpoint": "/locations/search",
+   "query": "Zahabia Hotel & Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:00.534Z",
+   "endpoint": "/locations/search",
+   "query": "Le Pacha Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:00.907Z",
+   "endpoint": "/locations/search",
+   "query": "Old Vic Village"
+  },
+  {
+   "at": "2026-12-08T14:27:01.257Z",
+   "endpoint": "/locations/search",
+   "query": "Jasmine Village"
+  },
+  {
+   "at": "2026-12-08T14:27:01.367Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "17793953"
+  },
+  {
+   "at": "2026-12-08T14:27:01.719Z",
+   "endpoint": "/locations/search",
+   "query": "Golden 5 Paradise"
+  },
+  {
+   "at": "2026-12-08T14:27:02.098Z",
+   "endpoint": "/locations/search",
+   "query": "Mirage Bay Resort & AquaPark"
+  },
+  {
+   "at": "2026-12-08T14:27:02.456Z",
+   "endpoint": "/locations/search",
+   "query": "Pharaoh Azur Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:02.812Z",
+   "endpoint": "/locations/search",
+   "query": "SRNTY Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T14:27:03.176Z",
+   "endpoint": "/locations/search",
+   "query": "Old Palace Resort Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T14:27:03.551Z",
+   "endpoint": "/locations/search",
+   "query": "Pyramisa Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:03.896Z",
+   "endpoint": "/locations/search",
+   "query": "Grand Makadi - Couples and Families Only"
+  },
+  {
+   "at": "2026-12-08T14:27:04.242Z",
+   "endpoint": "/locations/search",
+   "query": "Makadi Family Star Hotel"
+  },
+  {
+   "at": "2026-12-08T14:27:04.593Z",
+   "endpoint": "/locations/search",
+   "query": "JAZ Soma Beach"
+  },
+  {
+   "at": "2026-12-08T14:27:04.936Z",
+   "endpoint": "/locations/search",
+   "query": "Seven Seas Jolie Bay"
+  },
+  {
+   "at": "2026-12-08T14:27:05.290Z",
+   "endpoint": "/locations/search",
+   "query": "Eagles Paradise Abu Soma Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:05.638Z",
+   "endpoint": "/locations/search",
+   "query": "Sea Breeze Beach Front Studios & Apartments"
+  },
+  {
+   "at": "2026-12-08T14:27:05.993Z",
+   "endpoint": "/locations/search",
+   "query": "Florenza Khamsin Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:06.347Z",
+   "endpoint": "/locations/search",
+   "query": "SUNRISE Holidays Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:06.701Z",
+   "endpoint": "/locations/search",
+   "query": "Azzurra Sahl Hasheesh Suites"
+  },
+  {
+   "at": "2026-12-08T14:27:07.065Z",
+   "endpoint": "/locations/search",
+   "query": "Sharm El Naga Resort"
+  },
+  {
+   "at": "2026-12-08T14:27:34.141Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "1439266"
+  },
+  {
+   "at": "2026-12-08T14:27:34.990Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "739270"
+  },
+  {
+   "at": "2026-12-08T14:27:35.338Z",
+   "endpoint": "/locations/search",
+   "query": "Sunwing Family Star Makadi"
   }
  ]
 }

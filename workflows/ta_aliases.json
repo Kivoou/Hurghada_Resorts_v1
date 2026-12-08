@@ -1,0 +1,182 @@
+{
+  "hrg-006": {
+    "names": [
+      "Club Paradisio El Gouna Red Sea"
+    ],
+    "note": "Renamed: was Labranda Club Paradisio El Gouna (earlier Club Med El Gouna)."
+  },
+  "hrg-012": {
+    "names": [
+      "Bellagio Beach Resort"
+    ],
+    "note": "Tripadvisor lists it without 'and Spa'; also sold as Panorama Bungalows / Hurghada Panorama."
+  },
+  "hrg-015": {
+    "names": [
+      "Nefertiti Bella Rose Aqua Park Beach Resort"
+    ],
+    "note": "UNCERTAIN: Tripadvisor 'Nefertiti Bella Rose Aqua Park Beach Resort' is 2.7 km from our map point; same brand name, so either our point or Tripadvisor's is off."
+  },
+  "hrg-022": {
+    "names": [
+      "Zahabia Hotel & Beach Resort"
+    ],
+    "note": "Spelling: Zahabia, not Zahbia."
+  },
+  "hrg-027": {
+    "names": [
+      "Le Pacha Resort"
+    ],
+    "note": "Spelling: Le Pacha, not La Pacha."
+  },
+  "hrg-029": {
+    "names": [
+      "Old Vic Village"
+    ],
+    "note": "No Tripadvisor or booking listing found under this name. 'Old Vic Beach' is a beach area on Old Sheraton Road; the hotel may be closed or trade under another name."
+  },
+  "hrg-045": {
+    "names": [
+      "Jasmine Village"
+    ],
+    "note": "Tripadvisor lists 'Jasmine Village Resort' (spelling Jasmine) but has no rating for it; one hotel database marks it closed."
+  },
+  "hrg-053": {
+    "names": [
+      "Golden 5 Paradise"
+    ],
+    "note": "UNCERTAIN: matched to 'Calimera Blend Paradise Resort' (ex Paradise Golden 5) 259 m away; 'Golden 5 City' may be a different Golden 5 property."
+  },
+  "hrg-054": {
+    "names": [
+      "Mirage Bay Resort & AquaPark"
+    ],
+    "note": "Tripadvisor spells it AquaPark (one word)."
+  },
+  "hrg-059": {
+    "names": [
+      "Pharaoh Azur Resort"
+    ],
+    "note": "Operator name is Pharaoh Azur Resort (Sonesta); 'Beach' is not part of it."
+  },
+  "hrg-065": {
+    "names": [
+      "SRNTY Sahl Hasheesh"
+    ],
+    "note": "Renamed: was Serenity Sky Arc, now SRNTY Sahl Hasheesh."
+  },
+  "hrg-066": {
+    "names": [
+      "Old Palace Resort Sahl Hasheesh"
+    ],
+    "location_id": "1439266",
+    "note": "Tripadvisor listing d1439266 'Old Palace Resort Sahl Hasheesh' found by web search; name search did not return it."
+  },
+  "hrg-067": {
+    "names": [
+      "Pyramisa Beach Resort"
+    ],
+    "location_id": "739270",
+    "note": "Renamed: Tripadvisor's listing is now 'V Grand Sahl Hasheesh'; its former names include 'lti pyramisa beach hotel' and its website is pyramisahotels.com."
+  },
+  "hrg-073": {
+    "names": [
+      "Grand Makadi - Couples and Families Only"
+    ],
+    "note": "Red Sea Hotels' Grand Makadi; Tripadvisor adds the audience tag."
+  },
+  "hrg-075": {
+    "names": [
+      "Sunwing Family Star Makadi"
+    ],
+    "note": "Tripadvisor's listing is 'Sunwing Family Star Makadi' with 'makadi family star hotel makadi bay' as alternative name."
+  },
+  "hrg-092": {
+    "names": [
+      "JAZ Soma Beach"
+    ],
+    "note": "Jaz Soma Beach (formerly Solymar Soma Beach)."
+  },
+  "hrg-097": {
+    "names": [
+      "Seven Seas Jolie Bay"
+    ],
+    "note": "Renamed: ex Aqua Mondo Abu Soma / Kairaba Aqua Mondo; the '(ex. ...)' suffix breaks the search."
+  },
+  "hrg-099": {
+    "names": [
+      "Eagles Paradise Abu Soma Resort"
+    ],
+    "note": "Tripadvisor name has 'Eagles'; also Balina Abu Soma Beach Resort."
+  },
+  "hrg-111": {
+    "names": [
+      "Sea Breeze Beach Front Studios & Apartments"
+    ],
+    "note": "No Tripadvisor hit even after correcting the typo (Apparments); an aparthotel that is probably not listed."
+  },
+  "hrg-115": {
+    "names": [
+      "Florenza Khamsin Resort"
+    ],
+    "note": "Booking sites list it as Florenza Khamsin Resort."
+  },
+  "hrg-119": {
+    "names": [
+      "SUNRISE Holidays Resort"
+    ],
+    "note": "OSM name contains a Cyrillic 'а' in Holidаys, which breaks every name search."
+  },
+  "hrg-134": {
+    "names": [
+      "Azzurra Sahl Hasheesh Suites"
+    ],
+    "note": "UNCERTAIN: 'Azzurra Sahl Hasheesh Suites' is 316 m away; the name only partly matches."
+  },
+  "hrg-141": {
+    "names": [
+      "Sharm El Naga Resort"
+    ],
+    "note": "Booking sites: Sharm El Naga Resort and Diving Center."
+  },
+  "hrg-008": {
+    "names": [],
+    "note": "Tripadvisor does list Selena Bay, but with coordinates in India (data error at Tripadvisor). Booking sites place the resort on the Hurghada coastal road, matching our map point, so the identity is likely right; needs a manual override decision."
+  },
+  "hrg-021": {
+    "names": [],
+    "note": "Duplicate in our list: same hotel as hrg-114 'Sunny Days Palma de Mirette Resort' (Tripadvisor 'Sunny Days Palma De Mirette Resort'). One of the two entries should be removed."
+  },
+  "hrg-039": {
+    "names": [],
+    "note": "Duplicate in our list: same hotel as hrg-131 'Gravity' (Tripadvisor 'Gravity Hotel & Aqua Park Hurghada'). One of the two entries should be removed."
+  },
+  "hrg-086": {
+    "names": [],
+    "note": "Renamed: now SRNTY Sea Reef (ex Serenity Alpha Beach, ex Serenity Makadi Beach), Tripadvisor 4.5 for that page, but Tripadvisor's coordinates for it are 33.6 km from ours (data error at Tripadvisor); needs a manual override decision."
+  },
+  "hrg-101": {
+    "names": [],
+    "note": "Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
+  },
+  "hrg-104": {
+    "names": [],
+    "note": "Tripadvisor lists 'Palma Resort' but with no rating yet (small property, few reviews elsewhere)."
+  },
+  "hrg-125": {
+    "names": [],
+    "note": "Not researched beyond the name search; a marine sports club, probably not a hotel on Tripadvisor."
+  },
+  "hrg-127": {
+    "names": [],
+    "note": "Not researched beyond the name search; a beach (El Samaka Beach), not a hotel."
+  },
+  "hrg-128": {
+    "names": [],
+    "note": "Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
+  },
+  "hrg-132": {
+    "names": [],
+    "note": "Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
+  }
+}

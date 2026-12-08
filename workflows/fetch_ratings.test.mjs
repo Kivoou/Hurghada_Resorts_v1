@@ -299,3 +299,21 @@ test('tripadvisor: duplicate listings of one hotel → the rated one with most r
   assert.deepEqual([r.rating, r.count, r.location_id], [3.9, 2563, '2']);
   assert.equal(sent.length, 1, 'no details call needed');
 });
+
+test('tripadvisor: aliases are searched instead of the OSM name, and an alias name can match', async () => {
+  const { fetchImpl, sent } = terraFake(searchOf(loc(7, 'Brand New Name Resort', 120)));
+  const r = await fetchTripadvisor({ ...RESORT, aliases: ['Brand New Name Resort'] }, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.rating, r.location_id], [4.5, '7']);
+  assert.equal(sent.length, 1);
+  assert.equal(new URL(sent[0].url).searchParams.get('query'), 'Brand New Name Resort');
+  const none = terraFake(searchOf(loc(7, 'Brand New Name Resort', 120)));
+  const r2 = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl: none.fetchImpl });
+  assert.ok(r2.rejected, 'without the alias the name does not match');
+});
+
+test('tripadvisor: a former name listed in names[] counts as a name match', async () => {
+  const hotel = loc(9, 'V Grand New Brand', 134, { names: [{ language: 'en', value: 'V Grand New Brand', primary: true }, { language: 'en', value: 'test resort beach hotel', primary: false }] });
+  const { fetchImpl } = terraFake(searchOf(hotel));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.location_id, r.matched_name], ['9', 'V Grand New Brand']);
+});
