@@ -1122,10 +1122,138 @@
     }
   },
   "hrg-008": {
-    "ta_miss": {
-      "at": "2026-12-08T13:57:23.490Z",
-      "reason": "rejected \"Selena Bay Resort & beach\" at 5077392 m",
-      "comment": "Tripadvisor has \"Selena Bay Resort & beach\", but its coordinates are 5077 km from the resort (almost certainly wrong), so it is not used. Research: Tripadvisor does list Selena Bay, but with coordinates in India (data error at Tripadvisor). Booking sites place the resort on the Hurghada coastal road, matching our map point, so the identity is likely right; needs a manual override decision."
+    "ta": {
+      "rating": 4.3,
+      "count": 49,
+      "matched_name": "Selena Bay Resort",
+      "distance_m": 69,
+      "location_id": "23354449",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d23354449-Reviews-Selena_Bay_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 23354449,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Selena Bay Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Selena Bay offers magnificent apartments and villas facing the magic blue of the Red Sea. Utmost comfort and luxury, this sea front resort has added a new mark of excellence to the Red Sea, bringing together ancient heritage and modern architectural designs, making it one of the most wanted homes in the Red Sea coast."
+          }
+        ],
+        "photos": {
+          "total_count": 95
+        },
+        "addresses": [
+          {
+            "street_address": "Coastal Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84517",
+            "language": "en",
+            "formatted": "Coastal Road, Hurghada 84517 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.317089,
+          "longitude": 33.711189
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3483448",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d23354449-Reviews-Selena_Bay_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d23354449-Reviews-Selena_Bay_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d23354449-Selena_Bay_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d23354449-Selena_Bay_Resort.html?m=70260"
+          },
+          "official": "https://selenabay.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 49,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 8,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 1,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 40,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 23,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 23,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 23,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 24,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 24,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 24,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            }
+          ]
+        },
+        "official_email": "info@selenabay.com"
+      },
+      "fetched_at": "2026-12-08T14:30:25.372Z"
     }
   },
   "hrg-009": {
@@ -3984,10 +4112,148 @@
     }
   },
   "hrg-029": {
-    "ta_miss": {
-      "at": "2026-12-08T14:27:01.007Z",
-      "reason": "no result nearby",
-      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: No Tripadvisor or booking listing found under this name. 'Old Vic Beach' is a beach area on Old Sheraton Road; the hotel may be closed or trade under another name."
+    "ta": {
+      "rating": 3.3,
+      "count": 56,
+      "matched_name": "Old Vic",
+      "distance_m": 96,
+      "location_id": "1856863",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d1856863-Reviews-Old_Vic-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 1856863,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Old Vic",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Finding an ideal apartment hotel in Hurghada does not have to be difficult. Welcome to Old Vic, a nice option for travelers like you.\nGuest rooms offer amenities such as air conditioning, a refrigerator, and a kitchenette.\nOld Vic features room service, to help make your stay more enjoyable. The property also boasts an on-site restaurant.\nGiven the close proximity to Mosque El Mina Masjid (2.4 mi), guests of Old Vic can easily experience one of Hurghada's most popular landmarks.\nHurghada has plenty of Italian restaurants. So when you’re here, be sure to check out popular spots like Granada Restaurant & pub, Waves Restaurant & lounge Bar, and Mr.Greek Bar & Restaurant, which are serving up some great dishes.\nOld Vic puts the best of Hurghada at your fingertips, making your stay both relaxing and enjoyable."
+          }
+        ],
+        "photos": {
+          "total_count": 85
+        },
+        "addresses": [
+          {
+            "street_address": "El Mohamdy Hweda2 Sq",
+            "street_address2": "Sheraton Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "language": "en",
+            "formatted": "El Mohamdy Hweda2 Sq Sheraton Road, Hurghada Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.194906,
+          "longitude": 33.840505
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3442235",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d1856863-Reviews-Old_Vic-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d1856863-Reviews-Old_Vic-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d1856863-Old_Vic-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d1856863-Old_Vic.html?m=70260"
+          },
+          "official": "oldvichurghada.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 3.3,
+            "count": 56,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 7,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 9,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 11,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 20,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 9,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_ROOM",
+              "rating": 2.5,
+              "count": 10,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 2.4,
+              "count": 11,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 2.7,
+              "count": 14,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 3.2,
+              "count": 16,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.3,
+              "count": 16,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.2,
+              "count": 25,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@oldvichurghada.com"
+      },
+      "fetched_at": "2026-12-08T14:30:38.603Z"
     }
   },
   "hrg-030": {
@@ -6202,9 +6468,9 @@
   },
   "hrg-045": {
     "ta_miss": {
-      "at": "2026-12-08T14:27:01.468Z",
-      "reason": "rejected \"Jasmine Village Resort\": no rating published",
-      "comment": "Tripadvisor has \"Jasmine Village Resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Jasmine Village Resort' (spelling Jasmine) but has no rating for it; one hotel database marks it closed."
+      "at": "2026-12-08T14:30:38.950Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Earlier name search returned 'Jasmine Village Resort' (Tripadvisor) with no rating; one hotel database marks it closed. Not found again with the longer name."
     }
   },
   "hrg-046": {
@@ -12219,10 +12485,151 @@
     }
   },
   "hrg-086": {
-    "ta_miss": {
-      "at": "2026-12-08T14:00:40.135Z",
-      "reason": "rejected \"Serenity Alpha Beach\" at 33592 m",
-      "comment": "Tripadvisor has \"Serenity Alpha Beach\", but it is 33592 m from our map point (limit 3000 m), so it is not used. Research: Renamed: now SRNTY Sea Reef (ex Serenity Alpha Beach, ex Serenity Makadi Beach), Tripadvisor 4.5 for that page, but Tripadvisor's coordinates for it are 33.6 km from ours (data error at Tripadvisor); needs a manual override decision."
+    "ta": {
+      "rating": 4.6,
+      "count": 6719,
+      "matched_name": "SRNTY Sea Reef",
+      "distance_m": 187,
+      "location_id": "940461",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d940461-Reviews-SRNTY_Sea_Reef-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 940461,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "serenity makadi heights bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "SRNTY Sea Reef",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "serenity makadi heights hotel makadi bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Serenity Makadi Beach is located on the west banks of the Red Sea, built in Moroccan style. Opened in January 2007, this spacious five Stars Resort spans a total of 400,000 sq. meters, surrounded by large gardens, it is located directly on the Red Sea situated on its own wide beach 320m, offering spectacular views over the turquoise water and an amazing experience of a luxury life style, combined with the warmth of true Egyptian hospitality. The rooms are divided into five wings 17 clusters of 2-3 floors. You can simply relax on the hotel's beach or one of the spectacular 5 swimming pools. The resort has every possible feature to make your stay enjoyable by offering a wide range of safari and diving trips."
+          }
+        ],
+        "photos": {
+          "total_count": 13124
+        },
+        "addresses": [
+          {
+            "street_address": "36 Km Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84651",
+            "language": "en",
+            "formatted": "36 Km Safaga Road, Makadi Bay 84651 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.971567,
+          "longitude": 33.918137
+        },
+        "phone_numbers": [],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d940461-Reviews-SRNTY_Sea_Reef-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d940461-Reviews-SRNTY_Sea_Reef-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d940461-SRNTY_Sea_Reef-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d940461-SRNTY_Sea_Reef.html?m=70260"
+          }
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 6719,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 145,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 144,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 278,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 919,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 5233,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.6,
+              "count": 1867,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.5,
+              "count": 1963,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.5,
+              "count": 2011,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.4,
+              "count": 2235,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.3,
+              "count": 2237,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 2867,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        }
+      },
+      "fetched_at": "2026-12-08T14:30:39.318Z"
     }
   },
   "hrg-087": {
@@ -14293,7 +14700,7 @@
   },
   "hrg-101": {
     "ta_miss": {
-      "at": "2026-12-08T14:24:44.746Z",
+      "at": "2026-12-08T14:30:39.666Z",
       "reason": "no result nearby",
       "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
     }
@@ -14604,9 +15011,9 @@
   },
   "hrg-104": {
     "ta_miss": {
-      "at": "2026-12-08T14:24:45.979Z",
-      "reason": "rejected \"Palma Resort\": no rating published",
-      "comment": "Tripadvisor has \"Palma Resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Palma Resort' but with no rating yet (small property, few reviews elsewhere)."
+      "at": "2026-12-08T14:30:40.122Z",
+      "reason": "rejected \"Palma VIsion Resort Hurghada\": no rating published",
+      "comment": "Tripadvisor has \"Palma VIsion Resort Hurghada\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Palma Vision Resort Hurghada' / 'Palma Resort' without a rating yet."
     }
   },
   "hrg-105": {
@@ -15478,9 +15885,9 @@
   },
   "hrg-111": {
     "ta_miss": {
-      "at": "2026-12-08T14:27:05.743Z",
-      "reason": "no result nearby",
-      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: No Tripadvisor hit even after correcting the typo (Apparments); an aparthotel that is probably not listed."
+      "at": "2026-12-08T14:30:40.476Z",
+      "reason": "rejected \"Xperience Sea Breeze Resort\" at 93794 m",
+      "comment": "Tripadvisor has \"Xperience Sea Breeze Resort\", but it is 93794 m from our map point (limit 3000 m), so it is not used. Research: Only 'Xperience Sea Breeze Resort' (94 km away, a different hotel) came back; an aparthotel probably not on Tripadvisor."
     }
   },
   "hrg-112": {
@@ -17559,15 +17966,146 @@
     }
   },
   "hrg-127": {
-    "ta_miss": {
-      "at": "2026-12-08T14:24:54.628Z",
-      "reason": "no result nearby",
-      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Not researched beyond the name search; a beach (El Samaka Beach), not a hotel."
+    "ta": {
+      "rating": 2.9,
+      "count": 22,
+      "matched_name": "El Samaka Comfort Hotel",
+      "distance_m": 96,
+      "location_id": "1021000",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d1021000-Reviews-El_Samaka_Comfort_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 1021000,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "El Samaka Comfort Hotel",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 56
+        },
+        "addresses": [
+          {
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.17092,
+          "longitude": 33.826225
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 2 24177970",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d1021000-Reviews-El_Samaka_Comfort_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d1021000-Reviews-El_Samaka_Comfort_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d1021000-El_Samaka_Comfort_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d1021000-El_Samaka_Comfort_Hotel.html?m=70260"
+          },
+          "official": "http://www.samakahotels.com/comfort.asp"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 2.9,
+            "count": 22,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 7,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 2,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 4,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 5,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 4,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 2.5,
+              "count": 8,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 2.7,
+              "count": 9,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4,
+              "count": 10,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 2.7,
+              "count": 12,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/2.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 2.9,
+              "count": 12,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.2,
+              "count": 14,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        }
+      },
+      "fetched_at": "2026-12-08T14:30:40.834Z"
     }
   },
   "hrg-128": {
     "ta_miss": {
-      "at": "2026-12-08T14:24:55.074Z",
+      "at": "2026-12-08T14:30:41.351Z",
       "reason": "rejected \"Avenue Alhambra princess resort\": no rating published",
       "comment": "Tripadvisor has \"Avenue Alhambra princess resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
     }
@@ -18029,7 +18567,7 @@
   },
   "hrg-132": {
     "ta_miss": {
-      "at": "2026-12-08T14:24:56.720Z",
+      "at": "2026-12-08T14:30:41.784Z",
       "reason": "rejected \"Cecelia Resort\": no rating published",
       "comment": "Tripadvisor has \"Cecelia Resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
     }

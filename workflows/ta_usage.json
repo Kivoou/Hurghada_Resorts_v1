@@ -1016,6 +1016,76 @@
    "at": "2026-12-08T14:27:35.338Z",
    "endpoint": "/locations/search",
    "query": "Sunwing Family Star Makadi"
+  },
+  {
+   "at": "2026-12-08T14:30:19.916Z",
+   "endpoint": "/locations/search",
+   "query": "Selena Bay beach resort"
+  },
+  {
+   "at": "2026-12-08T14:30:25.242Z",
+   "endpoint": "/locations/search",
+   "query": "Selena Bay Resort"
+  },
+  {
+   "at": "2026-12-08T14:30:38.467Z",
+   "endpoint": "/locations/search",
+   "query": "Old Vic"
+  },
+  {
+   "at": "2026-12-08T14:30:38.854Z",
+   "endpoint": "/locations/search",
+   "query": "Jasmine Village Hotel"
+  },
+  {
+   "at": "2026-12-08T14:30:39.201Z",
+   "endpoint": "/locations/search",
+   "query": "SRNTY Sea Reef"
+  },
+  {
+   "at": "2026-12-08T14:30:39.568Z",
+   "endpoint": "/locations/search",
+   "query": "Majra"
+  },
+  {
+   "at": "2026-12-08T14:30:39.917Z",
+   "endpoint": "/locations/search",
+   "query": "Palma Resort Hurghada"
+  },
+  {
+   "at": "2026-12-08T14:30:40.040Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "25403002"
+  },
+  {
+   "at": "2026-12-08T14:30:40.373Z",
+   "endpoint": "/locations/search",
+   "query": "Sea Breeze"
+  },
+  {
+   "at": "2026-12-08T14:30:40.728Z",
+   "endpoint": "/locations/search",
+   "query": "El Samaka"
+  },
+  {
+   "at": "2026-12-08T14:30:41.085Z",
+   "endpoint": "/locations/search",
+   "query": "Alhambra"
+  },
+  {
+   "at": "2026-12-08T14:30:41.185Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34458123"
+  },
+  {
+   "at": "2026-12-08T14:30:41.602Z",
+   "endpoint": "/locations/search",
+   "query": "Cecelia"
+  },
+  {
+   "at": "2026-12-08T14:30:41.717Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "24080476"
   }
  ]
 }

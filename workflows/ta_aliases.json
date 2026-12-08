@@ -31,15 +31,15 @@
   },
   "hrg-029": {
     "names": [
-      "Old Vic Village"
+      "Old Vic"
     ],
-    "note": "No Tripadvisor or booking listing found under this name. 'Old Vic Beach' is a beach area on Old Sheraton Road; the hotel may be closed or trade under another name."
+    "note": "Tripadvisor lists it as 'Old Vic' (96 m); the full name 'Old Vic Village Hotel' found nothing. Name only partly matches: please eyeball."
   },
   "hrg-045": {
     "names": [
-      "Jasmine Village"
+      "Jasmine Village Hotel"
     ],
-    "note": "Tripadvisor lists 'Jasmine Village Resort' (spelling Jasmine) but has no rating for it; one hotel database marks it closed."
+    "note": "Earlier name search returned 'Jasmine Village Resort' (Tripadvisor) with no rating; one hotel database marks it closed. Not found again with the longer name."
   },
   "hrg-053": {
     "names": [
@@ -111,9 +111,9 @@
   },
   "hrg-111": {
     "names": [
-      "Sea Breeze Beach Front Studios & Apartments"
+      "Sea Breeze"
     ],
-    "note": "No Tripadvisor hit even after correcting the typo (Apparments); an aparthotel that is probably not listed."
+    "note": "Only 'Xperience Sea Breeze Resort' (94 km away, a different hotel) came back; an aparthotel probably not on Tripadvisor."
   },
   "hrg-115": {
     "names": [
@@ -140,8 +140,10 @@
     "note": "Booking sites: Sharm El Naga Resort and Diving Center."
   },
   "hrg-008": {
-    "names": [],
-    "note": "Tripadvisor does list Selena Bay, but with coordinates in India (data error at Tripadvisor). Booking sites place the resort on the Hurghada coastal road, matching our map point, so the identity is likely right; needs a manual override decision."
+    "names": [
+      "Selena Bay Resort"
+    ],
+    "note": "Tripadvisor name search needs every query word: 'Selena Bay beach resort' only returned an unrated duplicate with coordinates in India; 'Selena Bay Resort' finds the real listing."
   },
   "hrg-021": {
     "names": [],
@@ -152,31 +154,43 @@
     "note": "Duplicate in our list: same hotel as hrg-131 'Gravity' (Tripadvisor 'Gravity Hotel & Aqua Park Hurghada'). One of the two entries should be removed."
   },
   "hrg-086": {
-    "names": [],
-    "note": "Renamed: now SRNTY Sea Reef (ex Serenity Alpha Beach, ex Serenity Makadi Beach), Tripadvisor 4.5 for that page, but Tripadvisor's coordinates for it are 33.6 km from ours (data error at Tripadvisor); needs a manual override decision."
+    "names": [
+      "SRNTY Sea Reef"
+    ],
+    "note": "Renamed: now SRNTY Sea Reef (ex Serenity Alpha Beach). The name search returned an old duplicate with coordinates 33.6 km off; the shorter query finds the real listing."
   },
   "hrg-101": {
-    "names": [],
+    "names": [
+      "Majra"
+    ],
     "note": "Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
   },
   "hrg-104": {
-    "names": [],
-    "note": "Tripadvisor lists 'Palma Resort' but with no rating yet (small property, few reviews elsewhere)."
+    "names": [
+      "Palma Resort Hurghada"
+    ],
+    "note": "Tripadvisor lists 'Palma Vision Resort Hurghada' / 'Palma Resort' without a rating yet."
   },
   "hrg-125": {
     "names": [],
     "note": "Not researched beyond the name search; a marine sports club, probably not a hotel on Tripadvisor."
   },
   "hrg-127": {
-    "names": [],
-    "note": "Not researched beyond the name search; a beach (El Samaka Beach), not a hotel."
+    "names": [
+      "El Samaka"
+    ],
+    "note": "UNCERTAIN: matched to 'El Samaka Comfort Hotel' (96 m); our entry is the beach 'El Samaka Beach', so it may be a different business."
   },
   "hrg-128": {
-    "names": [],
+    "names": [
+      "Alhambra"
+    ],
     "note": "Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
   },
   "hrg-132": {
-    "names": [],
+    "names": [
+      "Cecelia"
+    ],
     "note": "Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
   }
 }
