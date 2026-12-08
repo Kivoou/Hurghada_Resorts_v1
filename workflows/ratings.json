@@ -8070,5 +8070,3483 @@
       },
       "fetched_at": "2026-12-08T13:59:40.493Z"
     }
+  },
+  "hrg-071": {
+    "ta": {
+      "rating": 4.7,
+      "count": 3523,
+      "matched_name": "Gravity Hotel & Aquapark Sahl Hasheesh",
+      "distance_m": 201,
+      "location_id": "17511765",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g15516847-d17511765-Reviews-Gravity_Hotel_&_Aquapark_Sahl_Hasheesh-Sahl_Hasheesh_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 17511765,
+        "geo_id": 15516847,
+        "geo": "Sahl Hasheesh",
+        "names": [
+          {
+            "language": "en",
+            "value": "Gravity Hotel & Aquapark Sahl Hasheesh",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Gravity Sahl Hasheesh is a hotel located within the exclusive Sahl Hasheesh Bay, an extremely popular destination in Hurghada, 25 minutes’ drive from Hurghada International Airport. The great Egyptian hospitality combined with the hotel’s comfortable stylish design, and indulging public areas consisting of contemporary and modern design lobby, relaxing quiet zones, swimming pools, exclusive Spa, private sandy beach, restaurants and bars offering flavors from around the world, all create a unique experience and an unforgettable holiday."
+          }
+        ],
+        "photos": {
+          "total_count": 5663
+        },
+        "addresses": [
+          {
+            "street_address": "South Marina Drive",
+            "street_address2": "Zone 90",
+            "city": "Sahl Hasheesh",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84521",
+            "language": "en",
+            "formatted": "South Marina Drive Zone 90, Sahl Hasheesh 84521 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.018066,
+          "longitude": 33.890675
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 110 066 6652",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g15516847-d17511765-Reviews-Gravity_Hotel_&_Aquapark_Sahl_Hasheesh-Sahl_Hasheesh_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g15516847-d17511765-Reviews-Gravity_Hotel_&_Aquapark_Sahl_Hasheesh-Sahl_Hasheesh_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g15516847-d17511765-Gravity_Hotel_&_Aquapark_Sahl_Hasheesh-Sahl_Hasheesh_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g15516847-d17511765-Gravity_Hotel_&_Aquapark_Sahl_Hasheesh.html?m=70260"
+          },
+          "official": "https://hotelsgravity.com/contact/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.7,
+            "count": 3523,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 116,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 81,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 114,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 266,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2946,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.5,
+              "count": 594,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.4,
+              "count": 603,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 603,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.4,
+              "count": 853,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 865,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 944,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "Info@gravitysahlhasheesh.com"
+      },
+      "fetched_at": "2026-12-08T14:00:34.663Z"
+    }
+  },
+  "hrg-072": {
+    "ta": {
+      "rating": 5,
+      "count": 2,
+      "matched_name": "JAZ Elite Asteria",
+      "distance_m": 104,
+      "location_id": "34330924",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d34330924-Reviews-JAZ_Elite_Asteria-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 34330924,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "JAZ Elite Asteria",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 5
+        },
+        "addresses": [
+          {
+            "street_address": "Sahl Hasheesh, km 27 away from Hurghada International Airport",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": ".",
+            "language": "en",
+            "formatted": "Sahl Hasheesh, km 27 away from Hurghada International Airport, Hurghada . Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.015421,
+          "longitude": 33.894875
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 2 38541111",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d34330924-Reviews-JAZ_Elite_Asteria-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d34330924-Reviews-JAZ_Elite_Asteria-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d34330924-JAZ_Elite_Asteria-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d34330924-JAZ_Elite_Asteria.html?m=70260"
+          },
+          "official": "https://www.jazhotels.com/hoteldetail/78-egypt-sahl-hasheesh-jaz-elite-asteria?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-asteria"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 5,
+            "count": 2,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 2,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 5,
+              "count": 1,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 5,
+              "count": 1,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 5,
+              "count": 1,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 5,
+              "count": 1,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 5,
+              "count": 1,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 5,
+              "count": 1,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Value"
+            }
+          ]
+        },
+        "official_email": "info@jazhotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:35.008Z"
+    }
+  },
+  "hrg-073": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:35.380Z",
+      "reason": "rejected \"Grand Makadi - Couples and Families Only\" at 1892 m",
+      "comment": "Tripadvisor's closest match \"Grand Makadi - Couples and Families Only\" is 1892 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    }
+  },
+  "hrg-074": {
+    "ta": {
+      "rating": 4.2,
+      "count": 3671,
+      "matched_name": "The Makadi Palace Hotel",
+      "distance_m": 112,
+      "location_id": "607595",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d607595-Reviews-The_Makadi_Palace_Hotel-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 607595,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "makadi palace hotel makadi bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "makadi palace egypt",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "The Makadi Palace Hotel",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "makadi palace bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "The Makadi Palace Hotel is set in lush gardens famed for their beauty, and offers the perfect space to relax unwind and enjoy a well-earned break. Tranquil surroundings, attentive staff, an extensive choice of à la carte dining – both on-site and at the Makadi Mall – as well a stunning beach and a wide choice of sports facilities at the Makadi Sports Centre ensures guests will be reluctant to stray far from their holiday home away from home."
+          }
+        ],
+        "photos": {
+          "total_count": 4998
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1960540",
+            "language": "en",
+            "formatted": "Safaga Road, Makadi Bay 1960540 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.002294,
+          "longitude": 33.907912
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3950154",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d607595-Reviews-The_Makadi_Palace_Hotel-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d607595-Reviews-The_Makadi_Palace_Hotel-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d607595-The_Makadi_Palace_Hotel-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d607595-The_Makadi_Palace_Hotel.html?m=70260"
+          },
+          "official": "https://redseahotels.com/resorts/makadi-bay/the-makadi-palace/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.2,
+            "count": 3671,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 158,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 177,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 377,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 924,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2035,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 1277,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.1,
+              "count": 1487,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.3,
+              "count": 1542,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.3,
+              "count": 1552,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.3,
+              "count": 1563,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 2264,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "marketing@redseahotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:35.744Z"
+    }
+  },
+  "hrg-075": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:36.180Z",
+      "reason": "rejected no similar name among 1 results (first: \"Sunwing Family Star Makadi\")",
+      "comment": "Tripadvisor returned 1 hotel(s) but none with a similar name (first: \"Sunwing Family Star Makadi\"), so nothing is used."
+    }
+  },
+  "hrg-076": {
+    "ta": {
+      "rating": 4.6,
+      "count": 3344,
+      "matched_name": "Prima Life Hotel",
+      "distance_m": 135,
+      "location_id": "657800",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d657800-Reviews-Prima_Life_Hotel-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 657800,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "prima life makadi hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Prima Life Hotel",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "prima life makadi hotel makadi bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Leisure hotel offering all Inclusive service located at unique area at the Red Sea for all seasons. Multi nationalities and different cultures of the guests."
+          }
+        ],
+        "photos": {
+          "total_count": 4601
+        },
+        "addresses": [
+          {
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1960531",
+            "language": "en",
+            "formatted": "Makadi Bay 1960531 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.001324,
+          "longitude": 33.904148
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 127 995 3038",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d657800-Reviews-Prima_Life_Hotel-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d657800-Reviews-Prima_Life_Hotel-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d657800-Prima_Life_Hotel-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d657800-Prima_Life_Hotel.html?m=70260"
+          },
+          "official": "http://primalife-egypt.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 3344,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 81,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 72,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 143,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 456,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2592,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 589,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.3,
+              "count": 631,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.3,
+              "count": 658,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.3,
+              "count": 684,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 695,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.4,
+              "count": 1116,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@primalife-egypt.com"
+      },
+      "fetched_at": "2026-12-08T14:00:36.533Z"
+    }
+  },
+  "hrg-077": {
+    "ta": {
+      "rating": 4.3,
+      "count": 4571,
+      "matched_name": "Fort Arabesque Resort, Spa & Villas",
+      "distance_m": 99,
+      "location_id": "602621",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d602621-Reviews-Fort_Arabesque_Resort_Spa_&_Villas-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 602621,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "fort arabesque hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "fort arabesque makadi bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "hotel fort arabesque",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Fort Arabesque Resort, Spa & Villas",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Fort Arabesque Resort, Spa, & Villas promises tranquility and opulence with its 517 luxurious rooms, suites, private apartments and 65 villas. Four dining venues, five swimming pools, including a children's pool (three of which are heated), a state-of-the-art gym, world-class Thai-managed Spa and sports facilities as well as I-Dive, a five-star IDC PADI dive center, guarantee a fun and unforgettable hotel experience. Inspired by the Sardinian roots of its architects, Fort Arabesque Resort & Spa combines distinctive Italian and Arabic accents in its architecture, from its imposing medieval fort structure to its interior touches and décor, where the different shades of Egyptian cave stones from Aswan blend with the antique fine wood furnishings of oriental designs. We would like to introduce our new concept as well, which is unique in Egypt. Nestled within the Fort Arabesque resort, The Villas offer its guests luxurious accommodation, space and privacy in addition to a more personal and dedicated service. Each of the 65 Villas (40 units with 1 bedroom + 1 bathroom, 19 units with 1 bedroom + 1 bathroom with a sea view, 6 units with 2 bedrooms + 2 bathrooms) is tastefully decorated to reflect the mix of Arabic accents and Mediterranean influences of the Fort Arabesque Resort. All units have private garden and terrace with private access to a secluded swimming pool exclusive to The Villas. To ensure a fast and efficient service, the check-in is done through a private reception. The residents also have access to the Pavilion which is a private lounge where the villa guests can enjoy a semi-served upgraded breakfast in the morning. For lunch and dinner time the Pavilion functions as an A’la Carte Restaurant, giving the opportunity to enjoy a fine dining experience. The extra benefits of the Villa Guests include free Wi-Fi, free Gym usage and various discounts in the different outlets of the hotel. Guests at The Villas are free to use all the facilities and enjoy the same ‘all inclusive’ benefits at the resort with quick access to the main restaurant and the beach as well."
+          }
+        ],
+        "photos": {
+          "total_count": 9259
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road",
+            "street_address2": "Km 32",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84651",
+            "language": "en",
+            "formatted": "Safaga Road Km 32, Hurghada 84651 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.998819,
+          "longitude": 33.903069
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590200",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d602621-Reviews-Fort_Arabesque_Resort_Spa_&_Villas-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d602621-Reviews-Fort_Arabesque_Resort_Spa_&_Villas-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d602621-Fort_Arabesque_Resort_Spa_&_Villas-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d602621-Fort_Arabesque_Resort_Spa_&_Villas.html?m=70260"
+          },
+          "official": "http://www.fortarabesque.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 4571,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 116,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 162,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 398,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 1299,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2596,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 1751,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.3,
+              "count": 1907,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.4,
+              "count": 1986,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 2111,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.3,
+              "count": 2163,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.4,
+              "count": 2847,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@fortarabesque.com"
+      },
+      "fetched_at": "2026-12-08T14:00:36.875Z"
+    }
+  },
+  "hrg-078": {
+    "ta": {
+      "rating": 4.8,
+      "count": 360,
+      "matched_name": "Xanadu Club Makadi Bay",
+      "distance_m": 120,
+      "location_id": "33877721",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d33877721-Reviews-Xanadu_Club_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 33877721,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Xanadu Club Makadi Bay",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Located on the dazzling shores of Hurghada in the Makadi Bay area, Xanadu Club combines refined simplicity with an exclusive holiday concept. The resort offers 457 elegant and comfortable rooms, designed to deliver a thoughtfully curated experience within the “High Class All Inclusive” concept. Expansive gardens and spacious surroundings, privileged facilities for families with children, gourmet flavors from international cuisines, a lively atmosphere, and attentive service come together to create a memorable stay for families, couples, and guests seeking a dynamic getaway. The resort is located 35 km from Hurghada city center and 30 km from Hurghada International Airport."
+          }
+        ],
+        "photos": {
+          "total_count": 1191
+        },
+        "addresses": [
+          {
+            "street_address": "Xanadu Club Makadi Bay",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1960510",
+            "language": "en",
+            "formatted": "Xanadu Club Makadi Bay, Makadi Bay 1960510 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.992657,
+          "longitude": 33.895573
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590140",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d33877721-Reviews-Xanadu_Club_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d33877721-Reviews-Xanadu_Club_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d33877721-Xanadu_Club_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d33877721-Xanadu_Club_Makadi_Bay.html?m=70260"
+          },
+          "official": "https://www.facebook.com/XanaduHotels/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 360,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 7,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 4,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 6,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 9,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 334,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.8,
+              "count": 163,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.8,
+              "count": 163,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 164,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.8,
+              "count": 164,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.9,
+              "count": 164,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.9,
+              "count": 164,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@xanaduhotels.com.tr"
+      },
+      "fetched_at": "2026-12-08T14:00:37.245Z"
+    }
+  },
+  "hrg-079": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:37.662Z",
+      "reason": "rejected \"Iberotel Makadi Beach\": no rating published",
+      "comment": "Tripadvisor has \"Iberotel Makadi Beach\" but no rating for it yet, so there is nothing to use."
+    }
+  },
+  "hrg-080": {
+    "ta": {
+      "rating": 4.8,
+      "count": 6923,
+      "matched_name": "JAZ Makadi Saraya Resort",
+      "distance_m": 64,
+      "location_id": "302131",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d302131-Reviews-JAZ_Makadi_Saraya_Resort-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 302131,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "iberotel makadi saraya bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "iberotel makadi saraya hotel makadi bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "JAZ Makadi Saraya Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Welcome To JAZ Makadi Saraya Resort Vibrant & Exhilarating JAZ Makadi Saraya Resort is a vivid and eye-catching resort, situated in the heart of Madinat Makadi. Full of fun for every generation, our resort is a seamless blend of high-octane energy and low-tempo downtime. Whether you’re watching the sunset on the beach, sunbathing by the pool, or playing an energetic game of tennis, we can assure you that you will have a thoroughly good time when you stay with us. So relax, unwind and luxuriate in that happy holiday feeling."
+          }
+        ],
+        "photos": {
+          "total_count": 5995
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84651",
+            "language": "en",
+            "formatted": "Safaga Road, Makadi Bay 84651 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.987741,
+          "longitude": 33.89635
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590120",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d302131-Reviews-JAZ_Makadi_Saraya_Resort-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d302131-Reviews-JAZ_Makadi_Saraya_Resort-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d302131-JAZ_Makadi_Saraya_Resort-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d302131-JAZ_Makadi_Saraya_Resort.html?m=70260"
+          },
+          "official": "https://www.jazhotels.com/hoteldetail/20-egypt-hurghada-madinat-makadi-jaz-makadi-saraya-resort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 6923,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 59,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 68,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 209,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 856,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 5731,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.6,
+              "count": 2524,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.5,
+              "count": 2622,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 2629,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 2862,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 2895,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 3368,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation.makadisaraya@jazhotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:38.017Z"
+    }
+  },
+  "hrg-081": {
+    "ta": {
+      "rating": 4.7,
+      "count": 5612,
+      "matched_name": "JAZ Makadi Oasis Resort",
+      "distance_m": 170,
+      "location_id": "302126",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d302126-Reviews-JAZ_Makadi_Oasis_Resort-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 302126,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "iberotel makadi oasis & family hotel makadi bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "iberotel makadi oasis and family resort",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "iberotel makadi oasis family resort",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "JAZ Makadi Oasis Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Tranquil and Luxurious Cocooned within the larger Madinat Makadi district, JAZ Makadi Oasis Resort is a sprawling property, with an array of facilities and activities for its guests. This is the largest hotel in Makadi, and has a vast acreage, which is beautifully landscaped. The property opens out onto a pristine stretch of sandy beach and the warm waters of the Red Sea. The water entices our guests at the JAZ Makadi Oasis Resort, with activities such as diving, water sports and three incredible swimming pools on the property. A highly experienced team, an extensive Kids Club for children, exceptional cuisine, and luxurious accommodations are just some of the elements that come together to create the perfect holiday retreat."
+          }
+        ],
+        "photos": {
+          "total_count": 4774
+        },
+        "addresses": [
+          {
+            "street_address": "Madinat Makadi - Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Madinat Makadi - Safaga Road, Makadi Bay 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.986658,
+          "longitude": 33.897308
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590050",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d302126-Reviews-JAZ_Makadi_Oasis_Resort-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d302126-Reviews-JAZ_Makadi_Oasis_Resort-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d302126-JAZ_Makadi_Oasis_Resort-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d302126-JAZ_Makadi_Oasis_Resort.html?m=70260"
+          },
+          "official": "https://www.jazhotels.com/hoteldetail/18-egypt-hurghada-madinat-makadi-jaz-makadi-oasis-resort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.7,
+            "count": 5612,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 36,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 39,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 158,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 952,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 4427,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 3339,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 3405,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 3445,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 3555,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 3603,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 3852,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation.makadioasis@jazhotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:38.369Z"
+    }
+  },
+  "hrg-082": {
+    "ta": {
+      "rating": 4.6,
+      "count": 3282,
+      "matched_name": "Cleopatra Luxury resort Makadi Bay",
+      "distance_m": 53,
+      "location_id": "1591790",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d1591790-Reviews-Cleopatra_Luxury_resort_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 1591790,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Cleopatra Luxury resort Makadi Bay",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "aldiana makadi bay hotel makadi bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "The Cleopatra Makadi Bay Resort is situated at the Red Sea close to Hurghada city and located directly at a water front private beach. The resort was previously managed and operated by the Aldiana Group and is now re-opening with a new concept for luxury seekers under the flag of the Cleopatra Luxury Resort.The resort is situated at the Red Sea and amounts a total area of 300.000 m². The complex offers 530 rooms divided into two to three floors buildings which are fitted in a lush garden area. The spacious pool area and the wide spread complexes offer sufficient place to retreat. Central points make it easy to get in touch with other travelers. A vast array of services and facilities is on offer, including a state-of-the-art SPA with certified professionals who offer a selected range of pampering treatments and therapies for the utmost relaxation.Guests of the Cleopatra Makadi Bay will savor the fine taste of international cuisines and the unique hospitality in all our bars and restaurants. In addition to this do the resort feature a number of shops, a supermarket, a bazaar and a pharmacy that meet the different needs of our guests.We promise an exceptional holiday in Egypt in an extraordinary ambiance for all kinds of travel purposes such as leisure or business.With Cleopatra Makadi Bay’s selected All Inclusive standards you can dine in two different restaurants and enjoy chilled drinks in various bars while lounging at the private beach. Each evening offers entertainment for big and small. 5 pools, one of them heated during winter season, provide a fantastic refreshingly experience under the sun. Our on-site diving center gives you the possibility to explore and discover the unique underwater world of the Red Sea, starting at our popular house reef.Privacy and tranquility prevail in this exclusively luxurious resort at the Red Sea. Visit us and experience the clear skies, azure sea and the magnificent beauty of the dramatic mountain ranges in the background. Sheer amazing landscaped grounds and refreshing pools under the all-year-long shining sun make you’re your most precious time in the year memorable."
+          }
+        ],
+        "photos": {
+          "total_count": 6279
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84515",
+            "language": "en",
+            "formatted": "Safaga Road, Makadi Bay 84515 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.986263,
+          "longitude": 33.903275
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590100",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d1591790-Reviews-Cleopatra_Luxury_resort_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d1591790-Reviews-Cleopatra_Luxury_resort_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d1591790-Cleopatra_Luxury_resort_Makadi_Bay-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d1591790-Cleopatra_Luxury_resort_Makadi_Bay.html?m=70260"
+          },
+          "official": "https://www.facebook.com/CleopatraLuxuryResortMakadi/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 3282,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 69,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 61,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 173,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 551,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2428,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 908,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 914,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 920,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 1166,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 1186,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 1612,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@cleopatraluxurymakadi.com"
+      },
+      "fetched_at": "2026-12-08T14:00:38.717Z"
+    }
+  },
+  "hrg-083": {
+    "ta": {
+      "rating": 4.4,
+      "count": 7036,
+      "matched_name": "Stella Beach Resort & Spa",
+      "distance_m": 64,
+      "location_id": "1460445",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d1460445-Reviews-Stella_Beach_Resort_&_Spa-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 1460445,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Stella Beach Resort & Spa",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "stella makadi hotel makadi bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Stella Beach Resort & Spa is a luxurious beachfront resort located in the heart of Makadi Bay on Egypt’s beautiful Red Sea Riviera. Surrounded by crystal clear waters, white sandy beaches, and colorful coral reefs, the resort offers the perfect combination of relaxation, comfort, and entertainment. Makadi Bay is known for its peaceful atmosphere and excellent snorkeling and scuba diving opportunities, making it an ideal destination all year round. The resort is only 25 km south of Hurghada International Airport, with easy access to Hurghada city and nearby attractions such as Giftun Island Marine National Park. Guests can enjoy spacious rooms and suites with garden, pool, or sea views, modern amenities, multiple swimming pools, a private beach, spa and health club, restaurants, bars, shopping area, and daily entertainment, all combined with dedicated service and a relaxing atmosphere."
+          }
+        ],
+        "photos": {
+          "total_count": 9933
+        },
+        "addresses": [
+          {
+            "street_address": "32 Hurghada - Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84945",
+            "language": "en",
+            "formatted": "32 Hurghada - Safaga Road, Makadi Bay 84945 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.984316,
+          "longitude": 33.907799
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 2 25874948",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d1460445-Reviews-Stella_Beach_Resort_&_Spa-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d1460445-Reviews-Stella_Beach_Resort_&_Spa-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d1460445-Stella_Beach_Resort_&_Spa-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d1460445-Stella_Beach_Resort_&_Spa.html?m=70260"
+          },
+          "official": "http://www.orienthg.com/en/stella-beach-resort-spa"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.4,
+            "count": 7036,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 253,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 242,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 571,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 1498,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 4472,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 2563,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.4,
+              "count": 2649,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.4,
+              "count": 2758,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.1,
+              "count": 2894,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.3,
+              "count": 2961,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 3595,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservations@stellamakadi.com"
+      },
+      "fetched_at": "2026-12-08T14:00:39.073Z"
+    }
+  },
+  "hrg-084": {
+    "ta": {
+      "rating": 4.6,
+      "count": 4257,
+      "matched_name": "JAZ Palmariva Beach",
+      "distance_m": 122,
+      "location_id": "651120",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d651120-Reviews-JAZ_Palmariva_Beach-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 651120,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "club azur hotel makadi bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "resort all inclusive azur",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "JAZ Palmariva Beach",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "JAZ Palmariva Beach is situated in a prime location in Makadi Bay, one of the most sought after areas of Hurghada. Guests here can enjoy a breathtaking beach and relish the natural beauty of this Red Sea coastal resort. The hotel is comprised of 339 rooms overlooking the hotel's swimming pools, gardens or private beach. Complimentary Wi-Fi is available in the majority of public areas. All rooms have balconies or terraces facing the pool or garden. The resort only offers All Inclusive. A wide selection of activities are available at the JAZ Palmariva Beach, ranging from water sports, deep-sea diving, non-motorized water sports, a fresh water swimming pool, children’s pool and exclusive activities such as horseback riding and quad bike tours."
+          }
+        ],
+        "photos": {
+          "total_count": 3969
+        },
+        "addresses": [
+          {
+            "street_address": "34KM, Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "language": "en",
+            "formatted": "34KM, Safaga Road, Makadi Bay Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.982229,
+          "longitude": 33.912529
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 100 965 6595",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d651120-Reviews-JAZ_Palmariva_Beach-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d651120-Reviews-JAZ_Palmariva_Beach-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d651120-JAZ_Palmariva_Beach-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d651120-JAZ_Palmariva_Beach.html?m=70260"
+          }
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 4257,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 91,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 93,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 218,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 670,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 3185,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.3,
+              "count": 782,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.2,
+              "count": 817,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.4,
+              "count": 834,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 1288,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.4,
+              "count": 1292,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 1495,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "roomsdivision.palmarivabay@jazhotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:39.421Z"
+    }
+  },
+  "hrg-085": {
+    "ta": {
+      "rating": 4.7,
+      "count": 845,
+      "matched_name": "Albatros Makadi Resort",
+      "distance_m": 102,
+      "location_id": "32869659",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d32869659-Reviews-Albatros_Makadi_Resort-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 32869659,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Albatros Makadi Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Albatros Makadi Resort – A 5-Star All-Inclusive Experience in Hurghada Located just 2.5 km from Serenity Makadi Beach, Albatros Makadi Resort offers an exceptional 24-hour all-inclusive stay in the heart of Makadi Bay. The resort features an outdoor swimming pool, a private beach, lush gardens, and a wide range of amenities including a fitness center, shared lounge, and a terrace. Guests can also enjoy free private parking, airport transfers, a kids' club, and complimentary WiFi throughout the property. The elegantly designed rooms are equipped with air conditioning, a seating area, flat-screen satellite TV, a private bathroom, and a balcony, with some offering breathtaking sea views. A variety of breakfast options, are available, while the on-site restaurant serves Oriental, Asian, and Italian cuisine with vegetarian, dairy-free, and halal options. Guests can enjoy activities such as table tennis, darts, mini-golf, and snorkeling or"
+          }
+        ],
+        "photos": {
+          "total_count": 2134
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road",
+            "street_address2": "Makadi Bay",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84341",
+            "language": "en",
+            "formatted": "Safaga Road Makadi Bay, Makadi Bay 84341 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.97905,
+          "longitude": 33.913734
+        },
+        "phone_numbers": [
+          {
+            "value": "(+202) 15787",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d32869659-Reviews-Albatros_Makadi_Resort-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d32869659-Reviews-Albatros_Makadi_Resort-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d32869659-Albatros_Makadi_Resort-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d32869659-Albatros_Makadi_Resort.html?m=70260"
+          },
+          "official": "https://www.pickalbatros.com/makadi-resort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.7,
+            "count": 845,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 17,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 9,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 31,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 72,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 716,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 349,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 351,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.6,
+              "count": 352,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.7,
+              "count": 352,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 353,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.8,
+              "count": 353,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            }
+          ]
+        },
+        "official_email": "albatrosmakadi_res@pickalbatros.com"
+      },
+      "fetched_at": "2026-12-08T14:00:39.773Z"
+    }
+  },
+  "hrg-086": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:40.135Z",
+      "reason": "rejected \"Serenity Alpha Beach\" at 33592 m",
+      "comment": "Tripadvisor has \"Serenity Alpha Beach\", but it is 33592 m from our map point (limit 3000 m), so it is not used."
+    }
+  },
+  "hrg-087": {
+    "ta": {
+      "rating": 4.5,
+      "count": 41,
+      "matched_name": "Serenity Alma Heights",
+      "distance_m": 43,
+      "location_id": "34601763",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d34601763-Reviews-Serenity_Alma_Heights-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 34601763,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Serenity Alma Heights",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 110
+        },
+        "addresses": [
+          {
+            "street_address": "36 KM, Safaga road",
+            "street_address2": "Makadi Bay",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "99999",
+            "language": "en",
+            "formatted": "36 KM, Safaga road Makadi Bay, Hurghada 99999 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.970139,
+          "longitude": 33.913605
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590967",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d34601763-Reviews-Serenity_Alma_Heights-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d34601763-Reviews-Serenity_Alma_Heights-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d34601763-Serenity_Alma_Heights-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d34601763-Serenity_Alma_Heights.html?m=70260"
+          }
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.5,
+            "count": 41,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 4,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 3,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 1,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 33,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 16,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.4,
+              "count": 17,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.4,
+              "count": 17,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.4,
+              "count": 17,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 17,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.5,
+              "count": 17,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            }
+          ]
+        }
+      },
+      "fetched_at": "2026-12-08T14:00:40.478Z"
+    }
+  },
+  "hrg-088": {
+    "ta": {
+      "rating": 4.6,
+      "count": 920,
+      "matched_name": "Siva Golden Bay Makadi",
+      "distance_m": 146,
+      "location_id": "26602200",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d26602200-Reviews-Siva_Golden_Bay_Makadi-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 26602200,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Siva Golden Bay Makadi",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Siva Golden Bay Makadi is a premier 4-star resort on the Red Sea. Ideal for all guests looking for a hotel that leaves nothing to be desired in terms of accommodation, cuisine and service. In this hotel you will experience a dream holiday in a relaxed atmosphere. Featuring elegant architecture, Siva Golden Bay Makadi is located in the Makadi area on Sharm El Arab Bay, 32 km south of Hurghada and 35 km from Hurghada International Airport. Siva Golden Bay with its unique panoramic location occupies the highest hill in the Makadi area. The hotel has a very wide beach that is approximately 1,800 metres long, with interesting curves that create many isolated beach areas which ensure a private atmosphere for whoever is looking for privacy whilst relaxing or having fun in the sun. The hotel occupies one of the most striking and charming spots all over the Red Sea. Sharm El Arab Bay is a protected marine area, where you can enjoy the pureness and cleanliness of its sunny, sandy beaches and the sea with its rich corals full of amazing marine life. The bay is surrounded by a high mountain that offers a spectacular view. The bay is surrounded by a high mountain that offers a spectacular view. Sharm El Arb contains the largest hotel house reef which is considered one of the most desirable and beautiful dive areas in Makadi Bay. Rooms/Accommodation - Deluxe double room with garden/sea view, king-size or twin beds, individually controlled air conditioning, direct dial telephone, satellite TV, minibar (extra charge), bathroom/toilet (hairdryer), safe (free of charge), some rooms have a connecting door. There are also bungalows - bungalow is approx. 48m². All bungalow rooms also have sea views. Restaurants and Bars - All Inclusive includes breakfast, lunch and dinner buffets in the main restaurant as well as menus in the 3 à la carte restaurants (some at an additional cost, reservation required). During the day there are snacks at 2 snack bars (12:30-15:30). The all-inclusive soft drinks menu is available 24 hours a day and includes water, soft drinks, juices, filter coffee and tea. Local alcoholic drinks, served by the glass (local spirits and cocktails only available in bars)."
+          }
+        ],
+        "photos": {
+          "total_count": 2370
+        },
+        "addresses": [
+          {
+            "street_address": "Hurghada - Safaga Rd",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1960301",
+            "language": "en",
+            "formatted": "Hurghada - Safaga Rd, Makadi Bay 1960301 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.968178,
+          "longitude": 33.919407
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590812",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d26602200-Reviews-Siva_Golden_Bay_Makadi-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d26602200-Reviews-Siva_Golden_Bay_Makadi-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d26602200-Siva_Golden_Bay_Makadi-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d26602200-Siva_Golden_Bay_Makadi.html?m=70260"
+          },
+          "official": "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 920,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 31,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 25,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 41,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 108,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 715,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 423,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.5,
+              "count": 424,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.1,
+              "count": 425,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 492,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.6,
+              "count": 492,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 494,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            }
+          ]
+        },
+        "official_email": "fo.sivagoldenbay@redseahotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:40.823Z"
+    }
+  },
+  "hrg-089": {
+    "ta": {
+      "rating": 4.2,
+      "count": 97,
+      "matched_name": "Aldiana Club Naga Bay",
+      "distance_m": 91,
+      "location_id": "32907212",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297553-d32907212-Reviews-Aldiana_Club_Naga_Bay-Safaga_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 32907212,
+        "geo_id": 297553,
+        "geo": "Safaga",
+        "names": [
+          {
+            "language": "en",
+            "value": "Aldiana Club Naga Bay",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Experience the best of Red Sea holidays at Aldiana Club Naga Bay. With direct access to the vibrant house reef from the beach, an exciting Aqua Park, and the beloved Flosse Club for kids, there’s something for everyone. Choose from a variety of comfortable room categories designed to suit families, couples, and solo travelers. Enjoy diverse dining outlets, daily activities, and unforgettable moments under the Egyptian sun."
+          }
+        ],
+        "photos": {
+          "total_count": 250
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga-Hurghada Rd",
+            "street_address2": "Soma Bay",
+            "city": "Safaga",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84711",
+            "language": "en",
+            "formatted": "Safaga-Hurghada Rd Soma Bay, Safaga 84711 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.896642,
+          "longitude": 33.960111
+        },
+        "phone_numbers": [
+          {
+            "value": "+49 234 97481609",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297553-d32907212-Reviews-Aldiana_Club_Naga_Bay-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297553-d32907212-Reviews-Aldiana_Club_Naga_Bay-Safaga_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297553-d32907212-Aldiana_Club_Naga_Bay-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297553-d32907212-Aldiana_Club_Naga_Bay.html?m=70260"
+          },
+          "official": "https://www.aldiana.com/de-de/naga-bay"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.2,
+            "count": 97,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 5,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 7,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 11,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 15,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 59,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.2,
+              "count": 55,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 55,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 56,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 56,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 56,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 56,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            }
+          ]
+        },
+        "official_email": "info.nagabay@aldiana.com"
+      },
+      "fetched_at": "2026-12-08T14:00:41.168Z"
+    }
+  },
+  "hrg-090": {
+    "ta": {
+      "rating": 4.6,
+      "count": 685,
+      "matched_name": "Robinson Soma Bay",
+      "distance_m": 71,
+      "location_id": "807261",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g488095-d807261-Reviews-Robinson_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 807261,
+        "geo_id": 488095,
+        "geo": "Soma Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Robinson Soma Bay",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "robinson club soma bay hotel soma bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 858
+        },
+        "addresses": [
+          {
+            "street_address": "Km 48, Safaga Road",
+            "city": "Soma Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84711",
+            "language": "en",
+            "formatted": "Km 48, Safaga Road, Soma Bay 84711 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.848066,
+          "longitude": 33.990387
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 102 928 3566",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g488095-d807261-Reviews-Robinson_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g488095-d807261-Reviews-Robinson_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g488095-d807261-Robinson_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g488095-d807261-Robinson_Soma_Bay.html?m=70260"
+          },
+          "official": "https://www.robinson.com/de/de/cluburlaub/aegypten/soma-bay/detailseite/?utm_campaign=googlemybusiness&utm_medium=organic&utm_source=google"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 685,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 7,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 14,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 36,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 106,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 522,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 229,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.2,
+              "count": 233,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 235,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 250,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 253,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 387,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "somabay@robinson.com"
+      },
+      "fetched_at": "2026-12-08T14:00:41.519Z"
+    }
+  },
+  "hrg-091": {
+    "ta": {
+      "rating": 4.8,
+      "count": 7251,
+      "matched_name": "Palm Royale Resort - Soma Bay",
+      "distance_m": 220,
+      "location_id": "543461",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d543461-Reviews-Palm_Royale_Resort__Soma_Bay-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 543461,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "palm royale soma bay hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "intercontinental hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "intercontinental abu soma hotel",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Palm Royale Resort - Soma Bay",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Directly located at the 1.2 km long private sand beach in Egypt is the Palm Royale. Here you can relax and enjoy the perfect holiday with your family and friends. The two bays offer a perfect atmosphere for privacy and enjoying the weather. The Palm Royale is just 45 km away from the airport of Hurghada and 50 km to the city center of Hurghada. Moreover, the city Safaga is just 12 km away from the Palm Royale. You have got the possibility to use the free WIFI from the hotel. Furthermore, the Palm Royale offers a kids club, Babysitting, a playground for children, a gym and four tennis courts. The meals are served in form of a buffet with fresh cuisine in the Palm Royale. Furthermore, several a la carte restaurants offer a huge variety of fresh meals (A limited number of visits according to the length of the stay. ) Many sport activities are offered during your holidays. You have the possibility to play beach volleyball, water ball, use the gym and many other water sports activities. Furthermore, the Palm Royale has got a spa area to relax and enjoy the senses."
+          }
+        ],
+        "photos": {
+          "total_count": 11067
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Hurghada Highway",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1945560",
+            "language": "en",
+            "formatted": "Safaga Hurghada Highway, Hurghada 1945560 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.838747,
+          "longitude": 33.948727
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 122 326 0700",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d543461-Reviews-Palm_Royale_Resort__Soma_Bay-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d543461-Reviews-Palm_Royale_Resort__Soma_Bay-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d543461-Palm_Royale_Resort__Soma_Bay-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d543461-Palm_Royale_Resort__Soma_Bay.html?m=70260"
+          },
+          "official": "https://www.palmroyaleresort.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 7251,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 55,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 64,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 237,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 926,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 5969,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.6,
+              "count": 2499,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 2521,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 2527,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.6,
+              "count": 2881,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 2902,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 3940,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "palmroyale@palmroyaleresort.com"
+      },
+      "fetched_at": "2026-12-08T14:00:41.871Z"
+    }
+  },
+  "hrg-092": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:42.205Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-093": {
+    "ta": {
+      "rating": 4.4,
+      "count": 4496,
+      "matched_name": "Sentido Caribbean World Soma Bay",
+      "distance_m": 92,
+      "location_id": "941424",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g488095-d941424-Reviews-Sentido_Caribbean_World_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 941424,
+        "geo_id": 488095,
+        "geo": "Soma Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "caribbean world soma bay hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "caribbean world soma bay hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Sentido Caribbean World Soma Bay",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Immerse yourself in a realm of tranquility as you embrace the gentle sunshine and sparkling waves of Egypt's Red Sea. At Caribbean World Soma Bay, an all-inclusive resort, an array of world-class amenities and contemporary accommodations await you - all along the flawless image of a 140,000 square meter beachfront property. Discover a spectrum of vibrant colors as you explore the treasures of the Red Sea, and create priceless memories set against the glittery sun and crystal clear ocean, just steps away from your room. Welcome to our world, welcome to Caribbean World Resorts Soma Bay! For covid-19 PCR test it can be made at the hotel for extra charge through the hotel clinic and results will be received after 48 hours."
+          }
+        ],
+        "photos": {
+          "total_count": 6898
+        },
+        "addresses": [
+          {
+            "street_address": "Km 49, Hurghada Safaga Road",
+            "city": "Soma Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84711",
+            "language": "en",
+            "formatted": "Km 49, Hurghada Safaga Road, Soma Bay 84711 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.832258,
+          "longitude": 33.94128
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 122 000 1123",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g488095-d941424-Reviews-Sentido_Caribbean_World_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g488095-d941424-Reviews-Sentido_Caribbean_World_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g488095-d941424-Sentido_Caribbean_World_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g488095-d941424-Sentido_Caribbean_World_Soma_Bay.html?m=70260"
+          },
+          "official": "http://www.caribbeanworldresorts.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.4,
+            "count": 4496,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 186,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 208,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 360,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 834,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2908,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 1298,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.4,
+              "count": 1377,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.4,
+              "count": 1422,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.2,
+              "count": 1726,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 1756,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 2267,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@cwrsoma.com"
+      },
+      "fetched_at": "2026-12-08T14:00:42.555Z"
+    }
+  },
+  "hrg-094": {
+    "ta": {
+      "rating": 4.3,
+      "count": 4223,
+      "matched_name": "Mövenpick Waterpark Resort & Spa Soma Bay",
+      "distance_m": 166,
+      "location_id": "4409221",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g488095-d4409221-Reviews-Movenpick_Waterpark_Resort_&_Spa_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 4409221,
+        "geo_id": 488095,
+        "geo": "Soma Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Mövenpick Waterpark Resort & Spa Soma Bay",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 4549
+        },
+        "addresses": [
+          {
+            "street_address": "Km 49 Hurghada Safaga Hw",
+            "street_address2": "Soma Bay",
+            "city": "Soma Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "language": "en",
+            "formatted": "Km 49 Hurghada Safaga Hw Soma Bay, Soma Bay Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.827408,
+          "longitude": 33.938251
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3260850",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g488095-d4409221-Reviews-Movenpick_Waterpark_Resort_&_Spa_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g488095-d4409221-Reviews-Movenpick_Waterpark_Resort_&_Spa_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g488095-d4409221-Movenpick_Waterpark_Resort_&_Spa_Soma_Bay-Soma_Bay_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g488095-d4409221-Movenpick_Waterpark_Resort_&_Spa_Soma_Bay.html?m=70260"
+          },
+          "official": "https://movenpick.accor.com/en/africa/egypt/soma-bay/resort-soma-bay.html"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 4223,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 257,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 185,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 300,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 649,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2832,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 1105,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.2,
+              "count": 1107,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.3,
+              "count": 1131,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 1452,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.1,
+              "count": 1467,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 1738,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "hb4m8-re1@movenpick.com"
+      },
+      "fetched_at": "2026-12-08T14:00:42.901Z"
+    }
+  },
+  "hrg-095": {
+    "ta": {
+      "rating": 4.1,
+      "count": 3693,
+      "matched_name": "Amwaj Beach Club Abu Soma",
+      "distance_m": 206,
+      "location_id": "1861701",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d1861701-Reviews-Amwaj_Beach_Club_Abu_Soma-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 1861701,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "amwaj blue beach resort and spa",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Amwaj Beach Club Abu Soma",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "amwaj blue beach hotel soma bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 5600
+        },
+        "addresses": [
+          {
+            "street_address": "Hurghada - Safaga Rd",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1945502",
+            "language": "en",
+            "formatted": "Hurghada - Safaga Rd, Hurghada 1945502 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.813431,
+          "longitude": 33.94775
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3260913",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d1861701-Reviews-Amwaj_Beach_Club_Abu_Soma-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d1861701-Reviews-Amwaj_Beach_Club_Abu_Soma-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d1861701-Amwaj_Beach_Club_Abu_Soma-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d1861701-Amwaj_Beach_Club_Abu_Soma.html?m=70260"
+          },
+          "official": "https://amwajbeachclub.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.1,
+            "count": 3693,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 240,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 257,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 428,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 792,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1976,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.3,
+              "count": 1188,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.1,
+              "count": 1223,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.1,
+              "count": 1245,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 3.9,
+              "count": 1508,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.1,
+              "count": 1528,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.1,
+              "count": 1945,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "fom@amwajbeachclub.com"
+      },
+      "fetched_at": "2026-12-08T14:00:43.256Z"
+    }
+  },
+  "hrg-096": {
+    "ta": {
+      "rating": 4.3,
+      "count": 1170,
+      "matched_name": "Shams Safaga Resort",
+      "distance_m": 117,
+      "location_id": "464237",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297553-d464237-Reviews-Shams_Safaga_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 464237,
+        "geo_id": 297553,
+        "geo": "Safaga",
+        "names": [
+          {
+            "language": "en",
+            "value": "Shams Safaga Resort",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "shams hotel safaga",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "shams safaga hotel safaga",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Shams Safaga is the first hotel of the 6 series of Shams Hotels and Resorts. Located in Abu Soma, Egypt.Imperial Shams Abu Soma Resort is located approximately 50 km south of Hurghada and adjacent to Safaga. We are delighted to invite you to experience the warmth of the sun and the warmth of our hospitality. The resort oﬀers fine service, pristine beaches, and a wide selection of activities and amenities all for a great value. Excellent destination for all water activities including diving, windsurfing, kite surfing or snorkeling will be for all professionals, amateurs or beginners an unforgettable challenge and experience, but also the natural sand beach and the swimming pools invite all others for relaxing as well. An animation team and its sports program provide fun & entertainment for everyone The ideal resort for family vacations with daily kids Club with games, animation show mini disco and other fun games. Adults and kids facilities include tennis court, squash courts, arcade arena and a super fun aqua park for all ages."
+          }
+        ],
+        "photos": {
+          "total_count": 1750
+        },
+        "addresses": [
+          {
+            "street_address": "Km 8 Safaga Hurghdada Rd",
+            "city": "Safaga",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "language": "en",
+            "formatted": "Km 8 Safaga Hurghdada Rd, Safaga Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.801449,
+          "longitude": 33.942783
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 120 787 1666",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297553-d464237-Reviews-Shams_Safaga_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297553-d464237-Reviews-Shams_Safaga_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297553-d464237-Shams_Safaga_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297553-d464237-Shams_Safaga_Resort.html?m=70260"
+          },
+          "official": "https://www.facebook.com/shamssafaga"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 1170,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 70,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 47,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 90,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 193,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 770,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.3,
+              "count": 364,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.2,
+              "count": 376,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4,
+              "count": 382,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 447,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.4,
+              "count": 448,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.2,
+              "count": 541,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation@shamshotels.com"
+      },
+      "fetched_at": "2026-12-08T14:00:43.613Z"
+    }
+  },
+  "hrg-097": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:43.958Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-098": {
+    "ta": {
+      "rating": 4.7,
+      "count": 2217,
+      "matched_name": "Amarina Abu Soma Resort & Aquapark",
+      "distance_m": 103,
+      "location_id": "16880788",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297553-d16880788-Reviews-Amarina_Abu_Soma_Resort_&_Aquapark-Safaga_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 16880788,
+        "geo_id": 297553,
+        "geo": "Safaga",
+        "names": [
+          {
+            "language": "en",
+            "value": "Amarina Abu Soma Resort & Aquapark",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "The resort offers a total of 392 comfortable modern rooms distributed across various three- to five-floor buildings. It offers a modern reception hall with a 24-hour reception, guest service desk, lobby bar (serving non-alcoholic drinks & ) , WIFI (free of charge with limited speed), one buffet and two a la carte restaurants, three pool-bars and a beach-bar. Other services include a modern Spa & Wellness centre, Beauty Saloon, ATM, various shops & boutiques, photo service, pharmacy, medical care (24/7), Diving centre,(orca diving centre) Aqua centre and laundry service (against charge). Our guests have access to 5 partial heated swimming pools (during the winter season) plus a children's pool with integrated mini aqua park , an aqua park with a total of 7 water slides and sunbathing areas at the 3 pools. Sunbeds, umbrellas and beach towels are included."
+          }
+        ],
+        "photos": {
+          "total_count": 5162
+        },
+        "addresses": [
+          {
+            "street_address": "Km 8 Safaga Soma Bay Road",
+            "city": "Safaga",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84711",
+            "language": "en",
+            "formatted": "Km 8 Safaga Soma Bay Road, Safaga 84711 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.798107,
+          "longitude": 33.940716
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 100 447 8369",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297553-d16880788-Reviews-Amarina_Abu_Soma_Resort_&_Aquapark-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297553-d16880788-Reviews-Amarina_Abu_Soma_Resort_&_Aquapark-Safaga_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297553-d16880788-Amarina_Abu_Soma_Resort_&_Aquapark-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297553-d16880788-Amarina_Abu_Soma_Resort_&_Aquapark.html?m=70260"
+          },
+          "official": "https://www.facebook.com/amarinaresort/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.7,
+            "count": 2217,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 41,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 30,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 85,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 198,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1863,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 490,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 491,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 492,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 682,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.7,
+              "count": 694,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 799,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation.abusoma@amarinahotelsegypt.com"
+      },
+      "fetched_at": "2026-12-08T14:00:44.319Z"
+    }
+  },
+  "hrg-099": {
+    "ta_miss": {
+      "at": "2026-12-08T14:00:44.664Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-100": {
+    "ta": {
+      "rating": 3.6,
+      "count": 396,
+      "matched_name": "Lotus Bay Resort",
+      "distance_m": 69,
+      "location_id": "463461",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297553-d463461-Reviews-Lotus_Bay_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 463461,
+        "geo_id": 297553,
+        "geo": "Safaga",
+        "names": [
+          {
+            "language": "en",
+            "value": "lotus bay hotel safaga",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "safaga lotus bay hotel",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "lotus bay safaga hotel safaga",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Lotus Bay Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 1066
+        },
+        "addresses": [
+          {
+            "street_address": "Villages Road",
+            "city": "Safaga",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "11432",
+            "language": "en",
+            "formatted": "Villages Road, Safaga 11432 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.792673,
+          "longitude": 33.934738
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65326003",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297553-d463461-Reviews-Lotus_Bay_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297553-d463461-Reviews-Lotus_Bay_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297553-d463461-Lotus_Bay_Resort-Safaga_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297553-d463461-Lotus_Bay_Resort.html?m=70260"
+          },
+          "official": "http://lotusbay.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 3.6,
+            "count": 396,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 33,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 53,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 73,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 126,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 111,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 3.8,
+              "count": 136,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 3.4,
+              "count": 144,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 3.7,
+              "count": 144,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 3.9,
+              "count": 145,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 3.8,
+              "count": 152,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.8,
+              "count": 248,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@lotusbay.com"
+      },
+      "fetched_at": "2026-12-08T14:00:45.019Z"
+    }
   }
 }

@@ -451,6 +451,161 @@
    "at": "2026-12-08T13:59:40.388Z",
    "endpoint": "/locations/search",
    "query": "Tropitel Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T14:00:34.191Z",
+   "endpoint": "/locations/search",
+   "query": "Gravity Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T14:00:34.914Z",
+   "endpoint": "/locations/search",
+   "query": "JAZ Elite Asteria"
+  },
+  {
+   "at": "2026-12-08T14:00:35.260Z",
+   "endpoint": "/locations/search",
+   "query": "The Grand Makadi"
+  },
+  {
+   "at": "2026-12-08T14:00:35.632Z",
+   "endpoint": "/locations/search",
+   "query": "The Makadi Palace"
+  },
+  {
+   "at": "2026-12-08T14:00:35.995Z",
+   "endpoint": "/locations/search",
+   "query": "Makadi Palace Family Star"
+  },
+  {
+   "at": "2026-12-08T14:00:36.430Z",
+   "endpoint": "/locations/search",
+   "query": "Prima Life Makadi Resort"
+  },
+  {
+   "at": "2026-12-08T14:00:36.783Z",
+   "endpoint": "/locations/search",
+   "query": "Fort Arabesque"
+  },
+  {
+   "at": "2026-12-08T14:00:37.126Z",
+   "endpoint": "/locations/search",
+   "query": "Xanadu Club Makadi Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:37.495Z",
+   "endpoint": "/locations/search",
+   "query": "Iberotel Makadi Beach"
+  },
+  {
+   "at": "2026-12-08T14:00:37.597Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34334079"
+  },
+  {
+   "at": "2026-12-08T14:00:37.913Z",
+   "endpoint": "/locations/search",
+   "query": "Jaz Makadi Saraya Resort"
+  },
+  {
+   "at": "2026-12-08T14:00:38.268Z",
+   "endpoint": "/locations/search",
+   "query": "Jaz Makadi Oasis"
+  },
+  {
+   "at": "2026-12-08T14:00:38.619Z",
+   "endpoint": "/locations/search",
+   "query": "Cleopatra Luxury Resort Makadi Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:38.968Z",
+   "endpoint": "/locations/search",
+   "query": "Stella Beach Resort & Spa"
+  },
+  {
+   "at": "2026-12-08T14:00:39.325Z",
+   "endpoint": "/locations/search",
+   "query": "JAZ Palmariva Beach"
+  },
+  {
+   "at": "2026-12-08T14:00:39.672Z",
+   "endpoint": "/locations/search",
+   "query": "Albatros Makadi Resort"
+  },
+  {
+   "at": "2026-12-08T14:00:40.025Z",
+   "endpoint": "/locations/search",
+   "query": "Serenity Alpha Beach"
+  },
+  {
+   "at": "2026-12-08T14:00:40.386Z",
+   "endpoint": "/locations/search",
+   "query": "Serenity Alma Heights"
+  },
+  {
+   "at": "2026-12-08T14:00:40.730Z",
+   "endpoint": "/locations/search",
+   "query": "Siva Golden Bay Makadi"
+  },
+  {
+   "at": "2026-12-08T14:00:41.074Z",
+   "endpoint": "/locations/search",
+   "query": "Aldiana Club Naga Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:41.418Z",
+   "endpoint": "/locations/search",
+   "query": "Robinson Club Soma Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:41.770Z",
+   "endpoint": "/locations/search",
+   "query": "Palm Royale Resort Soma Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:42.122Z",
+   "endpoint": "/locations/search",
+   "query": "Jaz Soma Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:42.455Z",
+   "endpoint": "/locations/search",
+   "query": "Caribbean World Resort"
+  },
+  {
+   "at": "2026-12-08T14:00:42.806Z",
+   "endpoint": "/locations/search",
+   "query": "Mövenpick Waterpark Resort & Spa Soma Bay"
+  },
+  {
+   "at": "2026-12-08T14:00:43.152Z",
+   "endpoint": "/locations/search",
+   "query": "Amwaj Beach Club Abu Soma"
+  },
+  {
+   "at": "2026-12-08T14:00:43.506Z",
+   "endpoint": "/locations/search",
+   "query": "Shams Safaga Resort"
+  },
+  {
+   "at": "2026-12-08T14:00:43.864Z",
+   "endpoint": "/locations/search",
+   "query": "Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort"
+  },
+  {
+   "at": "2026-12-08T14:00:44.210Z",
+   "endpoint": "/locations/search",
+   "query": "Amarina Abu Soma Resort & Aquapark"
+  },
+  {
+   "at": "2026-12-08T14:00:44.569Z",
+   "endpoint": "/locations/search",
+   "query": "Eagle Paradise Abu Soma"
+  },
+  {
+   "at": "2026-12-08T14:00:44.916Z",
+   "endpoint": "/locations/search",
+   "query": "Lotus Bay Hotel"
   }
  ]
 }
