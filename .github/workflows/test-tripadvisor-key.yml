@@ -53,8 +53,10 @@ jobs:
         run: |
           if git ls-remote --exit-code --heads origin ta-ledger >/dev/null 2>&1; then
             git fetch origin ta-ledger
-            git show origin/ta-ledger:workflows/ta_usage.json > workflows/ta_usage.json
-            echo "ledger loaded from branch ta-ledger"
+            git show origin/ta-ledger:workflows/ta_usage.json > "$RUNNER_TEMP/ta_usage.branch.json"
+            # MERGE, never overwrite: main's copy holds local/Claude Code runs, ta-ledger holds Actions runs.
+            node workflows/lib/ta_budget.mjs --merge "$RUNNER_TEMP/ta_usage.branch.json"
+            echo "ledger = union of main and branch ta-ledger"
           else
             echo "no ta-ledger branch yet: starting from the committed ledger"
           fi

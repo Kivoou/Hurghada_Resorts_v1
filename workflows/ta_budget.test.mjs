@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { createBudget, meteredFetch, BudgetExceeded, TA_WEEKLY_LIMIT, WINDOW_MS } from './lib/ta_budget.mjs';
+import { createBudget, meteredFetch, BudgetExceeded, TA_WEEKLY_LIMIT, WINDOW_MS, mergeLedgers, mergeLedgerFiles } from './lib/ta_budget.mjs';
 import { fetchAll, plannedTaCalls } from './fetch_ratings.mjs';
 import { probe, redact, fieldInventory } from './probe_tripadvisor.mjs';
 
@@ -178,4 +178,33 @@ test('probe: response headers are recorded; fieldInventory lists every path with
   assert.equal(inv['traveler_ratings.overall.rating'], 'number');
   assert.equal(inv['names'], 'array(1)');
   assert.equal(inv['names[].primary'], 'boolean');
+});
+
+// ---- ledger merge (two copies: main and branch ta-ledger) ----
+test('mergeLedgers keeps every call from both copies, once, in time order', () => {
+  const a = { calls: [{ at: '2026-12-07T10:00:00.000Z', endpoint: '/locations/search', query: 'A' }, { at: '2026-12-07T11:00:00.000Z', endpoint: '/locations/search', query: 'B' }] };
+  const b = { calls: [{ at: '2026-12-07T11:00:00.000Z', endpoint: '/locations/search', query: 'B' }, { at: '2026-12-07T09:00:00.000Z', endpoint: '/locations/{id}', location_id: '7' }] };
+  const m = mergeLedgers(a, b);
+  assert.equal(m.calls.length, 3);
+  assert.deepEqual(m.calls.map((c) => c.at), ['2026-12-07T09:00:00.000Z', '2026-12-07T10:00:00.000Z', '2026-12-07T11:00:00.000Z']);
+  assert.equal(m.limit, TA_WEEKLY_LIMIT);
+});
+
+test('mergeLedgers never loosens the budget and fails closed on a malformed copy', () => {
+  const big = { calls: Array.from({ length: 50 }, (_, i) => ({ at: new Date(Date.UTC(2026, 11, 7, 0, i)).toISOString(), query: `q${i}` })) };
+  assert.equal(mergeLedgers(big, { calls: [] }).calls.length, 50);
+  assert.equal(mergeLedgers(big, null).calls.length, 50);
+  assert.throws(() => mergeLedgers(big, { calls: [{ at: 'not a date' }] }), BudgetExceeded);
+  assert.throws(() => mergeLedgers({ nope: 1 }), BudgetExceeded);
+});
+
+test('mergeLedgerFiles: budget after merge counts calls from both files', () => {
+  const now = Date.parse('2026-12-08T12:00:00.000Z');
+  const fileA = tmpLedger();
+  const fileB = tmpLedger();
+  const call = (h, q) => ({ at: new Date(now - h * 3600e3).toISOString(), endpoint: '/locations/search', query: q });
+  fs.writeFileSync(fileA, JSON.stringify({ calls: [call(1, 'a'), call(2, 'b')] }));
+  fs.writeFileSync(fileB, JSON.stringify({ calls: [call(2, 'b'), call(3, 'c'), call(4, 'd')] }));
+  assert.equal(mergeLedgerFiles(fileA, fileB), 4);
+  assert.equal(createBudget({ file: fileA, now: () => now }).used(), 4);
 });

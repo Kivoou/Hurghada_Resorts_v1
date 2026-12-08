@@ -12,7 +12,12 @@
  * uncommitted ledger from another machine/CI run). The usage page of the Tripadvisor developer
  * account is the authoritative counter; commit ta_usage.json after every run.
  *
- *   node workflows/lib/ta_budget.mjs        → print usage
+ *   node workflows/lib/ta_budget.mjs                 → print usage
+ *   node workflows/lib/ta_budget.mjs --merge <file>  → fold another copy of the ledger into this one
+ *
+ * Two copies exist by design: the one committed on main (local / Claude Code runs) and the one on
+ * branch `ta-ledger` (GitHub Actions runs). Overwriting one with the other loses calls and lets a run
+ * believe more budget is left than really is. Always MERGE (union of calls): a call is never forgotten.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -85,11 +90,49 @@ export function meteredFetch(budget, fetchImpl = fetch) {
   };
 }
 
+/** Identity of one recorded call: time plus what was asked. */
+const callKey = (c) => JSON.stringify([c.at, c.endpoint ?? null, c.location_id ?? null, c.query ?? null]);
+
+/**
+ * Union of two ledgers' calls, sorted by time, duplicates removed. Never drops a call, so merging can
+ * only make the budget stricter, never looser. Throws on a malformed ledger (fail closed).
+ */
+export function mergeLedgers(...ledgers) {
+  const seen = new Map();
+  for (const ledger of ledgers) {
+    if (ledger == null) continue;
+    if (!Array.isArray(ledger.calls) || ledger.calls.some((c) => !Number.isFinite(Date.parse(c?.at)))) {
+      throw new BudgetExceeded('ledger to merge is malformed: refusing to continue');
+    }
+    for (const c of ledger.calls) seen.set(callKey(c), c);
+  }
+  const calls = [...seen.values()].sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+  return { limit: TA_WEEKLY_LIMIT, window_days: 7, calls };
+}
+
+/** Merge the ledger at `otherFile` into `file` (atomic write). Returns the merged call count. */
+export function mergeLedgerFiles(file, otherFile) {
+  const load = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
+  let a, b;
+  try { a = load(file); b = load(otherFile); } catch { throw new BudgetExceeded('a ledger is unreadable: refusing to merge'); }
+  const merged = mergeLedgers(a, b);
+  const tmp = `${file}.tmp`;
+  fs.writeFileSync(tmp, `${JSON.stringify(merged, null, 1)}\n`);
+  fs.renameSync(tmp, file);
+  return merged.calls.length;
+}
+
 /** One-line status for logs. */
 export const describeBudget = (budget) => `${budget.used()}/${budget.limit} used in the last 7 days, ${budget.remaining()} left`;
 
 const isCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isCli) {
+  const i = process.argv.indexOf('--merge');
+  if (i > 0) {
+    const other = process.argv[i + 1];
+    if (!other) { console.error('usage: node workflows/lib/ta_budget.mjs --merge <other-ledger.json>'); process.exit(2); }
+    console.log(`ledgers merged: ${mergeLedgerFiles(LEDGER_PATH, path.resolve(other))} calls recorded in total`);
+  }
   const b = createBudget();
   console.log(`Tripadvisor API calls: ${describeBudget(b)}${b.freesUpAt() ? ` · oldest call leaves the window at ${b.freesUpAt()}` : ''}`);
 }
