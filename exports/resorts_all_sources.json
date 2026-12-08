@@ -18,7 +18,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 1740,
     "matched_name": "Casa Cook El Gouna",
@@ -158,7 +158,8 @@
      },
      "official_email": "info.elgouna@casacook.com"
     },
-    "fetched_at": "2026-12-08T13:56:26.827Z"
+    "fetched_at": "2026-12-08T13:56:26.827Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -304,7 +305,8 @@
     "place_id": "ChIJEZ5i5L5nUhQRvOcZNGdFo-w",
     "website": "https://www.elgouna.com/hotels/casa-cook/?utm_source=Google_My_Business&utm_medium=GMB&utm_campaign=Google_My_Business",
     "maps_url": "https://maps.google.com/?cid=17051548923712890812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:14.313Z"
+    "fetched_at": "2026-12-08T14:38:14.313Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -318,7 +320,7 @@
    },
    "website": "https://www.hilton.com/en/hotels/hrgegdi-doubletree-mangroovy-el-gouna-resort/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 974,
     "matched_name": "Doubletree By Hilton Mangroovy El Gouna Resort",
@@ -453,7 +455,8 @@
      },
      "official_email": "HRGEG_GM @Hilton.com"
     },
-    "fetched_at": "2026-12-08T13:57:21.223Z"
+    "fetched_at": "2026-12-08T13:57:21.223Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -589,7 +592,8 @@
     "place_id": "ChIJkwGLHvBmUhQR_c-OM5z54yM",
     "website": "https://www.hilton.com/en/hotels/hrgegdi-doubletree-mangroovy-el-gouna-resort/?SEO_id=GMB-EMEA-DI-HRGEGDI",
     "maps_url": "https://maps.google.com/?cid=2586185060316008445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:20.197Z"
+    "fetched_at": "2026-12-08T14:38:20.197Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -603,7 +607,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 5731,
     "matched_name": "Three Corners Ocean View Hotel",
@@ -758,7 +762,8 @@
      },
      "official_email": "res-oceanview@threecorners.com"
     },
-    "fetched_at": "2026-12-08T13:57:21.582Z"
+    "fetched_at": "2026-12-08T13:57:21.582Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -912,7 +917,8 @@
     "place_id": "ChIJSSBz5V9kUhQRAcRmLhb9iDw",
     "website": "https://threecorners.com/red-sea/ocean-view-prestige-adults-only/",
     "maps_url": "https://maps.google.com/?cid=4362014510817920001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:20.716Z"
+    "fetched_at": "2026-12-08T14:38:20.716Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -926,7 +932,7 @@
    },
    "website": "https://www.marriott.com/hrgsi",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 6446,
     "matched_name": "Sheraton Miramar Resort El Gouna",
@@ -1123,7 +1129,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T13:57:21.937Z"
+    "fetched_at": "2026-12-08T13:57:21.937Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -1296,7 +1303,8 @@
     "place_id": "ChIJD79fVplmUhQRaXjwddYFbo4",
     "website": "https://www.marriott.com/en-us/hotels/hrgsi-sheraton-miramar-resort-el-gouna/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
     "maps_url": "https://maps.google.com/?cid=10263147019483773033&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:22.111Z"
+    "fetched_at": "2026-12-08T14:38:22.111Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -1310,7 +1318,7 @@
    },
    "website": "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 6360,
     "matched_name": "Mövenpick El Gouna",
@@ -1465,7 +1473,8 @@
      },
      "official_email": "resort.elgouna.reservation@movenpick.com"
     },
-    "fetched_at": "2026-12-08T13:57:22.293Z"
+    "fetched_at": "2026-12-08T13:57:22.293Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -1621,7 +1630,8 @@
     "place_id": "ChIJTZa_NLWHUhQRE8xYo47Hj4M",
     "website": "https://movenpick.accor.com/en/africa/egypt/el-gouna/resort-el-gouna.html?merchantid=seo-maps-EG-B4L7&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&utm_content=El-Gouna",
     "maps_url": "https://maps.google.com/?cid=9480015156077972499&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:22.726Z"
+    "fetched_at": "2026-12-08T14:38:22.726Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -1635,7 +1645,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 4061,
     "matched_name": "Club Paradisio El Gouna Red Sea",
@@ -1791,7 +1801,8 @@
      },
      "official_email": "info@elgouna.com"
     },
-    "fetched_at": "2026-12-08T14:26:59.186Z"
+    "fetched_at": "2026-12-08T14:26:59.186Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -1965,7 +1976,8 @@
     "place_id": "ChIJu0rhLb9lUhQRn7d91EJcLGI",
     "website": "https://www.elgouna.com/hotels/club-paradisio-el-gouna?utm_source=Google_My_Business&utm_medium=GMB&utm_campaign=Google_My_Business",
     "maps_url": "https://maps.google.com/?cid=7074130556794812319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:23.201Z"
+    "fetched_at": "2026-12-08T14:38:23.201Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -1979,7 +1991,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 7467,
     "matched_name": "Three Corners Sunny Beach Resort",
@@ -2128,7 +2140,8 @@
      },
      "official_email": "res-sunnybeach@threecorners.com"
     },
-    "fetched_at": "2026-12-08T13:57:23.139Z"
+    "fetched_at": "2026-12-08T13:57:23.139Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -2299,7 +2312,8 @@
     "place_id": "ChIJZ5UbyGNjUhQRfpV2KCI8f18",
     "website": "https://threecorners.com/red-sea/sunny-beach-resort/",
     "maps_url": "https://maps.google.com/?cid=6881284873050822014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:23.725Z"
+    "fetched_at": "2026-12-08T14:38:23.725Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -2313,7 +2327,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 49,
     "matched_name": "Selena Bay Resort",
@@ -2443,7 +2457,8 @@
      },
      "official_email": "info@selenabay.com"
     },
-    "fetched_at": "2026-12-08T14:30:25.372Z"
+    "fetched_at": "2026-12-08T14:30:25.372Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -2469,7 +2484,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.7,
     "count": 679,
     "matched_name": "Rewaya Inn Resort",
@@ -2609,7 +2624,8 @@
      },
      "official_email": "dir.sales@rewaya-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:57:23.844Z"
+    "fetched_at": "2026-12-08T13:57:23.844Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -2738,7 +2754,8 @@
     "place_id": "ChIJqVUydgBjUhQRhCi_gk968AI",
     "website": "http://www.rewaya-resorts.com/",
     "maps_url": "https://maps.google.com/?cid=211803664400984196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:25.707Z"
+    "fetched_at": "2026-12-08T14:38:25.707Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -2752,7 +2769,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 458,
     "matched_name": "Rewaya Majestic Resort",
@@ -2893,7 +2910,8 @@
      },
      "official_email": "reservation.maj@rewaya-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:57:24.201Z"
+    "fetched_at": "2026-12-08T13:57:24.201Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -3048,7 +3066,8 @@
     "place_id": "ChIJKebQBABjUhQRUhMNZj_oFPA",
     "website": "https://www.rewaya-resorts.com/",
     "maps_url": "https://maps.google.com/?cid=17299707427629634386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:26.620Z"
+    "fetched_at": "2026-12-08T14:38:26.620Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -3062,7 +3081,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 1570,
     "matched_name": "Golden Beach Resort",
@@ -3223,7 +3242,8 @@
      },
      "official_email": "reservation@goldenbeachresort.net"
     },
-    "fetched_at": "2026-12-08T13:59:06.072Z"
+    "fetched_at": "2026-12-08T13:59:06.072Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -3394,7 +3414,8 @@
     "place_id": "ChIJI_Q2al1jUhQR-HM0tRkwAWM",
     "website": "https://www.goldenbeachresort.net/",
     "maps_url": "https://maps.google.com/?cid=7134036171704005624&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:27.450Z"
+    "fetched_at": "2026-12-08T14:38:27.450Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -3408,7 +3429,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 4526,
     "matched_name": "Bellagio Beach Resort",
@@ -3563,7 +3584,8 @@
      },
      "official_email": "reservations@bellagio-resorts.com"
     },
-    "fetched_at": "2026-12-08T14:26:59.564Z"
+    "fetched_at": "2026-12-08T14:26:59.564Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -3694,7 +3716,8 @@
     "place_id": "ChIJOXnTSuSHUhQRfgLANfv3H7Y",
     "website": "https://www.panorama-resorts.com/hotel/bellagio-beach-resorts-spa",
     "maps_url": "https://maps.google.com/?cid=13123480497491542654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:28.017Z"
+    "fetched_at": "2026-12-08T14:38:28.017Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -3708,7 +3731,7 @@
    },
    "website": "https://www.sunrise-resorts.com/alora-aqua-park-resort",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 833,
     "matched_name": "Sunrise Alora Aqua Park Resort",
@@ -3848,7 +3871,8 @@
      },
      "official_email": "info.alo@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:59:06.817Z"
+    "fetched_at": "2026-12-08T13:59:06.817Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -3967,7 +3991,8 @@
     "place_id": "ChIJNya9OgBjUhQRuXaiVurHq88",
     "website": "https://www.sunrise-resorts.com/alora-aqua-park-resort",
     "maps_url": "https://maps.google.com/?cid=14964273996158367417&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:29.169Z"
+    "fetched_at": "2026-12-08T14:38:29.169Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -3981,7 +4006,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 300,
     "matched_name": "SUNRISE Azalea Aqua Park Resort",
@@ -4122,7 +4147,8 @@
      },
      "official_email": "info.az@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:59:07.172Z"
+    "fetched_at": "2026-12-08T13:59:07.172Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -4241,7 +4267,8 @@
     "place_id": "ChIJPY5YRwBjUhQR7DPuApZoO8w",
     "website": "https://www.sunrise-resorts.com/azalea-aqua-park-resort",
     "maps_url": "https://maps.google.com/?cid=14716471200866776044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:29.960Z"
+    "fetched_at": "2026-12-08T14:38:29.960Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -4255,7 +4282,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.1,
     "count": 146,
     "matched_name": "Nefertiti Bella Rose Aqua Park Beach Resort",
@@ -4395,7 +4422,8 @@
      },
      "official_email": "gm@bellarosebeachresort.com"
     },
-    "fetched_at": "2026-12-08T14:26:59.929Z"
+    "fetched_at": "2026-12-08T14:26:59.929Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -4463,7 +4491,8 @@
     "place_id": "ChIJj30hBKh9UhQRN864jIKaJzA",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=3469911923409604151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:32.081Z"
+    "fetched_at": "2026-12-08T14:38:32.081Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -4477,7 +4506,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 4417,
     "matched_name": "Sea Star Beau Rivage",
@@ -4627,7 +4656,8 @@
      },
      "official_email": "info@seastarbeaurivage.com"
     },
-    "fetched_at": "2026-12-08T13:59:07.894Z"
+    "fetched_at": "2026-12-08T13:59:07.894Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -4722,7 +4752,8 @@
     "place_id": "ChIJU_Ipdf2HUhQR0Uxr6h1ufMk",
     "website": "http://seastarbeaurivage.com/",
     "maps_url": "https://maps.google.com/?cid=14518600373501643985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:32.569Z"
+    "fetched_at": "2026-12-08T14:38:32.569Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -4736,7 +4767,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.7,
     "count": 311,
     "matched_name": "Festival Shedwan Golden Beach Resort",
@@ -4881,7 +4912,8 @@
      },
      "official_email": "shedwan@festivalhotels-egypt.com"
     },
-    "fetched_at": "2026-12-08T13:59:08.251Z"
+    "fetched_at": "2026-12-08T13:59:08.251Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -4907,7 +4939,7 @@
    },
    "website": "https://www3.hilton.com/en/hotels/egypt/hilton-hurghada-plaza-HRGHITW/index.html",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 4426,
     "matched_name": "Hilton Hurghada Plaza",
@@ -5057,7 +5089,8 @@
      },
      "official_email": "medhat.samir@hilton.com"
     },
-    "fetched_at": "2026-12-08T13:59:08.608Z"
+    "fetched_at": "2026-12-08T13:59:08.608Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -5191,7 +5224,8 @@
     "place_id": "ChIJNSpKp5OBUhQRKH4hZf3DCgE",
     "website": "https://www.hilton.com/en/hotels/hrghitw-hilton-hurghada-plaza/?SEO_id=GMB-EMEA-TW-HRGHITW",
     "maps_url": "https://maps.google.com/?cid=75087836895870504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:34.392Z"
+    "fetched_at": "2026-12-08T14:38:34.392Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -5205,7 +5239,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 164,
     "matched_name": "Ananea Hurghada",
@@ -5335,7 +5369,8 @@
      },
      "official_email": "reservation@ananeahrg.com"
     },
-    "fetched_at": "2026-12-08T13:59:08.969Z"
+    "fetched_at": "2026-12-08T13:59:08.969Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -5473,7 +5508,8 @@
     "place_id": "ChIJ26jSE9eHUhQRdALk4vs6RTE",
     "website": "https://www.ananea.com/en_en/ananea-hurghada-de/",
     "maps_url": "https://maps.google.com/?cid=3550308734769300084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:34.865Z"
+    "fetched_at": "2026-12-08T14:38:34.865Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -5487,7 +5523,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4,
     "count": 5232,
     "matched_name": "Sunny Days El Palacio Resort",
@@ -5637,7 +5673,8 @@
      },
      "official_email": "info@sunnydaysegypt.om"
     },
-    "fetched_at": "2026-12-08T13:59:09.331Z"
+    "fetched_at": "2026-12-08T13:59:09.331Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -5782,7 +5819,8 @@
     "place_id": "ChIJZffteTKGUhQRf_BzdQEI8PY",
     "website": "http://www.sunnydaysegypt.com/",
     "maps_url": "https://maps.google.com/?cid=17793730930099351679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:35.369Z"
+    "fetched_at": "2026-12-08T14:38:35.369Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -5796,7 +5834,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4,
     "count": 42,
     "matched_name": "Zahabia And Beach Resort Hotel",
@@ -5931,7 +5969,8 @@
      },
      "official_email": "fo.zahabia@gmail.com"
     },
-    "fetched_at": "2026-12-08T14:27:00.284Z"
+    "fetched_at": "2026-12-08T14:27:00.284Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -6064,7 +6103,7 @@
    },
    "website": "https://www.azur.travel",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 3774,
     "matched_name": "Arabia Azur Resort",
@@ -6214,7 +6253,8 @@
      },
      "official_email": "info@azurhospitality.com"
     },
-    "fetched_at": "2026-12-08T13:59:10.441Z"
+    "fetched_at": "2026-12-08T13:59:10.441Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -6349,7 +6389,8 @@
     "place_id": "ChIJXQICgu-HUhQRKY2oyHdix1A",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=5820729310006775081&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:37.417Z"
+    "fetched_at": "2026-12-08T14:38:37.417Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -6363,7 +6404,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 2984,
     "matched_name": "Arabella Azur Resort",
@@ -6508,7 +6549,8 @@
      },
      "official_email": "info@azurhospitality.com"
     },
-    "fetched_at": "2026-12-08T13:59:10.791Z"
+    "fetched_at": "2026-12-08T13:59:10.791Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -6650,7 +6692,8 @@
     "place_id": "ChIJMSdLpTaGUhQRREVP4Tz5aIM",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=9469092256419890500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:37.893Z"
+    "fetched_at": "2026-12-08T14:38:37.893Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -6664,7 +6707,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 805,
     "matched_name": "Moreno Horizon Spa and Resort",
@@ -6799,7 +6842,8 @@
      },
      "official_email": "duty@morenohotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:11.156Z"
+    "fetched_at": "2026-12-08T13:59:11.156Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -6894,7 +6938,8 @@
     "place_id": "ChIJtaBGmb2HUhQRaz9iXGUQ4ww",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=928603975696138091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:38.425Z"
+    "fetched_at": "2026-12-08T14:38:38.425Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -6908,7 +6953,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 2563,
     "matched_name": "Regina Resort & Aqua Park Hurghada",
@@ -7053,7 +7098,8 @@
      },
      "official_email": "info@ziareginahrg.com"
     },
-    "fetched_at": "2026-12-08T14:14:24.963Z"
+    "fetched_at": "2026-12-08T14:14:24.963Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -7200,7 +7246,8 @@
     "place_id": "ChIJ_RXeHVKHUhQRjOGMFLHKBUU",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=4973604225403380108&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:38.927Z"
+    "fetched_at": "2026-12-08T14:38:38.927Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -7214,7 +7261,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.5,
     "count": 613,
     "matched_name": "Le Pacha Resort",
@@ -7359,7 +7406,8 @@
      },
      "official_email": "lepacharesort@gmail.com"
     },
-    "fetched_at": "2026-12-08T14:27:00.655Z"
+    "fetched_at": "2026-12-08T14:27:00.655Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -7463,7 +7511,8 @@
     "place_id": "ChIJf8lFLlWGUhQRuljJkEVoiJQ",
     "website": "http://www.lepacharesort.com/",
     "maps_url": "https://maps.google.com/?cid=10702919162437130426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:39.837Z"
+    "fetched_at": "2026-12-08T14:38:39.837Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -7477,7 +7526,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 4679,
     "matched_name": "SeaGull Beach Resort",
@@ -7632,7 +7681,8 @@
      },
      "official_email": "info@hurghadaseagull.com"
     },
-    "fetched_at": "2026-12-08T13:59:12.328Z"
+    "fetched_at": "2026-12-08T13:59:12.328Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -7787,7 +7837,8 @@
     "place_id": "ChIJj1n4CgCHUhQRMNgLCVdnQFg",
     "website": "http://www.hurghadaseagull.com/",
     "maps_url": "https://maps.google.com/?cid=6359196297358727216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:40.619Z"
+    "fetched_at": "2026-12-08T14:38:40.619Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -7801,7 +7852,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.3,
     "count": 56,
     "matched_name": "Old Vic",
@@ -7941,7 +7992,8 @@
      },
      "official_email": "info@oldvichurghada.com"
     },
-    "fetched_at": "2026-12-08T14:30:38.603Z"
+    "fetched_at": "2026-12-08T14:30:38.603Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -7967,7 +8019,7 @@
    },
    "website": "https://www.theserry.com/en",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 3124,
     "matched_name": "Serry Beach Resort",
@@ -8103,7 +8155,8 @@
      },
      "official_email": "info@theserry.com"
     },
-    "fetched_at": "2026-12-08T13:59:13.032Z"
+    "fetched_at": "2026-12-08T13:59:13.032Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -8282,7 +8335,8 @@
     "place_id": "ChIJ7Ve_YwuHUhQRlEZddYoV1nM",
     "website": "http://theserry.com/",
     "maps_url": "https://maps.google.com/?cid=8346882643796510356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:44.471Z"
+    "fetched_at": "2026-12-08T14:38:44.471Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -8296,7 +8350,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 4066,
     "matched_name": "Siva Grand Beach",
@@ -8446,7 +8500,8 @@
      },
      "official_email": "info@redseahotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:13.383Z"
+    "fetched_at": "2026-12-08T13:59:13.383Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -8599,7 +8654,8 @@
     "place_id": "ChIJRe0Z3y-HUhQR05AM-usEE_k",
     "website": "https://redseahotels.com/resorts/hurghada/siva-grand-beach",
     "maps_url": "https://maps.google.com/?cid=17947694351560511699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:44.919Z"
+    "fetched_at": "2026-12-08T14:38:44.919Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -8613,7 +8669,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 2422,
     "matched_name": "Giftun Azur Resort",
@@ -8763,7 +8819,8 @@
      },
      "official_email": "giftunazur@azur.travel"
     },
-    "fetched_at": "2026-12-08T13:59:13.740Z"
+    "fetched_at": "2026-12-08T13:59:13.740Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -8906,7 +8963,8 @@
     "place_id": "ChIJLQRDbzGHUhQRSNxx25sw_Fk",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=6484111009466408008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:45.774Z"
+    "fetched_at": "2026-12-08T14:38:45.774Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -8920,7 +8978,7 @@
    },
    "website": "https://www.pickalbatros.com/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.9,
     "count": 2968,
     "matched_name": "Pickalbatros Blu Spa Resort - Hurghada",
@@ -9054,7 +9112,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T13:59:14.099Z"
+    "fetched_at": "2026-12-08T13:59:14.099Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -9211,7 +9270,8 @@
     "place_id": "ChIJzzqWpi99TRQRqnKBhphys50",
     "website": "http://www.pickalbatros.com/",
     "maps_url": "https://maps.google.com/?cid=11363552284203119274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:47.212Z"
+    "fetched_at": "2026-12-08T14:38:47.212Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -9225,7 +9285,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 2745,
     "matched_name": "The Grand Resort",
@@ -9384,7 +9444,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T13:59:14.475Z"
+    "fetched_at": "2026-12-08T13:59:14.475Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -9518,7 +9579,8 @@
     "place_id": "ChIJ_0aibiqAUhQRl3Im5Tt7sEE",
     "website": "https://redseahotels.com/index.php/resorts/hurghada/the-grand-hotel-hurghada/",
     "maps_url": "https://maps.google.com/?cid=4733418705544180375&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:48.267Z"
+    "fetched_at": "2026-12-08T14:38:48.267Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -9532,7 +9594,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 10231,
     "matched_name": "Steigenberger ALDAU Beach Hotel",
@@ -9730,7 +9792,8 @@
      },
      "official_email": "info@steigenbergeraldau.com"
     },
-    "fetched_at": "2026-12-08T13:59:14.835Z"
+    "fetched_at": "2026-12-08T13:59:14.835Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -9926,7 +9989,8 @@
     "place_id": "ChIJRbDGSuSHUhQRTTXIeygGFfk",
     "website": "https://steigenbergeraldauresort.com/en/steigenberger-aldau-beach",
     "maps_url": "https://maps.google.com/?cid=17948258660900156749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:48.740Z"
+    "fetched_at": "2026-12-08T14:38:48.740Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -9940,7 +10004,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 11173,
     "matched_name": "Steigenberger Aqua Magic",
@@ -10138,7 +10202,8 @@
      },
      "official_email": "info@steigenbergeraldau.com"
     },
-    "fetched_at": "2026-12-08T13:59:15.196Z"
+    "fetched_at": "2026-12-08T13:59:15.196Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -10309,7 +10374,8 @@
     "place_id": "ChIJfwPUCMGAUhQRvVtueVteLaU",
     "website": "https://steigenbergeraldauresort.com/en/steigenberger-aqua-magic",
     "maps_url": "https://maps.google.com/?cid=11902273137182399421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:49.199Z"
+    "fetched_at": "2026-12-08T14:38:49.199Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -10323,7 +10389,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 1904,
     "matched_name": "Swiss Inn Resort Hurghada",
@@ -10463,7 +10529,8 @@
      },
      "official_email": "sihurghada@swissinn.net"
     },
-    "fetched_at": "2026-12-08T13:59:15.553Z"
+    "fetched_at": "2026-12-08T13:59:15.553Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -10601,7 +10668,8 @@
     "place_id": "ChIJEdZe9N2BUhQRYx0lORmUPA4",
     "website": "https://swissinn.net/hotels/index.php?lang=Hurghada",
     "maps_url": "https://maps.google.com/?cid=1025857651187457379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:49.725Z"
+    "fetched_at": "2026-12-08T14:38:49.725Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -10615,7 +10683,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 2115,
     "matched_name": "JAZ Elite Casa Del Mar Beach",
@@ -10755,7 +10823,8 @@
      },
      "official_email": "reservation.casadelmar@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:15.905Z"
+    "fetched_at": "2026-12-08T13:59:15.905Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -10911,7 +10980,8 @@
     "place_id": "ChIJU0ZTdcKAUhQRvZ66sTmIg1Q",
     "website": "https://www.jazhotels.com/hoteldetail/57-egypt-hurghada-jaz-elite-casa-del-mar-beach?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-casa-del-mar-beach",
     "maps_url": "https://maps.google.com/?cid=6089860902511353533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:50.192Z"
+    "fetched_at": "2026-12-08T14:38:50.192Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -10925,7 +10995,7 @@
    },
    "website": "https://www.accorhotels.com/gb/hotel-1815-mercure-hurghada-hotel",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 8413,
     "matched_name": "Mercure Hurghada Hotel",
@@ -11085,7 +11155,8 @@
      },
      "official_email": "h1815@accor.com"
     },
-    "fetched_at": "2026-12-08T13:59:16.626Z"
+    "fetched_at": "2026-12-08T13:59:16.626Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -11250,7 +11321,8 @@
     "place_id": "ChIJYd-3-dyHUhQRCpC5Gf7uOVo",
     "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=1815&merchantid=seo-maps-EG-1815&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
     "maps_url": "https://maps.google.com/?cid=6501490312206716938&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:51.089Z"
+    "fetched_at": "2026-12-08T14:38:51.089Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -11264,7 +11336,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 2713,
     "matched_name": "Beach Albatros Resort Hurghada",
@@ -11419,7 +11491,8 @@
      },
      "official_email": "psbea_res@pickalbatros.com"
     },
-    "fetched_at": "2026-12-08T13:59:29.572Z"
+    "fetched_at": "2026-12-08T13:59:29.572Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -11597,7 +11670,8 @@
     "place_id": "ChIJp-HtkUWAUhQRSK6Bv05M2mE",
     "website": "https://www.pickalbatros.com/beach-albatros-resort-hurghada",
     "maps_url": "https://maps.google.com/?cid=7051032067706039880&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:52.219Z"
+    "fetched_at": "2026-12-08T14:38:52.219Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -11611,7 +11685,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 2937,
     "matched_name": "Pickalbatros Palace Resort Hurghada",
@@ -11761,7 +11835,8 @@
      },
      "official_email": "palace_res@pickalbatros.com"
     },
-    "fetched_at": "2026-12-08T13:59:29.935Z"
+    "fetched_at": "2026-12-08T13:59:29.935Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -11929,7 +12004,8 @@
     "place_id": "ChIJQ-PXUamBUhQRzmKxsV44YFs",
     "website": "https://www.pickalbatros.com/palace-resort-hurghada",
     "maps_url": "https://maps.google.com/?cid=6584324634574938830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:53.471Z"
+    "fetched_at": "2026-12-08T14:38:53.471Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -11943,7 +12019,7 @@
    },
    "website": "https://www.sunrise-resorts.com/alma-bay-resort",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 1191,
     "matched_name": "SUNRISE Alma Bay Resort",
@@ -12083,7 +12159,8 @@
      },
      "official_email": "info.alb@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:59:30.297Z"
+    "fetched_at": "2026-12-08T13:59:30.297Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -12226,7 +12303,8 @@
     "place_id": "ChIJOUxxuziAUhQRhYRqohC4fYo",
     "website": "https://www.sunrise-resorts.com/alma-bay-resort",
     "maps_url": "https://maps.google.com/?cid=9979334730906764421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:54.194Z"
+    "fetched_at": "2026-12-08T14:38:54.194Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -12240,7 +12318,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 5,
     "matched_name": "Hotel Titanic Royal",
@@ -12363,7 +12441,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T13:59:30.657Z"
+    "fetched_at": "2026-12-08T13:59:30.657Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -12523,7 +12602,8 @@
     "place_id": "ChIJz00ZgRaBUhQRrOpa7oemMrA",
     "website": "https://www.hwaidak-hotels.com/titanic-royal",
     "maps_url": "https://maps.google.com/?cid=12696393402260581036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:54.682Z"
+    "fetched_at": "2026-12-08T14:38:54.682Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -12537,7 +12617,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 3366,
     "matched_name": "Aladdin Beach Resort",
@@ -12687,7 +12767,8 @@
      },
      "official_email": "aladdin.guestrelation@hwaidakhotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:31.361Z"
+    "fetched_at": "2026-12-08T13:59:31.361Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -12827,7 +12908,8 @@
     "place_id": "ChIJcxgIVzCAUhQR7ujOW26ZQcY",
     "website": "https://hwaidakhotels.com/",
     "maps_url": "https://maps.google.com/?cid=14285868192261662958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:55.472Z"
+    "fetched_at": "2026-12-08T14:38:55.472Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -12841,7 +12923,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 2912,
     "matched_name": "Ali Baba Palace Resort",
@@ -12996,7 +13078,8 @@
      },
      "official_email": "alibaba.gm@hwaidakhotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:31.727Z"
+    "fetched_at": "2026-12-08T13:59:31.727Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -13159,7 +13242,8 @@
     "place_id": "ChIJwd8dEjqAUhQR989Qcq3l4CI",
     "website": "https://hwaidakhotels.com/",
     "maps_url": "https://maps.google.com/?cid=2513261125182738423&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:55.951Z"
+    "fetched_at": "2026-12-08T14:38:55.951Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -13173,7 +13257,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 53,
     "matched_name": "Sunrise Crystal Bay Resort - Grand Select",
@@ -13303,7 +13387,8 @@
      },
      "official_email": "info.cbh@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T14:14:25.343Z"
+    "fetched_at": "2026-12-08T14:14:25.343Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -13471,7 +13556,8 @@
     "place_id": "ChIJT0HKuyWAUhQR99GsWpBhKEs",
     "website": "https://www.sunrise-resorts.com/crystal-bay-resort",
     "maps_url": "https://maps.google.com/?cid=5415685824537481719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:56.479Z"
+    "fetched_at": "2026-12-08T14:38:56.479Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -13485,7 +13571,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 12147,
     "matched_name": "SUNRISE Mamlouk Palace Resort",
@@ -13636,7 +13722,8 @@
      },
      "official_email": "info.mph@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:59:32.543Z"
+    "fetched_at": "2026-12-08T13:59:32.543Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -13786,7 +13873,8 @@
     "place_id": "ChIJu_ZFcCaAUhQRDrTjLyNxWtM",
     "website": "https://www.sunrise-resorts.com/mamlouk-palace-resort",
     "maps_url": "https://maps.google.com/?cid=15229609485847999502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:56.957Z"
+    "fetched_at": "2026-12-08T14:38:56.957Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -13800,7 +13888,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 9825,
     "matched_name": "Sunrise Garden Beach Resort",
@@ -13950,7 +14038,8 @@
      },
      "official_email": "info.gbh@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T13:59:32.905Z"
+    "fetched_at": "2026-12-08T13:59:32.905Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -14125,7 +14214,8 @@
     "place_id": "ChIJoxDlSyaAUhQR3wcdb_auspY",
     "website": "https://www.sunrise-resorts.com/garden-beach-resort",
     "maps_url": "https://maps.google.com/?cid=10858934024993048543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:57.532Z"
+    "fetched_at": "2026-12-08T14:38:57.532Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -14139,7 +14229,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 2914,
     "matched_name": "Pickalbatros Dana Beach Resort Hurghada",
@@ -14294,7 +14384,8 @@
      },
      "official_email": "danabeach_res@pickalbatros.com"
     },
-    "fetched_at": "2026-12-08T14:14:25.704Z"
+    "fetched_at": "2026-12-08T14:14:25.704Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -14488,7 +14579,8 @@
     "place_id": "ChIJjyPJVyiAUhQRXgEklx20bxQ",
     "website": "https://www.pickalbatros.com/hotels-resorts/dana-beach-resort/",
     "maps_url": "https://maps.google.com/?cid=1472593642356212062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:38:58.390Z"
+    "fetched_at": "2026-12-08T14:38:58.390Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -14502,7 +14594,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 8924,
     "matched_name": "Desert Rose",
@@ -14667,7 +14759,8 @@
      },
      "official_email": "info@desertrose.com"
     },
-    "fetched_at": "2026-12-08T13:59:33.742Z"
+    "fetched_at": "2026-12-08T13:59:33.742Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -14863,7 +14956,8 @@
     "place_id": "ChIJuQbtT9h4TRQRjvmBOSZ0XH8",
     "website": "https://desertrose.com/",
     "maps_url": "https://maps.google.com/?cid=9177337848196626830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:00.342Z"
+    "fetched_at": "2026-12-08T14:39:00.342Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -14877,7 +14971,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.2,
     "count": 2537,
     "matched_name": "Calimera Blend Paradise Resort",
@@ -15031,7 +15125,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:27:01.847Z"
+    "fetched_at": "2026-12-08T14:27:01.847Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -15184,7 +15279,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.7,
     "count": 1651,
     "matched_name": "Mirage Bay Resort & AquaPark",
@@ -15334,7 +15429,8 @@
      },
      "official_email": "info@mirage-bay.com"
     },
-    "fetched_at": "2026-12-08T14:27:02.205Z"
+    "fetched_at": "2026-12-08T14:27:02.205Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -15437,7 +15533,8 @@
     "place_id": "ChIJ_aUKYtV_TRQRE2t99TSbPsk",
     "website": "https://www.mirage-bay.com/",
     "maps_url": "https://maps.google.com/?cid=14501198501938817811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:01.295Z"
+    "fetched_at": "2026-12-08T14:39:01.295Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -15451,7 +15548,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 2.6,
     "count": 54,
     "matched_name": "Reemyvera Resort & Marina",
@@ -15609,7 +15706,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T13:59:34.966Z"
+    "fetched_at": "2026-12-08T13:59:34.966Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -15684,7 +15782,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 17551,
     "matched_name": "JAZ Aquamarine",
@@ -15829,7 +15927,8 @@
      },
      "official_email": "info@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:35.324Z"
+    "fetched_at": "2026-12-08T13:59:35.324Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -16003,7 +16102,8 @@
     "place_id": "ChIJ68jmEeWHUhQRx8ofz9204TA",
     "website": "https://www.jazhotels.com/hoteldetail/25-egypt-hurghada-jaz-aquamarine?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-aquamarine",
     "maps_url": "https://maps.google.com/?cid=3522295248336177863&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:02.652Z"
+    "fetched_at": "2026-12-08T14:39:02.652Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -16017,7 +16117,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 7405,
     "matched_name": "Titanic Palace",
@@ -16162,7 +16262,8 @@
      },
      "official_email": "gm.palace@titanicgroup.com"
     },
-    "fetched_at": "2026-12-08T13:59:35.819Z"
+    "fetched_at": "2026-12-08T13:59:35.819Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -16307,7 +16408,8 @@
     "place_id": "ChIJSRcmHNaBUhQRP9pkUvAcV74",
     "website": "https://www.hwaidak-hotels.com/titanic-palace",
     "maps_url": "https://maps.google.com/?cid=13715463008680204863&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:03.183Z"
+    "fetched_at": "2026-12-08T14:39:03.183Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -16321,7 +16423,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 7565,
     "matched_name": "Titanic Beach Spa & Aqua Park",
@@ -16481,7 +16583,8 @@
      },
      "official_email": "fom.beach@titanicgroup.com"
     },
-    "fetched_at": "2026-12-08T13:59:36.176Z"
+    "fetched_at": "2026-12-08T13:59:36.176Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -16645,7 +16748,8 @@
     "place_id": "ChIJm1jAwyl-TRQRDL7iiE1Ug80",
     "website": "http://hwaidak-hotels.com/",
     "maps_url": "https://maps.google.com/?cid=14808772691710098956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:03.861Z"
+    "fetched_at": "2026-12-08T14:39:03.861Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -16659,7 +16763,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 2820,
     "matched_name": "Pharaoh Azur Resort",
@@ -16797,7 +16901,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:27:02.561Z"
+    "fetched_at": "2026-12-08T14:27:02.561Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -16937,7 +17042,8 @@
     "place_id": "ChIJE1Diqil-TRQR2ges-BAbUgM",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=239283489909508058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:04.617Z"
+    "fetched_at": "2026-12-08T14:39:04.617Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -16951,7 +17057,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.1,
     "count": 7988,
     "matched_name": "Jasmine Palace Resort & Spa",
@@ -17091,7 +17197,8 @@
      },
      "official_email": "reservation@jasminepalaceresort.com"
     },
-    "fetched_at": "2026-12-08T13:59:36.907Z"
+    "fetched_at": "2026-12-08T13:59:36.907Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -17241,7 +17348,8 @@
     "place_id": "ChIJqWVaEyZ-TRQRTYltTpx-bq8",
     "website": "http://www.jasminepalaceresort.com/",
     "maps_url": "https://maps.google.com/?cid=12641180413871360333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:05.123Z"
+    "fetched_at": "2026-12-08T14:39:05.123Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -17255,7 +17363,7 @@
    },
    "website": "https://longbeachhurghada.com/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 9719,
     "matched_name": "Long Beach Resort",
@@ -17415,7 +17523,8 @@
      },
      "official_email": "info@longbeachhurghada.com"
     },
-    "fetched_at": "2026-12-08T13:59:37.275Z"
+    "fetched_at": "2026-12-08T13:59:37.275Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -17575,7 +17684,8 @@
     "place_id": "ChIJH_bF_CN-TRQRVx0PkFGnIpk",
     "website": "https://hurghada-longbeach.com/",
     "maps_url": "https://maps.google.com/?cid=11034566005762235735&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:05.702Z"
+    "fetched_at": "2026-12-08T14:39:05.702Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -17589,7 +17699,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.2,
     "count": 3286,
     "matched_name": "Coral Beach Hurghada",
@@ -17742,7 +17852,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T13:59:37.647Z"
+    "fetched_at": "2026-12-08T13:59:37.647Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -17867,7 +17978,8 @@
     "place_id": "ChIJy7oolB5-TRQRB6Ix1CrtK1M",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=5993144497351008775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:06.244Z"
+    "fetched_at": "2026-12-08T14:39:06.244Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -17881,7 +17993,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 4905,
     "matched_name": "Pickalbatros Citadel Resort Sahl Hasheesh",
@@ -18026,7 +18138,8 @@
      },
      "official_email": "citadel_rm@pickalbatros.com"
     },
-    "fetched_at": "2026-12-08T13:59:38.017Z"
+    "fetched_at": "2026-12-08T13:59:38.017Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -18171,7 +18284,8 @@
     "place_id": "ChIJwypghfx9TRQRHioE0_Btn0k",
     "website": "https://www.pickalbatros.com/citadel-resort-sahl-hasheesh",
     "maps_url": "https://maps.google.com/?cid=5305079767165577758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:07.248Z"
+    "fetched_at": "2026-12-08T14:39:07.248Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -18185,7 +18299,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 5,
     "count": 2,
     "matched_name": "KaiSol Romance Resort",
@@ -18300,7 +18414,8 @@
      },
      "official_email": "reservation.romance@kaisolhotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:38.366Z"
+    "fetched_at": "2026-12-08T13:59:38.366Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -18452,7 +18567,8 @@
     "place_id": "ChIJTd7gSNp9TRQRqcJ16q37oyM",
     "website": "http://www.kaisolhotels.com/",
     "maps_url": "https://maps.google.com/?cid=2568172936912814761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:08.063Z"
+    "fetched_at": "2026-12-08T14:39:08.063Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -18466,7 +18582,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.9,
     "count": 639,
     "matched_name": "SRNTY Sahl Hasheesh",
@@ -18607,7 +18723,8 @@
      },
      "official_email": "reservation@srntyhotels.com"
     },
-    "fetched_at": "2026-12-08T14:27:02.926Z"
+    "fetched_at": "2026-12-08T14:27:02.926Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -18768,7 +18885,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 3584,
     "matched_name": "Old Palace",
@@ -18913,7 +19030,8 @@
      },
      "official_email": "info@oldpalaceresort.com"
     },
-    "fetched_at": "2026-12-08T14:27:34.738Z"
+    "fetched_at": "2026-12-08T14:27:34.738Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -19054,7 +19172,8 @@
     "place_id": "ChIJXesu9dd9TRQR94VK9P53hWo",
     "website": "https://oldpalaceresort.com/",
     "maps_url": "https://maps.google.com/?cid=7675673076826801655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:09.132Z"
+    "fetched_at": "2026-12-08T14:39:09.132Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -19068,7 +19187,7 @@
    },
    "website": "https://www.pyramisahotels.com/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.1,
     "count": 3663,
     "matched_name": "V Grand Sahl Hasheesh",
@@ -19222,7 +19341,8 @@
      },
      "official_email": "info@pyramisahotels.com"
     },
-    "fetched_at": "2026-12-08T14:27:35.087Z"
+    "fetched_at": "2026-12-08T14:27:35.087Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -19376,7 +19496,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 5,
     "count": 1,
     "matched_name": "Al Kasr Sahl Hasheesh - Ultra All-Inclusive",
@@ -19447,7 +19567,8 @@
       "subratings": []
      }
     },
-    "fetched_at": "2026-12-08T13:59:39.778Z"
+    "fetched_at": "2026-12-08T13:59:39.778Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -19589,7 +19710,8 @@
     "place_id": "ChIJc1uxYgB_TRQROm-iXG_qHTE",
     "website": "https://redseahotels.com/resorts/sahl-hasheesh/al-kasr/",
     "maps_url": "https://maps.google.com/?cid=3539242646199496506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:10.166Z"
+    "fetched_at": "2026-12-08T14:39:10.166Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -19603,7 +19725,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 8943,
     "matched_name": "Baron Palace Sahl Hasheesh",
@@ -19743,7 +19865,8 @@
      },
      "official_email": "reservation@baronpalacesahlhasheesh.com"
     },
-    "fetched_at": "2026-12-08T13:59:40.137Z"
+    "fetched_at": "2026-12-08T13:59:40.137Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -19900,7 +20023,8 @@
     "place_id": "ChIJiQCZ2Sh_TRQRJrl3lel64G0",
     "website": "https://baronhotels.com/baron-palace-sahl-hasheesh/",
     "maps_url": "https://maps.google.com/?cid=7917463288570951974&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:10.670Z"
+    "fetched_at": "2026-12-08T14:39:10.670Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -19914,7 +20038,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 10396,
     "matched_name": "Tropitel Sahl Hasheesh",
@@ -20060,7 +20184,8 @@
      },
      "official_email": "reservation.sh@tropitelhotels.com"
     },
-    "fetched_at": "2026-12-08T13:59:40.493Z"
+    "fetched_at": "2026-12-08T13:59:40.493Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -20213,7 +20338,8 @@
     "place_id": "ChIJ7boeXSF8TRQRH3KjlgppWr4",
     "website": "http://www.tropitelhotels.com/",
     "maps_url": "https://maps.google.com/?cid=13716391109308150303&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:11.183Z"
+    "fetched_at": "2026-12-08T14:39:11.183Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -20227,7 +20353,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 3523,
     "matched_name": "Gravity Hotel & Aquapark Sahl Hasheesh",
@@ -20368,7 +20494,8 @@
      },
      "official_email": "Info@gravitysahlhasheesh.com"
     },
-    "fetched_at": "2026-12-08T14:00:34.663Z"
+    "fetched_at": "2026-12-08T14:00:34.663Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -20523,7 +20650,8 @@
     "place_id": "ChIJL-aGcEN9TRQRMUqef8b0JM0",
     "website": "https://hotelsgravity.com/",
     "maps_url": "https://maps.google.com/?cid=14782209010318592561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:11.726Z"
+    "fetched_at": "2026-12-08T14:39:11.726Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -20537,7 +20665,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 5,
     "count": 2,
     "matched_name": "JAZ Elite Asteria",
@@ -20652,7 +20780,8 @@
      },
      "official_email": "info@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:35.008Z"
+    "fetched_at": "2026-12-08T14:00:35.008Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -20805,7 +20934,8 @@
     "place_id": "ChIJs2RIgyJ8TRQRo9RxstgJcVE",
     "website": "https://www.jazhotels.com/hoteldetail/78-egypt-sahl-hasheesh-jaz-elite-asteria?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-asteria",
     "maps_url": "https://maps.google.com/?cid=5868482615751857315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:12.283Z"
+    "fetched_at": "2026-12-08T14:39:12.283Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -20819,7 +20949,7 @@
    },
    "website": "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 3336,
     "matched_name": "Grand Makadi - Couples and Families Only",
@@ -20973,7 +21103,8 @@
      },
      "official_email": "makadi@redseahotels.com"
     },
-    "fetched_at": "2026-12-08T14:27:03.992Z"
+    "fetched_at": "2026-12-08T14:27:03.992Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -21119,7 +21250,8 @@
     "place_id": "ChIJfZbRDm18TRQRX1uExF_CniA",
     "website": "https://redseahotels.com/resorts/makadi-bay/the-grand-makadi/",
     "maps_url": "https://maps.google.com/?cid=2350529772108667743&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:12.774Z"
+    "fetched_at": "2026-12-08T14:39:12.774Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -21133,7 +21265,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.2,
     "count": 3671,
     "matched_name": "The Makadi Palace Hotel",
@@ -21288,7 +21420,8 @@
      },
      "official_email": "marketing@redseahotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:35.744Z"
+    "fetched_at": "2026-12-08T14:00:35.744Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -21426,7 +21559,8 @@
     "place_id": "ChIJCY44IG18TRQR1siEyuQUkN0",
     "website": "https://redseahotels.com/resorts/makadi-bay/the-makadi-palace/",
     "maps_url": "https://maps.google.com/?cid=15965283651911207126&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:13.292Z"
+    "fetched_at": "2026-12-08T14:39:13.292Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -21440,7 +21574,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 206,
     "matched_name": "Sunwing Family Star Makadi",
@@ -21586,7 +21720,8 @@
      },
      "official_email": "waterworld@redseahotels.com"
     },
-    "fetched_at": "2026-12-08T14:27:35.463Z"
+    "fetched_at": "2026-12-08T14:27:35.463Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -21661,7 +21796,7 @@
    },
    "website": "http://www.primalife-egypt.com/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 3344,
     "matched_name": "Prima Life Hotel",
@@ -21810,7 +21945,8 @@
      },
      "official_email": "info@primalife-egypt.com"
     },
-    "fetched_at": "2026-12-08T14:00:36.533Z"
+    "fetched_at": "2026-12-08T14:00:36.533Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -21960,7 +22096,8 @@
     "place_id": "ChIJa6R2vQ18TRQRQmK5Rr9FfOA",
     "website": "http://www.primalife-egypt.com/",
     "maps_url": "https://maps.google.com/?cid=16175880649435603522&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:14.527Z"
+    "fetched_at": "2026-12-08T14:39:14.527Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -21974,7 +22111,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 4571,
     "matched_name": "Fort Arabesque Resort, Spa & Villas",
@@ -22130,7 +22267,8 @@
      },
      "official_email": "info@fortarabesque.com"
     },
-    "fetched_at": "2026-12-08T14:00:36.875Z"
+    "fetched_at": "2026-12-08T14:00:36.875Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -22290,7 +22428,8 @@
     "place_id": "ChIJGx_LFAx8TRQRZTBjZWgwT-I",
     "website": "http://www.fortarabesque.com/",
     "maps_url": "https://maps.google.com/?cid=16307306000667586661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:15.052Z"
+    "fetched_at": "2026-12-08T14:39:15.052Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -22304,7 +22443,7 @@
    },
    "website": "https://www.xanaduhotels.com.tr",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 360,
     "matched_name": "Xanadu Club Makadi Bay",
@@ -22444,7 +22583,8 @@
      },
      "official_email": "info@xanaduhotels.com.tr"
     },
-    "fetched_at": "2026-12-08T14:00:37.245Z"
+    "fetched_at": "2026-12-08T14:00:37.245Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -22546,7 +22686,8 @@
     "place_id": "ChIJXexjTAB7TRQRZevKvUTjZl8",
     "website": "https://www.xanaduhotels.com.tr/en/xanadu-club",
     "maps_url": "https://maps.google.com/?cid=6874431765609114469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:15.549Z"
+    "fetched_at": "2026-12-08T14:39:15.549Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -22560,7 +22701,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 4280,
     "matched_name": "Iberotel Makadi Beach by JAZ",
@@ -22715,7 +22856,8 @@
      },
      "official_email": "info@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:14:26.525Z"
+    "fetched_at": "2026-12-08T14:14:26.525Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -22890,7 +23032,8 @@
     "place_id": "ChIJH_RQJvd7TRQR6O6oI8wmupU",
     "website": "https://www.jazhotels.com/hoteldetail/15-egypt-hurghada-makadi-bay-iberotel-makadi-beach?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_iberotel-makadi-beach",
     "maps_url": "https://maps.google.com/?cid=10788978515532902120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:16.002Z"
+    "fetched_at": "2026-12-08T14:39:16.002Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -22904,7 +23047,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 6923,
     "matched_name": "JAZ Makadi Saraya Resort",
@@ -23054,7 +23197,8 @@
      },
      "official_email": "reservation.makadisaraya@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:38.017Z"
+    "fetched_at": "2026-12-08T14:00:38.017Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -23217,7 +23361,8 @@
     "place_id": "ChIJgX8LRvd7TRQR4RRHX9Nx-m8",
     "website": "https://www.jazhotels.com/hoteldetail/20-egypt-hurghada-makadi-bay-jaz-makadi-saraya-resort?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-makadi-saraya-resort",
     "maps_url": "https://maps.google.com/?cid=8068886835038196961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:16.730Z"
+    "fetched_at": "2026-12-08T14:39:16.730Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -23231,7 +23376,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 5612,
     "matched_name": "JAZ Makadi Oasis Resort",
@@ -23386,7 +23531,8 @@
      },
      "official_email": "reservation.makadioasis@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:38.369Z"
+    "fetched_at": "2026-12-08T14:00:38.369Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -23567,7 +23713,8 @@
     "place_id": "ChIJEZs-qPB7TRQRgDXGqUgKifk",
     "website": "https://www.jazhotels.com/hoteldetail/18-egypt-hurghada-makadi-bay-jaz-makadi-oasis-resort?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-makadi-oasis-resort",
     "maps_url": "https://maps.google.com/?cid=17980914294455678336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:17.222Z"
+    "fetched_at": "2026-12-08T14:39:17.222Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -23581,7 +23728,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 3282,
     "matched_name": "Cleopatra Luxury resort Makadi Bay",
@@ -23726,7 +23873,8 @@
      },
      "official_email": "info@cleopatraluxurymakadi.com"
     },
-    "fetched_at": "2026-12-08T14:00:38.717Z"
+    "fetched_at": "2026-12-08T14:00:38.717Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -23910,7 +24058,8 @@
     "place_id": "ChIJMW5sefF7TRQRXbPtM-RYF88",
     "website": "https://www.cleopatraluxuryhotels.com/hotel/cleopatra-luxury-resort-makadi-bay/",
     "maps_url": "https://maps.google.com/?cid=14922493627462431581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:17.718Z"
+    "fetched_at": "2026-12-08T14:39:17.718Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -23924,7 +24073,7 @@
    },
    "website": "https://orienthg.com/en/stella-beach-resort-spa",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 7036,
     "matched_name": "Stella Beach Resort & Spa",
@@ -24069,7 +24218,8 @@
      },
      "official_email": "reservations@stellamakadi.com"
     },
-    "fetched_at": "2026-12-08T14:00:39.073Z"
+    "fetched_at": "2026-12-08T14:00:39.073Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -24213,7 +24363,8 @@
     "place_id": "ChIJ210sy4x7TRQRCsh53FzSIak",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=12187253362919065610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:18.299Z"
+    "fetched_at": "2026-12-08T14:39:18.299Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -24227,7 +24378,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 4257,
     "matched_name": "JAZ Palmariva Beach",
@@ -24375,7 +24526,8 @@
      },
      "official_email": "roomsdivision.palmarivabay@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:39.421Z"
+    "fetched_at": "2026-12-08T14:00:39.421Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -24537,7 +24689,8 @@
     "place_id": "ChIJ7T2UNYx7TRQREXfLt9DeWVo",
     "website": "https://www.jazhotels.com/hoteldetail/91-egypt-hurghada-makadi-bay-jaz-palmariva-beach?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-royal-palmariva",
     "maps_url": "https://maps.google.com/?cid=6510479724358891281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:18.760Z"
+    "fetched_at": "2026-12-08T14:39:18.760Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -24551,7 +24704,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 845,
     "matched_name": "Albatros Makadi Resort",
@@ -24692,7 +24845,8 @@
      },
      "official_email": "albatrosmakadi_res@pickalbatros.com"
     },
-    "fetched_at": "2026-12-08T14:00:39.773Z"
+    "fetched_at": "2026-12-08T14:00:39.773Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -24849,7 +25003,8 @@
     "place_id": "ChIJoz0SFod7TRQRQgBjExPkzS0",
     "website": "https://www.pickalbatros.com/makadi-resort",
     "maps_url": "https://maps.google.com/?cid=3300544872513208386&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:19.571Z"
+    "fetched_at": "2026-12-08T14:39:19.571Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -24863,7 +25018,7 @@
    },
    "website": "https://serenitygroupegypt.com/serenity-alpha-beach/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 6719,
     "matched_name": "SRNTY Sea Reef",
@@ -25006,7 +25161,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:30:39.318Z"
+    "fetched_at": "2026-12-08T14:30:39.318Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -25186,7 +25342,7 @@
    },
    "website": "https://serenitygroupegypt.com/serenity-alma-heights/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 41,
     "matched_name": "Serenity Alma Heights",
@@ -25315,7 +25471,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:00:40.478Z"
+    "fetched_at": "2026-12-08T14:00:40.478Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -25467,7 +25624,7 @@
    },
    "website": "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 920,
     "matched_name": "Siva Golden Bay Makadi",
@@ -25607,7 +25764,8 @@
      },
      "official_email": "fo.sivagoldenbay@redseahotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:40.823Z"
+    "fetched_at": "2026-12-08T14:00:40.823Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -25735,7 +25893,8 @@
     "place_id": "ChIJJVb_XC17TRQRlgbWA2d-tQw",
     "website": "https://redseahotels.com/resorts/makadi-bay/siva-golden-bay-makadi",
     "maps_url": "https://maps.google.com/?cid=915777080150853270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:21.534Z"
+    "fetched_at": "2026-12-08T14:39:21.534Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -25749,7 +25908,7 @@
    },
    "website": "https://www.aldiana.com/clubs/naga-bay.html",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.2,
     "count": 97,
     "matched_name": "Aldiana Club Naga Bay",
@@ -25890,7 +26049,8 @@
      },
      "official_email": "info.nagabay@aldiana.com"
     },
-    "fetched_at": "2026-12-08T14:00:41.168Z"
+    "fetched_at": "2026-12-08T14:00:41.168Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -26050,7 +26210,8 @@
     "place_id": "ChIJv7TP0st7TRQRtXFAPXu2Fpw",
     "website": "https://www.aldiana.com/clubs/naga-bay",
     "maps_url": "https://maps.google.com/?cid=11247377759829258677&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:22.032Z"
+    "fetched_at": "2026-12-08T14:39:22.032Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -26064,7 +26225,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 685,
     "matched_name": "Robinson Soma Bay",
@@ -26204,7 +26365,8 @@
      },
      "official_email": "somabay@robinson.com"
     },
-    "fetched_at": "2026-12-08T14:00:41.519Z"
+    "fetched_at": "2026-12-08T14:00:41.519Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -26378,7 +26540,8 @@
     "place_id": "ChIJy8nMPsxvTRQRQ9BE4xZUAMo",
     "website": "https://www.robinson.com/de/de/cluburlaub/aegypten/soma-bay/detailseite/?utm_campaign=googlemybusiness&utm_medium=organic&utm_source=google",
     "maps_url": "https://maps.google.com/?cid=14555726452940394563&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:23.006Z"
+    "fetched_at": "2026-12-08T14:39:23.006Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -26392,7 +26555,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 7251,
     "matched_name": "Palm Royale Resort - Soma Bay",
@@ -26547,7 +26710,8 @@
      },
      "official_email": "palmroyale@palmroyaleresort.com"
     },
-    "fetched_at": "2026-12-08T14:00:41.871Z"
+    "fetched_at": "2026-12-08T14:00:41.871Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -26718,7 +26882,8 @@
     "place_id": "ChIJ45lxVUyHUhQRV95dJUXV0eg",
     "website": "http://www.palmroyaleresort.com/",
     "maps_url": "https://maps.google.com/?cid=16776424579888176727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:23.497Z"
+    "fetched_at": "2026-12-08T14:39:23.497Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -26732,7 +26897,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 2952,
     "matched_name": "JAZ Soma Beach",
@@ -26872,7 +27037,8 @@
      },
      "official_email": "reservation.somabeach@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:27:04.686Z"
+    "fetched_at": "2026-12-08T14:27:04.686Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -27058,7 +27224,7 @@
    },
    "website": "https://www.caribbeanworldresorts.com/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 4496,
     "matched_name": "Sentido Caribbean World Soma Bay",
@@ -27208,7 +27374,8 @@
      },
      "official_email": "info@cwrsoma.com"
     },
-    "fetched_at": "2026-12-08T14:00:42.555Z"
+    "fetched_at": "2026-12-08T14:00:42.555Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -27384,7 +27551,8 @@
     "place_id": "ChIJuRCYQYVxTRQRdon8haoKldY",
     "website": "http://www.caribbeanworldresorts.com/",
     "maps_url": "https://maps.google.com/?cid=15462276623155104118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:24.555Z"
+    "fetched_at": "2026-12-08T14:39:24.555Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -27398,7 +27566,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 4223,
     "matched_name": "Mövenpick Waterpark Resort & Spa Soma Bay",
@@ -27533,7 +27701,8 @@
      },
      "official_email": "hb4m8-re1@movenpick.com"
     },
-    "fetched_at": "2026-12-08T14:00:42.901Z"
+    "fetched_at": "2026-12-08T14:00:42.901Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -27666,7 +27835,8 @@
     "place_id": "ChIJpZyVn7VvTRQRmQcrE44lzjw",
     "website": "https://movenpick.accor.com/en/africa/egypt/soma-bay/resort-soma-bay.html?merchantid=seo-maps-EG-B4M8&sourceid=aw-cen&utm_medium=seo+maps&utm_source=google+Maps&utm_campaign=seo+maps&utm_content=Soma-Bay",
     "maps_url": "https://maps.google.com/?cid=4381480779615242137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:25.068Z"
+    "fetched_at": "2026-12-08T14:39:25.068Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -27680,7 +27850,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.1,
     "count": 3693,
     "matched_name": "Amwaj Beach Club Abu Soma",
@@ -27825,7 +27995,8 @@
      },
      "official_email": "fom@amwajbeachclub.com"
     },
-    "fetched_at": "2026-12-08T14:00:43.256Z"
+    "fetched_at": "2026-12-08T14:00:43.256Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -27984,7 +28155,8 @@
     "place_id": "ChIJgRq3KMpvTRQRGONbU7_rkog",
     "website": "https://amwajbeachclub.com/",
     "maps_url": "https://maps.google.com/?cid=9841187342727766808&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:25.557Z"
+    "fetched_at": "2026-12-08T14:39:25.557Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -27998,7 +28170,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 1170,
     "matched_name": "Shams Safaga Resort",
@@ -28147,7 +28319,8 @@
      },
      "official_email": "reservation@shamshotels.com"
     },
-    "fetched_at": "2026-12-08T14:00:43.613Z"
+    "fetched_at": "2026-12-08T14:00:43.613Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -28297,7 +28470,8 @@
     "place_id": "ChIJ_6WPOjpyTRQRmFBtTmEFZcw",
     "website": "https://shamshotels.com/shams-safaga/",
     "maps_url": "https://maps.google.com/?cid=14728184071870828696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:27.507Z"
+    "fetched_at": "2026-12-08T14:39:27.507Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -28311,7 +28485,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 1663,
     "matched_name": "Seven Seas Jolie Bay",
@@ -28450,7 +28624,8 @@
      },
      "official_email": "sales@sevenseasjoliebay.com"
     },
-    "fetched_at": "2026-12-08T14:27:05.038Z"
+    "fetched_at": "2026-12-08T14:27:05.038Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -28599,7 +28774,8 @@
     "place_id": "ChIJP3v2fLVzTRQRFY-Nkw2Nrg8",
     "website": "https://sevenseashotels.com/hotels/seven-seas-jolie-bay",
     "maps_url": "https://maps.google.com/?cid=1129995645966192405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:28.317Z"
+    "fetched_at": "2026-12-08T14:39:28.317Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -28613,7 +28789,7 @@
    },
    "website": "https://www.amarinahotels.com/amarina-abu-soma-resort",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 2217,
     "matched_name": "Amarina Abu Soma Resort & Aquapark",
@@ -28753,7 +28929,8 @@
      },
      "official_email": "reservation.abusoma@amarinahotelsegypt.com"
     },
-    "fetched_at": "2026-12-08T14:00:44.319Z"
+    "fetched_at": "2026-12-08T14:00:44.319Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -28913,7 +29090,8 @@
     "place_id": "ChIJKW9IsfJzTRQRKCYUhRDnlOE",
     "website": "http://www.amarinagroup.com/",
     "maps_url": "https://maps.google.com/?cid=16254871013225145896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:28.886Z"
+    "fetched_at": "2026-12-08T14:39:28.886Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -28927,7 +29105,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 1182,
     "matched_name": "Eagles Paradise Abu Soma Resort",
@@ -29070,7 +29248,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:27:05.388Z"
+    "fetched_at": "2026-12-08T14:27:05.388Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -29221,7 +29400,8 @@
     "place_id": "ChIJ-a_NtzdyTRQRskz781wEZZY",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=10837072875613801650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:29.366Z"
+    "fetched_at": "2026-12-08T14:39:29.366Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -29235,7 +29415,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.6,
     "count": 396,
     "matched_name": "Lotus Bay Resort",
@@ -29385,7 +29565,8 @@
      },
      "official_email": "info@lotusbay.com"
     },
-    "fetched_at": "2026-12-08T14:00:45.019Z"
+    "fetched_at": "2026-12-08T14:00:45.019Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -29509,7 +29690,8 @@
     "place_id": "ChIJUTGC7EtyTRQRmWW94V-9974",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=13760675405960668569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:30.431Z"
+    "fetched_at": "2026-12-08T14:39:30.431Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -29523,7 +29705,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 3137,
     "matched_name": "AMC Royal Hotel & Spa",
@@ -29663,7 +29845,8 @@
      },
      "official_email": "reservation@amcroyalhotel.com"
     },
-    "fetched_at": "2026-12-08T14:24:45.134Z"
+    "fetched_at": "2026-12-08T14:24:45.134Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -29790,7 +29973,8 @@
     "place_id": "ChIJ5wJvHdpiUhQRpZGPoYncjkU",
     "website": "https://www.amcroyalhotelandspa.com/",
     "maps_url": "https://maps.google.com/?cid=5012185918989111717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:30.903Z"
+    "fetched_at": "2026-12-08T14:39:30.903Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -29804,7 +29988,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4,
     "count": 5402,
     "matched_name": "Hawaii Le Jardin Aqua Park Resort",
@@ -29958,7 +30142,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:45.501Z"
+    "fetched_at": "2026-12-08T14:24:45.501Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -29984,7 +30169,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 23,
     "matched_name": "Royal Beach Resort",
@@ -30125,7 +30310,8 @@
      },
      "official_email": "reservations@royalbeach-rental.com"
     },
-    "fetched_at": "2026-12-08T14:24:46.403Z"
+    "fetched_at": "2026-12-08T14:24:46.403Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -30197,7 +30383,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 2.3,
     "count": 3,
     "matched_name": "Casablanca Beach Hurgada",
@@ -30314,7 +30500,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:46.770Z"
+    "fetched_at": "2026-12-08T14:24:46.770Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -30386,7 +30573,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 632,
     "matched_name": "Magic Beach Hotel Hurghada",
@@ -30526,7 +30713,8 @@
      },
      "official_email": "reservation@magicbeachhotels.com"
     },
-    "fetched_at": "2026-12-08T14:24:47.157Z"
+    "fetched_at": "2026-12-08T14:24:47.157Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -30658,7 +30846,8 @@
     "place_id": "ChIJ5VPY3vyHUhQR50A8AuLzjoU",
     "website": "https://www.magicbeachhotelhurghada.com/",
     "maps_url": "https://maps.google.com/?cid=9623897605762990311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:32.420Z"
+    "fetched_at": "2026-12-08T14:39:32.420Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -30672,7 +30861,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 1285,
     "matched_name": "Royal Star Empire Beach Resort",
@@ -30822,7 +31011,8 @@
      },
      "official_email": "info@royalstarhotels.net"
     },
-    "fetched_at": "2026-12-08T14:24:47.528Z"
+    "fetched_at": "2026-12-08T14:24:47.528Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -30938,7 +31128,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 6054,
     "matched_name": "Meraki Resort",
@@ -31079,7 +31269,8 @@
      },
      "official_email": "info@merakiresort.com"
     },
-    "fetched_at": "2026-12-08T14:24:47.888Z"
+    "fetched_at": "2026-12-08T14:24:47.888Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -31231,7 +31422,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.1,
     "count": 56,
     "matched_name": "El Geisum Village",
@@ -31379,7 +31570,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:48.259Z"
+    "fetched_at": "2026-12-08T14:24:48.259Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -31451,7 +31643,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4,
     "count": 1335,
     "matched_name": "King Tut Aqua Park Beach Resort",
@@ -31595,7 +31787,8 @@
      },
      "official_email": "info@kingtutresort.net"
     },
-    "fetched_at": "2026-12-08T14:24:49.011Z"
+    "fetched_at": "2026-12-08T14:24:49.011Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -31701,7 +31894,8 @@
     "place_id": "ChIJN-UiRtGHUhQR7yacKRIK5rk",
     "website": "https://kingtut.kingshotelsgroup.com/contacts/",
     "maps_url": "https://maps.google.com/?cid=13395405214783907567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:34.567Z"
+    "fetched_at": "2026-12-08T14:39:34.567Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -31715,7 +31909,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.1,
     "count": 133,
     "matched_name": "Beirut Hotel",
@@ -31864,7 +32058,8 @@
      },
      "official_email": "sales@beiruthotelseg.com"
     },
-    "fetched_at": "2026-12-08T14:24:49.389Z"
+    "fetched_at": "2026-12-08T14:24:49.389Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -31936,7 +32131,7 @@
    },
    "website": "https://www.sunnydaysegypt.com/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.3,
     "count": 2459,
     "matched_name": "Sunny Days Palma De Mirette Resort",
@@ -32080,7 +32275,8 @@
      },
      "official_email": "info@sunnydaysegypt.com"
     },
-    "fetched_at": "2026-12-08T14:24:49.767Z"
+    "fetched_at": "2026-12-08T14:24:49.767Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -32217,7 +32413,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 1.7,
     "count": 6,
     "matched_name": "Florenza Khamsin Resort",
@@ -32338,7 +32534,8 @@
      },
      "official_email": "Sales@florenzakhamsin.com"
     },
-    "fetched_at": "2026-12-08T14:27:06.097Z"
+    "fetched_at": "2026-12-08T14:27:06.097Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -32361,7 +32558,7 @@
    },
    "website": "https://www.azur.travel/azur_hotels/bel-air-azur-resort-adults-only-18/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 2746,
     "matched_name": "Bel Air Azur Resort",
@@ -32506,7 +32703,8 @@
      },
      "official_email": "belairazur@azur.travel"
     },
-    "fetched_at": "2026-12-08T14:24:50.514Z"
+    "fetched_at": "2026-12-08T14:24:50.514Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -32646,7 +32844,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 2.8,
     "count": 163,
     "matched_name": "Club Hotel Aqua Fun",
@@ -32796,7 +32994,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:50.882Z"
+    "fetched_at": "2026-12-08T14:24:50.882Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -32819,7 +33018,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 2.3,
     "count": 6,
     "matched_name": "El Tabia Hotel",
@@ -32946,7 +33145,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:51.249Z"
+    "fetched_at": "2026-12-08T14:24:51.249Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -33018,7 +33218,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 10629,
     "matched_name": "SUNRISE Holidays Resort (Adults Only)",
@@ -33173,7 +33373,8 @@
      },
      "official_email": "info.hoh@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T14:27:06.451Z"
+    "fetched_at": "2026-12-08T14:27:06.451Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -33345,7 +33546,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 6,
     "matched_name": "The Sky View Hotel",
@@ -33457,7 +33658,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:51.977Z"
+    "fetched_at": "2026-12-08T14:24:51.977Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -33480,7 +33682,7 @@
    },
    "website": "http://www.safirhotels.com",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.3,
     "count": 23,
     "matched_name": "Sea Shell Hotel Hurghada",
@@ -33613,7 +33815,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:52.435Z"
+    "fetched_at": "2026-12-08T14:24:52.435Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -33636,7 +33839,7 @@
    },
    "website": "https://www.marriott.com/en-us/hotels/hrgeg-hurghada-marriott-beach-resort/overview/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.6,
     "count": 4975,
     "matched_name": "Hurghada Marriott Beach Resort",
@@ -33828,7 +34031,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:52.795Z"
+    "fetched_at": "2026-12-08T14:24:52.795Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -33973,7 +34177,8 @@
     "place_id": "ChIJd_m4VeCGUhQRSZya87Y1XOU",
     "website": "https://www.marriott.com/en-us/hotels/hrgeg-hurghada-marriott-beach-resort/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
     "maps_url": "https://maps.google.com/?cid=16527143792430193737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:38.125Z"
+    "fetched_at": "2026-12-08T14:39:38.125Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -33987,7 +34192,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.8,
     "count": 843,
     "matched_name": "Elysees Dream Beach Hotel By Amarina Hotels & Resorts",
@@ -34123,7 +34328,8 @@
      },
      "official_email": "revenue.mgr@amarinahotelsegypt.com"
     },
-    "fetched_at": "2026-12-08T14:24:53.179Z"
+    "fetched_at": "2026-12-08T14:24:53.179Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -34231,7 +34437,8 @@
     "place_id": "ChIJv1vjPeCGUhQRulmH1eGIv6U",
     "website": null,
     "maps_url": "https://maps.google.com/?cid=11943415240341281210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:38.586Z"
+    "fetched_at": "2026-12-08T14:39:38.586Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -34245,7 +34452,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 1479,
     "matched_name": "Marlin Inn Azur Resort",
@@ -34395,7 +34602,8 @@
      },
      "official_email": "gr.marlininn@azur.travel"
     },
-    "fetched_at": "2026-12-08T14:24:53.542Z"
+    "fetched_at": "2026-12-08T14:24:53.542Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -34524,7 +34732,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.2,
     "count": 518,
     "matched_name": "The Grand Palace Hurghada - adults Only",
@@ -34664,7 +34872,8 @@
      },
      "official_email": "fo.gpalace@redseahotels.com"
     },
-    "fetched_at": "2026-12-08T14:24:54.271Z"
+    "fetched_at": "2026-12-08T14:24:54.271Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -34827,7 +35036,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 2.9,
     "count": 22,
     "matched_name": "El Samaka Comfort Hotel",
@@ -34960,7 +35169,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:30:40.834Z"
+    "fetched_at": "2026-12-08T14:30:40.834Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -35032,7 +35242,7 @@
    },
    "website": "https://www.sunrise-resorts.com/aqua-joy-resort",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 3929,
     "matched_name": "SUNRISE Aqua Joy Resort",
@@ -35172,7 +35382,8 @@
      },
      "official_email": "info.aj@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T14:24:55.437Z"
+    "fetched_at": "2026-12-08T14:24:55.437Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -35331,7 +35542,8 @@
     "place_id": "ChIJSSg_LU6BUhQR0YWCvCWIEH0",
     "website": "https://www.sunrise-resorts.com/aqua-joy-resort",
     "maps_url": "https://maps.google.com/?cid=9011852550026200529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "fetched_at": "2026-12-08T14:39:39.911Z"
+    "fetched_at": "2026-12-08T14:39:39.911Z",
+    "listing_status": "matched"
    }
   },
   {
@@ -35345,7 +35557,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 4218,
     "matched_name": "Continental Hotel Hurghada",
@@ -35505,7 +35717,8 @@
      },
      "official_email": "info@continental-hurghada.com"
     },
-    "fetched_at": "2026-12-08T14:24:55.809Z"
+    "fetched_at": "2026-12-08T14:24:55.809Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -35692,7 +35905,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 2836,
     "matched_name": "Gravity Hotel & Aqua Park Hurghada",
@@ -35832,7 +36045,8 @@
      },
      "official_email": "reservation@gravityhurghada.com"
     },
-    "fetched_at": "2026-12-08T14:24:56.262Z"
+    "fetched_at": "2026-12-08T14:24:56.262Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -36011,7 +36225,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 481,
     "matched_name": "White Valley Hotels & Resorts",
@@ -36152,7 +36366,8 @@
      },
      "official_email": "info@whitevalleyhotels.com"
     },
-    "fetched_at": "2026-12-08T14:24:57.098Z"
+    "fetched_at": "2026-12-08T14:24:57.098Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -36224,7 +36439,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4,
     "count": 87,
     "matched_name": "Azzurra Sahl Hasheesh Suites",
@@ -36363,7 +36578,8 @@
      },
      "official_email": "fo@azzurra-redsea.com"
     },
-    "fetched_at": "2026-12-08T14:27:06.814Z"
+    "fetched_at": "2026-12-08T14:27:06.814Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "no match",
@@ -36386,7 +36602,7 @@
    },
    "website": "https://thevhotelsegypt.com/the-v-luxury-resort-sahl-hasheesh/",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.4,
     "count": 1102,
     "matched_name": "The V Luxury Resort Sahl Hasheesh",
@@ -36521,7 +36737,8 @@
      },
      "official_email": "reservation@thevhotelsegypt.com"
     },
-    "fetched_at": "2026-12-08T14:24:57.844Z"
+    "fetched_at": "2026-12-08T14:24:57.844Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -36653,7 +36870,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 13128,
     "matched_name": "Premier Le Reve Hotel & Spa",
@@ -36803,7 +37020,8 @@
      },
      "official_email": "reservation1@premieregypthotels.com"
     },
-    "fetched_at": "2026-12-08T14:24:58.210Z"
+    "fetched_at": "2026-12-08T14:24:58.210Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -36994,7 +37212,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 7288,
     "matched_name": "The Makadi Spa Hotel",
@@ -37137,7 +37355,8 @@
       ]
      }
     },
-    "fetched_at": "2026-12-08T14:24:58.581Z"
+    "fetched_at": "2026-12-08T14:24:58.581Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -37273,7 +37492,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.7,
     "count": 13842,
     "matched_name": "Sunrise Royal Makadi Resort",
@@ -37428,7 +37647,8 @@
      },
      "official_email": "info@sunrise-resorts.com"
     },
-    "fetched_at": "2026-12-08T14:24:58.949Z"
+    "fetched_at": "2026-12-08T14:24:58.949Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -37592,7 +37812,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 4216,
     "matched_name": "JAZ Makadina",
@@ -37757,7 +37977,8 @@
      },
      "official_email": "info@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:24:59.316Z"
+    "fetched_at": "2026-12-08T14:24:59.316Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -37918,7 +38139,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 3391,
     "matched_name": "Jaz Makadi Gardens - TUI BLUE Makadi Gardens",
@@ -38058,7 +38279,8 @@
      },
      "official_email": "info@jazhotels.com"
     },
-    "fetched_at": "2026-12-08T14:24:59.671Z"
+    "fetched_at": "2026-12-08T14:24:59.671Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -38236,7 +38458,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 3.9,
     "count": 51,
     "matched_name": "Sharm El Naga Resort & Diving Center",
@@ -38377,7 +38599,8 @@
      },
      "official_email": "mohamedmohiey537@gmail.com"
     },
-    "fetched_at": "2026-12-08T14:27:07.177Z"
+    "fetched_at": "2026-12-08T14:27:07.177Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -38449,7 +38672,7 @@
    },
    "website": "https://www.sentido.com/de/Sentido-Naga-Bay.html",
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.8,
     "count": 735,
     "matched_name": "Sentido Naga Bay",
@@ -38590,7 +38813,8 @@
      },
      "official_email": "reservations@sentido.com"
     },
-    "fetched_at": "2026-12-08T14:25:00.433Z"
+    "fetched_at": "2026-12-08T14:25:00.433Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -38729,7 +38953,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.5,
     "count": 222,
     "matched_name": "Shams Prestige Abu Soma Resort",
@@ -38869,7 +39093,8 @@
      },
      "official_email": "reservation@shamshotels.com"
     },
-    "fetched_at": "2026-12-08T14:25:00.792Z"
+    "fetched_at": "2026-12-08T14:25:00.792Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
@@ -39028,7 +39253,7 @@
    },
    "website": null,
    "tripadvisor": {
-    "status": "OPEN",
+    "status": "matched",
     "rating": 4.2,
     "count": 1139,
     "matched_name": "Imperial Shams Abu Soma",
@@ -39174,7 +39399,8 @@
      },
      "official_email": "Imperial@shamshotels.com"
     },
-    "fetched_at": "2026-12-08T14:25:01.166Z"
+    "fetched_at": "2026-12-08T14:25:01.166Z",
+    "listing_status": "OPEN"
    },
    "holidaycheck": {
     "status": "matched",
