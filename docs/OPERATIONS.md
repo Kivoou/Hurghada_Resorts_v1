@@ -82,11 +82,31 @@ Roll back: push a commit that reverts the bad one (`git revert <sha>`); it goes 
 Re-publish without a change: Actions → **Deploy** → *Run workflow*.
 
 ### 5.2 One-time setup (owner, on github.com / in the Claude app)
-1. **Integration token** — github.com → Settings (your profile) → Developer settings → Personal access tokens →
-   *Fine-grained tokens* → Generate: repository access *Only select repositories* → this repository;
-   permissions **Contents: Read and write**, **Workflows: Read and write**; expiry 1 year.
-   Then repository → Settings → Secrets and variables → Actions → *New repository secret* `INTEGRATE_TOKEN`.
-   Renew the same way when Integrate warns (30 days before expiry).
+1. **Integration token** (Safari on the iPhone works; the GitHub app cannot create tokens):
+   1. Open `https://github.com/settings/personal-access-tokens/new` (signed in as the repository owner).
+      Menu path: profile picture → Settings → Developer settings → Personal access tokens → *Fine-grained tokens* → *Generate new token*.
+   2. **Token name** `hurghada-integrate` · **Description** "Integrate workflow: moves main forward" ·
+      **Resource owner** `Kivoou` · **Expiration** *Custom* → a date 1 year ahead.
+   3. **Repository access** → *Only select repositories* → `Kivoou/Hurghada_Resorts_v1` (nothing else).
+   4. **Permissions → Repository permissions**: **Contents** = *Read and write*; **Workflows** = *Read and write*.
+      **Metadata** = *Read-only* is added automatically. Leave every other repository and account permission at *No access*.
+   5. *Generate token* → confirm. Copy the token (starts with `github_pat_`) **now**: it is shown only once.
+      Never paste it into a chat.
+   6. Open `https://github.com/Kivoou/Hurghada_Resorts_v1/settings/secrets/actions/new` (repository → Settings →
+      Secrets and variables → Actions → *New repository secret*). **Name** `INTEGRATE_TOKEN`, **Secret** = the
+      token (no spaces or line breaks) → *Add secret*.
+   7. Tell any chat "token is set": it re-runs the failed Integrate run; its first step prints the expiry date.
+
+   **Renew** (Integrate warns 30 days ahead): token list → `hurghada-integrate` → *Regenerate token* (same
+   settings, new expiry) → copy → Actions secrets → `INTEGRATE_TOKEN` → *Update*.
+
+   | Integrate error | Cause | Fix |
+   |---|---|---|
+   | "One-time setup missing" | secret absent or misnamed | name must be exactly `INTEGRATE_TOKEN` |
+   | `403` / "Resource not accessible by personal access token" | Contents not *Read and write*, or repository not selected | edit the token's permissions / repository access |
+   | "refusing to allow … to create or update workflow" | Workflows permission missing | set Workflows = *Read and write* |
+   | `401` / "Bad credentials" | token expired, revoked or pasted wrongly | regenerate, update the secret |
+   | "Protected branch update failed … required status check" | `main` would move to an untested commit (should not happen) | push the branch again |
 2. **API keys** — in the Claude cloud environment (§4): Tripadvisor as a network secret (set), Google as the
    environment variable `GOOGLE_MAPS_API_KEY` (set; `fetch_ratings.mjs` reads it). Recommended hardening: turn
    the Google key into a network secret too (host `places.googleapis.com`, header `X-Goog-Api-Key`; a chat can
