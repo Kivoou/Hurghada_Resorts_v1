@@ -286,6 +286,171 @@
    "at": "2026-12-08T13:59:16.514Z",
    "endpoint": "/locations/search",
    "query": "Mercure"
+  },
+  {
+   "at": "2026-12-08T13:59:29.429Z",
+   "endpoint": "/locations/search",
+   "query": "Beach Albatros Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:29.823Z",
+   "endpoint": "/locations/search",
+   "query": "Pickalbatros Palace Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:30.185Z",
+   "endpoint": "/locations/search",
+   "query": "SUNRISE Alma Bay Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:30.548Z",
+   "endpoint": "/locations/search",
+   "query": "Titanic Royal"
+  },
+  {
+   "at": "2026-12-08T13:59:30.908Z",
+   "endpoint": "/locations/search",
+   "query": "Jasmin Village Hotel"
+  },
+  {
+   "at": "2026-12-08T13:59:31.254Z",
+   "endpoint": "/locations/search",
+   "query": "Aladdin Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:31.612Z",
+   "endpoint": "/locations/search",
+   "query": "Ali Baba Palace"
+  },
+  {
+   "at": "2026-12-08T13:59:31.978Z",
+   "endpoint": "/locations/search",
+   "query": "Sunrise Crystal Bay Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:32.090Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "33857605"
+  },
+  {
+   "at": "2026-12-08T13:59:32.434Z",
+   "endpoint": "/locations/search",
+   "query": "Sentido Mamlouk Palace"
+  },
+  {
+   "at": "2026-12-08T13:59:32.795Z",
+   "endpoint": "/locations/search",
+   "query": "Sunrise Select Garden Beach Resort & Spa"
+  },
+  {
+   "at": "2026-12-08T13:59:33.155Z",
+   "endpoint": "/locations/search",
+   "query": "Dana Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:33.294Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "27708826"
+  },
+  {
+   "at": "2026-12-08T13:59:33.637Z",
+   "endpoint": "/locations/search",
+   "query": "Desert Rose Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:33.993Z",
+   "endpoint": "/locations/search",
+   "query": "Golden 5 City"
+  },
+  {
+   "at": "2026-12-08T13:59:34.356Z",
+   "endpoint": "/locations/search",
+   "query": "Mirage Bay Resort & Aqua Park"
+  },
+  {
+   "at": "2026-12-08T13:59:34.470Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34129910"
+  },
+  {
+   "at": "2026-12-08T13:59:34.804Z",
+   "endpoint": "/locations/search",
+   "query": "Reemyvera Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:35.217Z",
+   "endpoint": "/locations/search",
+   "query": "Jaz Aquamarine"
+  },
+  {
+   "at": "2026-12-08T13:59:35.575Z",
+   "endpoint": "/locations/search",
+   "query": "Titanic Palace"
+  },
+  {
+   "at": "2026-12-08T13:59:36.070Z",
+   "endpoint": "/locations/search",
+   "query": "Titanic Beach Hotel Spa and Aquapark"
+  },
+  {
+   "at": "2026-12-08T13:59:36.426Z",
+   "endpoint": "/locations/search",
+   "query": "Pharaoh Azur Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:36.788Z",
+   "endpoint": "/locations/search",
+   "query": "Jasmine Palace Resort & Spa"
+  },
+  {
+   "at": "2026-12-08T13:59:37.157Z",
+   "endpoint": "/locations/search",
+   "query": "Hurghada Long Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:37.525Z",
+   "endpoint": "/locations/search",
+   "query": "Coral Beach Hotel Hurghada"
+  },
+  {
+   "at": "2026-12-08T13:59:37.897Z",
+   "endpoint": "/locations/search",
+   "query": "Pickalbatros Citadel Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:38.269Z",
+   "endpoint": "/locations/search",
+   "query": "KaiSol Romance Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:38.617Z",
+   "endpoint": "/locations/search",
+   "query": "Serenity Sky Arc Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T13:59:38.966Z",
+   "endpoint": "/locations/search",
+   "query": "Old Palace Resort Sahl Hashesh"
+  },
+  {
+   "at": "2026-12-08T13:59:39.317Z",
+   "endpoint": "/locations/search",
+   "query": "Pyramisa Beach Resort Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T13:59:39.679Z",
+   "endpoint": "/locations/search",
+   "query": "Al Kasr"
+  },
+  {
+   "at": "2026-12-08T13:59:40.028Z",
+   "endpoint": "/locations/search",
+   "query": "Baron Palace Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T13:59:40.388Z",
+   "endpoint": "/locations/search",
+   "query": "Tropitel Sahl Hasheesh"
   }
  ]
 }
