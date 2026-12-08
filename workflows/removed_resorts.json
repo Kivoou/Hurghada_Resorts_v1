@@ -74,6 +74,10 @@
       "upsides": [],
       "downsides": [],
       "period": null
+    },
+    "ta_aliases": {
+      "names": [],
+      "note": "Duplicate in our list: same hotel as hrg-114 'Sunny Days Palma de Mirette Resort' (Tripadvisor 'Sunny Days Palma De Mirette Resort'). One of the two entries should be removed."
     }
   },
   {
@@ -136,6 +140,10 @@
         }
       ],
       "period": "undated (current listings)"
+    },
+    "ta_aliases": {
+      "names": [],
+      "note": "Duplicate in our list: same hotel as hrg-131 'Gravity' (Tripadvisor 'Gravity Hotel & Aqua Park Hurghada'). One of the two entries should be removed."
     }
   },
   {
@@ -188,6 +196,12 @@
       },
       "upsides": [],
       "downsides": []
+    },
+    "ta_aliases": {
+      "names": [
+        "Jasmine Village Hotel"
+      ],
+      "note": "Earlier name search returned 'Jasmine Village Resort' (Tripadvisor) with no rating; one hotel database marks it closed. Not found again with the longer name."
     }
   },
   {
@@ -208,7 +222,13 @@
       }
     },
     "holidaycheck": null,
-    "research": null
+    "research": null,
+    "ta_aliases": {
+      "names": [
+        "Majra"
+      ],
+      "note": "Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
+    }
   },
   {
     "id": "hrg-104",
@@ -228,7 +248,13 @@
       }
     },
     "holidaycheck": null,
-    "research": null
+    "research": null,
+    "ta_aliases": {
+      "names": [
+        "Palma Resort Hurghada"
+      ],
+      "note": "Tripadvisor lists 'Palma Vision Resort Hurghada' / 'Palma Resort' without a rating yet."
+    }
   },
   {
     "id": "hrg-111",
@@ -248,7 +274,13 @@
       }
     },
     "holidaycheck": null,
-    "research": null
+    "research": null,
+    "ta_aliases": {
+      "names": [
+        "Sea Breeze"
+      ],
+      "note": "Only 'Xperience Sea Breeze Resort' (94 km away, a different hotel) came back; an aparthotel probably not on Tripadvisor."
+    }
   },
   {
     "id": "hrg-125",
@@ -268,7 +300,11 @@
       }
     },
     "holidaycheck": null,
-    "research": null
+    "research": null,
+    "ta_aliases": {
+      "names": [],
+      "note": "Not researched beyond the name search; a marine sports club, probably not a hotel on Tripadvisor."
+    }
   },
   {
     "id": "hrg-128",
@@ -288,7 +324,13 @@
       }
     },
     "holidaycheck": null,
-    "research": null
+    "research": null,
+    "ta_aliases": {
+      "names": [
+        "Alhambra"
+      ],
+      "note": "Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
+    }
   },
   {
     "id": "hrg-132",
@@ -308,6 +350,12 @@
       }
     },
     "holidaycheck": null,
-    "research": null
+    "research": null,
+    "ta_aliases": {
+      "names": [
+        "Cecelia"
+      ],
+      "note": "Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
+    }
   }
 ]

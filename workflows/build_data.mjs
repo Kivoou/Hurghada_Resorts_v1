@@ -344,6 +344,9 @@ ${warnings.map((w) => `- ${w}`).join('\n') || 'None.'}
 `);
 
 console.log(`✓ ${n} resorts · v${meta.data_version} · researched ${researched.length} (complete ${done.length}) · warnings ${warnings.length}`);
+
+// ---- data-quality gate (hard rules fail the build; writes docs/generated/DATA_QUALITY.md + DATA_DICTIONARY.md)
+await import('./dq_check.mjs');
 if (remapped.length) console.log(`  ↻ ${remapped.length} resort(s) re-mapped in OSM and followed: ${remapped.join('; ')}`);
 if (keptPinned.length) console.log(`  ⚠ ${keptPinned.length} pinned resort(s) no longer match the rules and were kept: ${keptPinned.join('; ')}`);
 if (newCandidates.length) console.log(`  ${newCandidates.length} new candidate(s) qualify but are not pinned (see docs/generated/SELECTION.md)`);

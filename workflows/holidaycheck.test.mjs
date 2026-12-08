@@ -29,8 +29,8 @@ test('acceptHolidayCheck: same name within 3 km, weak name only within 300 m', (
 });
 
 const fake = (search, pages) => async (url) => {
-  const ok = (body, json) => ({ ok: true, status: 200, json: async () => body, text: async () => body });
-  if (url.includes('/svc/search-mixer/search')) return ok(search, true);
+  const ok = (body) => ({ ok: true, status: 200, json: async () => body, text: async () => body });
+  if (url.includes('/svc/search-mixer/search')) return ok(search);
   const id = url.match(/\/hi\/x\/([0-9a-f-]+)/)[1];
   return pages[id] ? ok(pages[id]) : { ok: false, status: 404 };
 };

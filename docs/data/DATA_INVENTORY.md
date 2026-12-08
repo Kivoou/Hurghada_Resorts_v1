@@ -28,7 +28,7 @@ _As of 2026-12-08, after merging `claude/loving-gauss-p53ty3`: 135 resorts._
 | 6 | **Two fact conflicts** revealed by tags: aqua park at hrg-044 Titanic Royal and hrg-081 Jaz Makadi Oasis (research says no, the tag says yes) | 2 | tags vs research | Fix: re-check |
 | 7 | **Official website / e-mail / phone** from Tripadvisor | 120 / 113 / 131 | `ta.profile.urls.official` etc. | Helpful: the website link exists for only 29 resorts today |
 | 8 | **Room counts in Tripadvisor descriptions** | 18 | `ta.profile.descriptions` | Helpful as a **second source**: it already shows 3 conflicts (hrg-001: 100 vs 129, hrg-099: 236 vs 190, hrg-077: parse unclear) |
-| 9 | **OSM tags**: `rooms` 21, `wheelchair` 18, `internet_access` 42 | small | `osm/hotels.json` | Minor: an extra source for rooms only |
+| 9 | **OSM tags**: `rooms` 21, `wheelchair` 18, `internet_access` 42 | small | `workflows/osm/hotels.json` | Minor: an extra source for rooms only |
 | 10 | Google: 44 resorts open (30 waiting for the daily quota, 14 rejected, several of them renamed resorts) | 44 | other session | **Crucial for completeness**: re-run (≈ 44 calls) |
 
 ## 2. Recommendation

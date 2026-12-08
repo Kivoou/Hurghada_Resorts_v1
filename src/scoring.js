@@ -1,6 +1,6 @@
 /**
  * Scoring model — pure functions, no browser/React deps.
- * Shared by the UI and by workflows/generate_data.mjs (single source of truth).
+ * Shared by the UI and by workflows/build_data.mjs (single source of truth). Tests: src/scoring.test.mjs.
  */
 
 /** Native rating scale of each review platform. */

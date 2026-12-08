@@ -129,7 +129,7 @@ export function explainHcMiss(reason) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapMs = 0, log = () => {} } = {}) {
+export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapMs = 0 } = {}) {
   const get = async (url, json) => {
     const res = await fetchImpl(url, { headers: { 'user-agent': UA, accept: json ? 'application/json' : 'text/html', 'accept-language': 'de,en;q=0.8' } });
     if (res.status === 429 || res.status === 403) { const e = new Error(`HTTP ${res.status} from holidaycheck.de: stopping`); e.code = 'BLOCKED'; throw e; }

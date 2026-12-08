@@ -33,16 +33,23 @@
     "google_fetched_at",
     "google_url",
     "levels",
-    "research"
+    "research",
+    "hc_detail",
+    "ta_sub",
+    "ta_spread",
+    "ta_url",
+    "match_unverified"
   ],
   "properties": {
     "id": {
       "type": "string",
-      "pattern": "^hrg-[0-9]{3}$"
+      "pattern": "^hrg-[0-9]{3}$",
+      "description": "Stable resort id (hrg-NNN). Frozen in workflows/pinned.json; never renumbered or reused (removed ids stay retired)."
     },
     "name": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "description": "Display name, from OpenStreetMap unless corrected by research."
     },
     "zone": {
       "type": "string",
@@ -55,7 +62,8 @@
         "Makadi Bay",
         "Soma Bay",
         "Safaga"
-      ]
+      ],
+      "description": "Coastal zone used for filters and the zones histogram, north → south."
     },
     "osm_ref": {
       "type": "string",
@@ -150,14 +158,16 @@
         "null"
       ],
       "minimum": 1,
-      "maximum": 5
+      "maximum": 5,
+      "description": "Google Places rating, scale 1–5 (Places API). null = not fetched or no accepted match."
     },
     "google_count": {
       "type": [
         "integer",
         "null"
       ],
-      "minimum": 0
+      "minimum": 0,
+      "description": "Number of Google reviews behind google_rating."
     },
     "hc_rating": {
       "type": [
@@ -173,7 +183,8 @@
         "integer",
         "null"
       ],
-      "minimum": 0
+      "minimum": 0,
+      "description": "Number of HolidayCheck reviews behind hc_rating."
     },
     "hc_detail": {
       "type": [
@@ -201,7 +212,10 @@
           "type": [
             "number",
             "null"
-          ]
+          ],
+          "minimum": 1,
+          "maximum": 6,
+          "description": "HolidayCheck hotel category (1–6, half steps)"
         },
         "aspects": {
           "type": "object",
@@ -275,12 +289,19 @@
             "object",
             "null"
           ],
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "year"
+          ],
           "properties": {
             "category": {
               "type": "string"
             },
             "year": {
-              "type": "integer"
+              "type": "integer",
+              "minimum": 2000,
+              "maximum": 2100
             }
           }
         },
@@ -318,7 +339,8 @@
         "integer",
         "null"
       ],
-      "minimum": 0
+      "minimum": 0,
+      "description": "Number of Tripadvisor reviews behind ta_rating (Terra API)."
     },
     "composite_score": {
       "type": [
@@ -335,14 +357,16 @@
         "pending",
         "partial",
         "complete"
-      ]
+      ],
+      "description": "How many of the three platforms have a rating: pending (0), partial (1–2), complete (3)."
     },
     "ratings_updated": {
       "type": [
         "string",
         "null"
       ],
-      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Date (YYYY-MM-DD) of the newest platform fetch or page check for this resort."
     },
     "price_tier": {
       "type": [
@@ -365,7 +389,8 @@
         "Full Board",
         "Bed & Breakfast",
         null
-      ]
+      ],
+      "description": "Board / meal plan (e.g. All Inclusive, Half Board); evidence level in levels.food_concept."
     },
     "decision_tags": {
       "type": "object",
@@ -405,7 +430,8 @@
             ]
           }
         }
-      }
+      },
+      "description": "Decision tags: beach_type (string) and guest_profile (list); evidence levels in levels."
     },
     "tags_confidence": {
       "type": "string",
@@ -446,7 +472,8 @@
             "minLength": 1
           }
         }
-      }
+      },
+      "description": "Sources of the curated decision tags (legacy curated_tags.json): url and what it supports."
     },
     "status": {
       "type": "string",
@@ -454,13 +481,15 @@
         "operating",
         "renamed",
         "closed"
-      ]
+      ],
+      "description": "Operating status from research: operating, renamed or closed."
     },
     "website": {
       "type": [
         "string",
         "null"
-      ]
+      ],
+      "description": "The resort's own website (OSM or research); may be a chain page. Used only as a link."
     },
     "distances": {
       "type": "object",
@@ -490,17 +519,68 @@
         "string",
         "null"
       ],
-      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}"
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}",
+      "description": "ISO timestamp of the Google fetch (lineage; Google's terms may limit how long ratings are kept)."
     },
     "google_url": {
       "type": [
         "string",
         "null"
-      ]
+      ],
+      "description": "Google Maps link of the matched place."
     },
     "levels": {
       "type": "object",
-      "description": "Evidence level per tag: A verified, B sourced, C estimate, X conflict, null unknown"
+      "description": "Evidence level per decision tag (docs/data/RUBRICS.md): A verified (own page or ≥ 2 independent sources), B sourced, C single source, E estimate (rule-derived), X conflict, null unknown",
+      "additionalProperties": false,
+      "required": [
+        "price_tier",
+        "food_concept",
+        "beach_type",
+        "guest_profile"
+      ],
+      "properties": {
+        "price_tier": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "X",
+            null
+          ]
+        },
+        "food_concept": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "X",
+            null
+          ]
+        },
+        "beach_type": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "X",
+            null
+          ]
+        },
+        "guest_profile": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "E",
+            "X",
+            null
+          ]
+        }
+      }
     },
     "research": {
       "type": [
@@ -566,7 +646,8 @@
       "type": [
         "string",
         "null"
-      ]
+      ],
+      "description": "Tripadvisor page of the matched listing."
     },
     "match_unverified": {
       "type": "array",

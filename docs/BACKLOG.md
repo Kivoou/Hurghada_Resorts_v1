@@ -40,7 +40,7 @@ chat, one branch (`claude/<ws-id>-<topic>`) and one PR. Rules: `CLAUDE.md`.
 
 ## WS-5 · Platform hygiene & reproducibility
 - Sync branch `ta-ledger` with `main`'s ledger (merge, never overwrite) — or run any Tripadvisor Action, which now merges.
-- Write `workflows/export_all_sources.mjs` + `npm run export` that reproduces `exports/resorts_all_sources.{json,csv}`, and add them to the drift check.
+- Write a generator (planned name: workflows/export_all_sources.mjs) + `npm run export` that reproduces `exports/resorts_all_sources.{json,csv}`, and add them to the drift check.
 - Triage the 434 validator warnings (group by type; fix or downgrade with reason).
 - Delete the merged remote chat branches (`claude/keen-thompson-9ssj9i`, `claude/loving-gauss-p53ty3`, `claude/modest-lamport-zg2jcc`, `claude/stoic-sagan-xvplan`).
 - Consider (ADR first): rename `workflows/` → `pipeline/` to end the confusion with `.github/workflows/`.

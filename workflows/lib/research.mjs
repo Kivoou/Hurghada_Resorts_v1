@@ -7,6 +7,7 @@
  * Evidence levels: A verified · B sourced · C estimate (search summary only) · X conflict.
  * Level C and X facts are shown as "est."/"⚠" and never enter the score.
  */
+import { isOfficialCandidate } from './official.mjs';
 
 export const LEVELS = ['A', 'B', 'C', 'X'];
 export const BOARDS = ['All Inclusive', 'Ultra All Inclusive', 'Half Board', 'Full Board', 'Bed & Breakfast'];
@@ -44,6 +45,11 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const monthsBetween = (from, to) => (Date.parse(to) - Date.parse(from)) / (30.44 * 864e5);
 const words = (s) => s.trim().split(/\s+/).filter(Boolean).length;
 const isUrl = (s) => typeof s === 'string' && /^https:\/\/\S+$/.test(s);
+/** Sites that share one data feed count as one source (RUBRICS.md "Independence"). */
+const SHARED_FEED = /(^|\.)(expedia|hotels|travelocity|orbitz|wotif|ebookers)\./i;
+const sourceFamily = (u) => { const h = new URL(u).host.replace(/^www\./, ''); return SHARED_FEED.test(`.${h}`) ? 'expedia-group' : h.split('.').slice(-2).join('.'); };
+const independentSources = (sources) => new Set(sources.map(sourceFamily)).size;
+const isBareHomepage = (s) => { try { const u = new URL(s); return (u.pathname === '/' || u.pathname === '') && !u.search; } catch { return false; } };
 
 function checkValue(rule, v) {
   switch (rule.kind) {
@@ -94,6 +100,13 @@ export function validateRecord(ref, record, today = new Date().toISOString().sli
     const sources = fact.src ?? [];
     if (!Array.isArray(sources) || !sources.every(isUrl)) err(`facts.${key}: src must be https URLs`);
     if (['A', 'B'].includes(fact.lvl) && !sources.length) err(`facts.${key}: level ${fact.lvl} requires a source`);
+    // Level A means "read on the hotel's own page" (RUBRICS.md). Chain homepages and aggregators do not qualify.
+    if (fact.lvl === 'A' && Array.isArray(sources) && sources.length && sources.every(isUrl)) {
+      const official = sources.filter((u) => isOfficialCandidate(u));
+      if (!official.length && independentSources(sources) < 2) warn(`facts.${key}: level A needs the hotel's own page or ≥ 2 independent sources (has ${[...new Set(sources.map((u) => new URL(u).host))].join(', ')}); grade B/C instead`);
+      else if (official.length && official.every(isBareHomepage)) warn(`facts.${key}: level A rests on a bare homepage (${new URL(official[0]).host}); confirm it is this hotel's own site, not a chain page`);
+    }
+    if (Array.isArray(sources) && new Set(sources).size !== sources.length) warn(`facts.${key}: duplicate source URL`);
     if (fact.lvl === 'X' && !(Array.isArray(fact.alt) && fact.alt.length)) err(`facts.${key}: conflict needs alt values`);
     const at = fact.at ?? record.checked_at;
     if (ISO_DATE.test(at ?? '') && !NO_AGE_LIMIT.has(key)) {

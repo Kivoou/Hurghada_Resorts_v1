@@ -11,7 +11,6 @@ import { probe, redact, fieldInventory } from './probe_tripadvisor.mjs';
 const tmpLedger = () => path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'ta-ledger-')), 'ta_usage.json');
 const json = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 const RESORT = { id: 'hrg-001', osm_ref: 'way/1', name: 'Test Resort', geo: { lat: 27.0, lng: 33.9 } };
-const at = (m) => ({ latitude: String(27.0 + m / 111_195), longitude: '33.9' });
 const TA = 'https://terra.tripadvisor.com/api';
 const loc = (id, name, geo, extra = {}) => ({
   id, names: [{ language: 'en', value: name, primary: true }], coordinates: { latitude: geo.lat, longitude: geo.lng },

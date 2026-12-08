@@ -13,7 +13,7 @@
     "ratings": "NODE_USE_ENV_PROXY=1 node workflows/fetch_ratings.mjs",
     "ta:usage": "node workflows/lib/ta_budget.mjs",
     "ta:probe": "NODE_USE_ENV_PROXY=1 node workflows/probe_tripadvisor.mjs",
-    "test:unit": "node --test workflows/*.test.mjs src/domain/*.test.mjs",
+    "test:unit": "node --test workflows/*.test.mjs src/domain/*.test.mjs src/*.test.mjs",
     "osm": "node workflows/fetch_osm.mjs",
     "research:check": "node workflows/validate_research.mjs",
     "guard": "node scripts/guard.mjs",
@@ -24,7 +24,14 @@
     "hc:apply": "node workflows/apply_holidaycheck.mjs",
     "hc:compare": "node workflows/compare_holidaycheck.mjs",
     "check:drift": "npm run data && git diff --exit-code --stat -- src/data docs/generated",
-    "check": "npm run guard && npm run lint && npm run test:unit && npm run check:drift"
+    "check": "npm run config:check && npm run guard && npm run lint && npm run docs:check && npm run test:unit && npm run check:drift",
+    "dq": "node workflows/dq_check.mjs",
+    "resort:remove": "node workflows/remove_resorts.mjs",
+    "resort:pin-new": "node workflows/pin_new_candidates.mjs",
+    "ta:notes": "node workflows/apply_ta_notes.mjs",
+    "icons": "node workflows/generate_icons.mjs",
+    "docs:check": "node scripts/check_docs.mjs",
+    "config:check": "node scripts/check_config.mjs"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.14.32",
@@ -51,6 +58,10 @@
     "tailwindcss": "^3.4.19",
     "vite": "^8.4.0",
     "vite-plugin-pwa": "^2.0.0",
-    "workbox-window": "^7.4.1"
+    "workbox-window": "^7.4.1",
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22 <23"
   }
 }

@@ -1,6 +1,6 @@
 # Redesign log — UI/UX overhaul (spec v4)
 
-Screenshots: `docs/design/reference/` (final design only; earlier iterations are in git history at commit 3572d7d, path `docs/redesign/`) (iPhone 13 Pro Max profile and 1440×900 desktop, @2x). Decisions: `docs/adr/0001`–`0008`.
+Screenshots: `docs/design/reference/` (final design only; earlier iterations are in git history: commit 3572d7d, folder docs/redesign) (iPhone 13 Pro Max profile and 1440×900 desktop, @2x). Decisions: `docs/adr/` (ADR-0001 to ADR-0008).
 
 ## What changed
 

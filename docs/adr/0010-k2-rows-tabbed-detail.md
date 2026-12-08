@@ -4,7 +4,7 @@
 
 ## Context
 
-The mockup round picked **K2**, a "boarding pass" row, and **E2+**, a detail with five question-led tabs. The data audit (`docs/DATA_INVENTORY.md`) found data that was already collected but not yet shown:
+The mockup round picked **K2**, a "boarding pass" row, and **E2+**, a detail with five question-led tabs. The data audit (`docs/data/DATA_INVENTORY.md`) found data that was already collected but not yet shown:
 - Tripadvisor sub-ratings and the star spread;
 - review counts too thin to trust;
 - five doubtful platform matches;

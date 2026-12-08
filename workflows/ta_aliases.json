@@ -35,12 +35,6 @@
     ],
     "note": "Tripadvisor lists it as 'Old Vic' (96 m); the full name 'Old Vic Village Hotel' found nothing. Name only partly matches: please eyeball."
   },
-  "hrg-045": {
-    "names": [
-      "Jasmine Village Hotel"
-    ],
-    "note": "Earlier name search returned 'Jasmine Village Resort' (Tripadvisor) with no rating; one hotel database marks it closed. Not found again with the longer name."
-  },
   "hrg-053": {
     "names": [
       "Golden 5 Paradise"
@@ -109,12 +103,6 @@
     ],
     "note": "Tripadvisor name has 'Eagles'; also Balina Abu Soma Beach Resort."
   },
-  "hrg-111": {
-    "names": [
-      "Sea Breeze"
-    ],
-    "note": "Only 'Xperience Sea Breeze Resort' (94 km away, a different hotel) came back; an aparthotel probably not on Tripadvisor."
-  },
   "hrg-115": {
     "names": [
       "Florenza Khamsin Resort"
@@ -145,52 +133,16 @@
     ],
     "note": "Tripadvisor name search needs every query word: 'Selena Bay beach resort' only returned an unrated duplicate with coordinates in India; 'Selena Bay Resort' finds the real listing."
   },
-  "hrg-021": {
-    "names": [],
-    "note": "Duplicate in our list: same hotel as hrg-114 'Sunny Days Palma de Mirette Resort' (Tripadvisor 'Sunny Days Palma De Mirette Resort'). One of the two entries should be removed."
-  },
-  "hrg-039": {
-    "names": [],
-    "note": "Duplicate in our list: same hotel as hrg-131 'Gravity' (Tripadvisor 'Gravity Hotel & Aqua Park Hurghada'). One of the two entries should be removed."
-  },
   "hrg-086": {
     "names": [
       "SRNTY Sea Reef"
     ],
     "note": "Renamed: now SRNTY Sea Reef (ex Serenity Alpha Beach). The name search returned an old duplicate with coordinates 33.6 km off; the shorter query finds the real listing."
   },
-  "hrg-101": {
-    "names": [
-      "Majra"
-    ],
-    "note": "Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
-  },
-  "hrg-104": {
-    "names": [
-      "Palma Resort Hurghada"
-    ],
-    "note": "Tripadvisor lists 'Palma Vision Resort Hurghada' / 'Palma Resort' without a rating yet."
-  },
-  "hrg-125": {
-    "names": [],
-    "note": "Not researched beyond the name search; a marine sports club, probably not a hotel on Tripadvisor."
-  },
   "hrg-127": {
     "names": [
       "El Samaka"
     ],
     "note": "UNCERTAIN: matched to 'El Samaka Comfort Hotel' (96 m); our entry is the beach 'El Samaka Beach', so it may be a different business."
-  },
-  "hrg-128": {
-    "names": [
-      "Alhambra"
-    ],
-    "note": "Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
-  },
-  "hrg-132": {
-    "names": [
-      "Cecelia"
-    ],
-    "note": "Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
   }
 }
