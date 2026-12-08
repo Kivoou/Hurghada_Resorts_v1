@@ -646,6 +646,241 @@
    "at": "2026-12-08T14:14:26.410Z",
    "endpoint": "/locations/search",
    "query": "Iberotel Makadi Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:43.950Z",
+   "endpoint": "/locations/search",
+   "query": "Majra"
+  },
+  {
+   "at": "2026-12-08T14:24:44.997Z",
+   "endpoint": "/locations/search",
+   "query": "AMC Royal Hotel & Spa"
+  },
+  {
+   "at": "2026-12-08T14:24:45.386Z",
+   "endpoint": "/locations/search",
+   "query": "Hawaii Le Jardin Aqua Park"
+  },
+  {
+   "at": "2026-12-08T14:24:45.751Z",
+   "endpoint": "/locations/search",
+   "query": "Palma Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:45.898Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34303154"
+  },
+  {
+   "at": "2026-12-08T14:24:46.230Z",
+   "endpoint": "/locations/search",
+   "query": "Royal Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:46.653Z",
+   "endpoint": "/locations/search",
+   "query": "Casablanca Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:47.020Z",
+   "endpoint": "/locations/search",
+   "query": "Magic Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:47.408Z",
+   "endpoint": "/locations/search",
+   "query": "Empire Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:47.778Z",
+   "endpoint": "/locations/search",
+   "query": "Meraki Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:48.140Z",
+   "endpoint": "/locations/search",
+   "query": "El Geisum Village"
+  },
+  {
+   "at": "2026-12-08T14:24:48.511Z",
+   "endpoint": "/locations/search",
+   "query": "Sea Breeze Beach Front Studios & Apparments"
+  },
+  {
+   "at": "2026-12-08T14:24:48.888Z",
+   "endpoint": "/locations/search",
+   "query": "King Tut Hotel"
+  },
+  {
+   "at": "2026-12-08T14:24:49.262Z",
+   "endpoint": "/locations/search",
+   "query": "Beirut Hotel"
+  },
+  {
+   "at": "2026-12-08T14:24:49.640Z",
+   "endpoint": "/locations/search",
+   "query": "Sunny Days Palma de Mirette Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:50.017Z",
+   "endpoint": "/locations/search",
+   "query": "Florenza Khamsin Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:50.402Z",
+   "endpoint": "/locations/search",
+   "query": "Bel Air Azur"
+  },
+  {
+   "at": "2026-12-08T14:24:50.765Z",
+   "endpoint": "/locations/search",
+   "query": "Aqua Fun"
+  },
+  {
+   "at": "2026-12-08T14:24:51.132Z",
+   "endpoint": "/locations/search",
+   "query": "Tabia Hotel"
+  },
+  {
+   "at": "2026-12-08T14:24:51.501Z",
+   "endpoint": "/locations/search",
+   "query": "Sunrise Holidаys Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:51.853Z",
+   "endpoint": "/locations/search",
+   "query": "The View"
+  },
+  {
+   "at": "2026-12-08T14:24:52.229Z",
+   "endpoint": "/locations/search",
+   "query": "Sea Shell"
+  },
+  {
+   "at": "2026-12-08T14:24:52.686Z",
+   "endpoint": "/locations/search",
+   "query": "Hurghada Marriott Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:53.046Z",
+   "endpoint": "/locations/search",
+   "query": "Elysees Dream Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:53.430Z",
+   "endpoint": "/locations/search",
+   "query": "Marlin Inn"
+  },
+  {
+   "at": "2026-12-08T14:24:53.792Z",
+   "endpoint": "/locations/search",
+   "query": "Marine Sports Club Red Sea"
+  },
+  {
+   "at": "2026-12-08T14:24:54.151Z",
+   "endpoint": "/locations/search",
+   "query": "The Grand Palace"
+  },
+  {
+   "at": "2026-12-08T14:24:54.522Z",
+   "endpoint": "/locations/search",
+   "query": "El Samaka Beach"
+  },
+  {
+   "at": "2026-12-08T14:24:54.878Z",
+   "endpoint": "/locations/search",
+   "query": "Alhambra"
+  },
+  {
+   "at": "2026-12-08T14:24:54.989Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34458123"
+  },
+  {
+   "at": "2026-12-08T14:24:55.325Z",
+   "endpoint": "/locations/search",
+   "query": "SUNRISE Aqua Joy Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:55.688Z",
+   "endpoint": "/locations/search",
+   "query": "Continental"
+  },
+  {
+   "at": "2026-12-08T14:24:56.059Z",
+   "endpoint": "/locations/search",
+   "query": "Gravity"
+  },
+  {
+   "at": "2026-12-08T14:24:56.514Z",
+   "endpoint": "/locations/search",
+   "query": "Cecelia Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:56.632Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "24080476"
+  },
+  {
+   "at": "2026-12-08T14:24:56.971Z",
+   "endpoint": "/locations/search",
+   "query": "White Valley"
+  },
+  {
+   "at": "2026-12-08T14:24:57.350Z",
+   "endpoint": "/locations/search",
+   "query": "Azzurra"
+  },
+  {
+   "at": "2026-12-08T14:24:57.727Z",
+   "endpoint": "/locations/search",
+   "query": "The V Luxury Resort Sahl Hasheesh"
+  },
+  {
+   "at": "2026-12-08T14:24:58.095Z",
+   "endpoint": "/locations/search",
+   "query": "Premier Le Reve Hotel & Spa"
+  },
+  {
+   "at": "2026-12-08T14:24:58.462Z",
+   "endpoint": "/locations/search",
+   "query": "The Makadi Spa"
+  },
+  {
+   "at": "2026-12-08T14:24:58.832Z",
+   "endpoint": "/locations/search",
+   "query": "Sunrise Royal Makadi Resort"
+  },
+  {
+   "at": "2026-12-08T14:24:59.199Z",
+   "endpoint": "/locations/search",
+   "query": "Jaz Makadina"
+  },
+  {
+   "at": "2026-12-08T14:24:59.567Z",
+   "endpoint": "/locations/search",
+   "query": "Tui Blue Makadi Gardens"
+  },
+  {
+   "at": "2026-12-08T14:24:59.922Z",
+   "endpoint": "/locations/search",
+   "query": "Sharm El Naga Resort Bungalows"
+  },
+  {
+   "at": "2026-12-08T14:25:00.322Z",
+   "endpoint": "/locations/search",
+   "query": "Sentido Naga Bay"
+  },
+  {
+   "at": "2026-12-08T14:25:00.684Z",
+   "endpoint": "/locations/search",
+   "query": "Shams Prestige Abu Soma"
+  },
+  {
+   "at": "2026-12-08T14:25:01.044Z",
+   "endpoint": "/locations/search",
+   "query": "Imperial Shams Abu Soma"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
-  "data_version": "2026-12-08.2e4dc3",
-  "total": 100,
+  "data_version": "2026-12-08.dc85e4",
+  "total": 144,
   "researched": 93,
   "done": 0,
   "coverage": {
@@ -11,6 +11,6 @@
     "kids_club": 41,
     "dive_centre": 7,
     "kite_centre": 4,
-    "ratings": 96
+    "ratings": 129
   }
 }

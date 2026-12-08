@@ -4937,13 +4937,13 @@
     "google_count": null,
     "hc_rating": 5.5,
     "hc_count": 4731,
-    "ta_rating": 4.7,
-    "ta_count": 2836,
+    "ta_rating": null,
+    "ta_count": null,
     "google_fetched_at": null,
     "google_url": null,
-    "composite_score": 89.9,
+    "composite_score": 89.1,
     "ratings_status": "partial",
-    "ratings_updated": "2026-12-08",
+    "ratings_updated": "2026-12-07",
     "price_tier": null,
     "food_concept": null,
     "decision_tags": {
@@ -13038,5 +13038,2336 @@
       ],
       "period": "undated (current listings)"
     }
+  },
+  {
+    "id": "hrg-101",
+    "name": "Majra",
+    "zone": "Hurghada North",
+    "osm_ref": "way/1530335724",
+    "geo": {
+      "lat": 27.30798,
+      "lng": 33.72147
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15.7,
+      "town_km": 12,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
+    "selection": {
+      "coast_distance_m": 5,
+      "footprint_ha": 3.7,
+      "zone_rank": 23,
+      "zone_candidates": 35,
+      "overall_rank": 113,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-102",
+    "name": "AMC Royal Hotel & Spa",
+    "zone": "Hurghada North",
+    "osm_ref": "way/294907931",
+    "geo": {
+      "lat": 27.30496,
+      "lng": 33.72871
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15.1,
+      "town_km": 12.6,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
+    "selection": {
+      "coast_distance_m": 78,
+      "footprint_ha": 1.9,
+      "zone_rank": 30,
+      "zone_candidates": 35,
+      "overall_rank": 128,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.4,
+    "ta_count": 3137,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 84,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-103",
+    "name": "Hawaii Le Jardin Aqua Park",
+    "zone": "Hurghada North",
+    "osm_ref": "node/13947730532",
+    "geo": {
+      "lat": 27.30488,
+      "lng": 33.72735
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15.1,
+      "town_km": 12.5,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
+    "selection": {
+      "coast_distance_m": 190,
+      "footprint_ha": null,
+      "zone_rank": 34,
+      "zone_candidates": 35,
+      "overall_rank": 141,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4,
+    "ta_count": 5402,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 74.9,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-104",
+    "name": "Palma Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/294907932",
+    "geo": {
+      "lat": 27.30419,
+      "lng": 33.72982
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 15,
+      "town_km": 12.7,
+      "town": "El Gouna (Abu Tig Marina)"
+    },
+    "selection": {
+      "coast_distance_m": 142,
+      "footprint_ha": 1.6,
+      "zone_rank": 33,
+      "zone_candidates": 35,
+      "overall_rank": 132,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-105",
+    "name": "Royal Beach",
+    "zone": "Hurghada North",
+    "osm_ref": "way/171504389",
+    "geo": {
+      "lat": 27.30262,
+      "lng": 33.74336
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 14.3,
+      "town_km": 12.8,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 18,
+      "footprint_ha": 2.6,
+      "zone_rank": 26,
+      "zone_candidates": 35,
+      "overall_rank": 121,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.4,
+    "ta_count": 23,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 73.1,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-106",
+    "name": "Casablanca Beach",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870852",
+    "geo": {
+      "lat": 27.27369,
+      "lng": 33.78433
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.4,
+      "town_km": 7.6,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 6,
+      "footprint_ha": 2.1,
+      "zone_rank": 29,
+      "zone_candidates": 35,
+      "overall_rank": 124,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 2.3,
+    "ta_count": 3,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 71.5,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-107",
+    "name": "Magic Beach",
+    "zone": "Hurghada North",
+    "osm_ref": "node/13950303453",
+    "geo": {
+      "lat": 27.26391,
+      "lng": 33.80626
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.5,
+      "town_km": 5.3,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 77,
+      "footprint_ha": null,
+      "zone_rank": 35,
+      "zone_candidates": 35,
+      "overall_rank": 143,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.9,
+    "ta_count": 632,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 72.4,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-108",
+    "name": "Empire Beach",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870840",
+    "geo": {
+      "lat": 27.2616,
+      "lng": 33.82059
+    },
+    "stars": 3,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.6,
+      "town_km": 4.3,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 9,
+      "footprint_ha": 3.8,
+      "zone_rank": 22,
+      "zone_candidates": 35,
+      "overall_rank": 111,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.9,
+    "ta_count": 1285,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 72.4,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 1,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-109",
+    "name": "Meraki Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870832",
+    "geo": {
+      "lat": 27.26122,
+      "lng": 33.81464
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.4,
+      "town_km": 4.6,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 48,
+      "footprint_ha": 1.7,
+      "zone_rank": 32,
+      "zone_candidates": 35,
+      "overall_rank": 130,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.7,
+    "ta_count": 6054,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 91.7,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "adults_only",
+        "couples"
+      ]
+    },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-110",
+    "name": "El Geisum Village",
+    "zone": "Hurghada North",
+    "osm_ref": "way/99870853",
+    "geo": {
+      "lat": 27.26081,
+      "lng": 33.82159
+    },
+    "stars": 2,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.6,
+      "town_km": 4.2,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 14,
+      "footprint_ha": 2.4,
+      "zone_rank": 27,
+      "zone_candidates": 35,
+      "overall_rank": 122,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.1,
+    "ta_count": 56,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 68.4,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-111",
+    "name": "Sea Breeze Beach Front Studios & Apparments",
+    "zone": "Hurghada North",
+    "osm_ref": "way/171487926",
+    "geo": {
+      "lat": 27.25934,
+      "lng": 33.82733
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.6,
+      "town_km": 3.8,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 12,
+      "footprint_ha": 2.8,
+      "zone_rank": 24,
+      "zone_candidates": 35,
+      "overall_rank": 119,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-112",
+    "name": "King Tut Hotel",
+    "zone": "Hurghada North",
+    "osm_ref": "way/100017173",
+    "geo": {
+      "lat": 27.25387,
+      "lng": 33.83491
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.4,
+      "town_km": 3,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 7,
+      "footprint_ha": 4.1,
+      "zone_rank": 21,
+      "zone_candidates": 35,
+      "overall_rank": 108,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4,
+    "ta_count": 1335,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 74.5,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-113",
+    "name": "Beirut Hotel",
+    "zone": "Hurghada North",
+    "osm_ref": "way/98933254",
+    "geo": {
+      "lat": 27.25189,
+      "lng": 33.83709
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 9.3,
+      "town_km": 2.7,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 6,
+      "footprint_ha": 1.9,
+      "zone_rank": 31,
+      "zone_candidates": 35,
+      "overall_rank": 129,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.1,
+    "ta_count": 133,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 65.2,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-114",
+    "name": "Sunny Days Palma de Mirette Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/146215045",
+    "geo": {
+      "lat": 27.24547,
+      "lng": 33.84307
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": "https://www.sunnydaysegypt.com/",
+    "distances": {
+      "airport_km": 9.1,
+      "town_km": 2,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 17,
+      "footprint_ha": 5.2,
+      "zone_rank": 20,
+      "zone_candidates": 35,
+      "overall_rank": 102,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.3,
+    "ta_count": 2459,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 81.5,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-115",
+    "name": "Florenza Khamsin Beach Resort",
+    "zone": "Hurghada North",
+    "osm_ref": "way/171485824",
+    "geo": {
+      "lat": 27.24258,
+      "lng": 33.84181
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.7,
+      "town_km": 1.6,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 196,
+      "footprint_ha": 2.7,
+      "zone_rank": 25,
+      "zone_candidates": 35,
+      "overall_rank": 120,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-116",
+    "name": "Bel Air Azur",
+    "zone": "Hurghada North",
+    "osm_ref": "way/236225899",
+    "geo": {
+      "lat": 27.24173,
+      "lng": 33.84384
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": "https://www.azur.travel/azur_hotels/bel-air-azur-resort-adults-only-18/",
+    "distances": {
+      "airport_km": 8.8,
+      "town_km": 1.6,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 29,
+      "footprint_ha": 2.2,
+      "zone_rank": 28,
+      "zone_candidates": 35,
+      "overall_rank": 123,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.7,
+    "ta_count": 2746,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 90.8,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-117",
+    "name": "Aqua Fun",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99799882",
+    "geo": {
+      "lat": 27.21411,
+      "lng": 33.84158
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.5,
+      "town_km": 1.5,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 0,
+      "footprint_ha": 3,
+      "zone_rank": 15,
+      "zone_candidates": 20,
+      "overall_rank": 118,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 2.8,
+    "ta_count": 163,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 61.3,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-118",
+    "name": "Tabia Hotel",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/171371044",
+    "geo": {
+      "lat": 27.21117,
+      "lng": 33.84189
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.3,
+      "town_km": 1.8,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 95,
+      "footprint_ha": 2,
+      "zone_rank": 17,
+      "zone_candidates": 20,
+      "overall_rank": 126,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 2.3,
+    "ta_count": 6,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 71.1,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-119",
+    "name": "Sunrise Holidаys Resort",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "relation/5284497",
+    "geo": {
+      "lat": 27.20904,
+      "lng": 33.84592
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.5,
+      "town_km": 2.1,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 15,
+      "footprint_ha": 2,
+      "zone_rank": 16,
+      "zone_candidates": 20,
+      "overall_rank": 125,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "pontoon",
+      "guest_profile": [
+        "adults_only",
+        "couples"
+      ]
+    },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
+    "tags_confidence": "partly_sourced",
+    "sources": [
+      {
+        "url": "https://trip101.com/article/adults-only-hotels-in-hurghada-egypt",
+        "field": "guest_profile",
+        "claim": "Adults only"
+      }
+    ],
+    "research": null
+  },
+  {
+    "id": "hrg-120",
+    "name": "The View",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "node/13962076109",
+    "geo": {
+      "lat": 27.20466,
+      "lng": 33.84858
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 6.6,
+      "town_km": 2.7,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 116,
+      "footprint_ha": null,
+      "zone_rank": 20,
+      "zone_candidates": 20,
+      "overall_rank": 144,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.8,
+    "ta_count": 6,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 72.5,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-121",
+    "name": "Sea Shell",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99799891",
+    "geo": {
+      "lat": 27.2009,
+      "lng": 33.85132
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": "http://www.safirhotels.com",
+    "distances": {
+      "airport_km": 6.6,
+      "town_km": 3.1,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 5,
+      "footprint_ha": 1.6,
+      "zone_rank": 18,
+      "zone_candidates": 20,
+      "overall_rank": 131,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.3,
+    "ta_count": 23,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 70.8,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-122",
+    "name": "Hurghada Marriott Beach Resort",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99771307",
+    "geo": {
+      "lat": 27.19732,
+      "lng": 33.8445
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": "https://www.marriott.com/en-us/hotels/hrgeg-hurghada-marriott-beach-resort/overview/",
+    "distances": {
+      "airport_km": 5.9,
+      "town_km": 3.4,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 6,
+      "footprint_ha": 5.5,
+      "zone_rank": 10,
+      "zone_candidates": 20,
+      "overall_rank": 99,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.6,
+    "ta_count": 4975,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 89.1,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "family",
+        "couples"
+      ]
+    },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-123",
+    "name": "Elysees Dream Beach",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "node/13962544584",
+    "geo": {
+      "lat": 27.19634,
+      "lng": 33.84233
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 5.6,
+      "town_km": 3.5,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 95,
+      "footprint_ha": null,
+      "zone_rank": 19,
+      "zone_candidates": 20,
+      "overall_rank": 140,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.8,
+    "ta_count": 843,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 70.5,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-124",
+    "name": "Marlin Inn",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99771305",
+    "geo": {
+      "lat": 27.1918,
+      "lng": 33.83569
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.9,
+      "town_km": 4,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 41,
+      "footprint_ha": 4.1,
+      "zone_rank": 12,
+      "zone_candidates": 20,
+      "overall_rank": 107,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.4,
+    "ta_count": 1479,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 83.1,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-125",
+    "name": "Marine Sports Club Red Sea",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99756097",
+    "geo": {
+      "lat": 27.17698,
+      "lng": 33.82586
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 3.7,
+      "town_km": 5.9,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 8,
+      "footprint_ha": 4.2,
+      "zone_rank": 11,
+      "zone_candidates": 20,
+      "overall_rank": 106,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-126",
+    "name": "The Grand Palace",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/764529606",
+    "geo": {
+      "lat": 27.17562,
+      "lng": 33.82607
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 3.8,
+      "town_km": 6,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 11,
+      "footprint_ha": 3.8,
+      "zone_rank": 14,
+      "zone_candidates": 20,
+      "overall_rank": 112,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.2,
+    "ta_count": 518,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 77.4,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-127",
+    "name": "El Samaka Beach",
+    "zone": "Hurghada Downtown",
+    "osm_ref": "way/99756985",
+    "geo": {
+      "lat": 27.17072,
+      "lng": 33.82528
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 3.8,
+      "town_km": 6.6,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 19,
+      "footprint_ha": 3.9,
+      "zone_rank": 13,
+      "zone_candidates": 20,
+      "overall_rank": 110,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-128",
+    "name": "Alhambra",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756976",
+    "geo": {
+      "lat": 27.16753,
+      "lng": 33.8221
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 3.6,
+      "town_km": 7,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 291,
+      "footprint_ha": 4.7,
+      "zone_rank": 30,
+      "zone_candidates": 34,
+      "overall_rank": 104,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-129",
+    "name": "SUNRISE Aqua Joy Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99756968",
+    "geo": {
+      "lat": 27.16711,
+      "lng": 33.82549
+    },
+    "stars": 4,
+    "status": "operating",
+    "website": "https://www.sunrise-resorts.com/aqua-joy-resort",
+    "distances": {
+      "airport_km": 3.9,
+      "town_km": 6.9,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 3,
+      "footprint_ha": 5.5,
+      "zone_rank": 29,
+      "zone_candidates": 34,
+      "overall_rank": 100,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.7,
+    "ta_count": 3929,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 91.3,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 2,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-130",
+    "name": "Continental",
+    "zone": "Hurghada South",
+    "osm_ref": "node/13977958164",
+    "geo": {
+      "lat": 27.16126,
+      "lng": 33.82739
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.4,
+      "town_km": 7.5,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 141,
+      "footprint_ha": null,
+      "zone_rank": 33,
+      "zone_candidates": 34,
+      "overall_rank": 134,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.5,
+    "ta_count": 4218,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 86.6,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-131",
+    "name": "Gravity",
+    "zone": "Hurghada South",
+    "osm_ref": "node/13977958153",
+    "geo": {
+      "lat": 27.15627,
+      "lng": 33.82692
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 4.6,
+      "town_km": 8.1,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 243,
+      "footprint_ha": null,
+      "zone_rank": 34,
+      "zone_candidates": 34,
+      "overall_rank": 136,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.7,
+    "ta_count": 2836,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 90.8,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-132",
+    "name": "Cecelia Resort",
+    "zone": "Hurghada South",
+    "osm_ref": "way/99750719",
+    "geo": {
+      "lat": 27.11457,
+      "lng": 33.82601
+    },
+    "stars": 3,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 8.2,
+      "town_km": 12.7,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 7,
+      "footprint_ha": 3.1,
+      "zone_rank": 31,
+      "zone_candidates": 34,
+      "overall_rank": 116,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 1,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-133",
+    "name": "White Valley",
+    "zone": "Hurghada South",
+    "osm_ref": "way/375349448",
+    "geo": {
+      "lat": 27.09962,
+      "lng": 33.83984
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 10.3,
+      "town_km": 14.3,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 34,
+      "footprint_ha": 1.9,
+      "zone_rank": 32,
+      "zone_candidates": 34,
+      "overall_rank": 127,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 3.9,
+    "ta_count": 481,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 72.3,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-134",
+    "name": "Azzurra",
+    "zone": "Sahl Hasheesh",
+    "osm_ref": "way/1534583086",
+    "geo": {
+      "lat": 27.05425,
+      "lng": 33.89657
+    },
+    "stars": 3,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 17.6,
+      "town_km": 20,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 240,
+      "footprint_ha": 5.2,
+      "zone_rank": 12,
+      "zone_candidates": 13,
+      "overall_rank": 101,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": 1,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-135",
+    "name": "The V Luxury Resort Sahl Hasheesh",
+    "zone": "Sahl Hasheesh",
+    "osm_ref": "way/1412981714",
+    "geo": {
+      "lat": 27.04628,
+      "lng": 33.90095
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": "https://thevhotelsegypt.com/the-v-luxury-resort-sahl-hasheesh/",
+    "distances": {
+      "airport_km": 18.6,
+      "town_km": 21,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 7,
+      "footprint_ha": 5.7,
+      "zone_rank": 11,
+      "zone_candidates": 13,
+      "overall_rank": 97,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.4,
+    "ta_count": 1102,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 82.6,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-136",
+    "name": "Premier Le Reve Hotel & Spa",
+    "zone": "Sahl Hasheesh",
+    "osm_ref": "way/123204296",
+    "geo": {
+      "lat": 27.02437,
+      "lng": 33.88778
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 19.9,
+      "town_km": 23.1,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 52,
+      "footprint_ha": 4.2,
+      "zone_rank": 13,
+      "zone_candidates": 13,
+      "overall_rank": 105,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.8,
+    "ta_count": 13128,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 94.6,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 4,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "sandy",
+      "guest_profile": [
+        "adults_only",
+        "couples"
+      ]
+    },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "B"
+    },
+    "tags_confidence": "partly_sourced",
+    "sources": [
+      {
+        "url": "https://www.expedia.com/Sahl-Hasheeh-Hotels-Adults-Only-Resorts.0-0-d6131363-tAdultsOnlyResorts.Travel-Guide-Filter-Hotels",
+        "field": "guest_profile",
+        "claim": "Adults only"
+      }
+    ],
+    "research": null
+  },
+  {
+    "id": "hrg-137",
+    "name": "The Makadi Spa",
+    "zone": "Makadi Bay",
+    "osm_ref": "way/327116905",
+    "geo": {
+      "lat": 27,
+      "lng": 33.90945
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.3,
+      "town_km": 26.2,
+      "town": "Hurghada Marina"
+    },
+    "selection": {
+      "coast_distance_m": 43,
+      "footprint_ha": 4.8,
+      "zone_rank": 17,
+      "zone_candidates": 20,
+      "overall_rank": 103,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.8,
+    "ta_count": 7288,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 94.2,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "house_reef",
+      "guest_profile": [
+        "adults_only",
+        "couples",
+        "divers"
+      ]
+    },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "C",
+      "guest_profile": "C"
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-138",
+    "name": "Sunrise Royal Makadi Resort",
+    "zone": "Makadi Bay",
+    "osm_ref": "node/13985550730",
+    "geo": {
+      "lat": 26.99675,
+      "lng": 33.89784
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.1,
+      "town_km": 26.3,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 233,
+      "footprint_ha": null,
+      "zone_rank": 20,
+      "zone_candidates": 20,
+      "overall_rank": 139,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.7,
+    "ta_count": 13842,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 92.1,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-139",
+    "name": "Jaz Makadina",
+    "zone": "Makadi Bay",
+    "osm_ref": "node/3648496671",
+    "geo": {
+      "lat": 26.99139,
+      "lng": 33.89885
+    },
+    "stars": 5,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.7,
+      "town_km": 25.7,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 108,
+      "footprint_ha": null,
+      "zone_rank": 19,
+      "zone_candidates": 20,
+      "overall_rank": 137,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.8,
+    "ta_count": 4216,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 93.7,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": "E",
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "estimated",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-140",
+    "name": "Tui Blue Makadi Gardens",
+    "zone": "Makadi Bay",
+    "osm_ref": "relation/5312138",
+    "geo": {
+      "lat": 26.98991,
+      "lng": 33.89627
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 23.7,
+      "town_km": 25.5,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 292,
+      "footprint_ha": 3.1,
+      "zone_rank": 18,
+      "zone_candidates": 20,
+      "overall_rank": 117,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.8,
+    "ta_count": 3391,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 93.4,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": 3,
+    "food_concept": "All Inclusive",
+    "decision_tags": {
+      "beach_type": "house_reef",
+      "guest_profile": [
+        "adults_only",
+        "couples",
+        "divers"
+      ]
+    },
+    "levels": {
+      "price_tier": "C",
+      "food_concept": "C",
+      "beach_type": "B",
+      "guest_profile": "B"
+    },
+    "tags_confidence": "partly_sourced",
+    "sources": [
+      {
+        "url": "https://blog.tui-blue.com/en/hotels-with-house-reef-egypt/",
+        "field": "guest_profile",
+        "claim": "Adults only 16+"
+      },
+      {
+        "url": "https://blog.tui-blue.com/en/hotels-with-house-reef-egypt/",
+        "field": "beach_type",
+        "claim": "Jetty to Sabina & Gabriel reefs"
+      }
+    ],
+    "research": null
+  },
+  {
+    "id": "hrg-141",
+    "name": "Sharm El Naga Resort Bungalows",
+    "zone": "Soma Bay",
+    "osm_ref": "way/103697116",
+    "geo": {
+      "lat": 26.90096,
+      "lng": 33.9621
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 35.5,
+      "town_km": 15.5,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 67,
+      "footprint_ha": 1.5,
+      "zone_rank": 8,
+      "zone_candidates": 8,
+      "overall_rank": 133,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": null,
+    "ta_count": null,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": null,
+    "ratings_status": "pending",
+    "ratings_updated": null,
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-142",
+    "name": "Sentido Naga Bay",
+    "zone": "Soma Bay",
+    "osm_ref": "way/1446667926",
+    "geo": {
+      "lat": 26.89597,
+      "lng": 33.96216
+    },
+    "stars": null,
+    "status": "operating",
+    "website": "https://www.sentido.com/de/Sentido-Naga-Bay.html",
+    "distances": {
+      "airport_km": 36,
+      "town_km": 14.9,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 20,
+      "footprint_ha": 5.6,
+      "zone_rank": 7,
+      "zone_candidates": 8,
+      "overall_rank": 98,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.8,
+    "ta_count": 735,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 89.2,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-143",
+    "name": "Shams Prestige Abu Soma",
+    "zone": "Safaga",
+    "osm_ref": "way/99861812",
+    "geo": {
+      "lat": 26.80302,
+      "lng": 33.94628
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 44.7,
+      "town_km": 4.5,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 47,
+      "footprint_ha": 4,
+      "zone_rank": 7,
+      "zone_candidates": 8,
+      "overall_rank": 109,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.5,
+    "ta_count": 222,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 79.3,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
+  },
+  {
+    "id": "hrg-144",
+    "name": "Imperial Shams Abu Soma",
+    "zone": "Safaga",
+    "osm_ref": "way/148332396",
+    "geo": {
+      "lat": 26.80196,
+      "lng": 33.94497
+    },
+    "stars": null,
+    "status": "operating",
+    "website": null,
+    "distances": {
+      "airport_km": 44.8,
+      "town_km": 4.3,
+      "town": "Safaga"
+    },
+    "selection": {
+      "coast_distance_m": 25,
+      "footprint_ha": 3.3,
+      "zone_rank": 8,
+      "zone_candidates": 8,
+      "overall_rank": 115,
+      "selected_by": "overall_size"
+    },
+    "google_rating": null,
+    "google_count": null,
+    "hc_rating": null,
+    "hc_count": null,
+    "ta_rating": 4.2,
+    "ta_count": 1139,
+    "google_fetched_at": null,
+    "google_url": null,
+    "composite_score": 78.6,
+    "ratings_status": "partial",
+    "ratings_updated": "2026-12-08",
+    "price_tier": null,
+    "food_concept": null,
+    "decision_tags": {
+      "beach_type": null,
+      "guest_profile": []
+    },
+    "levels": {
+      "price_tier": null,
+      "food_concept": null,
+      "beach_type": null,
+      "guest_profile": null
+    },
+    "tags_confidence": "untagged",
+    "sources": [],
+    "research": null
   }
 ]

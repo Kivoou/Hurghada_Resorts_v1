@@ -13,12 +13,12 @@ so ids and research stay stable; removing a resort needs an explicit edit.
 | 3 | R3 resort-sized (site ≥ 1.5 ha, or 4+ stars if no outline) | 163 | 87 |
 | 4 | R4 not a hostel / apartment / villa complex | 159 | 4 |
 | 5 | R5 duplicates merged (≤ 100 m, or same name ≤ 1000 m) | 144 | 15 |
-| 6 | R7 top 100: each zone's 6 largest, then largest overall | 100 | 44 |
+| 6 | R7 top 144: each zone's 6 largest, then largest overall | 144 | 0 |
 
-R7 keeps each zone's 6 largest resorts (all, if fewer qualify), then fills up to 100 with the largest sites overall.
+R7 keeps each zone's 6 largest resorts (all, if fewer qualify), then fills up to 144 with the largest sites overall.
 Site size (OSM outline) stands in for resort size until review counts exist.
 
-## Selected resorts (100)
+## Selected resorts (144)
 
 ### El Gouna — 6 of 6 candidates
 
@@ -31,7 +31,7 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 5 | 138 | [Sheraton Miramar Resort El Gouna](https://www.openstreetmap.org/node/493161457) | – ha | 272 m | 5 | area minimum |
 | 6 | 142 | [Labranda Club Paradisio](https://www.openstreetmap.org/node/493160294) | – ha | 196 m | 4 | area minimum |
 
-### Hurghada North — 19 of 35 candidates
+### Hurghada North — 35 of 35 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -54,8 +54,24 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 17 | 91 | [Sunny Days Mirette Resort](https://www.openstreetmap.org/way/99870838) | 7 ha | 98 m | – | size overall |
 | 18 | 93 | [Moreno Horizon Spa & Resort](https://www.openstreetmap.org/way/99872508) | 6.5 ha | 0 m | 4 | size overall |
 | 19 | 94 | [Nefertiti Aqua Park Beach Resort](https://www.openstreetmap.org/way/99870845) | 6.4 ha | 21 m | 3 | size overall |
+| 20 | 102 | [Sunny Days Palma de Mirette Resort](https://www.openstreetmap.org/way/146215045) | 5.2 ha | 17 m | 4 | size overall |
+| 21 | 108 | [King Tut Hotel](https://www.openstreetmap.org/way/100017173) | 4.1 ha | 7 m | 4 | size overall |
+| 22 | 111 | [Empire Beach](https://www.openstreetmap.org/way/99870840) | 3.8 ha | 9 m | 3 | size overall |
+| 23 | 113 | [Majra](https://www.openstreetmap.org/way/1530335724) | 3.7 ha | 5 m | – | size overall |
+| 24 | 119 | [Sea Breeze Beach Front Studios & Apparments](https://www.openstreetmap.org/way/171487926) | 2.8 ha | 12 m | – | size overall |
+| 25 | 120 | [Florenza Khamsin Beach Resort](https://www.openstreetmap.org/way/171485824) | 2.7 ha | 196 m | – | size overall |
+| 26 | 121 | [Royal Beach](https://www.openstreetmap.org/way/171504389) | 2.6 ha | 18 m | 4 | size overall |
+| 27 | 122 | [El Geisum Village](https://www.openstreetmap.org/way/99870853) | 2.4 ha | 14 m | 2 | size overall |
+| 28 | 123 | [Bel Air Azur](https://www.openstreetmap.org/way/236225899) | 2.2 ha | 29 m | 4 | size overall |
+| 29 | 124 | [Casablanca Beach](https://www.openstreetmap.org/way/99870852) | 2.1 ha | 6 m | – | size overall |
+| 30 | 128 | [AMC Royal Hotel & Spa](https://www.openstreetmap.org/way/294907931) | 1.9 ha | 78 m | – | size overall |
+| 31 | 129 | [Beirut Hotel](https://www.openstreetmap.org/way/98933254) | 1.9 ha | 6 m | – | size overall |
+| 32 | 130 | [Meraki Resort](https://www.openstreetmap.org/way/99870832) | 1.7 ha | 48 m | 4 | size overall |
+| 33 | 132 | [Palma Resort](https://www.openstreetmap.org/way/294907932) | 1.6 ha | 142 m | – | size overall |
+| 34 | 141 | [Hawaii Le Jardin Aqua Park](https://www.openstreetmap.org/node/13947730532) | – ha | 190 m | 4 | size overall |
+| 35 | 143 | [Magic Beach](https://www.openstreetmap.org/node/13950303453) | – ha | 77 m | 4 | size overall |
 
-### Hurghada Downtown — 9 of 20 candidates
+### Hurghada Downtown — 20 of 20 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -68,8 +84,19 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 7 | 77 | [Seagull Beach Resort](https://www.openstreetmap.org/way/99799889) | 8.5 ha | 0 m | – | size overall |
 | 8 | 85 | [Regina Resort](https://www.openstreetmap.org/way/99799883) | 7.5 ha | 31 m | 4 | size overall |
 | 9 | 96 | [La Pacha Resort](https://www.openstreetmap.org/way/99799888) | 5.7 ha | 2 m | 4 | size overall |
+| 10 | 99 | [Hurghada Marriott Beach Resort](https://www.openstreetmap.org/way/99771307) | 5.5 ha | 6 m | 5 | size overall |
+| 11 | 106 | [Marine Sports Club Red Sea](https://www.openstreetmap.org/way/99756097) | 4.2 ha | 8 m | – | size overall |
+| 12 | 107 | [Marlin Inn](https://www.openstreetmap.org/way/99771305) | 4.1 ha | 41 m | – | size overall |
+| 13 | 110 | [El Samaka Beach](https://www.openstreetmap.org/way/99756985) | 3.9 ha | 19 m | – | size overall |
+| 14 | 112 | [The Grand Palace](https://www.openstreetmap.org/way/764529606) | 3.8 ha | 11 m | 5 | size overall |
+| 15 | 118 | [Aqua Fun](https://www.openstreetmap.org/way/99799882) | 3 ha | 0 m | – | size overall |
+| 16 | 125 | [Sunrise Holidаys Resort](https://www.openstreetmap.org/relation/5284497) | 2 ha | 15 m | 5 | size overall |
+| 17 | 126 | [Tabia Hotel](https://www.openstreetmap.org/way/171371044) | 2 ha | 95 m | – | size overall |
+| 18 | 131 | [Sea Shell](https://www.openstreetmap.org/way/99799891) | 1.6 ha | 5 m | 4 | size overall |
+| 19 | 140 | [Elysees Dream Beach](https://www.openstreetmap.org/node/13962544584) | – ha | 95 m | 4 | size overall |
+| 20 | 144 | [The View](https://www.openstreetmap.org/node/13962076109) | – ha | 116 m | 4 | size overall |
 
-### Hurghada South — 28 of 34 candidates
+### Hurghada South — 34 of 34 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -101,8 +128,14 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 26 | 83 | [JAZ Elite Casa Del Mar Beach](https://www.openstreetmap.org/way/99756101) | 7.7 ha | 1 m | 4 | size overall |
 | 27 | 87 | [SUNRISE Alma Bay Resort](https://www.openstreetmap.org/way/99750710) | 7.3 ha | 12 m | 4 | size overall |
 | 28 | 95 | [Titanic Royal](https://www.openstreetmap.org/way/171496463) | 5.7 ha | 28 m | 5 | size overall |
+| 29 | 100 | [SUNRISE Aqua Joy Resort](https://www.openstreetmap.org/way/99756968) | 5.5 ha | 3 m | 4 | size overall |
+| 30 | 104 | [Alhambra](https://www.openstreetmap.org/way/99756976) | 4.7 ha | 291 m | – | size overall |
+| 31 | 116 | [Cecelia Resort](https://www.openstreetmap.org/way/99750719) | 3.1 ha | 7 m | 3 | size overall |
+| 32 | 127 | [White Valley](https://www.openstreetmap.org/way/375349448) | 1.9 ha | 34 m | – | size overall |
+| 33 | 134 | [Continental](https://www.openstreetmap.org/node/13977958164) | – ha | 141 m | 5 | size overall |
+| 34 | 136 | [Gravity](https://www.openstreetmap.org/node/13977958153) | – ha | 243 m | 5 | size overall |
 
-### Sahl Hasheesh — 10 of 13 candidates
+### Sahl Hasheesh — 13 of 13 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -116,8 +149,11 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 8 | 75 | [Serenity Sky Arc Sahl Hasheesh](https://www.openstreetmap.org/way/902067823) | 9.4 ha | 1 m | – | size overall |
 | 9 | 76 | [Pyramisa Beach Resort Sahl Hasheesh](https://www.openstreetmap.org/way/1412981715) | 9.1 ha | 14 m | 5 | size overall |
 | 10 | 78 | [KaiSol Romance Resort](https://www.openstreetmap.org/way/99750728) | 8.4 ha | 69 m | 5 | size overall |
+| 11 | 97 | [The V Luxury Resort Sahl Hasheesh](https://www.openstreetmap.org/way/1412981714) | 5.7 ha | 7 m | 5 | size overall |
+| 12 | 101 | [Azzurra](https://www.openstreetmap.org/way/1534583086) | 5.2 ha | 240 m | 3 | size overall |
+| 13 | 105 | [Premier Le Reve Hotel & Spa](https://www.openstreetmap.org/way/123204296) | 4.2 ha | 52 m | 5 | size overall |
 
-### Makadi Bay — 16 of 20 candidates
+### Makadi Bay — 20 of 20 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -137,8 +173,12 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 14 | 65 | [The Makadi Palace](https://www.openstreetmap.org/way/327114916) | 12 ha | 19 m | 4 | size overall |
 | 15 | 68 | [Jaz Makadi Saraya Resort](https://www.openstreetmap.org/relation/5313832) | 11.5 ha | 237 m | – | size overall |
 | 16 | 92 | [Xanadu Club Makadi Bay](https://www.openstreetmap.org/way/164688608) | 6.7 ha | 65 m | – | size overall |
+| 17 | 103 | [The Makadi Spa](https://www.openstreetmap.org/way/327116905) | 4.8 ha | 43 m | 5 | size overall |
+| 18 | 117 | [Tui Blue Makadi Gardens](https://www.openstreetmap.org/relation/5312138) | 3.1 ha | 292 m | – | size overall |
+| 19 | 137 | [Jaz Makadina](https://www.openstreetmap.org/node/3648496671) | – ha | 108 m | 5 | size overall |
+| 20 | 139 | [Sunrise Royal Makadi Resort](https://www.openstreetmap.org/node/13985550730) | – ha | 233 m | 5 | size overall |
 
-### Soma Bay — 6 of 8 candidates
+### Soma Bay — 8 of 8 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -148,8 +188,10 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 4 | 54 | [Mövenpick Waterpark Resort & Spa Soma Bay](https://www.openstreetmap.org/way/633514934) | 15.5 ha | 6 m | – | area minimum |
 | 5 | 67 | [Aldiana Club Naga Bay](https://www.openstreetmap.org/way/1446669589) | 11.7 ha | 83 m | – | area minimum |
 | 6 | 88 | [Jaz Soma Bay](https://www.openstreetmap.org/way/633514933) | 7.3 ha | 3 m | – | area minimum |
+| 7 | 98 | [Sentido Naga Bay](https://www.openstreetmap.org/way/1446667926) | 5.6 ha | 20 m | – | size overall |
+| 8 | 133 | [Sharm El Naga Resort Bungalows](https://www.openstreetmap.org/way/103697116) | 1.5 ha | 67 m | – | size overall |
 
-### Safaga — 6 of 8 candidates
+### Safaga — 8 of 8 candidates
 
 | # in zone | # overall | Resort | Site | To coast | Stars | Selected by |
 |---:|---:|---|---:|---:|---:|---|
@@ -159,6 +201,8 @@ Site size (OSM outline) stands in for resort size until review counts exist.
 | 4 | 81 | [Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort](https://www.openstreetmap.org/way/99861827) | 8 ha | 76 m | 5 | area minimum |
 | 5 | 84 | [Lotus Bay Hotel](https://www.openstreetmap.org/way/99861785) | 7.5 ha | 12 m | – | area minimum |
 | 6 | 86 | [Amwaj Beach Club Abu Soma](https://www.openstreetmap.org/way/633514935) | 7.4 ha | 17 m | – | area minimum |
+| 7 | 109 | [Shams Prestige Abu Soma](https://www.openstreetmap.org/way/99861812) | 4 ha | 47 m | – | size overall |
+| 8 | 115 | [Imperial Shams Abu Soma](https://www.openstreetmap.org/way/148332396) | 3.3 ha | 25 m | – | size overall |
 
 ## Pinned but no longer matching the rules — 0
 
@@ -176,24 +220,18 @@ None.
 
 None.
 
-## Curated tags not used (24)
+## Curated tags not used (18)
 
 - Fanadir Hotel El Gouna
 - Steigenberger Golf Resort El Gouna
 - Creek Hotel & Residences El Gouna
 - Caves Beach Resort
 - El Karma Aqua Beach Resort
-- Meraki Resort
-- SUNRISE Holidays Resort
-- Hurghada Marriott Beach Resort
 - Rixos Premium Magawish Suites & Villas
 - Pickalbatros Aqua Park Resort
 - Al Mas Palace
 - Pickalbatros Jungle Aqua Park – Neverland
 - The Oberoi Beach Resort Sahl Hasheesh
-- Premier Le Rêve Hotel & Spa
-- The Makadi Spa Hotel
-- TUI BLUE Makadi Gardens
 - Steigenberger Makadi
 - Stella Gardens Resort & Spa
 - Lemon & Soul Makadi Bay
