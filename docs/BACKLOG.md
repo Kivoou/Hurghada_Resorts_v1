@@ -18,8 +18,8 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 
 ## WS-1 · Google ratings completion
 - 30 resorts never fetched (daily quota hit) + 14 rejected, several being renames now covered by aliases.
-- Needs the Google key as a Claude environment network secret (`docs/OPERATIONS.md` §5.2).
-- In the chat, after 09:00 CET: `GOOGLE_PLACES_API_KEY=proxy-injected npm run ratings -- --only=google --recheck=<the 14 rejected ids>`, then the never-fetched ones.
+- The Google key is already in the Claude environment (`GOOGLE_MAPS_API_KEY`, `docs/OPERATIONS.md` §4).
+- In the chat, after 09:00 CET: `npm run ratings -- --only=google --recheck=<the 14 rejected ids>`, then the never-fetched ones.
 - Commit ratings + ledger, `npm run data`, update STATUS §3, push (goes live automatically).
 - **Done when:** every resort has a Google value or a documented miss reason.
 
@@ -64,7 +64,7 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 
 ## OA · Owner actions (one-time, ~5 minutes, all possible on the iPhone)
 - **Set `INTEGRATE_TOKEN`** (`docs/OPERATIONS.md` §5.2). This is the only step between this branch and the live site: once it exists, re-run the failed Integrate run (or any chat pushes) and everything goes live automatically.
-- Add the **Google Places key** as a Claude environment network secret (a chat opens the form); delete the old Actions secrets `TRIPADVISOR_API_KEY`, `GOOGLE_PLACES_API_KEY`.
+- Delete the old Actions secrets `TRIPADVISOR_API_KEY`, `GOOGLE_PLACES_API_KEY` (no workflow uses them any more). Optional hardening: turn the Google key (now a plain environment variable) into a network secret (`docs/OPERATIONS.md` §5.2).
 - Settings → Code security: enable **secret scanning**, **push protection**, **Dependabot alerts** (alerts only; no PRs) — Q-14.
 - Decide `docs/adr/0013-composite-score-prior.md` (accept, amend or reject) — tell any chat.
 

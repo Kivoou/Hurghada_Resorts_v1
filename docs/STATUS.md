@@ -55,7 +55,7 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 | Data refresh | manual only, no schedules |
 | Release | push to a `claude/*` branch → **Integrate** (gate, fast-forward `main`) → **Deploy** (gate, GitHub Pages, branch cleanup). No PRs, no manual merges (ADR-0014) |
 | Integration token | ⏳ `INTEGRATE_TOKEN` not yet set (owner, one-time, `docs/OPERATIONS.md` §5.2). Until then Integrate stops after its tests and nothing goes live |
-| API keys | Tripadvisor: Claude environment network secret ✅ · Google: ⏳ to add as network secret · old Actions secrets: ⏳ to delete |
+| API keys | Tripadvisor: Claude environment network secret ✅ · Google: ✅ environment variable `GOOGLE_MAPS_API_KEY` (network secret recommended) · old Actions secrets: ⏳ to delete |
 | Repository settings | ⚠️ secret scanning, push protection and Dependabot alerts are off (owner action, QUALITY_PLAN phase 1) |
 
 ## 5. Known risks and defects (ranked)
