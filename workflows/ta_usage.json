@@ -86,6 +86,51 @@
    "at": "2026-12-08T13:56:26.241Z",
    "endpoint": "/locations/search",
    "query": "Casa Cook El Gouna"
+  },
+  {
+   "at": "2026-12-08T13:57:20.574Z",
+   "endpoint": "/locations/search",
+   "query": "DoubleTree by Hilton Mangroovy El Gouna Resort"
+  },
+  {
+   "at": "2026-12-08T13:57:21.475Z",
+   "endpoint": "/locations/search",
+   "query": "Three Corners Ocean View"
+  },
+  {
+   "at": "2026-12-08T13:57:21.832Z",
+   "endpoint": "/locations/search",
+   "query": "Sheraton Miramar Resort El Gouna"
+  },
+  {
+   "at": "2026-12-08T13:57:22.188Z",
+   "endpoint": "/locations/search",
+   "query": "Mövenpick Resort & Spa"
+  },
+  {
+   "at": "2026-12-08T13:57:22.543Z",
+   "endpoint": "/locations/search",
+   "query": "Labranda Club Paradisio"
+  },
+  {
+   "at": "2026-12-08T13:57:22.884Z",
+   "endpoint": "/locations/search",
+   "query": "Three Corners Sunny Beach"
+  },
+  {
+   "at": "2026-12-08T13:57:23.390Z",
+   "endpoint": "/locations/search",
+   "query": "Selena Bay beach resort"
+  },
+  {
+   "at": "2026-12-08T13:57:23.740Z",
+   "endpoint": "/locations/search",
+   "query": "Rewaya Inn Resort"
+  },
+  {
+   "at": "2026-12-08T13:57:24.094Z",
+   "endpoint": "/locations/search",
+   "query": "Rewaya Majestic Resort"
   }
  ]
 }
