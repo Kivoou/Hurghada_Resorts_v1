@@ -39,7 +39,7 @@ const RESORT = { id: 'hrg-001', name: 'Casa Cook El Gouna', geo: { lat: 27.42499
 
 test('scrapeResort: finds the page, reads the native rating, records distance', async () => {
   const r = await scrapeResort(RESORT, { fetchImpl: fake({ hotels: { entities: [entity(ID, 'Casa Cook El Gouna - Adults Only')] } }, { [ID]: page() }) });
-  assert.deepEqual([r.rating, r.count, r.recommend_pct, r.hc_id], [5.85, 400, 99, ID]);
+  assert.deepEqual([r.rating, r.count, r.recommend_pct, r.hc_id], [5.8497, 400, 99, ID]);
   assert.ok(r.distance_m < 200);
   assert.match(r.url, /\/hi\/slug\/babd20e1/);
 });

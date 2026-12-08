@@ -25,7 +25,8 @@ const rows = master.map((r) => {
   const o = old[r.osm_ref];
   const s = scraped[r.id];
   const n = s && !s.miss ? s : null;
-  const dr = o && n ? Math.round((n.rating - o.rating) * 100) / 100 : null;
+  const round1 = (x) => Math.round(x * 10) / 10; // old values have one decimal: compare like with like
+  const dr = o && n ? Math.round((round1(n.rating) - o.rating) * 100) / 100 : null;
   const dc = o && n && o.count ? (n.count - o.count) / o.count : null;
   return { id: r.id, name: r.name, o, n, miss: s?.miss, dr, dc };
 });
@@ -67,7 +68,7 @@ _Old = pasted AI values (2026-12-07, \`holidaycheck_manual.previous.json\`). New
 
 | Resort | Old | New | Δ | Matched HolidayCheck page |
 |---|---|---|--:|---|
-${[...both].sort((a, b) => Math.abs(b.dr) - Math.abs(a.dr)).slice(0, 15).map((r) => `| ${r.id.slice(4)} ${r.name} | ${r.o.rating} (${r.o.count}) | ${f(r.n.rating)} (${r.n.count}) | ${r.dr > 0 ? '+' : ''}${f(r.dr)} | ${r.n.matched_name} |`).join('\n')}
+${[...both].sort((a, b) => Math.abs(b.dr) - Math.abs(a.dr)).slice(0, 15).map((r) => `| ${r.id.slice(4)} ${r.name} | ${r.o.rating} (${r.o.count}) | ${f(r.n.rating, 1)} (${r.n.count}) | ${r.dr > 0 ? '+' : ''}${f(r.dr)} | ${r.n.matched_name} |`).join('\n')}
 
 ## Old value, but the scraper found nothing (${onlyOld.length})
 
@@ -81,7 +82,7 @@ ${neither.map((r) => `- ${r.id.slice(4)} ${r.name}: ${r.miss?.comment ?? 'not sc
 
 | # | Resort | Old | New | Δ | Count Δ | New HolidayCheck name |
 |--:|---|---|---|--:|--:|---|
-${rows.map((r) => `| ${r.id.slice(4)} | ${r.name} | ${r.o ? `${r.o.rating} (${r.o.count})` : '–'} | ${r.n ? `${f(r.n.rating)} (${r.n.count})` : '–'} | ${r.dr == null ? '' : (r.dr > 0 ? '+' : '') + f(r.dr)} | ${r.dc == null ? '' : `${r.dc >= 0 ? '+' : ''}${Math.round(r.dc * 100)} %`} | ${r.n?.matched_name ?? ''} |`).join('\n')}
+${rows.map((r) => `| ${r.id.slice(4)} | ${r.name} | ${r.o ? `${r.o.rating} (${r.o.count})` : '–'} | ${r.n ? `${f(r.n.rating, 1)} (${r.n.count})` : '–'} | ${r.dr == null ? '' : (r.dr > 0 ? '+' : '') + f(r.dr)} | ${r.dc == null ? '' : `${r.dc >= 0 ? '+' : ''}${Math.round(r.dc * 100)} %`} | ${r.n?.matched_name ?? ''} |`).join('\n')}
 `;
 fs.writeFileSync(path.join(ROOT, 'HC_COMPARISON.md'), md);
 console.log(md.split('## Largest')[0]);
