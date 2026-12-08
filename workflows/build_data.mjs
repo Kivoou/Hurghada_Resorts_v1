@@ -20,6 +20,7 @@ import { computeCompositeScore } from '../src/scoring.js';
 import { validate } from './lib/validate.mjs';
 import { distancesFor, estimatePriceTier, isDone, validateRecord } from './lib/research.mjs';
 import { sharesDistinctiveWord } from './lib/names.mjs';
+import { taDetail } from './lib/ta_detail.mjs';
 import { RULES, loadSnapshot, normaliseName, selectResorts, zoneFor } from './select_resorts.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -31,6 +32,16 @@ const pinned = readJson('workflows/pinned.json', []);
 const curated = readJson('workflows/curated_tags.json', []);
 const fetched = readJson('workflows/ratings.json', {});
 const holidayCheck = readJson('workflows/holidaycheck_manual.json', {});
+const matchReview = readJson('workflows/match_review.json', {});
+// One-line headlines (≤ 18 chars) for guest points, written per phrase; the full text stays in `t`.
+const shortPhrases = readJson('workflows/short_phrases.json', {});
+const withShort = (list) => (list ?? []).map((x) => (shortPhrases[x.t] ? { ...x, s: shortPhrases[x.t] } : x));
+/** Drop utm_* tracking parameters from a URL; null stays null. */
+const stripTracking = (u) => {
+  if (!u) return null;
+  try { const x = new URL(u); [...x.searchParams.keys()].filter((k) => k.startsWith('utm_')).forEach((k) => x.searchParams.delete(k)); return x.toString(); } catch { return null; }
+};
+
 
 // ---- research records (all workflows/research/*.json, keyed by OSM element)
 const researchDir = rel('workflows/research');
@@ -124,6 +135,10 @@ function ratingsFor(id, ref, record) {
     hc_rating: hc?.v.rating ?? null, hc_count: hc?.v.count ?? null,
     ta_rating: ta?.rating ?? null, ta_count: ta?.count ?? null,
   };
+  // doubtful matches stay visible but are left out of the score (workflows/match_review.json)
+  const unverified = (matchReview[id]?.platforms ?? []).filter((k) => ratings[`${k}_rating`] != null);
+  const scoreInput = { ...ratings };
+  for (const k of unverified) { scoreInput[`${k}_rating`] = null; scoreInput[`${k}_count`] = null; }
   const present = [g, ta, hc].filter(Boolean).length;
   const dates = [g?.fetched_at, ta?.fetched_at, hc && (hc.at ?? record?.checked_at ?? h?.checked_at)].filter(Boolean).sort();
   return {
@@ -131,7 +146,9 @@ function ratingsFor(id, ref, record) {
     google_fetched_at: g?.fetched_at ?? null,
     google_url: g?.maps_url ?? null,
     hc_detail: hc?.v.detail ? { url: hc.v.url ?? null, recommend_pct: hc.v.recommend_pct ?? null, stars: hc.v.stars ?? null, ...hc.v.detail, scraped_at: hc.v.checked_at ?? null } : null,
-    composite_score: computeCompositeScore(ratings),
+    ...taDetail(ta),
+    match_unverified: unverified,
+    composite_score: computeCompositeScore(scoreInput),
     ratings_status: present === 0 ? 'pending' : present === 3 ? 'complete' : 'partial',
     ratings_updated: dates.length ? dates.at(-1).slice(0, 10) : null,
   };
@@ -157,7 +174,7 @@ const resorts = pinned.flatMap((p) => {
     geo: { lat: s.center.lat, lng: s.center.lng },
     stars: s.stars,
     status: record?.status ?? 'operating',
-    website: facts.website?.v ?? s.tags?.website ?? null,
+    website: facts.website?.v ?? s.tags?.website ?? (matchReview[p.id]?.platforms?.includes('ta') ? null : stripTracking(fetched[p.id]?.ta?.profile?.urls?.official)) ?? null,
     distances: distancesFor(s.center),
     selection: {
       coast_distance_m: Math.round(s.coastDistanceM),
@@ -175,7 +192,7 @@ const resorts = pinned.flatMap((p) => {
     tags_confidence: !known.length ? 'untagged' : verified.length === TAG_KEYS.length ? 'sourced' : verified.length ? 'partly_sourced' : 'estimated',
     sources: cur?.sources ?? [],
     research: record
-      ? { checked_at: record.checked_at, done: isDone(record), facts, upsides: record.upsides ?? [], downsides: record.downsides ?? [], period: record.period ?? null }
+      ? { checked_at: record.checked_at, done: isDone(record), facts, upsides: withShort(record.upsides), downsides: withShort(record.downsides), period: record.period ?? null }
       : null,
   }];
 });

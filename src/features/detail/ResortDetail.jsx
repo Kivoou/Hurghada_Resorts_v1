@@ -20,6 +20,7 @@ import { BEACH_LABELS, GUEST_LABELS, PRICE_WORDS, SEA_ENTRY, formatCount, priceL
 import { shareResort } from '../decide/share.js';
 import { usePrefs } from '../../store/usePrefs.js';
 import { DETAIL_BODIES } from '../variants/index.js';
+import { PassHeader } from '../variants/k2.jsx';
 import { cn } from '../../lib/cn.js';
 
 const CONFIDENCE_COPY = {
@@ -100,7 +101,9 @@ export function ResortDetail({ resortId }) {
   const jump = (target) => scrollRef.current?.querySelector(`#${target}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   const iconBtn = 'grid size-9 shrink-0 place-items-center rounded-full bg-raised text-ink-2 hover:bg-track';
 
-  const header = (
+  const header = layout === 'tabs' ? (
+    <div className="pb-1 pr-1"><PassHeader resort={resort} as="h2" idPrefix="detail-title" /></div>
+  ) : (
     <div className="flex items-center gap-3 pb-1">
       <ScorePill resort={resort} size={condensed ? 'sm' : 'lg'} layoutId={`score-${id}`} />
       <div className="min-w-0 flex-1">

@@ -13,10 +13,10 @@ const LONG_PRESS_MS = 450;
  * layoutIds `card-/title-/score-{id}` are shared with the detail sheet.
  */
 export const ResortRow = memo(function ResortRow({
-  variant = 'classic', resort, tone, selected, hovered, shortlisted, comparing, best, onSelect, onHover, onMenu, onToggleShortlist, onToggleCompare,
+  variant = 'k2', resort, tone, selected, hovered, shortlisted, comparing, best, onSelect, onHover, onMenu, onToggleShortlist, onToggleCompare,
 }) {
   const { id } = resort;
-  const Body = CARD_BODIES[variant] ?? CARD_BODIES.classic;
+  const Body = CARD_BODIES[variant] ?? CARD_BODIES.k2;
   const timer = useRef(null);
   const longPressed = useRef(false);
 

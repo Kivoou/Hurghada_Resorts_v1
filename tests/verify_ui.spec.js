@@ -32,11 +32,17 @@ const storeState = (page) =>
     return { query: s.query, filters: s.filters, intents: s.intents, ids: s.results.map((r) => r.id), results: s.results };
   });
 
+/** This suite verifies the classic row and detail layouts: pin them unless a test seeds its own prefs. */
+const pinClassic = (page) => page.addInitScript(() => {
+  if (!localStorage.getItem('hr:v1:prefs')) localStorage.setItem('hr:v1:prefs', JSON.stringify({ card: 'classic', detail: 'classic' }));
+});
+
 test.describe('Hurghada resorts — iPhone verification', () => {
   let consoleErrors;
 
   test.beforeEach(async ({ page }) => {
     consoleErrors = collectConsoleErrors(page);
+    await pinClassic(page);
     await page.goto('/');
     await page.locator('.leaflet-container').waitFor();
     await page.getByTestId('resort-card').first().waitFor();
@@ -236,6 +242,7 @@ test.describe('Hurghada resorts — iPhone verification', () => {
 
 test.describe('Dashboard sections, filters and data transparency', () => {
   test.beforeEach(async ({ page }) => {
+    await pinClassic(page);
     await page.goto('/');
     await page.getByTestId('resort-card').first().waitFor();
   });

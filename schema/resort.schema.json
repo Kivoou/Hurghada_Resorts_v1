@@ -508,6 +508,77 @@
         "null"
       ],
       "description": "Researched facts, upsides and downsides (see workflows/lib/research.mjs)"
+    },
+    "ta_sub": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Tripadvisor sub-ratings, scale 1-5: cleanliness, value, sleep, rooms, location, service",
+      "additionalProperties": false,
+      "properties": {
+        "cleanliness": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "value": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "sleep": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "rooms": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "location": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "service": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5
+        }
+      }
+    },
+    "ta_spread": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "Tripadvisor review counts per star, index 0 = 1 star … index 4 = 5 stars",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "ta_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "match_unverified": {
+      "type": "array",
+      "description": "Platforms whose match is doubtful (workflows/match_review.json): shown, but left out of composite_score",
+      "items": {
+        "enum": [
+          "google",
+          "hc",
+          "ta"
+        ]
+      },
+      "uniqueItems": true
     }
   }
 }

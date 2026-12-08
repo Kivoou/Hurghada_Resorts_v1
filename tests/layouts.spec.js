@@ -1,11 +1,11 @@
 import fs from 'node:fs';
 import { test, expect } from './fixtures.js';
 
-// 1 + 5 row layouts and 1 + 5 detail layouts: picker, geometry, accessibility,
+// 2 + 5 row layouts and 2 + 5 detail layouts (K2 + tabs are the defaults): picker, geometry, accessibility,
 // provenance and "unknown is never invented" for every one of them.
 const RESORTS = JSON.parse(fs.readFileSync(new URL('../src/data/resorts_master.json', import.meta.url), 'utf8'));
-const CARDS = ['classic', 'scoreboard', 'ledger', 'verdict', 'facts', 'place'];
-const DETAILS = ['classic', 'dashboard', 'spec', 'reviews', 'context', 'checklist'];
+const CARDS = ['k2', 'classic', 'scoreboard', 'ledger', 'verdict', 'facts', 'place'];
+const DETAILS = ['tabs', 'classic', 'dashboard', 'spec', 'reviews', 'context', 'checklist'];
 const RATED = RESORTS.find((r) => r.hc_rating != null && r.research?.upsides?.length);
 const UNRATED = RESORTS.find((r) => r.composite_score == null);
 const NO_ROOMS = RESORTS.find((r) => r.research && !r.research.facts.rooms);
@@ -36,10 +36,10 @@ const noHorizontalScroll = async (page) => {
 
 test('layout picker switches rows and details live and remembers the choice', async ({ page }) => {
   await bootWith(page, {});
-  await expect(page.getByTestId('resort-card').first()).toHaveAttribute('data-variant', 'classic');
+  await expect(page.getByTestId('resort-card').first()).toHaveAttribute('data-variant', 'k2');
   await page.getByTestId('about-open').click();
-  await expect(page.getByTestId('card-variant').getByRole('radio')).toHaveCount(6);
-  await expect(page.getByTestId('detail-variant').getByRole('radio')).toHaveCount(6);
+  await expect(page.getByTestId('card-variant').getByRole('radio')).toHaveCount(7);
+  await expect(page.getByTestId('detail-variant').getByRole('radio')).toHaveCount(7);
   await page.getByTestId('card-variant').locator('[data-value="ledger"]').click();
   await page.getByTestId('detail-variant').locator('[data-value="checklist"]').click();
   await expect(page.locator('html')).toHaveAttribute('data-card', 'ledger');
@@ -58,8 +58,8 @@ test('picker is keyboard operable (arrow keys move the selection)', async ({ pag
   await page.getByTestId('about-open').click();
   await page.getByTestId('card-variant').locator('[aria-checked="true"]').focus();
   await page.keyboard.press('ArrowDown');
-  await expect(page.getByTestId('card-variant').locator('[data-value="scoreboard"]')).toHaveAttribute('aria-checked', 'true');
-  await expect(page.getByTestId('card-variant').locator('[data-value="scoreboard"]')).toBeFocused();
+  await expect(page.getByTestId('card-variant').locator('[data-value="classic"]')).toHaveAttribute('aria-checked', 'true');
+  await expect(page.getByTestId('card-variant').locator('[data-value="classic"]')).toBeFocused();
 });
 
 for (const card of CARDS) {
@@ -76,7 +76,9 @@ for (const card of CARDS) {
       }).length;
       return { rowH, heights: cards.map((c) => c.getBoundingClientRect().height), spill };
     });
-    for (const h of geo.heights) expect(Math.abs(h - geo.rowH)).toBeLessThanOrEqual(1);
+    // K2 rows are content-sized and measured by the virtualiser; all others have one fixed height.
+    if (card === 'k2') for (const h of geo.heights) expect(h).toBeGreaterThan(200);
+    else for (const h of geo.heights) expect(Math.abs(h - geo.rowH)).toBeLessThanOrEqual(1);
     expect(geo.spill).toBe(0);
     const missingTwin = await rows.evaluateAll((els) => els.filter((el) => !el.querySelector('[role="img"][aria-label]')).length);
     expect(missingTwin).toBe(0);
@@ -114,6 +116,7 @@ for (const detail of DETAILS) {
     await expect(sheet.locator(`a[href="https://www.openstreetmap.org/${RATED.osm_ref}"]`)).toHaveCount(1);
     // Top guest comment appears (classic shows all; others at least the strongest one).
     const top = [...RATED.research.upsides].sort((a, b) => b.n - a.n)[0].t;
+    if (detail === 'tabs') await sheet.getByTestId('tab-guests').click(); // tabs: guest comments live on their own tab
     await expect(sheet).toContainText(top);
     expect(await unnamedControls(page)).toEqual([]);
     const overflow = await sheet.evaluate((el) => el.scrollWidth - el.clientWidth);

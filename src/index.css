@@ -162,7 +162,8 @@
 .sk-insights { display: flex; gap: 8px; height: calc(4.4rem + 8px); padding-bottom: 8px; box-sizing: border-box; overflow: hidden; }
 .sk-widget { width: 13.5rem; flex: none; border-radius: 14px; }
 /* One row-height token shared by real rows, the boot skeleton and the virtualiser estimate (C11). */
-:root { --row-h: 4.75rem; }
+:root { --row-h: 24rem; }
+html[data-card='classic'] { --row-h: 4.75rem; }
 /* Per-layout row heights (src/domain/layouts.js rowH); html[data-card] is set before first paint. */
 html[data-card='scoreboard'] { --row-h: 4rem; }
 html[data-card='ledger'] { --row-h: 3.25rem; }

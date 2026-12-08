@@ -82,3 +82,20 @@ Pick in **About → Layouts**; the choice is saved on the device. Screenshots: `
 | Unit tests | 103 / 103 (adds `profile.test.mjs`) |
 | Playwright | 67 / 67; 192 / 192 on a 3× repeat |
 | Guard | ok, with the new rule that stores don't import features |
+
+## K2 rows + tabbed detail (E2+) become the defaults (ADR-0010)
+
+| Change | Detail |
+|---|---|
+| Rows | `k2` boarding pass: score stub (3 platforms), header, 3×3 key grid, tags, full-width Top / Flop on one line each |
+| Detail | `tabs`: stub and key grid, then Ratings · Guests · Fit · Stay · Data, plus an always-visible sources line |
+| Data | Tripadvisor sub-ratings (134), star spread (135), website (114, was 29), match review (5 resorts), short headlines (381) |
+| Honesty | "Match unverified · not scored", "few reviews", "not listed" (never "no") for features from tags |
+
+**Gates:**
+
+| Gate | Result |
+|---|---|
+| Unit tests | 135 / 135 (adds `ta_detail.test.mjs` and `ratingsInsight.test.mjs`) |
+| Playwright | 80 / 80 (adds `k2_tabs.spec.js`; layout matrix now 7 + 7) |
+| Guard / lint | ok / no errors |

@@ -17,8 +17,8 @@ export const usePrefs = create((set, get) => {
     theme: value.theme in THEMES ? value.theme : 'dusk',
     colourMode: value.colourMode in COLOUR_MODES ? value.colourMode : defaultColourMode(getDataset().meta),
     density: value.density in DENSITIES ? value.density : 'regular',
-    card: value.card in CARD_VARIANTS ? value.card : 'classic',
-    detail: value.detail in DETAIL_VARIANTS ? value.detail : 'classic',
+    card: value.card in CARD_VARIANTS ? value.card : 'k2',
+    detail: value.detail in DETAIL_VARIANTS ? value.detail : 'tabs',
   };
   const persist = () => writeJSON(KEY, { theme: get().theme, colourMode: get().colourMode, density: get().density, card: get().card, detail: get().detail });
   return {
