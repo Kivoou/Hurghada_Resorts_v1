@@ -66,6 +66,11 @@
    "at": "2026-12-08T13:48:32.192Z",
    "endpoint": "/locations/search",
    "query": "Casa Cook El Gouna"
+  },
+  {
+   "at": "2026-12-08T13:49:46.901Z",
+   "endpoint": "/locations/search",
+   "query": "Casa Cook El Gouna"
   }
  ]
 }
