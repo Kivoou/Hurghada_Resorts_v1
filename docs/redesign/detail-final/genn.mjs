@@ -14,6 +14,14 @@ const P={'Friendly, attentive service':'Friendly service','Food described as tas
 'Dining variety and consistency could be better':'Uneven dining','Strict dress code in restaurants and pool areas':'Strict dress code','Guest feedback described as mixed':'Mixed reviews',
 'Warm, attentive service':'Warm service','Food praised as high quality':'Quality food','Calm, stylish design for relaxing':'Calm, stylish design',
 'Occasional room-service and maintenance slips':'Upkeep slips','Beach area closes in the evening':'Beach closes early','Insects can get into rooms':'Insects in rooms'};
+const HCM=JSON.parse(fs.readFileSync('/home/user/Hurghada_Resorts_v1/workflows/holidaycheck_manual.json','utf8'));
+const HC_CATS=['Hotel','Room','Service','Location','Food','Sport & leisure'];
+function hcBlock(m){const {r}=m;const h=HCM[r.osm_ref];const rec=h?.recommend_pct;
+ const segs=(v,s)=>`<span class=sg6>${Array.from({length:s},(_,i)=>`<i><u style="width:${v==null?0:Math.max(0,Math.min(1,v-i))*100}%"></u></i>`).join('')}</span>`;
+ return `<section class=hcb aria-label="HolidayCheck in detail"><div class=hch><h2 class=k>HolidayCheck in detail</h2><span class=sum>${r.hc_rating!=null?`<b>${r.hc_rating.toFixed(1)}</b> / 6 · ${fmt(r.hc_count)} reviews`:'No rating yet'}</span></div>
+ <div class=rec>${rec!=null?`<b>${rec}%</b><span>recommend it</span><span class=rbar role=img aria-label="${rec}% recommend"><i style="width:${rec}%"></i></span>`:'<b class=unk>—</b><span>recommendation rate not available</span><span class="rbar off"></span>'}</div>
+ <div class=cats>${HC_CATS.map(c=>`<div class=cat><span class=cn>${c}</span><span class=cv>${'<span class=unk>—</span>'}</span>${segs(null,6)}</div>`).join('')}</div>
+ <p class=fn>Category scores are not in our data yet${r.hc_rating!=null?'; they will appear here once fetched from HolidayCheck':''}.${h?` Checked ${date(h.checked_at)}.`:''}</p></section>`;}
 const ord=n=>n+(n%100>=11&&n%100<=13?'th':['th','st','nd','rd'][n%10]||'th');
 const cap=s=>s&&s[0].toUpperCase()+s.slice(1);
 
@@ -91,10 +99,10 @@ const missing=S=>'';
 
 /* ---------- three designs ---------- */
 const V={
- e1:m=>{const S=sections(m);return `<article class="sheet e1 ${m.band[0]}">${top(m)}<nav class=jump aria-label=Sections>${S.map(s=>`<a href="#${m.r.id}-${s.id}">${s.title}</a>`).join('')}</nav>${keyGrid(m)}${S.map(s=>`<section class=sec id="${m.r.id}-${s.id}"><div class=sh><h2>${s.title}</h2><span class=sum>${s.sum}</span></div>${s.body}</section>`).join('')}${acts(m)}</article>`;},
+ e1:m=>{const S=sections(m);return `<article class="sheet e1 ${m.band[0]}">${top(m)}${hcBlock(m)}<nav class=jump aria-label=Sections>${S.map(s=>`<a href="#${m.r.id}-${s.id}">${s.title}</a>`).join('')}</nav>${keyGrid(m)}${S.map(s=>`<section class=sec id="${m.r.id}-${s.id}"><div class=sh><h2>${s.title}</h2><span class=sum>${s.sum}</span></div>${s.body}</section>`).join('')}${acts(m)}</article>`;},
  e2:m=>{const S=sections(m);const tabs=[['Overview',S.filter(s=>['guests','compare'].includes(s.id))],['Fit & stay',S.filter(s=>['fit','stay'].includes(s.id))],['Sources',S.filter(s=>s.id==='trust')]];
-  return `<article class="sheet e2 ${m.band[0]}">${top(m)}${keyGrid(m)}<div class=tabs role=tablist>${tabs.map(([t],i)=>`<button role=tab aria-selected=${i===0} data-tab=${i}>${t}</button>`).join('')}</div>${tabs.map(([t,ss],i)=>`<div role=tabpanel data-panel=${i} ${i?'hidden':''}>${ss.map(s=>`<section class=sec><div class=sh><h2>${s.title}</h2><span class=sum>${s.sum}</span></div>${s.body}</section>`).join('')}</div>`).join('')}${acts(m)}</article>`;},
- e3:m=>{const S=sections(m);return `<article class="sheet e3 ${m.band[0]}">${top(m)}${keyGrid(m)}${S.map((s,i)=>`<details class=acc ${i<2?'open':''}><summary><span class=at>${s.title}</span><span class=sum>${s.sum}</span><span class=chev aria-hidden=true>›</span></summary><div class=ab>${s.body}</div></details>`).join('')}${acts(m)}</article>`;},
+  return `<article class="sheet e2 ${m.band[0]}">${top(m)}${hcBlock(m)}${keyGrid(m)}<div class=tabs role=tablist>${tabs.map(([t],i)=>`<button role=tab aria-selected=${i===0} data-tab=${i}>${t}</button>`).join('')}</div>${tabs.map(([t,ss],i)=>`<div role=tabpanel data-panel=${i} ${i?'hidden':''}>${ss.map(s=>`<section class=sec><div class=sh><h2>${s.title}</h2><span class=sum>${s.sum}</span></div>${s.body}</section>`).join('')}</div>`).join('')}${acts(m)}</article>`;},
+ e3:m=>{const S=sections(m);return `<article class="sheet e3 ${m.band[0]}">${top(m)}${hcBlock(m)}${keyGrid(m)}${S.map((s,i)=>`<details class=acc ${i<2?'open':''}><summary><span class=at>${s.title}</span><span class=sum>${s.sum}</span><span class=chev aria-hidden=true>›</span></summary><div class=ab>${s.body}</div></details>`).join('')}${acts(m)}</article>`;},
 };
 const NOTE={e1:['E1 · Continuous','One scrolling sheet with a section index under the header; best when people read top to bottom'],e2:['E2 · Tabs','Three tabs (Overview · Fit & stay · Sources) keep the sheet short; the key-fact grid stays above the tabs'],e3:['E3 · Accordion','Every section collapses to its title and a one-line summary; Guests and Compared open by default']};
 
