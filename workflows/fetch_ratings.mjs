@@ -156,7 +156,15 @@ export async function fetchTripadvisor(resort, { apiKey, fetchImpl = fetch }) {
     const strength = namesEquivalent(resort.name, name) ? 0 : sharesDistinctiveWord(resort.name, name) ? 1 : 2;
     return { loc, name, distanceM, strength, ok: acceptTripadvisorMatch(resort, name, distanceM) };
   });
-  const best = scored.filter((c) => c.ok).sort((a, b) => a.strength - b.strength || a.distanceM - b.distanceM)[0];
+  // Tripadvisor often holds several listings for one hotel (old/duplicate/renamed pages). Prefer, in order:
+  // open over closed, a listing that HAS a rating, a stronger name match, then the most reviews, then the nearest.
+  const reviews = (c) => terraRating(c.loc)?.count ?? 0;
+  const best = scored.filter((c) => c.ok).sort((a, b) =>
+    (a.loc.status?.value === 'CLOSED') - (b.loc.status?.value === 'CLOSED')
+    || (!terraRating(a.loc)) - (!terraRating(b.loc))
+    || a.strength - b.strength
+    || reviews(b) - reviews(a)
+    || a.distanceM - b.distanceM)[0];
   if (!best) {
     const near = scored.filter((c) => c.strength < 2).sort((a, b) => (a.distanceM || 1e9) - (b.distanceM || 1e9))[0];
     return { rejected: near

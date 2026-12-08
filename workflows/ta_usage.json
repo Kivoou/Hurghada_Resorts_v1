@@ -606,6 +606,46 @@
    "at": "2026-12-08T14:00:44.916Z",
    "endpoint": "/locations/search",
    "query": "Lotus Bay Hotel"
+  },
+  {
+   "at": "2026-12-08T14:14:00.118Z",
+   "endpoint": "/locations/search",
+   "query": "Regina Resort"
+  },
+  {
+   "at": "2026-12-08T14:14:01.305Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34587601"
+  },
+  {
+   "at": "2026-12-08T14:14:24.513Z",
+   "endpoint": "/locations/search",
+   "query": "Regina Resort"
+  },
+  {
+   "at": "2026-12-08T14:14:25.215Z",
+   "endpoint": "/locations/search",
+   "query": "Sunrise Crystal Bay Resort"
+  },
+  {
+   "at": "2026-12-08T14:14:25.593Z",
+   "endpoint": "/locations/search",
+   "query": "Dana Beach Resort"
+  },
+  {
+   "at": "2026-12-08T14:14:25.956Z",
+   "endpoint": "/locations/search",
+   "query": "Mirage Bay Resort & Aqua Park"
+  },
+  {
+   "at": "2026-12-08T14:14:26.081Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34129910"
+  },
+  {
+   "at": "2026-12-08T14:14:26.410Z",
+   "endpoint": "/locations/search",
+   "query": "Iberotel Makadi Beach"
   }
  ]
 }

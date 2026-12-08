@@ -2946,10 +2946,153 @@
     }
   },
   "hrg-026": {
-    "ta_miss": {
-      "at": "2026-12-08T13:59:11.627Z",
-      "reason": "rejected \"Regina Resort & Aqua Park\": no rating published",
-      "comment": "Tripadvisor has \"Regina Resort & Aqua Park\" but no rating for it yet, so there is nothing to use."
+    "ta": {
+      "rating": 3.9,
+      "count": 2563,
+      "matched_name": "Regina Resort & Aqua Park Hurghada",
+      "distance_m": 167,
+      "location_id": "316682",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d316682-Reviews-Regina_Resort_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 316682,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "hotel regina style",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Regina Resort & Aqua Park Hurghada",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "regina style hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 3744
+        },
+        "addresses": [
+          {
+            "street_address": "Sheraton Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1964806",
+            "language": "en",
+            "formatted": "Sheraton Road, Hurghada 1964806 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.219919,
+          "longitude": 33.837948
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3442272",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d316682-Reviews-Regina_Resort_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d316682-Reviews-Regina_Resort_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d316682-Regina_Resort_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d316682-Regina_Resort_&_Aqua_Park_Hurghada.html?m=70260"
+          },
+          "official": "https://www.instagram.com/zyareginahurghada/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 3.9,
+            "count": 2563,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 360,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 152,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 201,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 405,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1445,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 3.9,
+              "count": 641,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 3.4,
+              "count": 694,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 3.5,
+              "count": 722,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 3.7,
+              "count": 848,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.4,
+              "count": 858,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.6,
+              "count": 1065,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@ziareginahrg.com"
+      },
+      "fetched_at": "2026-12-08T14:14:24.963Z"
     }
   },
   "hrg-027": {
@@ -5797,10 +5940,138 @@
     }
   },
   "hrg-048": {
-    "ta_miss": {
-      "at": "2026-12-08T13:59:32.183Z",
-      "reason": "rejected \"SUNRISE Crystal Bay Resort - Posh Club\": no rating published",
-      "comment": "Tripadvisor has \"SUNRISE Crystal Bay Resort - Posh Club\" but no rating for it yet, so there is nothing to use."
+    "ta": {
+      "rating": 4.3,
+      "count": 53,
+      "matched_name": "Sunrise Crystal Bay Resort - Grand Select",
+      "distance_m": 243,
+      "location_id": "32998418",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d32998418-Reviews-Sunrise_Crystal_Bay_Resort__Grand_Select-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 32998418,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Sunrise Crystal Bay Resort - Grand Select",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 203
+        },
+        "addresses": [
+          {
+            "street_address": "Km 20 Hurghada-safaga road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1962205",
+            "language": "en",
+            "formatted": "Km 20 Hurghada-safaga road, Hurghada 1962205 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.101954,
+          "longitude": 33.82671
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3460020",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d32998418-Reviews-Sunrise_Crystal_Bay_Resort__Grand_Select-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d32998418-Reviews-Sunrise_Crystal_Bay_Resort__Grand_Select-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d32998418-Sunrise_Crystal_Bay_Resort__Grand_Select-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d32998418-Sunrise_Crystal_Bay_Resort__Grand_Select.html?m=70260"
+          },
+          "official": "https://www.sunrise-resorts.com/crystal-bay-resort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 53,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 7,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 1,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 4,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 41,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 28,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 28,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 28,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 28,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 28,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 28,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            }
+          ]
+        },
+        "official_email": "info.cbh@sunrise-resorts.com"
+      },
+      "fetched_at": "2026-12-08T14:14:25.343Z"
     }
   },
   "hrg-049": {
@@ -6115,10 +6386,163 @@
     }
   },
   "hrg-051": {
-    "ta_miss": {
-      "at": "2026-12-08T13:59:33.386Z",
-      "reason": "rejected \"Dana Beach Resort\": no rating published",
-      "comment": "Tripadvisor has \"Dana Beach Resort\" but no rating for it yet, so there is nothing to use."
+    "ta": {
+      "rating": 4.4,
+      "count": 2914,
+      "matched_name": "Pickalbatros Dana Beach Resort Hurghada",
+      "distance_m": 255,
+      "location_id": "573841",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d573841-Reviews-Pickalbatros_Dana_Beach_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 573841,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "dana beach hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Pickalbatros Dana Beach Resort Hurghada",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "dana beach resort hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "dana beach hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Welcome to Pickalbatros Dana Beach Resort, a serene haven where dreams become reality. Nestled along the shores of the Red Sea, our luxurious 5-star resort spans 181,000 square meters, providing a tranquil escape just 15 minutes from Hurghada International Airport. Immerse yourself in elegance and comfort with stunning views of the Red Sea from our beautifully designed accommodations, ranging from standard rooms to opulent suites spread across three- level buildings. Explore lush landscapes, shimmering lagoons, and inviting pools throughout the resort grounds. Dive into the clear waters of the Red Sea to discover its vibrant underwater world, and unwind while soaking in the mesmerizing sunset. Experience true paradise at Pickalbatros Dana Beach Resort, where every corner is filled with beauty and enchantment."
+          }
+        ],
+        "photos": {
+          "total_count": 4459
+        },
+        "addresses": [
+          {
+            "street_address": "Villages Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Villages Road, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.096764,
+          "longitude": 33.832172
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3460401",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d573841-Reviews-Pickalbatros_Dana_Beach_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d573841-Reviews-Pickalbatros_Dana_Beach_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d573841-Pickalbatros_Dana_Beach_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d573841-Pickalbatros_Dana_Beach_Resort_Hurghada.html?m=70260"
+          },
+          "official": "https://www.pickalbatros.com/hotels-resorts/dana-beach-resort/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.4,
+            "count": 2914,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 118,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 87,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 192,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 522,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1995,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 968,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.3,
+              "count": 1250,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 1263,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.4,
+              "count": 1397,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.5,
+              "count": 1414,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.5,
+              "count": 1807,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "danabeach_res@pickalbatros.com"
+      },
+      "fetched_at": "2026-12-08T14:14:25.704Z"
     }
   },
   "hrg-052": {
@@ -6300,7 +6724,7 @@
   },
   "hrg-054": {
     "ta_miss": {
-      "at": "2026-12-08T13:59:34.554Z",
+      "at": "2026-12-08T14:14:26.158Z",
       "reason": "rejected \"Hostgool Beach Chalets Mirage Bay Resort & Aqua Park\": no rating published",
       "comment": "Tripadvisor has \"Hostgool Beach Chalets Mirage Bay Resort & Aqua Park\" but no rating for it yet, so there is nothing to use."
     }
@@ -8972,10 +9396,163 @@
     }
   },
   "hrg-079": {
-    "ta_miss": {
-      "at": "2026-12-08T14:00:37.662Z",
-      "reason": "rejected \"Iberotel Makadi Beach\": no rating published",
-      "comment": "Tripadvisor has \"Iberotel Makadi Beach\" but no rating for it yet, so there is nothing to use."
+    "ta": {
+      "rating": 4.8,
+      "count": 4280,
+      "matched_name": "Iberotel Makadi Beach by JAZ",
+      "distance_m": 131,
+      "location_id": "302125",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297550-d302125-Reviews-Iberotel_Makadi_Beach_by_JAZ-Makadi_Bay_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 302125,
+        "geo_id": 297550,
+        "geo": "Makadi Bay",
+        "names": [
+          {
+            "language": "en",
+            "value": "Iberotel Makadi Beach by JAZ",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "iberotel makadi beach bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "iberotel makadi beach hotel makadi bay",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "iberotel makadi beach hotel bay",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "A tropical landscape. A cosmopolitan atmosphere. Iberotel Makadi Beach by JAZ is the ultimate luxury beach escape. Nestled within the young and vibrant enclave of Madinat Makadi, our resort is the perfect leisure getaway. A low-rise structure that blends in seamlessly with stunning environs, the hotel has been awarded for its efforts to integrate with the natural surroundings. Flawless service, global gastronomy, and exquisite entertainment make this resort a top choice for holidaymakers on the Red Sea coast."
+          }
+        ],
+        "photos": {
+          "total_count": 3004
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road",
+            "city": "Makadi Bay",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1960501",
+            "language": "en",
+            "formatted": "Safaga Road, Makadi Bay 1960501 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 26.988428,
+          "longitude": 33.900173
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3590000",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297550-d302125-Reviews-Iberotel_Makadi_Beach_by_JAZ-Makadi_Bay_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297550-d302125-Reviews-Iberotel_Makadi_Beach_by_JAZ-Makadi_Bay_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297550-d302125-Iberotel_Makadi_Beach_by_JAZ-Makadi_Bay_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297550-d302125-Iberotel_Makadi_Beach_by_JAZ.html?m=70260"
+          },
+          "official": "https://www.jazhotels.com/hoteldetail/15-egypt-hurghada-madinat-makadi-iberotel-makadi-beach?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_iberotel-makadi-beach"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 4280,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 18,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 29,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 83,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 611,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 3539,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.6,
+              "count": 2914,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 3002,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.5,
+              "count": 3032,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 3243,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 3285,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 3489,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@jazhotels.com"
+      },
+      "fetched_at": "2026-12-08T14:14:26.525Z"
     }
   },
   "hrg-080": {

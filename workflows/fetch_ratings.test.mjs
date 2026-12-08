@@ -288,3 +288,14 @@ test('a resort that is not used is saved with a reason AND a comment', async () 
   assert.equal(ratings['hrg-001'].ta_miss.reason, 'no result nearby');
   assert.match(ratings['hrg-001'].ta_miss.comment, /no hotel for this name/);
 });
+
+test('tripadvisor: duplicate listings of one hotel → the rated one with most reviews wins, not the unrated twin', async () => {
+  const { fetchImpl, sent } = terraFake(searchOf(
+    loc(1, 'Test Resort', 160, { traveler_ratings: undefined }), // exact name, but no rating (duplicate page)
+    loc(2, 'Test Resort Hurghada', 165, { traveler_ratings: { overall: { rating: 3.9, count: 2563 } } }),
+    loc(3, 'ZYA Test Resort', 160, { traveler_ratings: { overall: { rating: 4.7, count: 34 } } }),
+  ));
+  const r = await fetchTripadvisor(RESORT, { apiKey: 'k', fetchImpl });
+  assert.deepEqual([r.rating, r.count, r.location_id], [3.9, 2563, '2']);
+  assert.equal(sent.length, 1, 'no details call needed');
+});
