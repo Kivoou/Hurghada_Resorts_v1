@@ -1,67 +1,75 @@
-# Data inventory: what is collected, what the app uses, what is missing
+# Data inventory and recommendation
 
-_As of 2026-12-08. Sources:_
-- _`main`: `src/data/resorts_master.json`, 100 resorts._
-- _Branch `claude/loving-gauss-p53ty3`, not merged: `workflows/holidaycheck_scraped.json` and `exports/resorts_all_sources.json`, 135 resorts._
+_As of 2026-12-08, after merging `claude/loving-gauss-p53ty3`: 135 resorts._
 
-## 1. Already collected, but not yet in the app
+## 0. What was checked
 
-Everything below exists on `claude/loving-gauss-p53ty3` (22 commits ahead of `main`).
-The app on `main` uses only the overall rating and review count per platform.
+| Source | What it holds |
+|---|---|
+| `src/data/resorts_master.json` | Build output the app reads (135 resorts) |
+| `workflows/ratings.json` | Google + Tripadvisor API results, including the **full Tripadvisor profile** |
+| `workflows/holidaycheck_manual.json`, `holidaycheck_scraped.json` | HolidayCheck page details (126) |
+| `exports/resorts_all_sources.json` / `.csv` | All three platforms per resort |
+| `workflows/research/*.json` (13 batches) | Researched facts, guest upsides / downsides (90 resorts) |
+| `workflows/osm/hotels.json` | 352 OSM hotel objects with their tags |
+| `workflows/curated_tags.json` | Older hand-curated tags (50) |
+| Other cloud sessions | "Missing Tripadvisor ratings analysis", "Holidaycheck ratings collection", "TripAdvisor resort scraper setup", "Token efficiency analysis" |
+| Claude artifact "Red Sea Couples Audit 2026/27" | 62 resorts with editorial sub-scores and €/night prices |
 
-| Source | Field | Coverage | Value for the user |
-|---|---|---|---|
-| HolidayCheck | Six aspect scores: hotel, room, service, location, food, sport & leisure (1–6) | 126 / 135 | **High**: shows *where* a resort is strong or weak |
-| HolidayCheck | By traveller type: couples, families, friends, solo (score, count, recommend %) | 122–124 / 135 | **High**: answers "is it good *for us*?" |
-| HolidayCheck | Recommend % | 126 / 135 | **High**: a simpler signal than 5.6 / 6 |
-| HolidayCheck | Award (year) | 5 | Medium: a trust badge |
-| HolidayCheck | Tag codes (149 distinct) | 115 | **High**: fills fact gaps, see §2 |
-| HolidayCheck | Audiences, languages, photo count, address, page URL | 114–126 | Low to medium: the URL is needed as the source link |
-| Tripadvisor | Six sub-ratings: sleep quality, rooms, cleanliness, value, location, service (1–5) | 134 / 135 | **High**: Cleanliness and Value are not covered by HolidayCheck |
-| Tripadvisor | Rating histogram (1–5 stars) | 135 | Medium: shows how polarised reviews are |
-| Tripadvisor | Rating, count, official URL, description | 135 | High: completes the score |
-| Google | Rating, count, Maps URL, website | 91 / 135 (30 waiting on quota, 14 rejected) | High: the third score source |
+## 1. Missed so far, although already collected
 
-## 2. Gaps that HolidayCheck tags can fill now
+| # | Data | Coverage | Where | Value |
+|---|---|---|---|---|
+| 1 | **Tripadvisor sub-ratings**: cleanliness, value, sleep quality, rooms, location, service | 134 / 135 | `ratings.json` → `ta.profile.traveler_ratings.subratings` | **Crucial**: cleanliness and value exist nowhere else |
+| 2 | **Tripadvisor review spread** (1–5 star counts) | 135 | `…traveler_ratings.breakdowns` | **Crucial**: the share of 1–2 star reviews reveals polarised resorts that an average hides |
+| 3 | **Review-count caveat**: 14 resorts have < 20 reviews on at least one platform (e.g. hrg-064 Tripadvisor 2, hrg-106 HolidayCheck 1) | 14 | counts in master | **Crucial**: the score shrinks thin ratings, but the UI does not warn |
+| 4 | **Doubtful platform matches**: hrg-053, 015, 029, 127, 134 | 5 | other session's report | **Crucial**: a wrong match corrupts the score |
+| 5 | **HolidayCheck tags as facts.** When a tag is present, research agrees **81 of 83 times (98 %)**. When it is absent, research says "yes" 49 times. | 115 | `hc_detail.tag_codes` | Helpful as **positive-only** evidence (level C) |
+| 6 | **Two fact conflicts** revealed by tags: aqua park at hrg-044 Titanic Royal and hrg-081 Jaz Makadi Oasis (research says no, the tag says yes) | 2 | tags vs research | Fix: re-check |
+| 7 | **Official website / e-mail / phone** from Tripadvisor | 120 / 113 / 131 | `ta.profile.urls.official` etc. | Helpful: the website link exists for only 29 resorts today |
+| 8 | **Room counts in Tripadvisor descriptions** | 18 | `ta.profile.descriptions` | Helpful as a **second source**: it already shows 3 conflicts (hrg-001: 100 vs 129, hrg-099: 236 vs 190, hrg-077: parse unclear) |
+| 9 | **OSM tags**: `rooms` 21, `wheelchair` 18, `internet_access` 42 | small | `osm/hotels.json` | Minor: an extra source for rooms only |
+| 10 | Google: 44 resorts open (30 waiting for the daily quota, 14 rejected, several of them renamed resorts) | 44 | other session | **Crucial for completeness**: re-run (≈ 44 calls) |
 
-Mark these as evidence level **C, single source**.
+## 2. Recommendation
 
-| Fact | On `main` now | From HolidayCheck tags |
+### Include, crucial
+
+| What | How it appears | Effort |
 |---|---|---|
-| Beach type: sandy beach / sandy bay / private beach | 28 tags, 3 researched facts | `SANDY_BEACH` 46, `SANDY_BAY` 20, `PRIVATE_BEACH` 59 |
-| House reef / snorkelling | not captured | `HOUSE_REEF` 63, `REEF` 81, `SNORKELING` 108 |
-| Aqua park | 38 | `WATERPARK` 51 |
-| Adults-only | 3 (`min_age`) | `ADULTS_ONLY` 12 |
-| Entertainment level (lively vs quiet) | not captured | `ANIMATION` 96, `EVENING_PROGRAM` 76, `NIGHTLIFE` 54, `DISCO` 23, `QUIET_ATMOSPHERE` 16 |
-| Accessibility | not captured | `FINGERPRINT_BARRIER_FREE` 58, `DISABILITY_ACCESS` 19 |
-| Kids facilities | 41 kids clubs | `CHILDRENS_POOL` 30, `MINI_DISCO` 46, `DAYCARE` 18 |
+| Tripadvisor sub-ratings (cleanliness, value, sleep) | Category matrix in the Ratings tab (already in mockup E2+); filter "Clean" / "Good value" | Small: add them to the build output |
+| Review spread / % of 1–2 star reviews | Ratings tab; a "polarising" flag when 1–2 star reviews are ≥ 15 % | Small |
+| HolidayCheck aspects, traveller split, recommend % | Ratings + Fit tabs (mockup E2+) | Done in the data; UI pending |
+| "Few reviews" marker for counts < 20 | A small label next to the platform value in the score stub | Small |
+| Match status for the 5 doubtful matches | "Match unverified": excluded from the score until checked | Small, plus a manual check |
+| Google re-run for 44 resorts | Fills the third score source | One workflow run (needs your go-ahead: uses API quota) |
 
-> A tag means at least one HolidayCheck source says yes. A missing tag does **not** mean no, so show it as "not listed", never as "No".
+### Include, helpful
 
-## 3. Significant information not captured anywhere
-
-| # | Gap | Why it matters | Possible source |
-|---|---|---|---|
-| 1 | **Nightly price per season**: only a price tier exists, for 76 / 100 resorts | The biggest single decision factor; € signs cannot be compared | Manual sample: 1 week, 2 adults, all-inclusive, for two fixed dates |
-| 2 | **Review recency / trend**: last 12 months vs all-time | Renovations and management changes hide behind old reviews | HolidayCheck page (reviews by date), Tripadvisor reviews endpoint |
-| 3 | **Year built / last renovation**: 14 / 7 resorts | "Dated rooms" is the most common complaint at Hurghada resorts | Official pages, HolidayCheck facts |
-| 4 | **Sea entry**: jetty or pontoon, sand vs reef plate, shoes needed | Decides swimming and snorkelling comfort | Research batch; tags cover only part of it |
-| 5 | **Heated pool in winter** | Nov–Mar is peak season and water can be 21 °C | Official pages |
-| 6 | **All-inclusive drinks**: international vs local brands, bar hours | A frequent source of complaints | Official pages, review text |
-| 7 | **Room count / size**: rooms known for 66 / 100 | Resort scale = crowding at the buffet and pool | Official pages, Tripadvisor description |
-| 8 | **Wind shelter** (bay vs open coast) | Hurghada is windy; exposed beaches are cold in winter | Derivable from geo and coastline (OSM) |
-| 9 | **Photos** | Expected on any resort card | Needs licensing; link out instead |
-| 10 | **Tripadvisor ranking / Travellers' Choice** | Trust signal | Not in the current API response; skip |
-
-## 4. Recommendation
-
-| Priority | Include | Effort |
+| What | Why | Note |
 |---|---|---|
-| **1. Now** | Merge `loving-gauss-p53ty3` (Google + Tripadvisor complete the score; HolidayCheck detail) | Merge plus checks: it also changes the resort list from 100 to 135 |
-| **1. Now** | HolidayCheck aspects, traveller split, recommend %, award in the detail card (mocked up in `docs/redesign/detail-final/`) | Small |
-| **1. Now** | Tripadvisor Cleanliness + Value next to the HolidayCheck aspects (they add what HolidayCheck lacks) | Small |
-| **1. Now** | Tags → facts for beach, house reef, aqua park, adults-only, entertainment level, accessibility (level C) | Medium |
-| **2. Next** | Seasonal price sample (#1) and year built / renovated (#3) | Medium, manual |
-| **2. Next** | Recency: last-12-months score (#2) | Medium |
-| **3. Later** | Sea entry, heated pool, drinks (#4–6) in the next research batch | Medium |
-| **Skip** | Languages, phone/email, photo counts, audiences "business / winter sport" | No decision value |
+| HolidayCheck tags → 6 features (house reef, sandy beach, private beach, entertainment, quiet, step-free) | Fills the beach and atmosphere gap for ~110 resorts | Positive-only; show "not listed", never "no" |
+| Official website link from Tripadvisor | Users want to check the source | Only `urls.official`; no phone or e-mail |
+| Award badge (HolidayCheck, 5 resorts) | Trust signal, cheap | |
+| Room counts from Tripadvisor descriptions / OSM | Second source for the audit; settles 3 conflicts | Audit input, not displayed directly |
+
+### Do not include
+
+| What | Reason |
+|---|---|
+| HolidayCheck audiences ("Wintersport", "Business") and languages | Generic platform labels, no decision value |
+| Phone, e-mail, address, opening hours | Contact clutter; the map link covers location |
+| Photo counts | Number without value; photos themselves need licensing |
+| Couples Audit sub-scores and €/night | The artifact itself calls them editorial estimates; only 62 resorts, a different set (includes Marsa Alam). At most a hint for future price research, never displayed |
+| Older `curated_tags.json` where research or tags exist | Superseded; keep only as a fallback |
+
+## 3. Still not collected anywhere
+
+| Priority | Gap | Note |
+|---|---|---|
+| 1 | **Research for 45 of 135 resorts** (no meal plan, rooms, dining, Top/Flop) | The largest gap after the merge: one in three resorts |
+| 1 | **Price per night** (tier for 100 / 135, no € values) | Biggest decision factor |
+| 2 | Review recency (last 12 months) | Detects decline or renovation |
+| 2 | Year built / renovated (14 / 7) | "Dated rooms" is the top complaint |
+| 3 | Sea entry (jetty, reef plate), heated pool, all-inclusive drinks | Next research batch |
+| 3 | Wind shelter | Derivable from OSM coastline |
