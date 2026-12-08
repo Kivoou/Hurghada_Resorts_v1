@@ -35,6 +35,55 @@ const asText = (x) => (typeof x === 'string' ? x : x?.name ?? x?.value ?? '');
 export const cleanName = (s) => asText(s).replace(/[а-яА-Я]/g, (c) => HOMOGLYPHS[c] ?? c).replace(/\s*\(ex\.?[^)]*\)/i, '').replace(/\s+/g, ' ').trim();
 export const shortName = (s) => cleanName(s).replace(/\b(resort|hotel|beach|spa|aqua|park|aquapark|club|the|and|&|by)\b/gi, ' ').replace(/\s+/g, ' ').trim();
 
+/** Reads the JSON value that follows `"key":` in the page's embedded state (bracket-matched; `undefined` → null). */
+export function extractJson(html, key, from = 0) {
+  const at = html.indexOf(`"${key}":`, from);
+  if (at < 0) return null;
+  let i = at + key.length + 3;
+  const open = html[i];
+  if (open !== '{' && open !== '[') return null;
+  const close = open === '{' ? '}' : ']';
+  let depth = 0; let inStr = false;
+  for (let j = i; j < html.length; j += 1) {
+    const c = html[j];
+    if (inStr) { if (c === '\\') j += 1; else if (c === '"') inStr = false; continue; }
+    if (c === '"') inStr = true;
+    else if (c === open) depth += 1;
+    else if (c === close) { depth -= 1; if (depth === 0) { try { return JSON.parse(html.slice(i, j + 1).replace(/:undefined/g, ':null')); } catch { return null; } } }
+  }
+  return null;
+}
+
+const r4 = (x) => (Number.isFinite(x) ? Math.round(x * 10000) / 10000 : null);
+
+/** Everything beyond the rating core that the hotel page offers (aspects, travel types, tags, audiences, ...). */
+export function parseHotelDetail(html, hotelId) {
+  const at = Math.max(0, html.indexOf(`"hotelId":"${hotelId}"`));
+  const aspects = extractJson(html, 'ratingPerAspectGroup', at) ?? [];
+  const travel = extractJson(html, 'perTraveledWith', at) ?? {};
+  const usp = extractJson(html, 'reviewCalculations', at)?.uniqueSellingPoints ?? [];
+  let ld = null;
+  for (const m of html.matchAll(/<script type=application\/ld\+json>(.*?)<\/script>/gs)) {
+    try { const d = JSON.parse(m[1]); if (d['@type'] === 'Hotel') { ld = d; break; } } catch { /* not this block */ }
+  }
+  const name = (x) => (typeof x === 'string' ? x : x?.name ?? null);
+  const tail = html.slice(at, at + 3000);
+  const award = tail.match(/"latestAward":\{"id":"[^"]*","category":"([A-Z_]+)","year":(\d+)\}/);
+  return {
+    aspects: Object.fromEntries(aspects.filter((a) => a?.aspectGroup).map((a) => [a.aspectGroup.toLowerCase(), r4(a.rating)])),
+    by_traveler: Object.fromEntries(Object.entries(travel).map(([k, v]) => [k.toLowerCase(), {
+      count: (v.countUnarchived ?? 0) + (v.countArchived ?? 0), rating: r4(v.rating), recommend_pct: v.recommendation == null ? null : Math.round(v.recommendation * 100),
+    }])),
+    tags: (ld?.amenityFeature ?? []).map(name).filter(Boolean),
+    tag_codes: usp,
+    audiences: (ld?.audience ?? []).map(name).filter(Boolean),
+    languages: (ld?.availableLanguage ?? []).map(name).filter(Boolean),
+    award: award ? { category: award[1], year: Number(award[2]) } : null,
+    photos: Number(tail.match(/"pictureCount":(\d+)/)?.[1]) || null,
+    address: ld?.address?.streetAddress?.replace(/\s*[\r\n]+\s*/g, ', ') ?? null,
+  };
+}
+
 /** Pulls the hotel's own figures out of a hotel page (embedded state: native 1–6 rating, not the rounded /10 one). */
 export function parseHotelPage(html, hotelId) {
   const at = html.indexOf(`"hotelId":"${hotelId}"`);
@@ -108,6 +157,7 @@ export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapM
       if (gapMs) await sleep(gapMs);
       const page = parseHotelPage(html, h.id);
       if (!page?.geo) continue;
+      page.detail = parseHotelDetail(html, h.id);
       const distanceM = haversineMetres(resort.geo, page.geo);
       const allNames = [...hn, ...(page.name ? [cleanName(page.name)] : []), ...page.former_names.map(cleanName).filter(Boolean)];
       if (!acceptHolidayCheck(resort, names, allNames, distanceM)) { nearest ??= `rejected "${page.name}" at ${Math.round(distanceM)} m`; continue; }
@@ -131,6 +181,7 @@ export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapM
         recommend_pct: page.recommend == null ? null : Math.round(page.recommend * 100),
         distance_m: Math.round(distanceM),
         query,
+        detail: page.detail,
         scraped_at: new Date().toISOString(),
       };
     }
@@ -150,8 +201,31 @@ if (isCli) {
   const aliases = fs.existsSync(path.join(ROOT, 'workflows/ta_aliases.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'workflows/ta_aliases.json'), 'utf8')) : {};
   const ratings = fs.existsSync(path.join(ROOT, 'workflows/ratings.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'workflows/ratings.json'), 'utf8')) : {};
   // Extra names to search by and to accept: researched aliases plus the name Tripadvisor uses for the same hotel
-  const namesFor = (id) => [...new Set([...(aliases[id]?.names ?? []), ratings[id]?.ta?.matched_name].filter(Boolean))];
+  const hcAliases = fs.existsSync(path.join(ROOT, 'workflows/hc_aliases.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'workflows/hc_aliases.json'), 'utf8')) : {};
+  const namesFor = (id) => [...new Set([...(hcAliases[id]?.names ?? []), ...(aliases[id]?.names ?? []), ratings[id]?.ta?.matched_name].filter(Boolean))];
   const done = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+  if (process.argv.includes('--refresh')) { // re-read the already matched hotel pages (no search): adds/updates the detail block
+    const ids = Object.entries(done).filter(([id, v]) => v.hc_id && (!only || only.includes(id))).map(([id]) => id).slice(0, limit ?? Infinity);
+    console.log(`Refreshing ${ids.length} matched hotel page(s), one request every ${gapMs} ms`);
+    let n = 0; let bad = 0;
+    for (const id of ids) {
+      const v = done[id];
+      try {
+        const res = await fetch(`${BASE}/hi/x/${v.hc_id}`, { headers: { 'user-agent': UA, accept: 'text/html', 'accept-language': 'de,en;q=0.8' } });
+        if (res.status === 429 || res.status === 403) { console.log(`  ✗ HTTP ${res.status}: stopping`); break; }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const html = await res.text();
+        const page = parseHotelPage(html, v.hc_id);
+        if (!page || page.rating == null) throw new Error('hotel data not found on the page');
+        done[id] = { ...v, rating: r4(page.rating), count: page.count, recommend_pct: page.recommend == null ? null : Math.round(page.recommend * 100), stars: page.stars, detail: parseHotelDetail(html, v.hc_id), scraped_at: new Date().toISOString() };
+        fs.writeFileSync(OUT, `${JSON.stringify(done, null, 2)}\n`);
+        n += 1; console.log(`  ✓ ${id} ${v.name}: ${Object.keys(done[id].detail.aspects).length} aspects, ${Object.keys(done[id].detail.by_traveler).length} traveller groups, ${done[id].detail.tags.length} tags`);
+      } catch (e) { bad += 1; console.log(`  ✗ ${id} ${v.name}: ${e.message}`); }
+      await sleep(gapMs);
+    }
+    console.log(`Summary: ${JSON.stringify({ refreshed: n, failed: bad })}`);
+    process.exit(0);
+  }
   const todo = seed.filter((r) => (!only || only.includes(r.id)) && (recheck || !done[r.id])).slice(0, limit ?? seed.length);
   console.log(`HolidayCheck: ${todo.length} resort(s) to scrape (${seed.length - todo.length} skipped), one request every ${gapMs} ms`);
   let ok = 0; let miss = 0; let failed = 0;

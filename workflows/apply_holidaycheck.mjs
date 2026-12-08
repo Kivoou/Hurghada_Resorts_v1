@@ -20,6 +20,13 @@ if (!fs.existsSync(file('workflows/holidaycheck_manual.previous.json'))) {
 }
 // Always start from the ORIGINAL values, so re-running this script is safe and a resort the scraper later rejects reverts to its old value.
 const current = JSON.parse(fs.readFileSync(file('workflows/holidaycheck_manual.previous.json'), 'utf8'));
+// Research notes (workflows/hc_aliases.json) become part of each unmatched resort's "why not used" comment.
+const hcNotes = fs.existsSync(file('workflows/hc_aliases.json')) ? JSON.parse(fs.readFileSync(file('workflows/hc_aliases.json'), 'utf8')) : {};
+for (const [id, v] of Object.entries(hcNotes)) {
+  const miss = scraped[id]?.miss;
+  if (miss && v.note && !miss.comment.includes('Research:')) miss.comment = `${miss.comment} Research: ${v.note}`;
+}
+fs.writeFileSync(file('workflows/holidaycheck_scraped.json'), `${JSON.stringify(scraped, null, 2)}\n`);
 const today = new Date().toISOString().slice(0, 10);
 const next = {};
 let replaced = 0; let added = 0; let kept = 0;
@@ -40,6 +47,8 @@ for (const [id, s] of Object.entries(scraped)) {
     source: 'holidaycheck-scrape',
     id,
     url: s.url,
+    stars: s.stars ?? null,
+    ...(s.detail ? { detail: s.detail } : {}),
   };
   if (had) replaced += 1; else added += 1;
 }

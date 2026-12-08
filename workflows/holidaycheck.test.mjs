@@ -72,3 +72,21 @@ test('scrapeResort: prefers the main page (most reviews) and rejects a few-revie
   const namesake = await scrapeResort(RESORT, { fetchImpl: fake({ hotels: { entities: [entity(ID2, 'Casa Cook Garden')] } }, { [ID2]: mk(ID2, 'Casa Cook Garden', 3) }) });
   assert.match(namesake.miss.comment, /only partly matches/);
 });
+
+import { extractJson, parseHotelDetail } from './scrape_holidaycheck.mjs';
+
+test('extractJson: bracket-matched JSON from embedded state, strings with braces survive, undefined → null', () => {
+  const html = 'x"a":{"k":"va}l{ue","u":undefined,"n":[1,2,{"z":3}]},"b":1';
+  assert.deepEqual(extractJson(html, 'a'), { k: 'va}l{ue', u: null, n: [1, 2, { z: 3 }] });
+  assert.equal(extractJson(html, 'missing'), null);
+});
+
+test('parseHotelDetail: aspect ratings, traveller groups, tags, audiences, award', () => {
+  const state = `"hotelId":"${ID}","stars":5,"pictureCount":1208,"latestAward":{"id":"x","category":"HOLIDAYCHECK_AWARD","year":2026},"ratingPerAspectGroup":[{"aspectGroup":"SERVICE","rating":5.93287},{"aspectGroup":"FOOD","rating":5.8}],"perTraveledWith":{"COUPLE":{"countUnarchived":256,"countArchived":2,"rating":5.8371,"recommendation":0.9837}},"reviewCalculations":{"uniqueSellingPoints":["KITESURFING","YOGA"]}`;
+  const ld = JSON.stringify({ '@type': 'Hotel', address: { streetAddress: 'Kite street\r\n84513' }, amenityFeature: [{ name: 'Kitesurfen' }], audience: [{ name: 'Familie' }], availableLanguage: [{ name: 'Deutsch' }] });
+  const d = parseHotelDetail(`<script>${state}</script><script type=application/ld+json>${ld}</script>`, ID);
+  assert.deepEqual(d.aspects, { service: 5.9329, food: 5.8 });
+  assert.deepEqual(d.by_traveler.couple, { count: 258, rating: 5.8371, recommend_pct: 98 });
+  assert.deepEqual([d.tags, d.tag_codes, d.audiences, d.languages], [['Kitesurfen'], ['KITESURFING', 'YOGA'], ['Familie'], ['Deutsch']]);
+  assert.deepEqual([d.award, d.photos, d.address], [{ category: 'HOLIDAYCHECK_AWARD', year: 2026 }, 1208, 'Kite street, 84513']);
+});
