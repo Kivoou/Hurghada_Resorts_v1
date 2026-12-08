@@ -175,6 +175,135 @@
       ],
       "minimum": 0
     },
+    "hc_detail": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "HolidayCheck hotel page details (scraped): aspect ratings (scale 1-6), ratings per traveller type, feature tags, audiences, languages, award, photo count",
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recommend_pct": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "stars": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "aspects": {
+          "type": "object",
+          "description": "hotel, room, service, location, food, sport: 1-6",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 6
+          }
+        },
+        "by_traveler": {
+          "type": "object",
+          "description": "single, couple, family, friends",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "rating": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 6
+              },
+              "recommend_pct": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "HolidayCheck feature tags (German)"
+        },
+        "tag_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "audiences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "award": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "category": {
+              "type": "string"
+            },
+            "year": {
+              "type": "integer"
+            }
+          }
+        },
+        "photos": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scraped_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
     "ta_rating": {
       "type": [
         "number",

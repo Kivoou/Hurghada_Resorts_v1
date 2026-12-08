@@ -85,7 +85,8 @@ for (const p of pinned) {
 }
 const finalEntries = [...entryFor.values()];
 const resolvedRefs = new Set(finalEntries.map((s) => s.osm_ref));
-const newCandidates = selected.filter((s) => !resolvedRefs.has(s.osm_ref));
+const excludedRefs = new Set(readJson('workflows/excluded.json', []).map((e) => e.osm_ref)); // removed on purpose (workflows/removed_resorts.json)
+const newCandidates = selected.filter((s) => !resolvedRefs.has(s.osm_ref) && !excludedRefs.has(s.osm_ref));
 
 const used = new Set();
 const tagsFor = new Map();
@@ -129,6 +130,7 @@ function ratingsFor(id, ref, record) {
     ...ratings,
     google_fetched_at: g?.fetched_at ?? null,
     google_url: g?.maps_url ?? null,
+    hc_detail: hc?.v.detail ? { url: hc.v.url ?? null, recommend_pct: hc.v.recommend_pct ?? null, stars: hc.v.stars ?? null, ...hc.v.detail, scraped_at: hc.v.checked_at ?? null } : null,
     composite_score: computeCompositeScore(ratings),
     ratings_status: present === 0 ? 'pending' : present === 3 ? 'complete' : 'partial',
     ratings_updated: dates.length ? dates.at(-1).slice(0, 10) : null,

@@ -1,0 +1,53 @@
+{
+  "hrg-105": {
+    "names": [
+      "Royal Beach Hurghada"
+    ],
+    "note": "HolidayCheck page 'Royal Beach Hurghada'; the earlier search matched a hotel 105 km away."
+  },
+  "hrg-113": {
+    "names": [
+      "Beirut Hotel Hurghada",
+      "Hotel Beirut"
+    ],
+    "note": "HolidayCheck page 'Hotel Beirut'."
+  },
+  "hrg-137": {
+    "names": [
+      "Makadi Spa - Adults only"
+    ],
+    "note": "HolidayCheck page 'Makadi Spa - Adults only' (Tripadvisor: The Makadi Spa Hotel)."
+  },
+  "hrg-120": {
+    "names": [],
+    "note": "Only 'Sky View Suites Hotel' (10 reviews) exists, probably the Tripadvisor 'The Sky View Hotel' (6 reviews); too few reviews and only a partial name, so not used."
+  },
+  "hrg-134": {
+    "names": [],
+    "note": "HolidayCheck lists 'OSKENA Azzurra Sahl Hasheesh' without reviews."
+  },
+  "hrg-029": {
+    "names": [],
+    "note": "No HolidayCheck page: the only 'Old Vic' hotel is in Sharm El Sheikh."
+  },
+  "hrg-103": {
+    "names": [],
+    "note": "Not on HolidayCheck: the only 'Hawaii' pages are other hotels (Riviera Club, Caesar Dreams, Palm)."
+  },
+  "hrg-121": {
+    "names": [],
+    "note": "Not on HolidayCheck under Sea Shell; searches return other hotels."
+  },
+  "hrg-117": {
+    "names": [],
+    "note": "HolidayCheck lists 'Aqua Fun Resort' without reviews."
+  },
+  "hrg-115": {
+    "names": [],
+    "note": "HolidayCheck lists only 'Florenza Khamsin K203' (a single apartment) without reviews."
+  },
+  "hrg-008": {
+    "names": [],
+    "note": "HolidayCheck has only single apartments and a 'Premium Suites' page for Selena Bay, none with reviews for the resort."
+  }
+}

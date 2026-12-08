@@ -1,0 +1,681 @@
+{
+ "limit": 200,
+ "window_hours": 24,
+ "calls": [
+  {
+   "at": "2026-12-08T14:38:13.439Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Casa Cook El Gouna, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:19.542Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "DoubleTree by Hilton Mangroovy El Gouna Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:20.449Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Three Corners Ocean View, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:20.967Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sheraton Miramar Resort El Gouna, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:22.362Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Mövenpick Resort & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:22.977Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Labranda Club Paradisio, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:23.452Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Three Corners Sunny Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:23.975Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Selena Bay beach resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:25.025Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Rewaya Inn Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:25.958Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Rewaya Majestic Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:26.871Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Golden Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:27.701Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Bellagio Beach Resort and Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:28.268Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "SUNRISE Alora Aqua Park Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:29.420Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "SUNRISE Azalea Aqua Park Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:30.210Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Nefertiti Aqua Park Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:32.331Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sea Star Beau Rivage Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:32.820Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Shedwan Golden Beach Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:34.165Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Hilton Hurghada Plaza, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:34.643Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Ananea Hurghada, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:35.116Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sunny Days El Palacio Resort & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:35.620Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Zahbia Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:36.484Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Arabia Azur, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:37.667Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Arabella Azur, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:38.144Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Moreno Horizon Spa & Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:38.676Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Regina Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:39.178Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "La Pacha Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:40.088Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Seagull Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:40.870Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Old Vic Village Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:42.994Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Serry Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:44.721Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Siva Grand Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:45.170Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Giftun Azur Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:46.024Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Pickalbatros Blu Spa Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:47.463Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The Grand Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:48.518Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Steigenberger Al Dau Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:48.991Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Steigenberger Aqua Magic, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:49.450Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Swiss Inn Resort Hurghada, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:49.976Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "JAZ Elite Casa Del Mar Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:50.443Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Mercure, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:51.340Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Beach Albatros Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:52.469Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Pickalbatros Palace Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:53.721Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "SUNRISE Alma Bay Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:54.445Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Titanic Royal, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:54.933Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Aladdin Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:55.722Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Ali Baba Palace, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:56.202Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sunrise Crystal Bay Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:56.729Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sentido Mamlouk Palace, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:57.208Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sunrise Select Garden Beach Resort & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:57.783Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Dana Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:38:58.641Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Desert Rose Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:00.593Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Golden 5 City, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:01.034Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Mirage Bay Resort & Aqua Park, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:01.546Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Reemyvera Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:02.417Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Jaz Aquamarine, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:02.903Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Titanic Palace, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:03.433Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Titanic Beach Hotel Spa and Aquapark, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:04.112Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Pharaoh Azur Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:04.867Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Jasmine Palace Resort & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:05.373Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Hurghada Long Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:05.953Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Coral Beach Hotel Hurghada, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:06.494Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Pickalbatros Citadel Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:07.498Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "KaiSol Romance Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:08.313Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Serenity Sky Arc Sahl Hasheesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:08.821Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Old Palace Resort Sahl Hashesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:09.383Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Pyramisa Beach Resort Sahl Hasheesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:09.903Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Al Kasr, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:10.417Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Baron Palace Sahl Hasheesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:10.921Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Tropitel Sahl Hasheesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:11.434Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Gravity Sahl Hasheesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:11.977Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "JAZ Elite Asteria, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:12.534Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The Grand Makadi, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:13.025Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The Makadi Palace, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:13.542Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Makadi Palace Family Star, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:13.970Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Prima Life Makadi Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:14.777Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Fort Arabesque, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:15.303Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Xanadu Club Makadi Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:15.800Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Iberotel Makadi Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:16.253Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Jaz Makadi Saraya Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:16.981Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Jaz Makadi Oasis, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:17.473Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Cleopatra Luxury Resort Makadi Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:17.968Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Stella Beach Resort & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:18.549Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "JAZ Palmariva Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:19.010Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Albatros Makadi Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:19.822Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Serenity Alpha Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:20.304Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Serenity Alma Heights, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:20.746Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Siva Golden Bay Makadi, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:21.785Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Aldiana Club Naga Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:22.282Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Robinson Club Soma Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:23.256Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Palm Royale Resort Soma Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:23.747Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Jaz Soma Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:24.227Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Caribbean World Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:24.806Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Mövenpick Waterpark Resort & Spa Soma Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:25.319Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Amwaj Beach Club Abu Soma, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:25.808Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Shams Safaga Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:27.759Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:28.568Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Amarina Abu Soma Resort & Aquapark, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:29.136Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Eagle Paradise Abu Soma, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:29.617Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Lotus Bay Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:30.682Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "AMC Royal Hotel & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:31.154Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Hawaii Le Jardin Aqua Park, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:31.653Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Royal Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:31.918Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Casablanca Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:32.186Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Magic Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:32.670Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Empire Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:32.933Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Meraki Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:33.199Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "El Geisum Village, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:33.466Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "King Tut Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:34.819Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Beirut Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:35.085Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sunny Days Palma de Mirette Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:35.365Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Florenza Khamsin Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:35.632Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Bel Air Azur, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:35.896Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Aqua Fun, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:36.165Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Tabia Hotel, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:36.433Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sunrise Holidаys Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:37.002Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The View, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:37.274Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sea Shell, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:37.546Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Hurghada Marriott Beach Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:38.376Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Elysees Dream Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:38.838Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Marlin Inn, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:39.106Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The Grand Palace, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:39.374Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "El Samaka Beach, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:39.641Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "SUNRISE Aqua Joy Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:40.163Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Continental, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:40.430Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Gravity, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:40.702Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "White Valley, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:40.969Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Azzurra, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:41.236Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The V Luxury Resort Sahl Hasheesh, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:41.500Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Premier Le Reve Hotel & Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:41.773Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "The Makadi Spa, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:42.041Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sunrise Royal Makadi Resort, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:42.305Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Jaz Makadina, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:42.570Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Tui Blue Makadi Gardens, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:42.835Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sharm El Naga Resort Bungalows, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:43.101Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Sentido Naga Bay, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:43.366Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Shams Prestige Abu Soma, Red Sea, Egypt"
+  },
+  {
+   "at": "2026-12-08T14:39:43.630Z",
+   "endpoint": "/v1/places:searchText",
+   "query": "Imperial Shams Abu Soma, Red Sea, Egypt"
+  }
+ ]
+}
