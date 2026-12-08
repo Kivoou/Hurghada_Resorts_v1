@@ -40,7 +40,7 @@ export const DINING_LABELS = {
   restaurants: 'Restaurants (type not stated)', buffet: 'Buffet restaurants', a_la_carte: 'À la carte restaurants', bars: 'Bars', cafes: 'Cafés',
 };
 
-/** Evidence levels (RUBRICS.md). */
+/** Evidence levels (docs/data/RUBRICS.md). */
 export const LEVELS = {
   A: { label: 'Verified', hint: 'Read on the hotel\'s own page, or confirmed by two independent sources' },
   B: { label: 'Sourced', hint: 'Backed by an official page named in the source, or two independent providers' },

@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-/** The selection rules. Each is applied in order; see SELECTION.md. */
+/** The selection rules. Each is applied in order; see docs/generated/SELECTION.md. */
 export const RULES = {
   maxCoastDistanceM: 300, // R2 beachfront: centre or site edge within this distance of the coastline
   minFootprintHa: 1.5, // R3 resort-sized site (OSM outline bounding box)

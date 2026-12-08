@@ -22,7 +22,9 @@
     "second-source": "node workflows/second_source.mjs",
     "hc:scrape": "NODE_USE_ENV_PROXY=1 node workflows/scrape_holidaycheck.mjs",
     "hc:apply": "node workflows/apply_holidaycheck.mjs",
-    "hc:compare": "node workflows/compare_holidaycheck.mjs"
+    "hc:compare": "node workflows/compare_holidaycheck.mjs",
+    "check:drift": "npm run data && git diff --exit-code --stat -- src/data docs/generated",
+    "check": "npm run guard && npm run lint && npm run test:unit && npm run check:drift"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.14.32",

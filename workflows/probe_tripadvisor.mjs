@@ -66,7 +66,7 @@ export function fieldInventory(value, prefix = '', out = {}) {
 
 /** "Known Tripadvisor page" the owner's lookup brief lists for a resort, if any (a cross-check, not a source). */
 function knownPageId(id) {
-  const file = path.join(ROOT, 'RATINGS_LOOKUP_BRIEF.md');
+  const file = path.join(ROOT, 'docs/archive/RATINGS_LOOKUP_BRIEF.md');
   if (!fs.existsSync(file)) return null;
   const row = fs.readFileSync(file, 'utf8').split('\n').find((l) => l.startsWith(`| ${id} |`));
   return row?.match(/Hotel_Review-d(\d+)/)?.[1] ?? null;

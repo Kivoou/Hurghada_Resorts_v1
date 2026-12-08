@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Old (workflows/holidaycheck_manual.previous.json, the pasted AI values) vs new (workflows/holidaycheck_scraped.json)
- * → HC_COMPARISON.md with a per-resort table and summary statistics. Rating scale 1–6.
+ * → docs/generated/HC_COMPARISON.md with a per-resort table and summary statistics. Rating scale 1–6.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -84,5 +84,5 @@ ${neither.map((r) => `- ${r.id.slice(4)} ${r.name}: ${r.miss?.comment ?? 'not sc
 |--:|---|---|---|--:|--:|---|
 ${rows.map((r) => `| ${r.id.slice(4)} | ${r.name} | ${r.o ? `${r.o.rating} (${r.o.count})` : '–'} | ${r.n ? `${f(r.n.rating, 1)} (${r.n.count})` : '–'} | ${r.dr == null ? '' : (r.dr > 0 ? '+' : '') + f(r.dr)} | ${r.dc == null ? '' : `${r.dc >= 0 ? '+' : ''}${Math.round(r.dc * 100)} %`} | ${r.n?.matched_name ?? ''} |`).join('\n')}
 `;
-fs.writeFileSync(path.join(ROOT, 'HC_COMPARISON.md'), md);
+fs.writeFileSync(path.join(ROOT, 'docs/generated/HC_COMPARISON.md'), md);
 console.log(md.split('## Largest')[0]);

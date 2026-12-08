@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://hurghada-resorts.local/schema/resort.schema.json",
   "title": "Resort",
-  "description": "Resort selected by fixed rules from OpenStreetMap (see SELECTION.md). Tags curated where available (see sources), else null. Ratings null until fetched.",
+  "description": "Resort selected by fixed rules from OpenStreetMap (see docs/generated/SELECTION.md). Tags curated where available (see sources), else null. Ratings null until fetched.",
   "type": "object",
   "additionalProperties": false,
   "required": [

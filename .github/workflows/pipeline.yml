@@ -84,8 +84,12 @@ jobs:
       - name: Build data (rules + schema validation)
         run: npm run data
 
+      - name: Reproducibility gate (committed generated files must equal the generator's output)
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.refresh_data) }}
+        run: git diff --exit-code --stat -- src/data docs/generated || { echo "::error::src/data or docs/generated is out of date: run 'npm run data' and commit the result"; exit 1; }
+
       - name: Selection report
-        run: cat SELECTION.md >> "$GITHUB_STEP_SUMMARY"
+        run: cat docs/generated/SELECTION.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Architecture guard (boundaries, colours, tokens + contrast)
         run: npm run guard

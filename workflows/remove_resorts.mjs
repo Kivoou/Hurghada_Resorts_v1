@@ -3,7 +3,7 @@
  * Usage: node workflows/remove_resorts.mjs "hrg-021:duplicate of hrg-114" "hrg-045:no rating anywhere" ...
  * - drops the resort from pinned.json, its research record and its saved ratings;
  * - archives everything it dropped in workflows/removed_resorts.json;
- * - lists its OSM ref in workflows/excluded.json so SELECTION.md does not propose it again.
+ * - lists its OSM ref in workflows/excluded.json so docs/generated/SELECTION.md does not propose it again.
  * Remaining ids are NOT renumbered.
  */
 import fs from 'node:fs';
