@@ -39,7 +39,7 @@ export function StarChip({ stars }) {
   const n = stars ?? 0;
   return (
     <span role="img" aria-label={stars ? `${stars} of 5 stars` : 'Stars unknown'} title={stars ? `${stars} stars` : 'Stars unknown'}
-      className="inline-flex shrink-0 items-center rounded-[6px] bg-butter/15 px-1.5 py-px text-2xs tracking-[1px] text-butter ring-1 ring-inset ring-butter/40">
+      className="inline-flex shrink-0 items-center rounded-[6px] bg-butter/15 px-1.5 py-px text-2xs tracking-[1px] text-butter-ink ring-1 ring-inset ring-butter/40">
       <span aria-hidden="true">{'★'.repeat(n)}</span><span aria-hidden="true" className="text-ink/20">{'★'.repeat(5 - n)}</span>
     </span>
   );
