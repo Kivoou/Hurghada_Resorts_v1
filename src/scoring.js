@@ -10,8 +10,8 @@ export const PLATFORM_SCALES = {
   ta: { min: 1, max: 5, label: 'Tripadvisor' },
 };
 
-const PRIOR_MEAN = 0.72; // expected quality on a 0..1 scale
-const PRIOR_WEIGHT = 250; // pseudo-reviews that pull thin samples toward the prior
+export const PRIOR_MEAN = 0.72; // expected quality on a 0..1 scale
+export const PRIOR_WEIGHT = 250; // pseudo-reviews that pull thin samples toward the prior
 
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
 const round1 = (value) => Math.round(value * 10) / 10;

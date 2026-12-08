@@ -14,6 +14,7 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 | WS-4 | Dashboard: rating-reliability signals | No | WS-2 helpful |
 | WS-5 | Platform hygiene & reproducibility | No | — |
 | WS-6 | Launch readiness (terms, legal, licence, device test) | Yes: legal decisions | — |
+| WS-7 | Native iOS app (plan `ios/docs/PLAN.md`, ADR-0015) | No (started 2026-12-08); device install steps are the owner's | — |
 | OA | Owner actions (repository settings, decisions) | owner only | — |
 
 ## WS-1 · Google ratings completion
@@ -62,13 +63,22 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 - Legal notice (Impressum) with real operator details.
 - Real iPhone + VoiceOver walk-through; record results in STATUS §2.
 
+## WS-7 · Native iOS app
+- Plan: `ios/docs/PLAN.md` (phases P0–P10, gates, work packages); decision `docs/adr/0015-native-ios-app.md`.
+- iOS state and open work live in the iOS folder's own status and backlog files from P1 on (single source for
+  iOS); this item only points there.
+- Owner steps (asynchronous, never blocking the chats): update the iPhone to iOS 27; install once via Path A
+  (Xcode on a Mac) or Path B (AltStore Classic / SideStore with a computer once), plan §8.4; weekly re-sign.
+- **Done when:** v1.0 (milestone M4) runs on the owner's iPhone.
+
 ## OA · Owner actions (one-time, ~5 minutes, all possible on the iPhone)
-- **Set `INTEGRATE_TOKEN`** (`docs/OPERATIONS.md` §5.2). This is the only step between this branch and the live site: once it exists, re-run the failed Integrate run (or any chat pushes) and everything goes live automatically.
+- ~~**Set `INTEGRATE_TOKEN`**~~ — done (verified 2026-12-08: Integrate passed its token check and fast-forwarded main).
 - Delete the old Actions secrets `TRIPADVISOR_API_KEY`, `GOOGLE_PLACES_API_KEY` (no workflow uses them any more). Optional hardening: turn the Google key (now a plain environment variable) into a network secret (`docs/OPERATIONS.md` §5.2).
 - Settings → Code security: enable **secret scanning**, **push protection**, **Dependabot alerts** (alerts only; no PRs) — Q-14.
 - Decide `docs/adr/0013-composite-score-prior.md` (accept, amend or reject) — tell any chat.
 
 ## Done
+- 2026-12-08 · WS-7 started: iOS coding strategy plan `ios/docs/PLAN.md`, ADR-0015 accepted on the owner's start instruction.
 - 2026-12-08 · Restructuring: docs consolidated, coverage HolidayCheck defect fixed, Tripadvisor ledger merge, reproducibility gate, `CLAUDE.md` contract.
 - 2026-12-08 · Quality round: data-quality gate (7 hard rules, scorecard, lineage manifest, data dictionary), data catalogue, closed schema, removal script fix, evidence-grading rule, scoring golden tests, config + docs checks, runbook, ADR-0011/0012, ADR-0013 proposed — `docs/QUALITY_PLAN.md`.
 - WS-4 "polarising" flag: found already shipped (`tabsDetail.jsx`).

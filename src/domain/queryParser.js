@@ -6,7 +6,7 @@
  */
 
 /** [phrase(s), filterKey, value(s)] — longer phrases are matched first. */
-const LEXICON = [
+export const LEXICON = [
   [['ultra all inclusive', 'ultra all-inclusive', 'ultra ai', 'uai', 'ultra'], 'foodConcepts', 'Ultra All Inclusive'],
   [['all inclusive', 'all-inclusive', 'ai'], 'foodConcepts', 'All Inclusive'],
   [['half board', 'halfboard', 'hb'], 'foodConcepts', 'Half Board'],
@@ -48,7 +48,7 @@ const LEXICON = [
   [['safaga', 'port safaga'], 'zones', 'Safaga'],
 ];
 
-const STOPWORDS = new Set([
+export const STOPWORDS = new Set([
   'a', 'an', 'and', 'the', 'with', 'for', 'in', 'at', 'near', 'on', 'of', 'to', 'by', 'or', 'me', 'my', 'i',
   'want', 'need', 'looking', 'show', 'find', 'some', 'good', 'best', 'great', 'nice', 'top',
   'resort', 'resorts', 'hotel', 'hotels', 'place', 'stay', 'beach', 'hurghada', 'egypt', 'red', 'sea',

@@ -61,6 +61,18 @@ export const SORT_OPTIONS = {
   renovated: 'Recently renovated',
 };
 
+/** Fuzzy-search configuration (also read by the iOS bundle generator, ADR-0015). */
+export const FUSE_OPTIONS = Object.freeze({
+  keys: [
+    { name: 'name', weight: 0.6 },
+    { name: 'zone', weight: 0.25 },
+    { name: 'food_concept', weight: 0.15 },
+  ],
+  threshold: 0.38,
+  ignoreLocation: true,
+  includeScore: true,
+});
+
 export const priceLabel = (tier) => '€'.repeat(tier);
 
 /** Filter groups; `key` maps to store.filters. `needs` names the coverage counter in meta.json. */

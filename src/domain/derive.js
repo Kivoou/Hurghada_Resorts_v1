@@ -5,7 +5,7 @@
  */
 import Fuse from 'fuse.js';
 import { computeMatchScore } from '../scoring.js';
-import { RENOVATED_FROM } from './catalog.js';
+import { FUSE_OPTIONS, RENOVATED_FROM } from './catalog.js';
 import { emptyIntents, parseQuery } from './queryParser.js';
 
 export const FILTER_KEYS = Object.keys(emptyIntents());
@@ -56,16 +56,7 @@ export const SORTERS = {
 
 /** Build a derivation engine bound to one dataset (Fuse index built once). */
 export function createEngine(resorts) {
-  const fuse = new Fuse(resorts, {
-    keys: [
-      { name: 'name', weight: 0.6 },
-      { name: 'zone', weight: 0.25 },
-      { name: 'food_concept', weight: 0.15 },
-    ],
-    threshold: 0.38,
-    ignoreLocation: true,
-    includeScore: true,
-  });
+  const fuse = new Fuse(resorts, FUSE_OPTIONS);
 
   /** Text stage: parsed intents + candidate pool with Fuse relevance. Memoised on the query string. */
   let lastQuery = null;

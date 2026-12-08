@@ -54,8 +54,9 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 | Google quota | daily ≈ 100 calls; 44 resorts outstanding (≈ 44 calls) |
 | Data refresh | manual only, no schedules |
 | Release | push to a `claude/*` branch → **Integrate** (gate, fast-forward `main`) → **Deploy** (gate, GitHub Pages, branch cleanup). No PRs, no manual merges (ADR-0014) |
-| Integration token | ⏳ `INTEGRATE_TOKEN` not yet set (owner, one-time, `docs/OPERATIONS.md` §5.2). Until then Integrate stops after its tests and nothing goes live |
+| Integration token | ✅ `INTEGRATE_TOKEN` set — the Integrate run of 2026-12-08 22:00 UTC passed "Integration token present" and fast-forwarded main; Deploy ran green |
 | API keys | Tripadvisor: Claude environment network secret ✅ · Google: ✅ environment variable `GOOGLE_MAPS_API_KEY` (network secret recommended) · old Actions secrets: ⏳ to delete |
+| iOS app (WS-7) | 🚧 started 2026-12-08 — plan `ios/docs/PLAN.md`, ADR-0015; iOS status lives in the iOS folder (plan §7) |
 | Repository settings | ⚠️ secret scanning, push protection and Dependabot alerts are off (owner action, QUALITY_PLAN phase 1) |
 
 ## 5. Known risks and defects (ranked)
