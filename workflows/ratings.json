@@ -809,7 +809,8 @@
   "hrg-006": {
     "ta_miss": {
       "at": "2026-12-08T13:57:22.633Z",
-      "reason": "no result nearby"
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
     }
   },
   "hrg-007": {
@@ -969,7 +970,8 @@
   "hrg-008": {
     "ta_miss": {
       "at": "2026-12-08T13:57:23.490Z",
-      "reason": "rejected \"Selena Bay Resort & beach\" at 5077392 m"
+      "reason": "rejected \"Selena Bay Resort & beach\" at 5077392 m",
+      "comment": "Tripadvisor has \"Selena Bay Resort & beach\", but its coordinates are 5077 km from the resort (almost certainly wrong), so it is not used."
     }
   },
   "hrg-009": {
@@ -1261,6 +1263,3627 @@
         "official_email": "reservation.maj@rewaya-resorts.com"
       },
       "fetched_at": "2026-12-08T13:57:24.201Z"
+    }
+  },
+  "hrg-011": {
+    "ta": {
+      "rating": 4.3,
+      "count": 1570,
+      "matched_name": "Golden Beach Resort",
+      "distance_m": 165,
+      "location_id": "594626",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d594626-Reviews-Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 594626,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "calimera hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "hurghada calimera hotel",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "calimera golden beach",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "club calimera hurghada hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Golden Beach Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "GOLDEN BEACH Resort - Hurghada is located in a quiet location northwest of Hurghada directly on a wide and beautiful beach (bathing shoes recommended). El Gouna is approx 10Km away, and the center of Hurghada is approx. 15Km. To the International airport it is 20 m. GOLDEN BEACH Resort - Hurghada is consists of a main building and several adjoining buildings, lay in a lush palm tree garden with many exotic trees. A great choice for a beach vacation - specially for families (shallow water).Divers appreciate the diving center and Kite Surfers the Kite Station which are located in the hotel premises. The popular hotel complex features an attractive pool area with a 200 meter long ʺlazy riverʺ, one of the largest amphitheaters in the red sea and many sport facilities. The resort offers different types of comfortable accommodation (in total 435 spacious rooms) such as family rooms, double rooms with and without sea view as well as superior rooms. All rooms are equipped with air conditioning, telephone, TV, hairdryer, Safe Box (free) and Mini Bar. The resort provides multiple choice of pools, 11 in total: Relax pool, Adults only pool, 2 separate Kid’s pool, 2 pools connected by an artificial river leading from the main building to the beach and the Golden Beach Aqua Park with 11 Water slides + 4 small slides for smaller children."
+          }
+        ],
+        "photos": {
+          "total_count": 3026
+        },
+        "addresses": [
+          {
+            "street_address": "Km 12 Ahiaa Road",
+            "street_address2": "Golden Beach Resort",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Km 12 Ahiaa Road Golden Beach Resort, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.310656,
+          "longitude": 33.717117
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3502053",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d594626-Reviews-Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d594626-Reviews-Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d594626-Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d594626-Golden_Beach_Resort.html?m=70260"
+          },
+          "official": "www.goldenbeachresort.net"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 1570,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 72,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 70,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 148,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 341,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 939,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.2,
+              "count": 367,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.1,
+              "count": 453,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.3,
+              "count": 467,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 502,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 3.9,
+              "count": 513,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.2,
+              "count": 686,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation@goldenbeachresort.net"
+      },
+      "fetched_at": "2026-12-08T13:59:06.072Z"
+    }
+  },
+  "hrg-012": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:06.440Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-013": {
+    "ta": {
+      "rating": 4.7,
+      "count": 833,
+      "matched_name": "Sunrise Alora Aqua Park Resort",
+      "distance_m": 100,
+      "location_id": "32881585",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d32881585-Reviews-Sunrise_Alora_Aqua_Park_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 32881585,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Sunrise Alora Aqua Park Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Where the azure waters of the Red Sea merge with the golden sands of the Egyptian desert, Alora Aqua Park Resort offers the perfect escape for families and couples seeking fun, sun, and joy. HIGHLIGHTS • Family Resort • Private Beach • Aqua Park with 16 slides • 6 A la Carte Restaurants"
+          }
+        ],
+        "photos": {
+          "total_count": 1209
+        },
+        "addresses": [
+          {
+            "street_address": "Km 11 Ahia Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Km 11 Ahia Road, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.306526,
+          "longitude": 33.724178
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3502294",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d32881585-Reviews-Sunrise_Alora_Aqua_Park_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d32881585-Reviews-Sunrise_Alora_Aqua_Park_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d32881585-Sunrise_Alora_Aqua_Park_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d32881585-Sunrise_Alora_Aqua_Park_Resort.html?m=70260"
+          },
+          "official": "https://www.sunrise-resorts.com/alora-aqua-park-resort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.7,
+            "count": 833,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 23,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 11,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 21,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 51,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 727,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 348,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 350,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.6,
+              "count": 350,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.6,
+              "count": 350,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 350,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.7,
+              "count": 351,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info.alo@sunrise-resorts.com"
+      },
+      "fetched_at": "2026-12-08T13:59:06.817Z"
+    }
+  },
+  "hrg-014": {
+    "ta": {
+      "rating": 4.8,
+      "count": 300,
+      "matched_name": "SUNRISE Azalea Aqua Park Resort",
+      "distance_m": 177,
+      "location_id": "33122704",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g33665878-d33122704-Reviews-SUNRISE_Azalea_Aqua_Park_Resort-Hurghada_2_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 33122704,
+        "geo_id": 33665878,
+        "geo": "Hurghada 2",
+        "names": [
+          {
+            "language": "en",
+            "value": "SUNRISE Azalea Aqua Park Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Surrounded by vibrant gardens and along the Red Sea shore, Azalea Aqua Park Resort welcomes families and couples to a tranquil all-inclusive haven in the heart of Hurghada. With spacious rooms, a thrilling Aqua Park, and lush landscapes at every turn, every moment is crafted for relaxation, fun, and nature-filled joy."
+          }
+        ],
+        "photos": {
+          "total_count": 519
+        },
+        "addresses": [
+          {
+            "street_address": "Km 11 Ahia Road",
+            "street_address2": "North Hurghada",
+            "city": "Hurghada 2",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1982111",
+            "language": "en",
+            "formatted": "Km 11 Ahia Road North Hurghada, Hurghada 2 1982111 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.304901,
+          "longitude": 33.727287
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3502600",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g33665878-d33122704-Reviews-SUNRISE_Azalea_Aqua_Park_Resort-Hurghada_2_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g33665878-d33122704-Reviews-SUNRISE_Azalea_Aqua_Park_Resort-Hurghada_2_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g33665878-d33122704-SUNRISE_Azalea_Aqua_Park_Resort-Hurghada_2_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g33665878-d33122704-SUNRISE_Azalea_Aqua_Park_Resort.html?m=70260"
+          },
+          "official": "https://www.sunrise-resorts.com/azalea-aqua-park-resort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 300,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 7,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 4,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 3,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 27,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 259,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.9,
+              "count": 138,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.7,
+              "count": 139,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.8,
+              "count": 139,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.9,
+              "count": 139,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 140,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.8,
+              "count": 140,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Value"
+            }
+          ]
+        },
+        "official_email": "info.az@sunrise-resorts.com"
+      },
+      "fetched_at": "2026-12-08T13:59:07.172Z"
+    }
+  },
+  "hrg-015": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:07.541Z",
+      "reason": "rejected \"Nefertiti Bella Rose Aqua Park Beach Resort\" at 2744 m",
+      "comment": "Tripadvisor's closest match \"Nefertiti Bella Rose Aqua Park Beach Resort\" is 2744 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    }
+  },
+  "hrg-016": {
+    "ta": {
+      "rating": 4.5,
+      "count": 4417,
+      "matched_name": "Sea Star Beau Rivage",
+      "distance_m": 135,
+      "location_id": "316684",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d316684-Reviews-Sea_Star_Beau_Rivage-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 316684,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "sea star beau rivage hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Sea Star Beau Rivage",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "sea star beau rivage hotel hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Everyone needs a place to lay their weary head. For travelers visiting Hurghada, Sea Star Beau Rivage is an excellent choice for rest and rejuvenation. Well-known for its family-friendly environment and proximity to great restaurants and attractions, Sea Star Beau Rivage makes it easy to enjoy the best of Hurghada.\nSea Star Beau Rivage is a family-friendly hotel offering a flat screen TV, a refrigerator, and a minibar in the rooms, and it is easy to stay connected during your stay as paid internet access is offered to guests.\nThe hotel features a concierge and room service. Plus, guests can enjoy a pool and free breakfast, which have made this a popular choice among travelers visiting Hurghada. For guests with a vehicle, free parking is available.\nEl Dahar (3.1 mi), located nearby, makes Sea Star Beau Rivage a great place to stay for those interested in visiting this popular Hurghada landmark.\nHurghada has plenty of Mediterranean restaurants. So when you’re here, be sure to check out popular spots like El Zahraa Bakery & Pastry, Bolivar Restaurant and Bar, and ‪Romantico Restaurant and Bar, which are serving up some great dishes.\nIf you are looking for something to do in the area, Coptic Cathedral of Saint Shenouda (1.0 mi) is a popular attraction that is within walking distance of Sea Star Beau Rivage.\nWhether you’re traveling for business, pleasure or both, Sea Star Beau Rivage is sure to make your visit to Hurghada one worth remembering."
+          }
+        ],
+        "photos": {
+          "total_count": 4132
+        },
+        "addresses": [
+          {
+            "street_address": "Military Hospital Street",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Military Hospital Street, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.265787,
+          "longitude": 33.804405
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3542000",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d316684-Reviews-Sea_Star_Beau_Rivage-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d316684-Reviews-Sea_Star_Beau_Rivage-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d316684-Sea_Star_Beau_Rivage-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d316684-Sea_Star_Beau_Rivage.html?m=70260"
+          },
+          "official": "https://seastarbeaurivage.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.5,
+            "count": 4417,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 163,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 135,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 293,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 606,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 3220,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 1070,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.2,
+              "count": 1196,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.3,
+              "count": 1203,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.1,
+              "count": 1379,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 1385,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 1688,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@seastarbeaurivage.com"
+      },
+      "fetched_at": "2026-12-08T13:59:07.894Z"
+    }
+  },
+  "hrg-017": {
+    "ta": {
+      "rating": 3.7,
+      "count": 311,
+      "matched_name": "Festival Shedwan Golden Beach Resort",
+      "distance_m": 116,
+      "location_id": "302799",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d302799-Reviews-Festival_Shedwan_Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 302799,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "shedwan golden beach hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Festival Shedwan Golden Beach Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Finding an ideal family-friendly hotel in Hurghada does not have to be difficult. Welcome to Festival Shedwan Golden Beach Resort, a nice option for travelers like you.\nFor those interested in checking out popular landmarks while visiting Hurghada, Shedwan Golden Beach is located a short distance from Coptic Cathedral of Saint Shenouda (0.5 mi) and Mosque El Mina Masjid (2.6 mi).\nGuest rooms offer a flat screen TV, a minibar, and air conditioning, and Festival Shedwan Golden Beach Resort makes getting online easy as internet access is available.\nYou can also take advantage of some of the amenities offered by the hotel, including room service and a concierge. In addition, guests can enjoy a pool and free breakfast during their visit.\nIf you are looking for a good Asian restaurant, you may want to check out The Heaven Restaurant, Sobar, or Silk Road Restaurant & Cafe while staying at Shedwan Golden Beach Hotel.\nHurghada is also known for some great reefs, including Red Sea Dolphin and Carnival Sharm El-Arab, which are not too far from Shedwan Golden Beach.\nFestival Shedwan Golden Beach Resort looks forward to welcoming you on your visit to Hurghada."
+          }
+        ],
+        "photos": {
+          "total_count": 469
+        },
+        "addresses": [
+          {
+            "street_address": "EL Dahar, El Korensh Road",
+            "street_address2": "El Korensh Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "language": "en",
+            "formatted": "EL Dahar, El Korensh Road El Korensh Road, Hurghada Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.261038,
+          "longitude": 33.817707
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3548610",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d302799-Reviews-Festival_Shedwan_Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d302799-Reviews-Festival_Shedwan_Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d302799-Festival_Shedwan_Golden_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d302799-Festival_Shedwan_Golden_Beach_Resort.html?m=70260"
+          },
+          "official": "http://www.festivalhotels-egypt.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 3.7,
+            "count": 311,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 26,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 30,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 46,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 110,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 99,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 3.9,
+              "count": 129,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 3.7,
+              "count": 171,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.2,
+              "count": 190,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 3.3,
+              "count": 196,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 3.6,
+              "count": 201,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.9,
+              "count": 250,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "shedwan@festivalhotels-egypt.com"
+      },
+      "fetched_at": "2026-12-08T13:59:08.251Z"
+    }
+  },
+  "hrg-018": {
+    "ta": {
+      "rating": 4.6,
+      "count": 4426,
+      "matched_name": "Hilton Hurghada Plaza",
+      "distance_m": 147,
+      "location_id": "308117",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d308117-Reviews-Hilton_Hurghada_Plaza-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 308117,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Hilton Hurghada Plaza",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "hurghada hilton",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "hilton hurghada plaza hotel hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Experience the beauty of the Red Sea at the Hilton Hurghada Plaza hotel. Enjoy scuba diving, water sports on the private beach, and boat trips from the marina. Work out at the 24-hour gym, play tennis, or relax at the swim-up pool bar. Kids will love the Clown-fish Aqua Park and kids' club. Dine at the beachfront Lophelia Seafood Restaurant with panoramic Red Sea views, or unwind at the spa with extensive treatments and a Turkish bath. Rooms range from Hilton Guest Rooms to private Suites, all with stunning Red Sea views and complimentary Wi-Fi. Just fifteen minutes from Hurghada International Airport, the hotel is next to the Hurghada City Centre Mall. With a ballroom for up to 150 guests, the exclusive Anaconda Night Club, and wireless internet access throughout, Hilton Hurghada Plaza caters to all needs."
+          }
+        ],
+        "photos": {
+          "total_count": 7325
+        },
+        "addresses": [
+          {
+            "street_address": "Gabal El Hareem Street",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Gabal El Hareem Street, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.256756,
+          "longitude": 33.830528
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3615755",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d308117-Reviews-Hilton_Hurghada_Plaza-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d308117-Reviews-Hilton_Hurghada_Plaza-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d308117-Hilton_Hurghada_Plaza-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d308117-Hilton_Hurghada_Plaza.html?m=70260"
+          },
+          "official": "http://hurghadaplaza.hilton.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 4426,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 150,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 97,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 190,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 450,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 3539,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 1175,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.8,
+              "count": 1182,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 1185,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 1480,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 1491,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 1590,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "medhat.samir@hilton.com"
+      },
+      "fetched_at": "2026-12-08T13:59:08.608Z"
+    }
+  },
+  "hrg-019": {
+    "ta": {
+      "rating": 4.8,
+      "count": 164,
+      "matched_name": "Ananea Hurghada",
+      "distance_m": 1924,
+      "location_id": "33476215",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g23408135-d33476215-Reviews-Ananea_Hurghada-Second_Hurghada_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 33476215,
+        "geo_id": 23408135,
+        "geo": "Second Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Ananea Hurghada",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 315
+        },
+        "addresses": [
+          {
+            "street_address": "El Corniche, St",
+            "city": "Second Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "El Corniche, St, Second Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.25738,
+          "longitude": 33.81291
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3548301",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g23408135-d33476215-Reviews-Ananea_Hurghada-Second_Hurghada_Hurghada.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g23408135-d33476215-Reviews-Ananea_Hurghada-Second_Hurghada_Hurghada.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g23408135-d33476215-Ananea_Hurghada-Second_Hurghada_Hurghada.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g23408135-d33476215-Ananea_Hurghada.html?m=70260"
+          },
+          "official": "www.ananea.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 164,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 2,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 5,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 15,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 142,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 102,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 102,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.7,
+              "count": 102,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.9,
+              "count": 102,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 103,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.7,
+              "count": 103,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            }
+          ]
+        },
+        "official_email": "reservation@ananeahrg.com"
+      },
+      "fetched_at": "2026-12-08T13:59:08.969Z"
+    }
+  },
+  "hrg-020": {
+    "ta": {
+      "rating": 4,
+      "count": 5232,
+      "matched_name": "Sunny Days El Palacio Resort",
+      "distance_m": 214,
+      "location_id": "316686",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d316686-Reviews-Sunny_Days_El_Palacio_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 316686,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "el palacio hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "el palacio resort all inclusive",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Sunny Days El Palacio Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Welcome to the most breathtaking & distinctive U shape designed resort in the Red Sea .The Sunny Days El Palacio Resort & SPA (4+ star) offers to guests an exceptional hospitality, for both unique services and modern facilities to ensure maximum level of comfort. The hotel consists of 811 rooms (Superior, Elite & Suites). The hotel is located around 10 kms from Hurghada International Airport and (15 minutes by a taxi). The distance from City Centre is 3 mns. Water surrounds the hotel from 3 sides and has the longest coral in the down town offering you amazing, safe and easy snorkeling site. It features white sand beaches, landscaped swimming pools and excellent diving site. The spacious guest rooms have a private balcony, offering views over the sea. All rooms feature satellite TV and air conditioning. The hotel has a wide range of restaurants and bars including an international buffet, a specialist Italian and seafood restaurants. The hotel has its own fully-equipped GYM."
+          }
+        ],
+        "photos": {
+          "total_count": 6651
+        },
+        "addresses": [
+          {
+            "street_address": "Corniche Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1970702",
+            "language": "en",
+            "formatted": "Corniche Road, Hurghada 1970702 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.245943,
+          "longitude": 33.844482
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3616100",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d316686-Reviews-Sunny_Days_El_Palacio_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d316686-Reviews-Sunny_Days_El_Palacio_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d316686-Sunny_Days_El_Palacio_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d316686-Sunny_Days_El_Palacio_Resort.html?m=70260"
+          },
+          "official": "https://sunnydaysegypt.com/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4,
+            "count": 5232,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 527,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 347,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 525,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 995,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2838,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4,
+              "count": 1245,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 3.7,
+              "count": 1382,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 3.8,
+              "count": 1384,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.4,
+              "count": 1497,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 3.9,
+              "count": 1592,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.9,
+              "count": 2426,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@sunnydaysegypt.om"
+      },
+      "fetched_at": "2026-12-08T13:59:09.331Z"
+    }
+  },
+  "hrg-021": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:09.749Z",
+      "reason": "rejected \"Sunny Days Palma De Mirette Resort\" at 322 m",
+      "comment": "Tripadvisor's closest match \"Sunny Days Palma De Mirette Resort\" is 322 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    }
+  },
+  "hrg-022": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:10.089Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-023": {
+    "ta": {
+      "rating": 4.5,
+      "count": 3774,
+      "matched_name": "Arabia Azur Resort",
+      "distance_m": 49,
+      "location_id": "651119",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d651119-Reviews-Arabia_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 651119,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "arabia azur hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "arabia azur hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Arabia Azur Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "A family friendly resort that boasts 526 spacious rooms including 24 junior suites with an exceptional sea, pool or garden view, 8 km from Hurghada airport and 3 km from the city center, It’s one of Hurghada’s leading all-inclusive resorts. Come and savor the experience of al Fresco dining with international and Oriental theme buffets that satisfy any palate. Spend long lazy hours venturing our garden reef that is just minutes away from our beaches. Enjoy the sunset panorama on the marina and disco. All you have to do is bring a partner. Relax and unwind on our private beaches that are directly on two crystal blue lagoons perfect for snorkeling or wading with the kids. Whether its windsurfing or discovering the magic of deep sea diving, snorkeling or fishing trips, we have it all, all you have to do is sign up. At Arabia Azur Resort we want to make sure that your vacation experience is totally stress free so come on over. Just kick back and relax."
+          }
+        ],
+        "photos": {
+          "total_count": 4346
+        },
+        "addresses": [
+          {
+            "street_address": "El Corniche Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84512",
+            "language": "en",
+            "formatted": "El Corniche Road, Hurghada 84512 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.241807,
+          "longitude": 33.845767
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3615000",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d651119-Reviews-Arabia_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d651119-Reviews-Arabia_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d651119-Arabia_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d651119-Arabia_Azur_Resort.html?m=70260"
+          },
+          "official": "https://www.azurhospitality.com/en"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.5,
+            "count": 3774,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 63,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 68,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 235,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 879,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2529,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 1178,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.4,
+              "count": 1259,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.5,
+              "count": 1285,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.4,
+              "count": 1412,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 1426,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 1844,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@azurhospitality.com"
+      },
+      "fetched_at": "2026-12-08T13:59:10.441Z"
+    }
+  },
+  "hrg-024": {
+    "ta": {
+      "rating": 4.6,
+      "count": 2984,
+      "matched_name": "Arabella Azur Resort",
+      "distance_m": 87,
+      "location_id": "652945",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d652945-Reviews-Arabella_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 652945,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Arabella Azur Resort",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "arabella azur hotel hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "See why so many travelers make Arabella Azur Resort their resort of choice when visiting Hurghada. Providing an ideal mix of value, comfort and convenience, it offers a family-friendly setting with an array of amenities designed for travelers like you. For those interested in checking out Coptic Cathedral of Saint Shenouda (2.2 mi) while visiting Hurghada, Arabella Azur Resort is a short distance away. Arabella Azur Resort offers guests an array of room amenities including a flat screen TV, a minibar, and a refrigerator, and getting online is possible, as free internet access is available. The resort offers a concierge, to make your visit even more pleasant. The property also features a pool and free breakfast. Guests arriving by vehicle have access to free parking. While visiting Hurghada, you may want to try some crab at one of the nearby restaurants, such as Star Fish Restaurant. During your visit, be sure to check out popular attractions like Hurghada Marina (1.1 mi), Mosque El Mina Masjid (0.8 mi), and Red Sea Dolphin (0.7 mi), which are all within walking distance of the resort. At Arabella Azur Resort, your comfort and satisfaction come first, and they look forward to welcoming you to Hurghada."
+          }
+        ],
+        "photos": {
+          "total_count": 3486
+        },
+        "addresses": [
+          {
+            "street_address": "El Cornich Road, 23",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "El Cornich Road, 23, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.24019,
+          "longitude": 33.84612
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 100 171 4001",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d652945-Reviews-Arabella_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d652945-Reviews-Arabella_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d652945-Arabella_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d652945-Arabella_Azur_Resort.html?m=70260"
+          },
+          "official": "https://www.azurhospitality.com/en/hurghada/hotel/arabella-azur"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 2984,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 44,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 46,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 111,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 573,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2210,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 628,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.4,
+              "count": 680,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 681,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 793,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 810,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 1051,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@azurhospitality.com"
+      },
+      "fetched_at": "2026-12-08T13:59:10.791Z"
+    }
+  },
+  "hrg-025": {
+    "ta": {
+      "rating": 3.9,
+      "count": 805,
+      "matched_name": "Moreno Horizon Spa and Resort",
+      "distance_m": 110,
+      "location_id": "27425616",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d27425616-Reviews-Moreno_Horizon_Spa_and_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 27425616,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Moreno Horizon Spa and Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 1263
+        },
+        "addresses": [
+          {
+            "street_address": "Sakala Road, Beside Touristic Port - Hurghada , Egypt",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Sakala Road, Beside Touristic Port - Hurghada , Egypt, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.236197,
+          "longitude": 33.846813
+        },
+        "phone_numbers": [
+          {
+            "value": "+20655447500",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d27425616-Reviews-Moreno_Horizon_Spa_and_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d27425616-Reviews-Moreno_Horizon_Spa_and_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d27425616-Moreno_Horizon_Spa_and_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d27425616-Moreno_Horizon_Spa_and_Resort.html?m=70260"
+          },
+          "official": "www.morenohotels.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 3.9,
+            "count": 805,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 127,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 36,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 71,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 130,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 441,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 3.8,
+              "count": 313,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 3.4,
+              "count": 315,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 3.3,
+              "count": 318,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 3.6,
+              "count": 332,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Service"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 3.7,
+              "count": 332,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/3.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.3,
+              "count": 334,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            }
+          ]
+        },
+        "official_email": "duty@morenohotels.com"
+      },
+      "fetched_at": "2026-12-08T13:59:11.156Z"
+    }
+  },
+  "hrg-026": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:11.627Z",
+      "reason": "rejected \"Regina Resort & Aqua Park\": no rating published",
+      "comment": "Tripadvisor has \"Regina Resort & Aqua Park\" but no rating for it yet, so there is nothing to use."
+    }
+  },
+  "hrg-027": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:11.979Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-028": {
+    "ta": {
+      "rating": 4.3,
+      "count": 4679,
+      "matched_name": "SeaGull Beach Resort",
+      "distance_m": 160,
+      "location_id": "302797",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d302797-Reviews-SeaGull_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 302797,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "seagull resort",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "hurghada seagull beach hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "SeaGull Beach Resort",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "seagull hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Our deluxe four star resort is the perfect location for a wonderful holiday under the warm Egyptian sun. Only a few minutes from Hurghada airport and within walking distance to downtown Hurghada. The Sea Gull Hotel is the perfect location, where you can combine great fun and action with days full of wellness, sun and relaxation. Seagull Beach Resort 4 star deluxe situated in the heart of hurghada directly on the blue water of the red sea, 10 km from the airport. May 2015 a comprehensive renovation has been done for the following: Rooms Restaurants Bars Food court at the beach (Chinese,Oriental,Italian & Indian) Fish Restaurant"
+          }
+        ],
+        "photos": {
+          "total_count": 6526
+        },
+        "addresses": [
+          {
+            "street_address": "Sheraton Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84512",
+            "language": "en",
+            "formatted": "Sheraton Road, Hurghada 84512 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.214802,
+          "longitude": 33.839924
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3440351",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d302797-Reviews-SeaGull_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d302797-Reviews-SeaGull_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d302797-SeaGull_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d302797-SeaGull_Beach_Resort.html?m=70260"
+          },
+          "official": "http://www.hurghadaseagull.com"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 4679,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 283,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 222,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 349,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 688,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 3137,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.2,
+              "count": 1047,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.1,
+              "count": 1067,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.2,
+              "count": 1094,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 1877,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.4,
+              "count": 1882,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 2356,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@hurghadaseagull.com"
+      },
+      "fetched_at": "2026-12-08T13:59:12.328Z"
+    }
+  },
+  "hrg-029": {
+    "ta_miss": {
+      "at": "2026-12-08T13:59:12.681Z",
+      "reason": "no result nearby",
+      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package)."
+    }
+  },
+  "hrg-030": {
+    "ta": {
+      "rating": 4.8,
+      "count": 3124,
+      "matched_name": "Serry Beach Resort",
+      "distance_m": 77,
+      "location_id": "25578083",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d25578083-Reviews-Serry_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 25578083,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Serry Beach Resort",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [],
+        "photos": {
+          "total_count": 9366
+        },
+        "addresses": [
+          {
+            "street_address": "Bowling Street",
+            "street_address2": "Touristic Villages",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84511",
+            "language": "en",
+            "formatted": "Bowling Street Touristic Villages, Hurghada 84511 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.187462,
+          "longitude": 33.83197
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3404455",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d25578083-Reviews-Serry_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d25578083-Reviews-Serry_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d25578083-Serry_Beach_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d25578083-Serry_Beach_Resort.html?m=70260"
+          },
+          "official": "https://www.facebook.com/serrybeachresort"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 3124,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 45,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 37,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 67,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 174,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2801,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.8,
+              "count": 1173,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 1174,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 1177,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.7,
+              "count": 1508,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.9,
+              "count": 1513,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 1519,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@theserry.com"
+      },
+      "fetched_at": "2026-12-08T13:59:13.032Z"
+    }
+  },
+  "hrg-031": {
+    "ta": {
+      "rating": 4.3,
+      "count": 4066,
+      "matched_name": "Siva Grand Beach",
+      "distance_m": 99,
+      "location_id": "316685",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d316685-Reviews-Siva_Grand_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 316685,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Siva Grand Beach",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "hotel siva grand beach",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "siva grand beach hotel",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Enjoying one of the very best locations in Hurghada, the Siva Grand Beach delivers tradition with a twist. Choose from generously sized junior suites in the main building or rooms in the two storey bungalows in the grounds. There are few steps and with a wide gently sloping beach and excellent children's facilities, it is a firm favourite with families. And it's within easy walking distance of a wide range of shops, restaurants and other activities too."
+          }
+        ],
+        "photos": {
+          "total_count": 4835
+        },
+        "addresses": [
+          {
+            "street_address": "The Corniche",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1960803",
+            "language": "en",
+            "formatted": "The Corniche, Hurghada 1960803 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.186378,
+          "longitude": 33.830227
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3463131",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d316685-Reviews-Siva_Grand_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d316685-Reviews-Siva_Grand_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d316685-Siva_Grand_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d316685-Siva_Grand_Beach.html?m=70260"
+          },
+          "official": "https://redseahotels.com/resorts/hurghada/siva-grand-beach"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.3,
+            "count": 4066,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 140,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 177,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 396,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 971,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2382,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.4,
+              "count": 1396,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.1,
+              "count": 1565,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.4,
+              "count": 1598,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 1722,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.3,
+              "count": 1775,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.4,
+              "count": 2212,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@redseahotels.com"
+      },
+      "fetched_at": "2026-12-08T13:59:13.383Z"
+    }
+  },
+  "hrg-032": {
+    "ta": {
+      "rating": 4.4,
+      "count": 2422,
+      "matched_name": "Giftun Azur Resort",
+      "distance_m": 168,
+      "location_id": "627609",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d627609-Reviews-Giftun_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 627609,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Giftun Azur Resort",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "giftun azur hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "giftun azur hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "When you mention GiftunAzur Resort in Hurghada chances are that everyone knows the name, the hotel is an iconic landmark and pioneer in the hospitality industry in Hurghada since 1984. Step into the warm colored lobby of Giftun and immediately you feel at “home”. Greeting you is our attentive and friendly personnel who exemplify the meaning of Egyptian hospitality and exceptional personal service. Nestled in acres of lush gardens and swaying palm trees enjoy an early morning jog and wonder at the variety of flowers and exotic birds you can spot on the sprawling grounds. Savor our extensive open buffet and a la carte dining options that offer delicious international and authentic Egyptian fare prepared by our outstanding chefs. Grab a mid‐afternoon snack in notorious La Piazzetta Restaurant and swoon over our signature stone oven pizzas and pasta dishes. Spend long lazy hours on what has been rated as the “best beach” location in Hurghada and enjoy snorkeling with the family till the sun sets. Experience Giftun’s water sports haven, a place that would satisfy any eager water enthusiast, be it deep sea diving adventures or just the exhilaration of sea trips"
+          }
+        ],
+        "photos": {
+          "total_count": 2107
+        },
+        "addresses": [
+          {
+            "street_address": "Youssef Afifi Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1962804",
+            "language": "en",
+            "formatted": "Youssef Afifi Road, Hurghada 1962804 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.185066,
+          "longitude": 33.82703
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 100 171 2003",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d627609-Reviews-Giftun_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d627609-Reviews-Giftun_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d627609-Giftun_Azur_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d627609-Giftun_Azur_Resort.html?m=70260"
+          },
+          "official": "https://www.facebook.com/giftunazur/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.4,
+            "count": 2422,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 101,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 84,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 160,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 367,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1710,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.1,
+              "count": 559,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 3.8,
+              "count": 593,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.1,
+              "count": 607,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.2,
+              "count": 733,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 739,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.3,
+              "count": 877,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "giftunazur@azur.travel"
+      },
+      "fetched_at": "2026-12-08T13:59:13.740Z"
+    }
+  },
+  "hrg-033": {
+    "ta": {
+      "rating": 4.9,
+      "count": 2968,
+      "matched_name": "Pickalbatros Blu Spa Resort - Hurghada",
+      "distance_m": 134,
+      "location_id": "24990240",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d24990240-Reviews-Pickalbatros_Blu_Spa_Resort__Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 24990240,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Pickalbatros Blu Spa Resort - Hurghada",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Indulge in a world of incomparable luxury, where you can relax and enjoy flawless service at a place that caters to your every need, where the only thing on your mind is how you can make your stay even more memorable. Blu Spa Resort Hurghada is the newest adults-only resort among Pickalbatros Hotels & Resorts to embody a Spa concept with impeccable hospitality and perfect service. The resort is located on an exclusive stretch of beachfront, where you can enjoy world-class dining and entertainment all while relaxing in the lap of luxury. The property boasts an on-site private beach with white sand and crystal-clear waters, so there’s no need to leave the grounds if you don’t want to! Spoil yourself with our exceptional spa services and five stars dining options as the resort is ideal for romantic getaways and provides the maximum level of comfort and great services"
+          }
+        ],
+        "photos": {
+          "total_count": 4700
+        },
+        "addresses": [
+          {
+            "street_address": "Corniche Road",
+            "street_address2": "Touristic Villages",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1962541",
+            "language": "en",
+            "formatted": "Corniche Road Touristic Villages, Hurghada 1962541 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.182596,
+          "longitude": 33.824966
+        },
+        "phone_numbers": [],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d24990240-Reviews-Pickalbatros_Blu_Spa_Resort__Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d24990240-Reviews-Pickalbatros_Blu_Spa_Resort__Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d24990240-Pickalbatros_Blu_Spa_Resort__Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d24990240-Pickalbatros_Blu_Spa_Resort__Hurghada.html?m=70260"
+          }
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.9,
+            "count": 2968,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 21,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 10,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 41,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 159,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2737,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.9,
+              "count": 1068,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.9,
+              "count": 1070,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 5,
+              "count": 1074,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.9,
+              "count": 1606,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.8,
+              "count": 1610,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.9,
+              "count": 1619,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        }
+      },
+      "fetched_at": "2026-12-08T13:59:14.099Z"
+    }
+  },
+  "hrg-034": {
+    "ta": {
+      "rating": 3.9,
+      "count": 2745,
+      "matched_name": "The Grand Resort",
+      "distance_m": 269,
+      "location_id": "316676",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d316676-Reviews-The_Grand_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 316676,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "the grand hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "The Grand Resort",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "grand resort hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "grand resort hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "grand hotel hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Everything at the Grand Resort is on an impressive scale. Lying right on the tourist promenade, at the very heart of the modern resort area of Hurghada, it boasts generously-sized rooms and an innovative figure of eight layout that allows one side of the hotel to cater for those seeking lively entertainment and music while the other offers tranquillity for those who simply want to relax and unwind."
+          }
+        ],
+        "photos": {
+          "total_count": 3388
+        },
+        "addresses": [
+          {
+            "street_address": "Corniche Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1962541",
+            "language": "en",
+            "formatted": "Corniche Road, Hurghada 1962541 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.17465,
+          "longitude": 33.823418
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3463107",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d316676-Reviews-The_Grand_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d316676-Reviews-The_Grand_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d316676-The_Grand_Resort-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d316676-The_Grand_Resort.html?m=70260"
+          },
+          "official": "https://www.grandresorthurghada.com/#contact"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 3.9,
+            "count": 2745,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 196,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 185,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 398,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 768,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1198,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.3,
+              "count": 888,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.1,
+              "count": 1124,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.3,
+              "count": 1127,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4,
+              "count": 1165,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.2,
+              "count": 1184,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4,
+              "count": 1676,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        }
+      },
+      "fetched_at": "2026-12-08T13:59:14.475Z"
+    }
+  },
+  "hrg-035": {
+    "ta": {
+      "rating": 4.8,
+      "count": 10231,
+      "matched_name": "Steigenberger ALDAU Beach Hotel",
+      "distance_m": 127,
+      "location_id": "647102",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d647102-Reviews-Steigenberger_ALDAU_Beach_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 647102,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "hotel steigenberger al dau beach",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "steigenberger al dau beach hotel",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "steigenberger al dau beach resort",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Steigenberger ALDAU Beach Hotel",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "The Steigenberger ALDAU Beach Hotel is an exclusive luxury hotel built in fascinating Swahili architecture, situated directly on the beach at the southern tip of Hurghada with a spectacular view of the sea. The hotel is famous for its luxurious spacious suites and superb restaurants, and it presents a variety of unrivaled features; from a unique Lazy River, inviting you to lose yourself in the tranquility of a gentle river ride, floating through the landscaped gardens until you disembark into an amazing pool covering 5,000 m3. A private beach that is almost half a kilometer in length, just to relax or to play, with \"Ilios\" the world class dive club and aqua center, where you can scuba dive, snorkel, go windsurfing, water skiing or parasailing. A 9 hole par 3 golf course, floodlit, for playing a challenging game of golf under the summer night sky. As for the feeling of complete well-being; immerse yourself in 1000 m2 of the \"Pure Spa\" for pampering body treatments."
+          }
+        ],
+        "photos": {
+          "total_count": 13017
+        },
+        "addresses": [
+          {
+            "street_address": "Youssif Afifi Road",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84111",
+            "language": "en",
+            "formatted": "Youssif Afifi Road, Hurghada 84111 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.16428,
+          "longitude": 33.824547
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3465400",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d647102-Reviews-Steigenberger_ALDAU_Beach_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d647102-Reviews-Steigenberger_ALDAU_Beach_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d647102-Steigenberger_ALDAU_Beach_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d647102-Steigenberger_ALDAU_Beach_Hotel.html?m=70260"
+          },
+          "official": "http://steigenbergeraldauresort.com/en/steigenberger-aldau-beach"
+        },
+        "opening_hours": {
+          "periods": [
+            {
+              "day_of_week": "Monday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Tuesday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Wednesday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Thursday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Friday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Saturday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Sunday",
+              "opens": "00:00",
+              "closes": "00:00"
+            }
+          ],
+          "timezone": "Africa/Cairo",
+          "formatted": [
+            "Mo,Tu,We,Th,Fr,Sa,Su 00:00-00:00"
+          ]
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 10231,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 89,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 79,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 214,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 963,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 8886,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 2328,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.7,
+              "count": 2514,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 2557,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.7,
+              "count": 2984,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.6,
+              "count": 3027,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 4274,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@steigenbergeraldau.com"
+      },
+      "fetched_at": "2026-12-08T13:59:14.835Z"
+    }
+  },
+  "hrg-036": {
+    "ta": {
+      "rating": 4.6,
+      "count": 11173,
+      "matched_name": "Steigenberger Aqua Magic",
+      "distance_m": 63,
+      "location_id": "1049226",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d1049226-Reviews-Steigenberger_Aqua_Magic-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 1049226,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "steigenberger al dau hotel",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "steigenberger al dau club hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "steigenberger al dau resort",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "Steigenberger Aqua Magic",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Steigenberger Aqua Magic is the Red Sea's best luxury family resort addition with comfortable rooms ideal for families guaranteeing privacy for both, parents and children, a generous pool landscape and its own certified aqua park suitable for children and adults. A private beach with sand is just a 6-minute walk away. The hotel offers 394 hotel rooms, 294 family rooms and 15 suites with views of the promenade, pool or sea."
+          }
+        ],
+        "photos": {
+          "total_count": 13933
+        },
+        "addresses": [
+          {
+            "street_address": "Yussif Afifi Rd",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84111",
+            "language": "en",
+            "formatted": "Yussif Afifi Rd, Hurghada 84111 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.162338,
+          "longitude": 33.822788
+        },
+        "phone_numbers": [
+          {
+            "value": "2274544",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d1049226-Reviews-Steigenberger_Aqua_Magic-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d1049226-Reviews-Steigenberger_Aqua_Magic-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d1049226-Steigenberger_Aqua_Magic-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d1049226-Steigenberger_Aqua_Magic.html?m=70260"
+          },
+          "official": "http://steigenbergeraldauresort.com/en/steigenberger-aqua-magic"
+        },
+        "opening_hours": {
+          "periods": [
+            {
+              "day_of_week": "Monday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Tuesday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Wednesday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Thursday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Friday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Saturday",
+              "opens": "00:00",
+              "closes": "00:00"
+            },
+            {
+              "day_of_week": "Sunday",
+              "opens": "00:00",
+              "closes": "00:00"
+            }
+          ],
+          "timezone": "Africa/Cairo",
+          "formatted": [
+            "Mo,Tu,We,Th,Fr,Sa,Su 00:00-00:00"
+          ]
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 11173,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 234,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 230,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 552,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 1498,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 8659,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 2764,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.5,
+              "count": 2936,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 2953,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 3360,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 3374,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 4771,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "info@steigenbergeraldau.com"
+      },
+      "fetched_at": "2026-12-08T13:59:15.196Z"
+    }
+  },
+  "hrg-037": {
+    "ta": {
+      "rating": 4.5,
+      "count": 1904,
+      "matched_name": "Swiss Inn Resort Hurghada",
+      "distance_m": 266,
+      "location_id": "23033787",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d23033787-Reviews-Swiss_Inn_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 23033787,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Swiss Inn Resort Hurghada",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "The Swiss Inn Resort is an art deco-styled resort hotel that stands on the shores of the beautiful Red Sea. The hotel has 401 rooms spanning three floors, and on-site facilities, include free Wi-Fi, conference/banquet facilities, tennis court, squash and gym. Rooms are equipped with air conditioning, tea & coffee making facilities, mini bar, and satellite TV. Several on-site restaurants and bars serve guests with local and international dishes and drinks. One of the hotel’s major attractions is the diversity of swimming pools and the idyllic location on the shores of the Red Sea. Commanding a perfect location by the Touristic promenade where everything is around. Swiss Inn Hurghada Resort is an oasis of relaxation, where you can enjoy the private sandy beach, Aqua play pool and an array of leisure facilities. Ideally overlooking the amazing Red Sea, Swiss Inn Resort is the right place for those who seek underwater exploration. The resort features private marina with water sports center offering variety of water activities as well as a fully equipped diving center. Indulge yourself with a relaxing massage treatment in the on-site spa offering sauna, steam, Turkish hammam and Jaccuzzi."
+          }
+        ],
+        "photos": {
+          "total_count": 2827
+        },
+        "addresses": [
+          {
+            "street_address": "Main Safaga Road",
+            "street_address2": "Touristic Promenade",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "language": "en",
+            "formatted": "Main Safaga Road Touristic Promenade, Hurghada Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.158821,
+          "longitude": 33.825764
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3465036",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d23033787-Reviews-Swiss_Inn_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d23033787-Reviews-Swiss_Inn_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d23033787-Swiss_Inn_Resort_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d23033787-Swiss_Inn_Resort_Hurghada.html?m=70260"
+          },
+          "official": "https://swissinn.net/hotels/index.php?lang=Hurghada"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.5,
+            "count": 1904,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 75,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 50,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 125,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 188,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1466,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.3,
+              "count": 186,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.3,
+              "count": 188,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.5,
+              "count": 189,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 407,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.3,
+              "count": 408,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.4,
+              "count": 453,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "sihurghada@swissinn.net"
+      },
+      "fetched_at": "2026-12-08T13:59:15.553Z"
+    }
+  },
+  "hrg-038": {
+    "ta": {
+      "rating": 4.8,
+      "count": 2115,
+      "matched_name": "JAZ Elite Casa Del Mar Beach",
+      "distance_m": 19,
+      "location_id": "23263857",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d23263857-Reviews-JAZ_Elite_Casa_Del_Mar_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 23263857,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "JAZ Elite Casa Del Mar Beach",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Swaying in the Hurghada Touristic Promenade, this exquisitely 5 stars deluxe luxurious ultra all-inclusive beachfront hotel is cuddled on one of the best spots on the tranquil and serene Red Sea. Just a mere 5 minutes drive from Egypt’s gate to the world at the Hurghada International Airport."
+          }
+        ],
+        "photos": {
+          "total_count": 4346
+        },
+        "addresses": [
+          {
+            "street_address": "Touristic Promenade",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "84517",
+            "language": "en",
+            "formatted": "Touristic Promenade, Hurghada 84517 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.158566,
+          "longitude": 33.827614
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3465243",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d23263857-Reviews-JAZ_Elite_Casa_Del_Mar_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d23263857-Reviews-JAZ_Elite_Casa_Del_Mar_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d23263857-JAZ_Elite_Casa_Del_Mar_Beach-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d23263857-JAZ_Elite_Casa_Del_Mar_Beach.html?m=70260"
+          },
+          "official": "https://www.jazhotels.com/hoteldetail/57-egypt-hurghada-jaz-elite-casa-del-mar-beach"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.8,
+            "count": 2115,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 19,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 18,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 46,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 146,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 1886,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 713,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.8,
+              "count": 715,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.8,
+              "count": 719,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 870,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.7,
+              "count": 878,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.8,
+              "count": 906,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation.casadelmar@jazhotels.com"
+      },
+      "fetched_at": "2026-12-08T13:59:15.905Z"
+    }
+  },
+  "hrg-039": {
+    "ta": {
+      "rating": 4.7,
+      "count": 2836,
+      "matched_name": "Gravity Hotel & Aqua Park Hurghada",
+      "distance_m": 263,
+      "location_id": "11915757",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d11915757-Reviews-Gravity_Hotel_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 11915757,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Gravity Hotel & Aqua Park Hurghada",
+            "primary": true
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Gravity Hotel & Aqua Park Hurghada is an amazing resort of endless choices on the Red Sea coast. Being an Aqua Park, it is popular for its water slides, Varied swimming pools, besides multiple ranges of sports and social activities for people Of all ages. Located Hurghada Promenade and 5 kilometers from the airport, Gravity Hotel & Aqua Park Hurghada offers all the comforts of a charming Red Sea resort With a unique combination of casual elegance and affordability. You will find something for everyone at Gravity Hotel & Aqua Park Hurghada whether you are planning an active holiday or a family vacation Combined with a most exquisite theme of water sports and leisure All rooms are comfortably furnished and have balcony or terrace, Mini bar, LCD TV (Satellite channels, Music), Shower Amenities, Hair dryer, Bathroom, Shower Cabin, Extra Bed, Baby cot, Air-conditioning System (Cold/ Warm), Safe box, Daily room Cleaning, Towels, Bed sheet change"
+          }
+        ],
+        "photos": {
+          "total_count": 3402
+        },
+        "addresses": [
+          {
+            "street_address": "Hurghada Promenade",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1962502",
+            "language": "en",
+            "formatted": "Hurghada Promenade, Hurghada 1962502 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.156343,
+          "longitude": 33.826733
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3465960",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d11915757-Reviews-Gravity_Hotel_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d11915757-Reviews-Gravity_Hotel_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d11915757-Gravity_Hotel_&_Aqua_Park_Hurghada-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d11915757-Gravity_Hotel_&_Aqua_Park_Hurghada.html?m=70260"
+          },
+          "official": "http://hotelsgravity.com/gravity-hotel-aqua-park-hurghada/"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.7,
+            "count": 2836,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 61,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 50,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 77,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 200,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 2448,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.7,
+              "count": 387,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.5,
+              "count": 388,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 391,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.8,
+              "count": 729,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/5.0-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.7,
+              "count": 730,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.7,
+              "count": 803,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "reservation@gravityhurghada.com"
+      },
+      "fetched_at": "2026-12-08T13:59:16.264Z"
+    }
+  },
+  "hrg-040": {
+    "ta": {
+      "rating": 4.6,
+      "count": 8413,
+      "matched_name": "Mercure Hurghada Hotel",
+      "distance_m": 129,
+      "location_id": "299638",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297549-d299638-Reviews-Mercure_Hurghada_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+      "status": "OPEN",
+      "profile": {
+        "id": 299638,
+        "geo_id": 297549,
+        "geo": "Hurghada",
+        "names": [
+          {
+            "language": "en",
+            "value": "Mercure Hurghada Hotel",
+            "primary": true
+          },
+          {
+            "language": "en",
+            "value": "hurghada sofitel",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "mercure hurghada hotel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "sofitel hurghada",
+            "primary": false
+          },
+          {
+            "language": "en",
+            "value": "accor hurghada",
+            "primary": false
+          }
+        ],
+        "status": {
+          "value": "OPEN"
+        },
+        "descriptions": [
+          {
+            "language": "en",
+            "value": "Mercure Hurghada is the perfect holiday destination for people who want to do everything or nothing at all. Conveniently located just 10 minutes from the international airport, at the exclusive Hurghada beach resort, this exquisite venue offers guests the ultimate in pure luxury with a private, picture-perfect beach, elegant restaurants and incomparable service."
+          }
+        ],
+        "photos": {
+          "total_count": 10454
+        },
+        "addresses": [
+          {
+            "street_address": "Safaga Road Km 12",
+            "city": "Hurghada",
+            "country_name": "Egypt",
+            "country_code": "EG",
+            "postal_code": "1962222",
+            "language": "en",
+            "formatted": "Safaga Road Km 12, Hurghada 1962222 Egypt"
+          }
+        ],
+        "coordinates": {
+          "latitude": 27.132118,
+          "longitude": 33.827524
+        },
+        "phone_numbers": [
+          {
+            "value": "+20 65 3464646",
+            "type": "phone"
+          }
+        ],
+        "urls": {
+          "tripadvisor": {
+            "main": "https://www.tripadvisor.com/Hotel_Review-g297549-d299638-Reviews-Mercure_Hurghada_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "photos": "https://www.tripadvisor.com/Hotel_Review-g297549-d299638-Reviews-Mercure_Hurghada_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260#/media/",
+            "write_review": "https://www.tripadvisor.com/UserReviewEdit-g297549-d299638-Mercure_Hurghada_Hotel-Hurghada_Red_Sea_and_Sinai.html?m=70260",
+            "questions_answers": "https://www.tripadvisor.com/FAQ-g297549-d299638-Mercure_Hurghada_Hotel.html?m=70260"
+          },
+          "official": "https://all.accor.com/hotel/1815/index.en.shtml?utm_campaign=seo+maps&utm_medium=seo+maps&utm_source=google+Maps"
+        },
+        "traveler_ratings": {
+          "overall": {
+            "rating": 4.6,
+            "count": 8413,
+            "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png"
+          },
+          "breakdowns": [
+            {
+              "count": 144,
+              "rating": 1,
+              "rating_name": "Terrible"
+            },
+            {
+              "count": 170,
+              "rating": 2,
+              "rating_name": "Poor"
+            },
+            {
+              "count": 412,
+              "rating": 3,
+              "rating_name": "Average"
+            },
+            {
+              "count": 1373,
+              "rating": 4,
+              "rating_name": "Very Good"
+            },
+            {
+              "count": 6314,
+              "rating": 5,
+              "rating_name": "Excellent"
+            }
+          ],
+          "subratings": [
+            {
+              "type": "RATE_SLEEP",
+              "rating": 4.7,
+              "count": 2465,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Sleep Quality"
+            },
+            {
+              "type": "RATE_ROOM",
+              "rating": 4.5,
+              "count": 2727,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Rooms"
+            },
+            {
+              "type": "RATE_CLEANLINESS",
+              "rating": 4.6,
+              "count": 2728,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Cleanliness"
+            },
+            {
+              "type": "RATE_LOCATION",
+              "rating": 4.6,
+              "count": 2907,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Location"
+            },
+            {
+              "type": "RATE_VALUE",
+              "rating": 4.5,
+              "count": 2972,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Value"
+            },
+            {
+              "type": "RATE_SERVICE",
+              "rating": 4.6,
+              "count": 3890,
+              "icon_url": "https://www.tripadvisor.com/img/cdsi/img2/ratings/traveler/4.5-70260-4.png",
+              "type_name": "Service"
+            }
+          ]
+        },
+        "official_email": "h1815@accor.com"
+      },
+      "fetched_at": "2026-12-08T13:59:16.626Z"
     }
   }
 }

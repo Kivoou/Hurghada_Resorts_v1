@@ -190,6 +190,24 @@ const PROVIDERS = {
   ta: { env: 'TRIPADVISOR_API_KEY', fetch: fetchTripadvisor },
 };
 
+/** Plain-English comment for a resort that is NOT used, derived from the machine-readable reason. */
+export function explainMiss(reason) {
+  const r = String(reason ?? '');
+  let m;
+  if (r === 'no result nearby') return 'Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package).';
+  if ((m = r.match(/^same place as (hrg-\d+)$/))) return `Tripadvisor's listing was already given to ${m[1]}, which is closer to it; one listing is never used for two resorts.`;
+  if ((m = r.match(/^rejected "(.+)" at (\d+) m$/))) {
+    const [, name, d] = [null, m[1], Number(m[2])];
+    if (d > 100_000) return `Tripadvisor has "${name}", but its coordinates are ${Math.round(d / 1000)} km from the resort (almost certainly wrong), so it is not used.`;
+    if (d > MAX_MATCH_METRES) return `Tripadvisor has "${name}", but it is ${d} m from our map point (limit ${MAX_MATCH_METRES} m), so it is not used.`;
+    return `Tripadvisor's closest match "${name}" is ${d} m away and its name only partly matches ours (a partial name must be within ${TA_WEAK_MATCH_METRES} m), so it is not used.`;
+  }
+  if ((m = r.match(/^rejected no similar name among (\d+) results \(first: "(.*)"\)$/))) return `Tripadvisor returned ${m[1]} hotel(s) but none with a similar name (first: "${m[2]}"), so nothing is used.`;
+  if ((m = r.match(/^rejected "(.+)": permanently closed on Tripadvisor$/))) return `Tripadvisor lists "${m[1]}" as permanently closed, so it is not used.`;
+  if ((m = r.match(/^rejected "(.+)": no rating published$/))) return `Tripadvisor has "${m[1]}" but no rating for it yet, so there is nothing to use.`;
+  return `Not used: ${r}`;
+}
+
 const forcedFilter = (recheck) => (recheck === 'all' ? () => true : ((ids) => (r) => ids.has(r.id))(new Set(recheck)));
 
 /**
@@ -227,7 +245,7 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck
   const providers = Object.entries(PROVIDERS).filter(([name]) => (!only || only === name) && keys[name]);
   const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0, skipped: 0 }]));
   const markMiss = (resort, name, reason) => {
-    const entry = { ...ratings[resort.id], [`${name}_miss`]: { at: new Date().toISOString(), reason } };
+    const entry = { ...ratings[resort.id], [`${name}_miss`]: { at: new Date().toISOString(), reason, comment: explainMiss(reason) } };
     delete entry[name];
     ratings[resort.id] = entry;
   };

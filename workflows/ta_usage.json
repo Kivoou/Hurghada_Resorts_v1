@@ -131,6 +131,161 @@
    "at": "2026-12-08T13:57:24.094Z",
    "endpoint": "/locations/search",
    "query": "Rewaya Majestic Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:05.268Z",
+   "endpoint": "/locations/search",
+   "query": "Golden Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:06.322Z",
+   "endpoint": "/locations/search",
+   "query": "Bellagio Beach Resort and Spa"
+  },
+  {
+   "at": "2026-12-08T13:59:06.691Z",
+   "endpoint": "/locations/search",
+   "query": "SUNRISE Alora Aqua Park Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:07.068Z",
+   "endpoint": "/locations/search",
+   "query": "SUNRISE Azalea Aqua Park Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:07.423Z",
+   "endpoint": "/locations/search",
+   "query": "Nefertiti Aqua Park Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:07.792Z",
+   "endpoint": "/locations/search",
+   "query": "Sea Star Beau Rivage Hotel"
+  },
+  {
+   "at": "2026-12-08T13:59:08.144Z",
+   "endpoint": "/locations/search",
+   "query": "Shedwan Golden Beach Hotel"
+  },
+  {
+   "at": "2026-12-08T13:59:08.502Z",
+   "endpoint": "/locations/search",
+   "query": "Hilton Hurghada Plaza"
+  },
+  {
+   "at": "2026-12-08T13:59:08.859Z",
+   "endpoint": "/locations/search",
+   "query": "Ananea Hurghada"
+  },
+  {
+   "at": "2026-12-08T13:59:09.220Z",
+   "endpoint": "/locations/search",
+   "query": "Sunny Days El Palacio Resort & Spa"
+  },
+  {
+   "at": "2026-12-08T13:59:09.582Z",
+   "endpoint": "/locations/search",
+   "query": "Sunny Days Mirette Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:10.000Z",
+   "endpoint": "/locations/search",
+   "query": "Zahbia Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:10.340Z",
+   "endpoint": "/locations/search",
+   "query": "Arabia Azur"
+  },
+  {
+   "at": "2026-12-08T13:59:10.691Z",
+   "endpoint": "/locations/search",
+   "query": "Arabella Azur"
+  },
+  {
+   "at": "2026-12-08T13:59:11.042Z",
+   "endpoint": "/locations/search",
+   "query": "Moreno Horizon Spa & Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:11.406Z",
+   "endpoint": "/locations/search",
+   "query": "Regina Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:11.552Z",
+   "endpoint": "/locations/{id}",
+   "location_id": "34587601"
+  },
+  {
+   "at": "2026-12-08T13:59:11.878Z",
+   "endpoint": "/locations/search",
+   "query": "La Pacha Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:12.229Z",
+   "endpoint": "/locations/search",
+   "query": "Seagull Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:12.579Z",
+   "endpoint": "/locations/search",
+   "query": "Old Vic Village Hotel"
+  },
+  {
+   "at": "2026-12-08T13:59:12.932Z",
+   "endpoint": "/locations/search",
+   "query": "Serry Beach Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:13.283Z",
+   "endpoint": "/locations/search",
+   "query": "Siva Grand Beach"
+  },
+  {
+   "at": "2026-12-08T13:59:13.634Z",
+   "endpoint": "/locations/search",
+   "query": "Giftun Azur Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:13.991Z",
+   "endpoint": "/locations/search",
+   "query": "Pickalbatros Blu Spa Resort"
+  },
+  {
+   "at": "2026-12-08T13:59:14.349Z",
+   "endpoint": "/locations/search",
+   "query": "The Grand Hotel"
+  },
+  {
+   "at": "2026-12-08T13:59:14.725Z",
+   "endpoint": "/locations/search",
+   "query": "Steigenberger Al Dau Beach"
+  },
+  {
+   "at": "2026-12-08T13:59:15.086Z",
+   "endpoint": "/locations/search",
+   "query": "Steigenberger Aqua Magic"
+  },
+  {
+   "at": "2026-12-08T13:59:15.447Z",
+   "endpoint": "/locations/search",
+   "query": "Swiss Inn Resort Hurghada"
+  },
+  {
+   "at": "2026-12-08T13:59:15.803Z",
+   "endpoint": "/locations/search",
+   "query": "JAZ Elite Casa Del Mar Beach"
+  },
+  {
+   "at": "2026-12-08T13:59:16.156Z",
+   "endpoint": "/locations/search",
+   "query": "Gravity Hotel & Aqua Park Hurghada"
+  },
+  {
+   "at": "2026-12-08T13:59:16.514Z",
+   "endpoint": "/locations/search",
+   "query": "Mercure"
   }
  ]
 }

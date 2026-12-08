@@ -210,7 +210,7 @@ test('HTTP errors carry the API explanation but never the key', async () => {
   );
 });
 
-import { acceptGoogleMatch } from './fetch_ratings.mjs';
+import { acceptGoogleMatch, explainMiss } from './fetch_ratings.mjs';
 
 const place = (name, extra = {}) => ({ displayName: { text: name }, rating: 4.5, types: ['lodging', 'hotel'], ...extra });
 
@@ -268,4 +268,23 @@ test('a "no match" is saved too, so it is not asked again', async () => {
   assert.ok(first.ratings['hrg-001'].google_miss.at);
   await fetchAll({ ...base, existing: first.ratings });
   assert.equal(calls, 1);
+});
+
+test('explainMiss: every kind of "not used" gets a plain-English comment', () => {
+  assert.match(explainMiss('no result nearby'), /no hotel for this name/);
+  assert.match(explainMiss('rejected "Selena Bay Resort & beach" at 5077392 m'), /5077 km.*almost certainly wrong/);
+  assert.match(explainMiss('rejected "Rewaya Inn" at 3500 m'), /3500 m.*limit 3000 m/);
+  assert.match(explainMiss('rejected "Zeta Club" at 400 m'), /partly matches.*within 300 m/);
+  assert.match(explainMiss('rejected no similar name among 3 results (first: "X Hostel")'), /none with a similar name.*X Hostel/);
+  assert.match(explainMiss('rejected "Old Hotel": permanently closed on Tripadvisor'), /permanently closed/);
+  assert.match(explainMiss('rejected "New Hotel": no rating published'), /no rating/);
+  assert.match(explainMiss('same place as hrg-012'), /already given to hrg-012/);
+  assert.match(explainMiss('something else'), /^Not used: something else/);
+});
+
+test('a resort that is not used is saved with a reason AND a comment', async () => {
+  const fetchImpl = async () => json({ data: [] });
+  const { ratings } = await fetchAll({ seed: [RESORT], keys: { ta: 'k' }, gapMs: 0, log: () => {}, fetchImpl });
+  assert.equal(ratings['hrg-001'].ta_miss.reason, 'no result nearby');
+  assert.match(ratings['hrg-001'].ta_miss.comment, /no hotel for this name/);
 });
