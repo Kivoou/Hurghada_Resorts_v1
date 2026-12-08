@@ -1,1 +1,14 @@
-{}
+{
+  "hrg-001": {
+    "ta": {
+      "rating": 4.8,
+      "count": 1740,
+      "matched_name": "Casa Cook El Gouna",
+      "distance_m": 143,
+      "location_id": "18976671",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g297548-d18976671-Reviews-Casa_Cook_El_Gouna-El_Gouna_Hurghada.html?m=70260",
+      "status": "OPEN",
+      "fetched_at": "2026-12-08T13:52:44.470Z"
+    }
+  }
+}
