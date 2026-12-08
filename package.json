@@ -19,7 +19,10 @@
     "guard": "node scripts/guard.mjs",
     "tokens": "node scripts/tokens.mjs",
     "official": "node workflows/read_official.mjs",
-    "second-source": "node workflows/second_source.mjs"
+    "second-source": "node workflows/second_source.mjs",
+    "hc:scrape": "NODE_USE_ENV_PROXY=1 node workflows/scrape_holidaycheck.mjs",
+    "hc:apply": "node workflows/apply_holidaycheck.mjs",
+    "hc:compare": "node workflows/compare_holidaycheck.mjs"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.14.32",

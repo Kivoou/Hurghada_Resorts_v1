@@ -1,0 +1,154 @@
+#!/usr/bin/env node
+/**
+ * HolidayCheck scraper: finds each resort's hotel page, reads the rating from it and saves everything.
+ *
+ *   node workflows/scrape_holidaycheck.mjs [--only=hrg-001,hrg-002] [--limit=N] [--recheck] [--gap=1500]
+ *
+ * Per resort (all requests sequential, one every --gap ms, no parallelism):
+ *   1. search:  GET /svc/search-mixer/search?query=<name>      → candidate hotels in Egypt (JSON)
+ *   2. page:    GET /hi/x/<hotel-id>                           → rating, review count, recommendation, coordinates
+ * A hotel is accepted only if its name (or a former/alternative name) matches ours AND the coordinates on
+ * its own page are close enough: same name ≤ 3000 m, shared distinctive word ≤ 300 m (same rule as Tripadvisor).
+ * Queries tried in order: the OSM name, researched aliases (workflows/ta_aliases.json), a shortened name.
+ *
+ * Output: workflows/holidaycheck_scraped.json, saved after EVERY resort (an interrupted run loses nothing;
+ * a re-run skips resorts already done). Nothing else is changed: see apply_holidaycheck.mjs / compare_holidaycheck.mjs.
+ * A 429/403 stops the run immediately (no retries, no waiting around).
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { namesEquivalent, sharesDistinctiveWord } from './lib/names.mjs';
+import { haversineMetres } from './fetch_ratings.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = path.join(ROOT, 'workflows/holidaycheck_scraped.json');
+const BASE = 'https://www.holidaycheck.de';
+const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+export const HC_MATCH_METRES = 3000;
+export const HC_WEAK_MATCH_METRES = 300;
+
+/** Latin look-alikes for Cyrillic letters (one OSM name contains a Cyrillic "а" that breaks every search). */
+const HOMOGLYPHS = { а: 'a', е: 'e', о: 'o', р: 'p', с: 'c', х: 'x', у: 'y', і: 'i', А: 'A', Е: 'E', О: 'O', Р: 'P', С: 'C', Х: 'X' };
+export const cleanName = (s) => s.replace(/[а-яА-Я]/g, (c) => HOMOGLYPHS[c] ?? c).replace(/\s*\(ex\.?[^)]*\)/i, '').replace(/\s+/g, ' ').trim();
+export const shortName = (s) => cleanName(s).replace(/\b(resort|hotel|beach|spa|aqua|park|aquapark|club|the|and|&|by)\b/gi, ' ').replace(/\s+/g, ' ').trim();
+
+/** Pulls the hotel's own figures out of a hotel page (embedded state: native 1–6 rating, not the rounded /10 one). */
+export function parseHotelPage(html, hotelId) {
+  const at = html.indexOf(`"hotelId":"${hotelId}"`);
+  if (at < 0) return null;
+  const head = html.slice(Math.max(0, at - 400), at);
+  const tail = html.slice(at, at + 1500);
+  const num = (re, s = tail) => { const m = s.match(re); return m ? Number(m[1]) : null; };
+  const geo = [...head.matchAll(/"geo":\{"type":"Point","coordinates":\[(-?[\d.]+),(-?[\d.]+)\]\}/g)].at(-1);
+  const former = tail.match(/"formerNames":(\[[^\]]*\]|undefined|null)/)?.[1];
+  return {
+    id: hotelId,
+    name: tail.match(/"name":"((?:[^"\\]|\\.)*)"/)?.[1] ?? null,
+    former_names: former && former.startsWith('[') ? JSON.parse(former) : [],
+    stars: num(/"stars":(\d+(?:\.\d+)?)/),
+    rating: num(/"rating":(\d+(?:\.\d+)?)/),
+    count: num(/"reviewCount":(\d+)/),
+    recommend: num(/"recommendation":(\d+(?:\.\d+)?)/),
+    geo: geo ? { lat: Number(geo[2]), lng: Number(geo[1]) } : null,
+    jsonld_rating_10: Number(html.match(/"aggregateRating":\{[^}]*"ratingValue":"([\d.]+)"/)?.[1]) || null,
+  };
+}
+
+const UNIT_WORDS = /apartment|apartments|studio|chalet|villa|bedroom|\bunit\b|\bBR\b|شاليه/i;
+
+export function acceptHolidayCheck(resort, names, hotelNames, distanceM) {
+  if (!Number.isFinite(distanceM)) return false;
+  const mine = [resort.name, ...names].map(cleanName);
+  // HolidayCheck lists thousands of single apartments/chalets named after resorts: never a resort unless we are one too
+  if (!mine.some((n) => UNIT_WORDS.test(n)) && hotelNames.length && hotelNames.every((n) => UNIT_WORDS.test(n))) return false;
+  if (mine.some((a) => hotelNames.some((b) => namesEquivalent(a, b)))) return distanceM <= HC_MATCH_METRES;
+  return distanceM <= HC_WEAK_MATCH_METRES && mine.some((a) => hotelNames.some((b) => sharesDistinctiveWord(a, b)));
+}
+
+export function explainHcMiss(reason) {
+  const r = String(reason ?? '');
+  if (r === 'no hotel found') return 'HolidayCheck search returned no hotel in Egypt with a similar name.';
+  let m;
+  if ((m = r.match(/^no reviews: "(.+)"$/))) return `HolidayCheck has "${m[1]}" but no reviews or rating yet.`;
+  if ((m = r.match(/^rejected "(.+)" at (\d+) m$/))) return `HolidayCheck's closest match "${m[1]}" is ${m[2]} m from our map point and the name does not match closely enough, so it is not used.`;
+  return `Not used: ${r}`;
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapMs = 0, log = () => {} } = {}) {
+  const get = async (url, json) => {
+    const res = await fetchImpl(url, { headers: { 'user-agent': UA, accept: json ? 'application/json' : 'text/html', 'accept-language': 'de,en;q=0.8' } });
+    if (res.status === 429 || res.status === 403) { const e = new Error(`HTTP ${res.status} from holidaycheck.de: stopping`); e.code = 'BLOCKED'; throw e; }
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${new URL(url).pathname}`);
+    return json ? res.json() : res.text();
+  };
+  const queries = [...new Set([cleanName(resort.name), ...names.map(cleanName), shortName(resort.name)].filter((q) => q.length >= 3))].slice(0, 4);
+  const tried = new Set();
+  let nearest = null; // best rejected/no-review candidate, for the comment
+  for (const query of queries) {
+    const search = await get(`${BASE}/svc/search-mixer/search?query=${encodeURIComponent(query)}`, true);
+    if (gapMs) await sleep(gapMs);
+    const hits = (search.hotels?.entities ?? []).filter((h) => h.classifier === 'HOTEL' && (h.parents ?? []).includes('Ägypten'));
+    const named = hits
+      .map((h) => ({ h, hn: [h.name, ...(h.alternativeNames ?? [])].filter(Boolean).map(cleanName) }))
+      .filter(({ hn }) => [resort.name, ...names].map(cleanName).some((a) => hn.some((b) => namesEquivalent(a, b) || sharesDistinctiveWord(a, b))))
+      .filter(({ h }) => !tried.has(h.id))
+      .slice(0, 3);
+    for (const { h, hn } of named) {
+      tried.add(h.id);
+      const html = await get(`${BASE}/hi/x/${h.id}`, false);
+      if (gapMs) await sleep(gapMs);
+      const page = parseHotelPage(html, h.id);
+      if (!page?.geo) continue;
+      const distanceM = haversineMetres(resort.geo, page.geo);
+      const allNames = [...hn, ...(page.name ? [cleanName(page.name)] : []), ...page.former_names.map(cleanName)];
+      if (!acceptHolidayCheck(resort, names, allNames, distanceM)) { nearest ??= `rejected "${page.name}" at ${Math.round(distanceM)} m`; continue; }
+      if (page.rating == null || !page.count) { nearest = `no reviews: "${page.name}"`; continue; }
+      return {
+        hc_id: h.id,
+        url: `${BASE}/hi/${h.landingLink?.split('/')[0] ?? 'x'}/${h.id}`,
+        matched_name: page.name,
+        former_names: page.former_names,
+        stars: page.stars,
+        rating: Math.round(page.rating * 100) / 100, // native 1–6 scale
+        count: page.count,
+        recommend_pct: page.recommend == null ? null : Math.round(page.recommend * 100),
+        distance_m: Math.round(distanceM),
+        query,
+        scraped_at: new Date().toISOString(),
+      };
+    }
+  }
+  const reason = nearest ?? 'no hotel found';
+  return { miss: { reason, comment: explainHcMiss(reason), at: new Date().toISOString() } };
+}
+
+const isCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isCli) {
+  const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}=`))?.split('=')[1];
+  const only = arg('only')?.split(',').filter(Boolean);
+  const limit = arg('limit') ? Number(arg('limit')) : undefined;
+  const gapMs = Number(arg('gap') ?? 1500);
+  const recheck = process.argv.includes('--recheck');
+  const seed = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/resorts_master.json'), 'utf8'));
+  const aliases = fs.existsSync(path.join(ROOT, 'workflows/ta_aliases.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'workflows/ta_aliases.json'), 'utf8')) : {};
+  const done = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
+  const todo = seed.filter((r) => (!only || only.includes(r.id)) && (recheck || !done[r.id])).slice(0, limit ?? seed.length);
+  console.log(`HolidayCheck: ${todo.length} resort(s) to scrape (${seed.length - todo.length} skipped), one request every ${gapMs} ms`);
+  let ok = 0; let miss = 0; let failed = 0;
+  for (const r of todo) {
+    try {
+      const res = await scrapeResort({ id: r.id, name: r.name, geo: r.geo }, { names: aliases[r.id]?.names ?? [], gapMs });
+      done[r.id] = { osm_ref: r.osm_ref, name: r.name, ...res };
+      if (res.miss) { miss += 1; console.log(`  · ${r.id} ${r.name}: ${res.miss.reason}`); } else { ok += 1; console.log(`  ✓ ${r.id} ${r.name} → ${res.rating} (${res.count}, ${res.recommend_pct ?? '–'} %) "${res.matched_name}" ${res.distance_m} m`); }
+      fs.writeFileSync(OUT, `${JSON.stringify(done, null, 2)}\n`);
+    } catch (e) {
+      failed += 1;
+      console.log(`  ✗ ${r.id} ${r.name}: ${e.message}`);
+      if (e.code === 'BLOCKED') break;
+    }
+  }
+  console.log(`Summary: ${JSON.stringify({ scraped: ok, no_match: miss, failed })} → ${path.relative(ROOT, OUT)}`);
+}
