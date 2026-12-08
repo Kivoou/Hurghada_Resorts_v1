@@ -85,7 +85,8 @@ for (const p of pinned) {
 }
 const finalEntries = [...entryFor.values()];
 const resolvedRefs = new Set(finalEntries.map((s) => s.osm_ref));
-const newCandidates = selected.filter((s) => !resolvedRefs.has(s.osm_ref));
+const excludedRefs = new Set(readJson('workflows/excluded.json', []).map((e) => e.osm_ref)); // removed on purpose (workflows/removed_resorts.json)
+const newCandidates = selected.filter((s) => !resolvedRefs.has(s.osm_ref) && !excludedRefs.has(s.osm_ref));
 
 const used = new Set();
 const tagsFor = new Map();

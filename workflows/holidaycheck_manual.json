@@ -170,15 +170,6 @@
   "source": "gemini",
   "id": "hrg-020"
  },
- "way/99870838": {
-  "rating": 5.5,
-  "count": 509,
-  "recommend_pct": 97,
-  "checked_at": "2026-12-07",
-  "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-021"
- },
  "way/99870835": {
   "rating": 4.8,
   "count": 285,
@@ -322,15 +313,6 @@
   "seen_via": "page",
   "source": "gemini",
   "id": "hrg-038"
- },
- "way/99756105": {
-  "rating": 5.5,
-  "count": 4731,
-  "recommend_pct": 97,
-  "checked_at": "2026-12-07",
-  "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-039"
  },
  "way/99750730": {
   "rating": 5.3,

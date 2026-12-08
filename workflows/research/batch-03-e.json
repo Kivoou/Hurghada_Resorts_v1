@@ -226,39 +226,6 @@
     "upsides": [],
     "downsides": []
   },
-  "way/151935797": {
-    "checked_at": "2026-12-07",
-    "facts": {
-      "dining": {
-        "v": {
-          "restaurants": {
-            "n": 4,
-            "ai": "n/a"
-          },
-          "bars": {
-            "n": 5,
-            "ai": "n/a"
-          }
-        },
-        "lvl": "C",
-        "src": [
-          "https://www.frommers.com/destinations/hurghada/hotels/jasmine-village"
-        ],
-        "note": "listed as Jasmine Village; single source; other listings mention only one on-site restaurant",
-        "audit": "unclear",
-        "audited_at": "2026-12-07"
-      },
-      "gym": {
-        "v": true,
-        "lvl": "C",
-        "src": [
-          "https://www.expedia.com/Hurghada-Hotels-Jasmine-Village-Resort.h9553383.Hotel-Information"
-        ]
-      }
-    },
-    "upsides": [],
-    "downsides": []
-  },
   "way/99750708": {
     "checked_at": "2026-12-07",
     "facts": {

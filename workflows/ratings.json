@@ -3059,13 +3059,6 @@
       "fetched_at": "2026-12-08T13:59:09.331Z"
     }
   },
-  "hrg-021": {
-    "ta_miss": {
-      "at": "2026-12-08T13:59:09.749Z",
-      "reason": "rejected \"Sunny Days Palma De Mirette Resort\" at 322 m",
-      "comment": "Tripadvisor's closest match \"Sunny Days Palma De Mirette Resort\" is 322 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used. Research: Duplicate in our list: same hotel as hrg-114 'Sunny Days Palma de Mirette Resort' (Tripadvisor 'Sunny Days Palma De Mirette Resort'). One of the two entries should be removed."
-    }
-  },
   "hrg-022": {
     "ta": {
       "rating": 4,
@@ -5706,13 +5699,6 @@
       "fetched_at": "2026-12-08T13:59:15.905Z"
     }
   },
-  "hrg-039": {
-    "ta_miss": {
-      "at": "2026-12-08T14:24:56.262Z",
-      "reason": "same place as hrg-131",
-      "comment": "Tripadvisor's listing was already given to hrg-131, which is closer to it; one listing is never used for two resorts. Research: Duplicate in our list: same hotel as hrg-131 'Gravity' (Tripadvisor 'Gravity Hotel & Aqua Park Hurghada'). One of the two entries should be removed."
-    }
-  },
   "hrg-040": {
     "ta": {
       "rating": 4.6,
@@ -6464,13 +6450,6 @@
         }
       },
       "fetched_at": "2026-12-08T13:59:30.657Z"
-    }
-  },
-  "hrg-045": {
-    "ta_miss": {
-      "at": "2026-12-08T14:30:38.950Z",
-      "reason": "no result nearby",
-      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Earlier name search returned 'Jasmine Village Resort' (Tripadvisor) with no rating; one hotel database marks it closed. Not found again with the longer name."
     }
   },
   "hrg-046": {
@@ -14698,13 +14677,6 @@
       "fetched_at": "2026-12-08T14:00:45.019Z"
     }
   },
-  "hrg-101": {
-    "ta_miss": {
-      "at": "2026-12-08T14:30:39.666Z",
-      "reason": "no result nearby",
-      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
-    }
-  },
   "hrg-102": {
     "ta": {
       "rating": 4.4,
@@ -15007,13 +14979,6 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:45.501Z"
-    }
-  },
-  "hrg-104": {
-    "ta_miss": {
-      "at": "2026-12-08T14:30:40.122Z",
-      "reason": "rejected \"Palma VIsion Resort Hurghada\": no rating published",
-      "comment": "Tripadvisor has \"Palma VIsion Resort Hurghada\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Palma Vision Resort Hurghada' / 'Palma Resort' without a rating yet."
     }
   },
   "hrg-105": {
@@ -15881,13 +15846,6 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:48.259Z"
-    }
-  },
-  "hrg-111": {
-    "ta_miss": {
-      "at": "2026-12-08T14:30:40.476Z",
-      "reason": "rejected \"Xperience Sea Breeze Resort\" at 93794 m",
-      "comment": "Tripadvisor has \"Xperience Sea Breeze Resort\", but it is 93794 m from our map point (limit 3000 m), so it is not used. Research: Only 'Xperience Sea Breeze Resort' (94 km away, a different hotel) came back; an aparthotel probably not on Tripadvisor."
     }
   },
   "hrg-112": {
@@ -17813,13 +17771,6 @@
       "fetched_at": "2026-12-08T14:24:53.542Z"
     }
   },
-  "hrg-125": {
-    "ta_miss": {
-      "at": "2026-12-08T14:24:53.900Z",
-      "reason": "no result nearby",
-      "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Not researched beyond the name search; a marine sports club, probably not a hotel on Tripadvisor."
-    }
-  },
   "hrg-126": {
     "ta": {
       "rating": 4.2,
@@ -18101,13 +18052,6 @@
         }
       },
       "fetched_at": "2026-12-08T14:30:40.834Z"
-    }
-  },
-  "hrg-128": {
-    "ta_miss": {
-      "at": "2026-12-08T14:30:41.351Z",
-      "reason": "rejected \"Avenue Alhambra princess resort\": no rating published",
-      "comment": "Tripadvisor has \"Avenue Alhambra princess resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
     }
   },
   "hrg-129": {
@@ -18563,13 +18507,6 @@
         "official_email": "reservation@gravityhurghada.com"
       },
       "fetched_at": "2026-12-08T14:24:56.262Z"
-    }
-  },
-  "hrg-132": {
-    "ta_miss": {
-      "at": "2026-12-08T14:30:41.784Z",
-      "reason": "rejected \"Cecelia Resort\": no rating published",
-      "comment": "Tripadvisor has \"Cecelia Resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
     }
   },
   "hrg-133": {

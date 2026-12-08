@@ -1,0 +1,313 @@
+[
+  {
+    "id": "hrg-021",
+    "osm_ref": "way/99870838",
+    "name": "Sunny Days Mirette Resort",
+    "geo": {
+      "lat": 27.24449,
+      "lng": 33.8403
+    },
+    "removed_at": "2026-12-08T14:33:28.544Z",
+    "reason": "duplicate of hrg-114 (same Tripadvisor listing 'Sunny Days Palma De Mirette Resort')",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T13:59:09.749Z",
+        "reason": "rejected \"Sunny Days Palma De Mirette Resort\" at 322 m",
+        "comment": "Tripadvisor's closest match \"Sunny Days Palma De Mirette Resort\" is 322 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used. Research: Duplicate in our list: same hotel as hrg-114 'Sunny Days Palma de Mirette Resort' (Tripadvisor 'Sunny Days Palma De Mirette Resort'). One of the two entries should be removed."
+      }
+    },
+    "holidaycheck": {
+      "rating": 5.5,
+      "count": 509,
+      "recommend_pct": 97,
+      "checked_at": "2026-12-07",
+      "seen_via": "page",
+      "source": "gemini",
+      "id": "hrg-021"
+    },
+    "research": {
+      "checked_at": "2026-12-07",
+      "facts": {
+        "rooms": {
+          "v": 191,
+          "lvl": "C",
+          "src": [
+            "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
+          ],
+          "note": "listed as Sunny Days Mirette Family Resort",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        },
+        "board": {
+          "v": "All Inclusive",
+          "lvl": "C",
+          "src": [
+            "https://www.thomascook.com/holidays/egypt/red-sea/hurghada-region/hurghada/sunny-days-mirette-family-resort-all-inclusive-371549/"
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        },
+        "dining": {
+          "v": {
+            "restaurants": {
+              "n": 3,
+              "ai": "n/a"
+            }
+          },
+          "lvl": "C",
+          "src": [
+            "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        },
+        "kids_club": {
+          "v": true,
+          "lvl": "C",
+          "src": [
+            "https://uk.hotels.com/ho482094/sunny-days-mirette-family-resort-families-and-couples-only-hurghada-egypt/"
+          ],
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        }
+      },
+      "upsides": [],
+      "downsides": [],
+      "period": null
+    }
+  },
+  {
+    "id": "hrg-039",
+    "osm_ref": "way/99756105",
+    "name": "Gravity Hotel & Aqua Park Hurghada",
+    "geo": {
+      "lat": 27.15744,
+      "lng": 33.82909
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "duplicate of hrg-131 (same Tripadvisor listing 'Gravity Hotel & Aqua Park Hurghada')",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:24:56.262Z",
+        "reason": "same place as hrg-131",
+        "comment": "Tripadvisor's listing was already given to hrg-131, which is closer to it; one listing is never used for two resorts. Research: Duplicate in our list: same hotel as hrg-131 'Gravity' (Tripadvisor 'Gravity Hotel & Aqua Park Hurghada'). One of the two entries should be removed."
+      }
+    },
+    "holidaycheck": {
+      "rating": 5.5,
+      "count": 4731,
+      "recommend_pct": 97,
+      "checked_at": "2026-12-07",
+      "seen_via": "page",
+      "source": "gemini",
+      "id": "hrg-039"
+    },
+    "research": {
+      "checked_at": "2026-12-07",
+      "facts": {
+        "aqua_park": {
+          "v": true,
+          "lvl": "C",
+          "src": [
+            "https://www.tripadvisor.com/Hotel_Review-d11915757",
+            "https://sg.hotels.com/ho650560/samra-bay-hotel-resort-hurghada-egypt"
+          ],
+          "note": "listing title and description mention an aqua/water park; former name Samra Bay",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        }
+      },
+      "upsides": [
+        {
+          "t": "Staff, cleanliness and location rated highest by guests",
+          "n": 1,
+          "src": [
+            "https://www.booking.com/reviews/eg/hotel/samra-bay-hurghada.en-gb.html"
+          ]
+        }
+      ],
+      "downsides": [
+        {
+          "t": "Animation programme thin, only a couple of times weekly",
+          "n": 1,
+          "src": [
+            "https://r.pl/hurghada-wczasy/gravity-hotel-aqua-park/opinie"
+          ]
+        }
+      ],
+      "period": "undated (current listings)"
+    }
+  },
+  {
+    "id": "hrg-045",
+    "osm_ref": "way/151935797",
+    "name": "Jasmin Village Hotel",
+    "geo": {
+      "lat": 27.10788,
+      "lng": 33.82916
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source (Tripadvisor listing unrated, possibly closed)",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:30:38.950Z",
+        "reason": "no result nearby",
+        "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Earlier name search returned 'Jasmine Village Resort' (Tripadvisor) with no rating; one hotel database marks it closed. Not found again with the longer name."
+      }
+    },
+    "holidaycheck": null,
+    "research": {
+      "checked_at": "2026-12-07",
+      "facts": {
+        "dining": {
+          "v": {
+            "restaurants": {
+              "n": 4,
+              "ai": "n/a"
+            },
+            "bars": {
+              "n": 5,
+              "ai": "n/a"
+            }
+          },
+          "lvl": "C",
+          "src": [
+            "https://www.frommers.com/destinations/hurghada/hotels/jasmine-village"
+          ],
+          "note": "listed as Jasmine Village; single source; other listings mention only one on-site restaurant",
+          "audit": "unclear",
+          "audited_at": "2026-12-07"
+        },
+        "gym": {
+          "v": true,
+          "lvl": "C",
+          "src": [
+            "https://www.expedia.com/Hurghada-Hotels-Jasmine-Village-Resort.h9553383.Hotel-Information"
+          ]
+        }
+      },
+      "upsides": [],
+      "downsides": []
+    }
+  },
+  {
+    "id": "hrg-101",
+    "osm_ref": "way/1530335724",
+    "name": "Majra",
+    "geo": {
+      "lat": 27.30798,
+      "lng": 33.72147
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source; probably not a hotel",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:30:39.666Z",
+        "reason": "no result nearby",
+        "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Not researched beyond the name search; 'Majra' is probably not a hotel (no Tripadvisor hotel listing)."
+      }
+    },
+    "holidaycheck": null,
+    "research": null
+  },
+  {
+    "id": "hrg-104",
+    "osm_ref": "way/294907932",
+    "name": "Palma Resort",
+    "geo": {
+      "lat": 27.30419,
+      "lng": 33.72982
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source (Tripadvisor listing unrated)",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:30:40.122Z",
+        "reason": "rejected \"Palma VIsion Resort Hurghada\": no rating published",
+        "comment": "Tripadvisor has \"Palma VIsion Resort Hurghada\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Palma Vision Resort Hurghada' / 'Palma Resort' without a rating yet."
+      }
+    },
+    "holidaycheck": null,
+    "research": null
+  },
+  {
+    "id": "hrg-111",
+    "osm_ref": "way/171487926",
+    "name": "Sea Breeze Beach Front Studios & Apparments",
+    "geo": {
+      "lat": 27.25934,
+      "lng": 33.82733
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source; not on Tripadvisor",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:30:40.476Z",
+        "reason": "rejected \"Xperience Sea Breeze Resort\" at 93794 m",
+        "comment": "Tripadvisor has \"Xperience Sea Breeze Resort\", but it is 93794 m from our map point (limit 3000 m), so it is not used. Research: Only 'Xperience Sea Breeze Resort' (94 km away, a different hotel) came back; an aparthotel probably not on Tripadvisor."
+      }
+    },
+    "holidaycheck": null,
+    "research": null
+  },
+  {
+    "id": "hrg-125",
+    "osm_ref": "way/99756097",
+    "name": "Marine Sports Club Red Sea",
+    "geo": {
+      "lat": 27.17698,
+      "lng": 33.82586
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source; probably not a hotel",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:24:53.900Z",
+        "reason": "no result nearby",
+        "comment": "Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package). Research: Not researched beyond the name search; a marine sports club, probably not a hotel on Tripadvisor."
+      }
+    },
+    "holidaycheck": null,
+    "research": null
+  },
+  {
+    "id": "hrg-128",
+    "osm_ref": "way/99756976",
+    "name": "Alhambra",
+    "geo": {
+      "lat": 27.16753,
+      "lng": 33.8221
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source (Tripadvisor listing unrated)",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:30:41.351Z",
+        "reason": "rejected \"Avenue Alhambra princess resort\": no rating published",
+        "comment": "Tripadvisor has \"Avenue Alhambra princess resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Avenue Alhambra Princess Resort' but with no rating yet."
+      }
+    },
+    "holidaycheck": null,
+    "research": null
+  },
+  {
+    "id": "hrg-132",
+    "osm_ref": "way/99750719",
+    "name": "Cecelia Resort",
+    "geo": {
+      "lat": 27.11457,
+      "lng": 33.82601
+    },
+    "removed_at": "2026-12-08T14:33:28.547Z",
+    "reason": "no rating on any source (Tripadvisor listing unrated)",
+    "ratings": {
+      "ta_miss": {
+        "at": "2026-12-08T14:30:41.784Z",
+        "reason": "rejected \"Cecelia Resort\": no rating published",
+        "comment": "Tripadvisor has \"Cecelia Resort\" but no rating for it yet, so there is nothing to use. Research: Tripadvisor lists 'Cecelia Resort' but with no rating yet (chalet complex)."
+      }
+    },
+    "holidaycheck": null,
+    "research": null
+  }
+]

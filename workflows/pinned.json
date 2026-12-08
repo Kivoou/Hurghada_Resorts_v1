@@ -180,15 +180,6 @@
   }
  },
  {
-  "id": "hrg-021",
-  "osm_ref": "way/99870838",
-  "name": "Sunny Days Mirette Resort",
-  "geo": {
-   "lat": 27.24449,
-   "lng": 33.8403
-  }
- },
- {
   "id": "hrg-022",
   "osm_ref": "way/99870835",
   "name": "Zahbia Beach Resort",
@@ -342,15 +333,6 @@
   }
  },
  {
-  "id": "hrg-039",
-  "osm_ref": "way/99756105",
-  "name": "Gravity Hotel & Aqua Park Hurghada",
-  "geo": {
-   "lat": 27.15744,
-   "lng": 33.82909
-  }
- },
- {
   "id": "hrg-040",
   "osm_ref": "way/99750730",
   "name": "Mercure",
@@ -393,15 +375,6 @@
   "geo": {
    "lat": 27.11008,
    "lng": 33.82698
-  }
- },
- {
-  "id": "hrg-045",
-  "osm_ref": "way/151935797",
-  "name": "Jasmin Village Hotel",
-  "geo": {
-   "lat": 27.10788,
-   "lng": 33.82916
   }
  },
  {
@@ -900,15 +873,6 @@
   }
  },
  {
-  "id": "hrg-101",
-  "osm_ref": "way/1530335724",
-  "name": "Majra",
-  "geo": {
-   "lat": 27.30798,
-   "lng": 33.72147
-  }
- },
- {
   "id": "hrg-102",
   "osm_ref": "way/294907931",
   "name": "AMC Royal Hotel & Spa",
@@ -924,15 +888,6 @@
   "geo": {
    "lat": 27.30488,
    "lng": 33.72735
-  }
- },
- {
-  "id": "hrg-104",
-  "osm_ref": "way/294907932",
-  "name": "Palma Resort",
-  "geo": {
-   "lat": 27.30419,
-   "lng": 33.72982
   }
  },
  {
@@ -987,15 +942,6 @@
   "geo": {
    "lat": 27.26081,
    "lng": 33.82159
-  }
- },
- {
-  "id": "hrg-111",
-  "osm_ref": "way/171487926",
-  "name": "Sea Breeze Beach Front Studios & Apparments",
-  "geo": {
-   "lat": 27.25934,
-   "lng": 33.82733
   }
  },
  {
@@ -1116,15 +1062,6 @@
   }
  },
  {
-  "id": "hrg-125",
-  "osm_ref": "way/99756097",
-  "name": "Marine Sports Club Red Sea",
-  "geo": {
-   "lat": 27.17698,
-   "lng": 33.82586
-  }
- },
- {
   "id": "hrg-126",
   "osm_ref": "way/764529606",
   "name": "The Grand Palace",
@@ -1140,15 +1077,6 @@
   "geo": {
    "lat": 27.17072,
    "lng": 33.82528
-  }
- },
- {
-  "id": "hrg-128",
-  "osm_ref": "way/99756976",
-  "name": "Alhambra",
-  "geo": {
-   "lat": 27.16753,
-   "lng": 33.8221
   }
  },
  {
@@ -1176,15 +1104,6 @@
   "geo": {
    "lat": 27.15627,
    "lng": 33.82692
-  }
- },
- {
-  "id": "hrg-132",
-  "osm_ref": "way/99750719",
-  "name": "Cecelia Resort",
-  "geo": {
-   "lat": 27.11457,
-   "lng": 33.82601
   }
  },
  {
