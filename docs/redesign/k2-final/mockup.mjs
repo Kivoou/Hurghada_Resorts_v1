@@ -31,7 +31,7 @@ const tags=r=>[r.decision_tags.beach_type&&({lagoon:'Lagoon',sandy:'Sandy beach'
 
 /* ---------- element variants ---------- */
 const STARS={
- chip:r=>r.stars?`<span class="st chip" role=img aria-label="${r.stars}-star hotel">${'★'.repeat(r.stars)}</span>`:'',
+ chip:r=>r.stars?`<span class="st chip" role=img aria-label="${r.stars} of 5 stars">${'★'.repeat(r.stars)}<span class=off>${'★'.repeat(5-r.stars)}</span></span>`:'',
  badge:r=>r.stars?`<span class="st badge" role=img aria-label="${r.stars}-star hotel">${r.stars}<b>★</b></span>`:'',
  outof:r=>r.stars?`<span class="st outof" role=img aria-label="${r.stars} of 5 stars">${'★'.repeat(r.stars)}<span>${'★'.repeat(5-r.stars)}</span></span>`:'',
  ribbon:r=>r.stars?`<span class="st ribbon" role=img aria-label="${r.stars}-star hotel">${'★'.repeat(r.stars)}<em>${r.stars}-star</em></span>`:'',
@@ -174,7 +174,7 @@ const cardI=(r,o)=>{NEWSEL=o.nw;
   return `<div class=v2col>${col('up','Top',top(r.research.upsides))}${col('dn','Flop',top(r.research.downsides))}</div>`;};
  const tg=tags(r).slice(r.decision_tags.beach_type?1:0);
  return `<article class="pass h ${o.cls} s-fill ${band(r.composite_score)}"><aside class=stub>${score(r,o)}<div class=rts>${rates(r).map(PILL.seg).join('')}${totalLine(r)}</div>${acts}</aside><div class=perf aria-hidden=true></div>
- <main class=body><header class=hh><h3>${r.name}</h3><div class=hm>${r.stars?`<span class="st chip" role=img aria-label="${r.stars}-star hotel">${'★'.repeat(r.stars)}</span>`:'<span class=nostar>Stars unknown</span>'}<span class=zone>${r.zone}</span><span class=air aria-label="${km(r.distances.airport_km)} km to Hurghada airport">✈ ${km(r.distances.airport_km)} km</span></div></header>
+ <main class=body><header class=hh><h3>${r.name}</h3><div class=hm>${r.stars?`<span class="st chip" role=img aria-label="${r.stars} of 5 stars">${'★'.repeat(r.stars)}<span class=off>${'★'.repeat(5-r.stars)}</span></span>`:'<span class=nostar>Stars unknown</span>'}<span class=zone>${r.zone}</span><span class=air aria-label="${km(r.distances.airport_km)} km to Hurghada airport">✈ ${km(r.distances.airport_km)} km</span></div></header>
  <div class=nine>${facts9(r).map(CELL[o.cell]).join('')}</div>${tg.length?`<p class=tg>${tg.map(x=>`<span>${x}</span>`).join('')}</p>`:''}${ver()}</main></article>`;};
 const V=[['K2 · Family + Wellness (final)',{cls:'j c-cols m-tick',cell:'plain',mark:'tick',nw:['family','wellness']},'Final front box: New 1 Family, New 2 Wellness']];
 const css3=`
@@ -210,7 +210,7 @@ const css3=`
 .m-num .vc li{gap:4px}.m-num .mk{font-size:9.5px;line-height:12px;font-weight:700;letter-spacing:0;width:12px}.m-num .up .mk{color:var(--up)}.m-num .dn .mk{color:var(--dn)}
 .m-tick .mk{width:2px;height:10px;border-radius:1px}.m-tick .up .mk{background:var(--up)}.m-tick .dn .mk{background:var(--dn)}
 .c-vf .nine{row-gap:10px}.c-vf .cell .k{margin-top:2px;font-size:9.5px;letter-spacing:.8px}.c-vf .cell .v{margin-top:0}.subi{text-transform:none;letter-spacing:0;font-weight:500}
-.hm .air{margin-left:auto;font-size:11.5px;line-height:14px;color:#d6d5e0;white-space:nowrap}.hm .zone{white-space:nowrap}.c-cols .nine{column-gap:0;margin-inline:6px}.c-cols .nine{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr)}.c-cols .cell .k{letter-spacing:.5px}.c-cols .cell{padding:0 2px 0 6px}.c-cols .cell:nth-child(3n+1){padding-left:4px}.c-cols .cell:not(:nth-child(3n+1)){border-left:1px dashed #ffffff1f}
+.st.chip .off{color:#ffffff2b}.hm .air{margin-left:auto;font-size:11.5px;line-height:14px;color:#d6d5e0;white-space:nowrap}.hm .zone{white-space:nowrap}.c-cols .nine{column-gap:0;margin-inline:6px}.c-cols .nine{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr)}.c-cols .cell .k{letter-spacing:.5px}.c-cols .cell{padding:0 2px 0 6px}.c-cols .cell:nth-child(3n+1){padding-left:4px}.c-cols .cell:not(:nth-child(3n+1)){border-left:1px dashed #ffffff1f}
 `;
 const page=(k,o)=>`<!doctype html><html lang=en><meta charset=utf8><style>${css}${css3}</style><h2>${k}</h2>`+pick.map(r=>cardI(r,o)).join('');
 V.forEach(([k,o],i)=>fs.writeFileSync(`k${i+1}.html`,page(k,o)));
