@@ -17,6 +17,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { namesEquivalent, sharesDistinctiveWord } from './lib/names.mjs';
 import { createBudget, meteredFetch, describeBudget } from './lib/ta_budget.mjs';
+import { createGoogleBudget, googleMeteredFetch, describeGoogleBudget } from './lib/google_budget.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Resorts come from the rule-based selection; ratings are keyed by OSM element (stable across rebuilds).
@@ -374,6 +375,15 @@ if (isCli) {
     taPlan = plannedTaCalls({ seed, existing, limit, recheck });
     console.log(`Tripadvisor budget: ${describeBudget(budget)} · this run asks ${taPlan.resorts} resort(s) = at most ${taPlan.calls} calls`);
   }
+  // Google is billed per request: at most 200 per rolling 24 h, one call per resort (no details call).
+  const googleBudget = createGoogleBudget();
+  let googlePlan = null;
+  if (!only || only === 'google') {
+    const forced = forcedFilter(recheck);
+    const asked = seed.slice(0, limit ?? seed.length).filter((r) => forced(r) || !(existing[r.id]?.google || existing[r.id]?.google_miss));
+    googlePlan = { resorts: asked.length, calls: asked.length };
+    console.log(`Google budget: ${describeGoogleBudget(googleBudget)} · this run asks ${googlePlan.resorts} resort(s) = ${googlePlan.calls} calls`);
+  }
   if (dryRun || !active.length) {
     console.log(dryRun ? 'Dry run: no requests sent.' : 'Nothing to do.');
     process.exit(0);
@@ -383,9 +393,14 @@ if (isCli) {
     process.exit(3);
   }
 
-  const { ratings, summary, stopped } = await fetchAll({ seed, existing, keys, only, limit, recheck, fetchImpl: meteredFetch(budget) });
+  if (active.includes('google') && googlePlan.calls > googleBudget.remaining()) {
+    console.error(`✗ Refusing to start: ${googlePlan.calls} Google calls needed, only ${googleBudget.remaining()} left in 24 h. Lower --limit.`);
+    process.exit(3);
+  }
+  const { ratings, summary, stopped } = await fetchAll({ seed, existing, keys, only, limit, recheck, fetchImpl: googleMeteredFetch(googleBudget, meteredFetch(budget)) });
   fs.writeFileSync(RATINGS_PATH, `${JSON.stringify(ratings, null, 2)}\n`);
   if (active.includes('ta')) console.log(`Tripadvisor budget after this run: ${describeBudget(budget)} (commit workflows/ta_usage.json together with ratings.json)`);
+  if (active.includes('google')) console.log(`Google budget after this run: ${describeGoogleBudget(googleBudget)} (commit workflows/google_usage.json together with ratings.json)`);
   console.log('Summary:', JSON.stringify(summary));
   if (stopped) console.log('Run stopped early by the call budget; partial results were saved.');
   console.log(`Wrote ${path.relative(ROOT, RATINGS_PATH)}. Rebuilding data…`);
