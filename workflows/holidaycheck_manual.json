@@ -1,839 +1,1355 @@
 {
  "way/752990050": {
-  "rating": 5.8,
+  "rating": 5.9,
+  "rating_exact": 5.85,
   "count": 400,
   "recommend_pct": 99,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-001"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-001",
+  "url": "https://www.holidaycheck.de/hi/casa-cook-el-gouna-adults-only/babd20e1-c0a9-48ed-85f9-d94447a27c7e"
  },
  "node/13260209996": {
   "rating": 5.3,
-  "count": 541,
+  "rating_exact": 5.26,
+  "count": 542,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-002"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-002",
+  "url": "https://www.holidaycheck.de/hi/doubletree-by-hilton-mangroovy-el-gouna-resort/50df4ade-4dcc-4231-9cad-f48955a102c3"
  },
  "way/258689867": {
   "rating": 5.7,
+  "rating_exact": 5.67,
   "count": 1745,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-003"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-003",
+  "url": "https://www.holidaycheck.de/hi/hotel-three-corners-ocean-view-prestige-adults-only/b8306356-cb7f-39d8-a3e9-d510ee8c3324"
  },
  "node/493161457": {
   "rating": 5.7,
-  "count": 5611,
+  "rating_exact": 5.69,
+  "count": 5614,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-004"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-004",
+  "url": "https://www.holidaycheck.de/hi/sheraton-miramar-resort-el-gouna/b5af3774-8068-3d1c-9cfc-c6da20dd6a3c"
  },
  "way/1381240491": {
   "rating": 5.2,
-  "count": 4397,
+  "rating_exact": 5.2,
+  "count": 4399,
   "recommend_pct": 90,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-005"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-005",
+  "url": "https://www.holidaycheck.de/hi/moevenpick-resort-spa-el-gouna/1a67799f-af20-32d1-a071-22133b2130c0"
  },
  "node/493160294": {
   "rating": 5.8,
-  "count": 8437,
+  "rating_exact": 5.84,
+  "count": 8442,
   "recommend_pct": 99,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-006"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-006",
+  "url": "https://www.holidaycheck.de/hi/club-paradisio-el-gouna-red-sea/8cf7be85-7308-3d8c-9336-a48adc7e2a9e"
  },
  "way/171504386": {
   "rating": 5.4,
-  "count": 2165,
+  "rating_exact": 5.4,
+  "count": 2166,
   "recommend_pct": 94,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-007"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-007",
+  "url": "https://www.holidaycheck.de/hi/three-corners-sunny-beach-resort/c8c137fb-f3fa-3b48-bc8f-bc829f0e7d6d"
  },
  "way/99905044": {
   "rating": 5.4,
-  "count": 647,
+  "rating_exact": 5.39,
+  "count": 648,
   "recommend_pct": 92,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-009"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-009",
+  "url": "https://www.holidaycheck.de/hi/rewaya-inn-resort/8e06136e-ebf9-4c34-90fe-0af3034c9a48"
  },
  "way/99905048": {
   "rating": 5.6,
-  "count": 824,
+  "rating_exact": 5.63,
+  "count": 826,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-010"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-010",
+  "url": "https://www.holidaycheck.de/hi/rewaya-majestic-resort/8a4fd769-6405-4c51-baea-4eaf94010d43"
  },
  "way/99905056": {
   "rating": 5.2,
+  "rating_exact": 5.2,
   "count": 8936,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-011"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-011",
+  "url": "https://www.holidaycheck.de/hi/golden-beach-resort/f186695e-c031-3b5c-ae2c-5bc40f7a56dc"
  },
  "way/171504392": {
   "rating": 5.3,
-  "count": 906,
+  "rating_exact": 5.25,
+  "count": 909,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-012"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-012",
+  "url": "https://www.holidaycheck.de/hi/bellagio-beach-resort-spa/3b7bbaed-5d8d-35d6-81c8-43a70f704f43"
  },
  "way/666242436": {
   "rating": 5,
+  "rating_exact": 5.03,
   "count": 1250,
   "recommend_pct": 87,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-013"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-013",
+  "url": "https://www.holidaycheck.de/hi/sunrise-alora-aqua-park-resort/ef9d148a-9f9a-37bd-bf0e-5499eafdccd2"
  },
  "way/171504380": {
-  "rating": 5.2,
-  "count": 1665,
+  "rating": 5.3,
+  "rating_exact": 5.25,
+  "count": 1666,
   "recommend_pct": 89,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-014"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-014",
+  "url": "https://www.holidaycheck.de/hi/sunrise-azalea-aqua-park-resort/4846516e-1eb7-3458-aad1-e30fc8d65369"
  },
  "way/99870845": {
   "rating": 3.4,
+  "rating_exact": 3.39,
   "count": 12,
   "recommend_pct": 52,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-015"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-015",
+  "url": "https://www.holidaycheck.de/hi/bella-rose-aqua-park-beach-resort/b74508d1-d0c2-4797-a5ea-ce875851cc1d"
  },
  "way/99870856": {
   "rating": 4.9,
+  "rating_exact": 4.92,
   "count": 1444,
   "recommend_pct": 80,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-016"
- },
- "way/99870842": {
-  "rating": 5.6,
-  "count": 3291,
-  "recommend_pct": 97,
-  "checked_at": "2026-12-07",
-  "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-017"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-016",
+  "url": "https://www.holidaycheck.de/hi/sea-star-beau-rivage/91e2b8a6-17c8-30c2-82f3-04d304593259"
  },
  "way/99870854": {
   "rating": 5.2,
-  "count": 648,
+  "rating_exact": 5.18,
+  "count": 647,
   "recommend_pct": 85,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-018"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-018",
+  "url": "https://www.holidaycheck.de/hi/hilton-hurghada-plaza/2973b3ff-9af8-46a2-9ab9-c12b53f231e7"
  },
  "way/99870848": {
   "rating": 5.6,
-  "count": 790,
+  "rating_exact": 5.62,
+  "count": 792,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-019"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-019",
+  "url": "https://www.holidaycheck.de/hi/ananea-hurghada-adults-only/30446840-24cf-4700-8c3b-23c92e43dfaf"
  },
  "way/146215119": {
   "rating": 5.2,
+  "rating_exact": 5.16,
   "count": 2361,
   "recommend_pct": 90,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-020"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-020",
+  "url": "https://www.holidaycheck.de/hi/sunny-days-el-palacio-resort-spa/54121341-3fa7-3b3d-9f01-e935e7a7593c"
  },
  "way/99870835": {
   "rating": 4.8,
+  "rating_exact": 4.77,
   "count": 285,
   "recommend_pct": 81,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-022"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-022",
+  "url": "https://www.holidaycheck.de/hi/new-eagles-downtown-zahabia-resort-aqua-park/6bf27944-4b34-3205-b504-ba95b81c664f"
  },
  "way/30685556": {
   "rating": 5.4,
-  "count": 12074,
+  "rating_exact": 5.37,
+  "count": 12076,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-023"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-023",
+  "url": "https://www.holidaycheck.de/hi/arabia-azur-resort/f2cd9821-0a4a-34eb-8924-6b270193cbcd"
  },
  "way/30685555": {
   "rating": 5.5,
-  "count": 8019,
+  "rating_exact": 5.53,
+  "count": 8020,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-024"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-024",
+  "url": "https://www.holidaycheck.de/hi/arabella-azur-resort/849d0358-faff-3f42-bc90-711f83b99083"
  },
  "way/99872508": {
   "rating": 3.8,
+  "rating_exact": 3.76,
   "count": 585,
   "recommend_pct": 59,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-025"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-025",
+  "url": "https://www.holidaycheck.de/hi/moreno-horizon-spa-resort/7fa36473-5631-3a1f-a5aa-a3c36b205548"
  },
  "way/99799883": {
   "rating": 4.9,
+  "rating_exact": 4.89,
   "count": 1492,
   "recommend_pct": 85,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-026"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-026",
+  "url": "https://www.holidaycheck.de/hi/regina-resort-and-aqua-park-hurghada/ef1365f2-c37f-3752-81fa-05b47feda24d"
  },
  "way/99799888": {
   "rating": 3.9,
+  "rating_exact": 3.94,
   "count": 914,
   "recommend_pct": 64,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-027"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-027",
+  "url": "https://www.holidaycheck.de/hi/hotel-le-pacha-beach-resort/4e52e877-ddb1-39eb-b5a9-09b4a36a8d66"
  },
  "way/99799889": {
   "rating": 5.4,
-  "count": 1306,
+  "rating_exact": 5.43,
+  "count": 1308,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-028"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-028",
+  "url": "https://www.holidaycheck.de/hi/seagull-beach-resort/4b239d47-0964-39c3-a5af-992804326ab5"
  },
  "way/99771290": {
   "rating": 5.6,
-  "count": 1072,
+  "rating_exact": 5.61,
+  "count": 1081,
   "recommend_pct": 95,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-030"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-030",
+  "url": "https://www.holidaycheck.de/hi/serry-beach-resort/b6315876-8844-477c-a7cd-4b4bf414fb4f"
  },
  "way/99771315": {
   "rating": 5.4,
-  "count": 15434,
+  "rating_exact": 5.44,
+  "count": 15436,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-031"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-031",
+  "url": "https://www.holidaycheck.de/hi/siva-grand-beach/3bf63dab-6a3b-300a-9b05-ee8be8a1f2a2"
  },
  "way/99771311": {
   "rating": 5.4,
-  "count": 8685,
+  "rating_exact": 5.37,
+  "count": 8692,
   "recommend_pct": 94,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-032"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-032",
+  "url": "https://www.holidaycheck.de/hi/giftun-azur-resort/7d2077e0-50fb-3017-9f74-e7965e70be18"
  },
  "way/99771306": {
   "rating": 5.8,
-  "count": 5004,
+  "rating_exact": 5.82,
+  "count": 5009,
   "recommend_pct": 99,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-033"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-033",
+  "url": "https://www.holidaycheck.de/hi/pickalbatros-blu-spa-resort/948bcc17-41b1-4dd8-a46b-95cba7104ea8"
  },
  "way/99756104": {
   "rating": 5.2,
-  "count": 5337,
+  "rating_exact": 5.15,
+  "count": 5340,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-034"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-034",
+  "url": "https://www.holidaycheck.de/hi/the-grand-hotel-hurghada/4851fa45-0bf8-3a6d-ade1-ff8d392fa9f6"
  },
  "way/99756110": {
   "rating": 5.8,
-  "count": 10087,
+  "rating_exact": 5.76,
+  "count": 10094,
   "recommend_pct": 99,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-035"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-035",
+  "url": "https://www.holidaycheck.de/hi/steigenberger-aldau-beach-hotel/3010ea0d-4c58-31ed-8f2b-acdf7a28e8c3"
  },
  "way/99756099": {
   "rating": 5.5,
-  "count": 12530,
+  "rating_exact": 5.5,
+  "count": 12537,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-036"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-036",
+  "url": "https://www.holidaycheck.de/hi/steigenberger-aqua-magic/85642ada-ab04-35b3-b073-f6ce0741806e"
  },
  "way/99756107": {
   "rating": 5,
+  "rating_exact": 4.97,
   "count": 896,
   "recommend_pct": 83,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-037"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-037",
+  "url": "https://www.holidaycheck.de/hi/swiss-inn-resort-hurghada/80fa2c80-bcec-3699-aa43-d5040949b2c1"
  },
  "way/99756101": {
-  "rating": 5.8,
-  "count": 2255,
+  "rating": 5.9,
+  "rating_exact": 5.85,
+  "count": 2256,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-038"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-038",
+  "url": "https://www.holidaycheck.de/hi/jaz-elite-casa-del-mar-beach/12301882-937d-4fc9-bc48-cf242a76303e"
  },
  "way/99750730": {
   "rating": 5.3,
+  "rating_exact": 5.31,
   "count": 2988,
   "recommend_pct": 92,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-040"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-040",
+  "url": "https://www.holidaycheck.de/hi/hotel-mercure-hurghada/5287147f-7eb3-378b-bb29-6acf7e2d1a09"
  },
  "way/95099260": {
   "rating": 5.7,
-  "count": 19806,
+  "rating_exact": 5.67,
+  "count": 19811,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-041"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-041",
+  "url": "https://www.holidaycheck.de/hi/beach-albatros-resort/a5249c2c-ab81-3d46-aed7-96646429917e"
  },
  "way/171496460": {
   "rating": 5.5,
-  "count": 18166,
+  "rating_exact": 5.51,
+  "count": 18167,
   "recommend_pct": 94,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-042"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-042",
+  "url": "https://www.holidaycheck.de/hi/pickalbatros-palace-resort/6963d35e-fdaa-3229-8c4d-50676048a2eb"
  },
  "way/99750710": {
   "rating": 5.5,
-  "count": 2185,
+  "rating_exact": 5.53,
+  "count": 2186,
   "recommend_pct": 95,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-043"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-043",
+  "url": "https://www.holidaycheck.de/hi/sunrise-alma-bay-resort/03358169-9823-3e32-b092-583b136eb758"
  },
  "way/171496463": {
   "rating": 5.6,
-  "count": 2835,
+  "rating_exact": 5.57,
+  "count": 2839,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-044"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-044",
+  "url": "https://www.holidaycheck.de/hi/titanic-royal/a5f394b6-7870-4022-975e-50ccbc0bfb65"
  },
  "way/99750708": {
   "rating": 5.4,
-  "count": 3315,
+  "rating_exact": 5.43,
+  "count": 3317,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-046"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-046",
+  "url": "https://www.holidaycheck.de/hi/aladdin-beach-resort/08c0826d-79ad-3bc6-9221-1bf7ff63e4d5"
  },
  "way/99750726": {
   "rating": 5.3,
-  "count": 6019,
+  "rating_exact": 5.25,
+  "count": 6021,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-047"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-047",
+  "url": "https://www.holidaycheck.de/hi/ali-baba-palace-resort-families-and-couples-only/f89c3688-01b1-34d8-9892-67384dc99309"
  },
  "way/99750702": {
   "rating": 5.7,
-  "count": 6626,
+  "rating_exact": 5.74,
+  "count": 6636,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-048"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-048",
+  "url": "https://www.holidaycheck.de/hi/sunrise-crystal-bay-resort/b9878f66-ece9-3dbd-9b68-b13aeaf76a19"
  },
  "way/99750727": {
   "rating": 5.7,
-  "count": 10429,
+  "rating_exact": 5.72,
+  "count": 10431,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-049"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-049",
+  "url": "https://www.holidaycheck.de/hi/sunrise-mamlouk-palace-resort-sentido-mamlouk-palace-resort/2d8c0bff-62be-3083-8bf3-ed3f6e44c5b4"
  },
  "way/99750717": {
   "rating": 5.7,
-  "count": 10767,
+  "rating_exact": 5.74,
+  "count": 10766,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-050"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-050",
+  "url": "https://www.holidaycheck.de/hi/sunrise-garden-beach-resort/08e5cc3a-c7ac-38ba-92ec-0326914d3a23"
  },
  "relation/19134244": {
   "rating": 5.6,
-  "count": 28638,
+  "rating_exact": 5.64,
+  "count": 28646,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-051"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-051",
+  "url": "https://www.holidaycheck.de/hi/pickalbatros-dana-beach-resort-hurghada/1aa4c4ad-f9ea-3367-a163-8a3a6884d450"
  },
  "way/754598079": {
   "rating": 5.6,
-  "count": 11922,
+  "rating_exact": 5.58,
+  "count": 11928,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-052"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-052",
+  "url": "https://www.holidaycheck.de/hi/desert-rose/406e56c2-0711-3f85-805a-aeaee0ae9405"
  },
  "way/99750723": {
   "rating": 2.4,
+  "rating_exact": 2.41,
   "count": 1961,
   "recommend_pct": 25,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-054"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-054",
+  "url": "https://www.holidaycheck.de/hi/mirage-bay-resort-aqua-park/2d4b9c8a-9bae-3380-ab17-1f0c10d966ab"
  },
  "way/171247656": {
   "rating": 5.4,
-  "count": 7130,
+  "rating_exact": 5.4,
+  "count": 7131,
   "recommend_pct": 90,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-056"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-056",
+  "url": "https://www.holidaycheck.de/hi/jaz-aquamarine-resort/a0d680a9-8bb4-3635-a55b-49747443692f"
  },
  "way/171497285": {
   "rating": 5.1,
-  "count": 4485,
-  "recommend_pct": 86,
-  "checked_at": "2026-12-07",
+  "rating_exact": 5.09,
+  "count": 4487,
+  "recommend_pct": 87,
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-057"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-057",
+  "url": "https://www.holidaycheck.de/hi/hotel-titanic-palace/82fb1e9b-4fed-3346-98fb-a5547fd18f09"
  },
  "way/99750705": {
   "rating": 5.1,
-  "count": 8747,
-  "recommend_pct": 86,
-  "checked_at": "2026-12-07",
+  "rating_exact": 5.11,
+  "count": 8748,
+  "recommend_pct": 87,
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-058"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-058",
+  "url": "https://www.holidaycheck.de/hi/titanic-beach-spa-aqua-park/693f0508-e183-3d89-879c-faa1d4fb6532"
  },
  "way/99750697": {
   "rating": 5.4,
+  "rating_exact": 5.38,
   "count": 5012,
   "recommend_pct": 95,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-059"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-059",
+  "url": "https://www.holidaycheck.de/hi/pharaoh-azur-resort/d3de167c-95c8-3bfe-8ad0-8211c6db3879"
  },
  "way/171497288": {
   "rating": 5,
-  "count": 3909,
+  "rating_exact": 5.02,
+  "count": 3910,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-060"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-060",
+  "url": "https://www.holidaycheck.de/hi/jasmine-palace-resort-spa/14016999-7418-3fef-8b30-c66b5f6872a7"
  },
  "relation/19894180": {
   "rating": 5.2,
-  "count": 4954,
+  "rating_exact": 5.19,
+  "count": 4956,
   "recommend_pct": 92,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-061"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-061",
+  "url": "https://www.holidaycheck.de/hi/hurghada-long-beach-resort/68e11bd9-4f19-3f3c-84ee-03379debc641"
  },
  "way/99750704": {
   "rating": 4.6,
+  "rating_exact": 4.59,
   "count": 2618,
   "recommend_pct": 80,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-062"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-062",
+  "url": "https://www.holidaycheck.de/hi/coral-beach-hurghada/9debed1a-72be-3fa7-8aaa-010be8185975"
  },
  "relation/12758433": {
   "rating": 5.7,
-  "count": 7600,
+  "rating_exact": 5.72,
+  "count": 7604,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-063"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-063",
+  "url": "https://www.holidaycheck.de/hi/pickalbatros-citadel-resort/434f580e-ec40-3d63-bab6-4523644f4163"
  },
  "way/99750728": {
   "rating": 5.7,
-  "count": 1775,
+  "rating_exact": 5.66,
+  "count": 1774,
   "recommend_pct": 95,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-064"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-064",
+  "url": "https://www.holidaycheck.de/hi/kaisol-romance-resort/7fba4eba-aef3-33be-af88-82f4030dd859"
  },
  "way/902067823": {
   "rating": 5.7,
-  "count": 624,
+  "rating_exact": 5.73,
+  "count": 626,
   "recommend_pct": 99,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-065"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-065",
+  "url": "https://www.holidaycheck.de/hi/srnty-sahl-hasheesh/98b5355c-86e0-41d5-a6b4-0231a188d06d"
  },
  "relation/12767287": {
   "rating": 5.1,
-  "count": 1955,
+  "rating_exact": 5.12,
+  "count": 1956,
   "recommend_pct": 87,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-066"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-066",
+  "url": "https://www.holidaycheck.de/hi/old-palace-resort-sahl-hasheesh/21c5d3ac-d056-3b13-ac96-933207a0b9a3"
  },
  "way/1412981715": {
   "rating": 5.2,
+  "rating_exact": 5.15,
   "count": 1329,
   "recommend_pct": 86,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-067"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-067",
+  "url": "https://www.holidaycheck.de/hi/v-grand-sahl-hasheesh/e1295216-95bd-31b6-99e8-707b1855ec94"
  },
  "way/99750731": {
   "rating": 5.5,
-  "count": 547,
+  "rating_exact": 5.52,
+  "count": 549,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-068"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-068",
+  "url": "https://www.holidaycheck.de/hi/al-kasr-sahl-hasheesh-ultra-all-inclusive/12211ccf-f002-4801-a54d-79278546bf2e"
  },
  "way/99756095": {
   "rating": 5.4,
-  "count": 2955,
+  "rating_exact": 5.43,
+  "count": 2959,
   "recommend_pct": 91,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-069"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-069",
+  "url": "https://www.holidaycheck.de/hi/baron-palace-sahl-hasheesh/0286093f-d828-30a8-be64-2d90d10b5d6a"
  },
  "way/99751367": {
   "rating": 5.6,
-  "count": 5501,
+  "rating_exact": 5.62,
+  "count": 5509,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-070"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-070",
+  "url": "https://www.holidaycheck.de/hi/tropitel-sahl-hasheesh/7eeceba4-259b-37e2-ab87-59db9877b5de"
  },
  "way/99751363": {
   "rating": 5.5,
+  "rating_exact": 5.49,
   "count": 4456,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-071"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-071",
+  "url": "https://www.holidaycheck.de/hi/gravity-hotel-aquapark-sahl-hasheesh/cce8d83e-2e54-46a7-a785-c17bc657d08a"
  },
  "way/673422372": {
   "rating": 5.9,
-  "count": 1020,
+  "rating_exact": 5.87,
+  "count": 1024,
   "recommend_pct": 99,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-072"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-072",
+  "url": "https://www.holidaycheck.de/hi/jaz-elite-asteria/7ccf54bf-f27e-46f8-99d7-4ae92b323c47"
  },
  "way/327114918": {
   "rating": 5.5,
+  "rating_exact": 5.46,
   "count": 7580,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-073"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-073",
+  "url": "https://www.holidaycheck.de/hi/grand-makadi/dacc796e-4357-3c1f-b274-1e4962ddccd8"
  },
  "way/327114916": {
   "rating": 5.1,
-  "count": 9756,
+  "rating_exact": 5.14,
+  "count": 9770,
   "recommend_pct": 92,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-074"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-074",
+  "url": "https://www.holidaycheck.de/hi/makadi-palace/74551fe8-f697-399b-b449-518976ec9511"
  },
  "way/327116904": {
   "rating": 3.6,
+  "rating_exact": 3.63,
   "count": 6,
   "recommend_pct": 70,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-075"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-075",
+  "url": "https://www.holidaycheck.de/hi/family-star-makadi/9ce7b29b-5992-456c-b501-3ec25b73e2ab"
  },
  "way/99751364": {
   "rating": 5.3,
+  "rating_exact": 5.31,
   "count": 1967,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-076"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-076",
+  "url": "https://www.holidaycheck.de/hi/prima-life-makadi-resort/ef7d23a2-5f8b-3512-841c-eb5279b0b65c"
  },
  "relation/5311593": {
   "rating": 5.5,
+  "rating_exact": 5.54,
   "count": 5530,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-077"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-077",
+  "url": "https://www.holidaycheck.de/hi/fort-arabesque-resort-spa-villas/264731d6-41f4-3244-b977-52e5f6e8b9f0"
  },
  "way/164688608": {
   "rating": 5.7,
+  "rating_exact": 5.72,
   "count": 65,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-078"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-078",
+  "url": "https://www.holidaycheck.de/hi/xanadu-club-makadi-bay/41902170-2ba8-428c-b713-3d952f28cd3a"
  },
  "relation/5312134": {
   "rating": 5.8,
-  "count": 10544,
+  "rating_exact": 5.83,
+  "count": 10542,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-079"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-079",
+  "url": "https://www.holidaycheck.de/hi/iberotel-makadi-beach-by-jaz/ca33e829-762e-36b9-afca-cc6a4e690d43"
  },
  "relation/5313832": {
   "rating": 5.7,
-  "count": 7145,
+  "rating_exact": 5.71,
+  "count": 7146,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-080"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-080",
+  "url": "https://www.holidaycheck.de/hi/jaz-makadi-saraya-resort/973037dd-71ff-35b2-ada9-af3c1fe2faea"
  },
  "relation/5312140": {
   "rating": 5.8,
-  "count": 10021,
+  "rating_exact": 5.76,
+  "count": 10020,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-081"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-081",
+  "url": "https://www.holidaycheck.de/hi/jaz-makadi-oasis-resort/8ba048c1-29d6-358b-aa1c-0884b819ba39"
  },
  "way/99751800": {
   "rating": 5.6,
-  "count": 7092,
+  "rating_exact": 5.59,
+  "count": 7095,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-082"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-082",
+  "url": "https://www.holidaycheck.de/hi/cleopatra-luxury-resort-makadi-bay/e838ac89-22b4-3a73-aa06-41d6fc558756"
  },
  "way/216979489": {
   "rating": 5.3,
-  "count": 7734,
+  "rating_exact": 5.34,
+  "count": 7745,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-083"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-083",
+  "url": "https://www.holidaycheck.de/hi/stella-beach-resort-spa-makadi-bay/a13ec8a9-c024-306c-828b-17f8e006b59e"
  },
  "way/99751798": {
   "rating": 5,
+  "rating_exact": 4.99,
   "count": 4835,
   "recommend_pct": 86,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-084"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-084",
+  "url": "https://www.holidaycheck.de/hi/jaz-palmariva-beach/562d383c-b015-3387-878b-d4ae7de22f70"
  },
  "way/99751804": {
   "rating": 5.7,
-  "count": 2922,
+  "rating_exact": 5.66,
+  "count": 2928,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-085"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-085",
+  "url": "https://www.holidaycheck.de/hi/albatros-makadi-resort/794725f5-adb2-4431-8b52-51b6bbe07a81"
  },
  "way/99751805": {
   "rating": 5.6,
-  "count": 8397,
+  "rating_exact": 5.56,
+  "count": 8400,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-086"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-086",
+  "url": "https://www.holidaycheck.de/hi/srnty-sea-reef-x-serenity-alpha-beach/fadedeea-bb90-3760-a98b-86d1e950f9b7"
  },
  "way/216979474": {
   "rating": 5.6,
+  "rating_exact": 5.55,
   "count": 2679,
   "recommend_pct": 96,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-087"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-087",
+  "url": "https://www.holidaycheck.de/hi/srnty-sun-ray-x-serenity-alma-heights/644a69fd-1f0b-3bd7-b519-35465c0aa232"
  },
  "way/777125436": {
   "rating": 5.1,
-  "count": 1893,
+  "rating_exact": 5.05,
+  "count": 1895,
   "recommend_pct": 89,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-088"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-088",
+  "url": "https://www.holidaycheck.de/hi/siva-golden-bay-makadi/b9aae208-1943-4591-b964-8f438d01933f"
  },
  "way/1446669589": {
   "rating": 5.4,
-  "count": 1732,
+  "rating_exact": 5.44,
+  "count": 1735,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-089"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-089",
+  "url": "https://www.holidaycheck.de/hi/aldiana-club-naga-bay/14de1df3-54b7-4ca0-9c3f-ca09543839ea"
  },
  "way/99861829": {
   "rating": 5.5,
-  "count": 4648,
+  "rating_exact": 5.49,
+  "count": 4649,
   "recommend_pct": 94,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-090"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-090",
+  "url": "https://www.holidaycheck.de/hi/robinson-soma-bay/8cc14679-4838-3d7c-8a2e-5dbde6856b46"
  },
  "way/99861808": {
   "rating": 5.5,
-  "count": 2162,
+  "rating_exact": 5.49,
+  "count": 2164,
   "recommend_pct": 95,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-091"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-091",
+  "url": "https://www.holidaycheck.de/hi/palm-royale-resort-soma-bay/bdd6f326-d611-346d-8471-058c0a82f94d"
  },
  "way/633514933": {
   "rating": 5.8,
-  "count": 4719,
+  "rating_exact": 5.77,
+  "count": 4721,
   "recommend_pct": 98,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-092"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-092",
+  "url": "https://www.holidaycheck.de/hi/jaz-soma-beach/ae8916bf-e815-4592-873b-43f96b006228"
  },
  "way/99861820": {
   "rating": 5.4,
-  "count": 6120,
+  "rating_exact": 5.39,
+  "count": 6127,
   "recommend_pct": 92,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-093"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-093",
+  "url": "https://www.holidaycheck.de/hi/sentido-caribbean-world-soma-bay/0b43d687-f22e-34a5-94d1-c3b405265674"
  },
  "way/633514934": {
   "rating": 4.9,
-  "count": 1514,
+  "rating_exact": 4.87,
+  "count": 1515,
   "recommend_pct": 80,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-094"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-094",
+  "url": "https://www.holidaycheck.de/hi/moevenpick-waterpark-resort-spa-soma-bay/8466243e-a15c-3827-851f-0cc7e4ac1b15"
  },
  "way/633514935": {
   "rating": 4.9,
-  "count": 3422,
+  "rating_exact": 4.94,
+  "count": 3424,
   "recommend_pct": 90,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-095"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-095",
+  "url": "https://www.holidaycheck.de/hi/amwaj-beach-club-abu-soma-resort/f82124a9-7545-38a8-a1fa-e66844bd340a"
  },
  "way/99861776": {
   "rating": 5.2,
-  "count": 3562,
+  "rating_exact": 5.16,
+  "count": 3566,
   "recommend_pct": 93,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-096"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-096",
+  "url": "https://www.holidaycheck.de/hi/shams-safaga-resort/7d439f7d-cbae-31a7-be39-3679c7d7f3cb"
  },
  "way/99861827": {
   "rating": 5.3,
-  "count": 830,
+  "rating_exact": 5.29,
+  "count": 832,
   "recommend_pct": 92,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-097"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-097",
+  "url": "https://www.holidaycheck.de/hi/seven-seas-jolie-bay-resort/b36457b1-8fb6-4f69-ac93-013534bc6d4a"
  },
  "way/99861803": {
   "rating": 5.6,
-  "count": 6817,
+  "rating_exact": 5.59,
+  "count": 6826,
   "recommend_pct": 97,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-098"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-098",
+  "url": "https://www.holidaycheck.de/hi/amarina-abu-soma-resort-aquapark/42014575-dd3b-45b1-b1f9-5ca592f73994"
  },
  "way/99861813": {
   "rating": 4.8,
-  "count": 3851,
+  "rating_exact": 4.79,
+  "count": 3853,
   "recommend_pct": 83,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-099"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-099",
+  "url": "https://www.holidaycheck.de/hi/eagles-paradise-abu-soma/369793e4-39f9-3fca-a596-c5a120838b99"
  },
  "way/99861785": {
   "rating": 4.6,
+  "rating_exact": 4.56,
   "count": 1741,
   "recommend_pct": 78,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-08",
   "seen_via": "page",
-  "source": "gemini",
-  "id": "hrg-100"
+  "source": "holidaycheck-scrape",
+  "id": "hrg-100",
+  "url": "https://www.holidaycheck.de/hi/lotus-bay-beach-resort/04880634-8894-3cce-994f-b4cad3f685ad"
+ },
+ "way/99750732": {
+  "rating": 5.2,
+  "rating_exact": 5.21,
+  "count": 1134,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-053",
+  "url": "https://www.holidaycheck.de/hi/calimera-blend-paradise/25f5ea0c-2763-4d6b-9661-2dd6dcc4ab4b"
+ },
+ "way/99750703": {
+  "rating": 3.2,
+  "rating_exact": 3.21,
+  "count": 224,
+  "recommend_pct": 35,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-055",
+  "url": "https://www.holidaycheck.de/hi/hotel-reemyvera-resort/fa5abf07-3f8a-30be-ae99-3963a9d7e076"
+ },
+ "way/99870852": {
+  "rating": 1,
+  "rating_exact": 1,
+  "count": 1,
+  "recommend_pct": 0,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-106",
+  "url": "https://www.holidaycheck.de/hi/casablanca-beach/53804b71-a1bf-43b1-9a56-62b381c9b929"
+ },
+ "node/13950303453": {
+  "rating": 4.8,
+  "rating_exact": 4.84,
+  "count": 2758,
+  "recommend_pct": 83,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-107",
+  "url": "https://www.holidaycheck.de/hi/magic-beach-hotel-hurghada/2e7baf2b-143a-347b-86f9-cab65b93c1d4"
+ },
+ "way/99870840": {
+  "rating": 3.7,
+  "rating_exact": 3.7,
+  "count": 449,
+  "recommend_pct": 61,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-108",
+  "url": "https://www.holidaycheck.de/hi/royal-star-empire-beach-resort/ee13d794-0fdf-36b6-958c-e37476b47b8d"
+ },
+ "way/99870832": {
+  "rating": 5.6,
+  "rating_exact": 5.61,
+  "count": 3291,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-109",
+  "url": "https://www.holidaycheck.de/hi/meraki-resort-adults-only/448d33b4-4664-42f1-b81f-5996ea0949e1"
+ },
+ "way/99870853": {
+  "rating": 4,
+  "rating_exact": 4.01,
+  "count": 12,
+  "recommend_pct": 100,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-110",
+  "url": "https://www.holidaycheck.de/hi/hotel-geisum-village/d34a0665-5511-3fb7-8c1c-04d03bc1cead"
+ },
+ "way/100017173": {
+  "rating": 4.6,
+  "rating_exact": 4.58,
+  "count": 331,
+  "recommend_pct": 78,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-112",
+  "url": "https://www.holidaycheck.de/hi/king-tut-resort/1141533b-bcc8-3bce-ac75-6b34ff25a311"
+ },
+ "way/146215045": {
+  "rating": 5.3,
+  "rating_exact": 5.29,
+  "count": 1364,
+  "recommend_pct": 92,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-114",
+  "url": "https://www.holidaycheck.de/hi/sunny-days-palma-de-mirette-resort-spa/99beaf59-ac79-3ebd-8130-270d74b08df8"
+ },
+ "way/236225899": {
+  "rating": 5.3,
+  "rating_exact": 5.33,
+  "count": 5329,
+  "recommend_pct": 94,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-116",
+  "url": "https://www.holidaycheck.de/hi/bel-air-azur-resort-adults-only/e617fb97-cbdc-354d-87a2-a5c31aff4626"
+ },
+ "way/171371044": {
+  "rating": 2.2,
+  "rating_exact": 2.24,
+  "count": 7,
+  "recommend_pct": 25,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-118",
+  "url": "https://www.holidaycheck.de/hi/hotel-el-tabia/1732201c-3d6a-3e90-b3c5-aabf1df4ed43"
+ },
+ "relation/5284497": {
+  "rating": 5.5,
+  "rating_exact": 5.49,
+  "count": 5897,
+  "recommend_pct": 94,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-119",
+  "url": "https://www.holidaycheck.de/hi/sunrise-holidays-resort-adults-only/e07117d5-c6eb-3654-893a-47d50891ceef"
+ },
+ "way/99771307": {
+  "rating": 5.3,
+  "rating_exact": 5.26,
+  "count": 927,
+  "recommend_pct": 91,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-122",
+  "url": "https://www.holidaycheck.de/hi/marriott-hurghada-beach-resort/67062415-dc3d-3bf0-ad99-7f9851afbd45"
+ },
+ "way/764529606": {
+  "rating": 5.7,
+  "rating_exact": 5.68,
+  "count": 4457,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-126",
+  "url": "https://www.holidaycheck.de/hi/the-grand-palace-adults-only/15fed0b7-99f3-49ff-82a9-c3387903a1db"
+ },
+ "way/99756985": {
+  "rating": 2,
+  "rating_exact": 1.97,
+  "count": 95,
+  "recommend_pct": 2,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-127",
+  "url": "https://www.holidaycheck.de/hi/hotel-el-samaka-beach/45f7de46-3faa-3355-b2a6-968758c71856"
+ },
+ "node/13977958164": {
+  "rating": 5.5,
+  "rating_exact": 5.54,
+  "count": 2872,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-130",
+  "url": "https://www.holidaycheck.de/hi/continental-hotel-hurghada/20dec5ac-2b18-3a48-804d-86112d14bc7c"
+ },
+ "way/375349448": {
+  "rating": 1.7,
+  "rating_exact": 1.68,
+  "count": 3,
+  "recommend_pct": 0,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-133",
+  "url": "https://www.holidaycheck.de/hi/white-valley-palace/1202a061-b970-4a03-9d19-5939d33f308e"
+ },
+ "way/1412981714": {
+  "rating": 5.4,
+  "rating_exact": 5.39,
+  "count": 643,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-135",
+  "url": "https://www.holidaycheck.de/hi/the-v-luxury-resort-sahl-hasheesh/f02489a4-2fe5-4f7a-8103-237f1d953ac9"
+ },
+ "way/123204296": {
+  "rating": 5.8,
+  "rating_exact": 5.78,
+  "count": 2537,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-136",
+  "url": "https://www.holidaycheck.de/hi/premier-le-reve-hotel-spa/52f6a20c-bbc4-3a79-9f67-a12cc63d2750"
+ },
+ "node/13985550730": {
+  "rating": 5.7,
+  "rating_exact": 5.73,
+  "count": 9461,
+  "recommend_pct": 98,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-138",
+  "url": "https://www.holidaycheck.de/hi/sunrise-royal-makadi-resort/06360f55-2555-31cc-af58-af6857c6b905"
+ },
+ "node/3648496671": {
+  "rating": 5.9,
+  "rating_exact": 5.89,
+  "count": 10441,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-139",
+  "url": "https://www.holidaycheck.de/hi/jaz-makadina/0e80382e-6ca6-31d4-bdf8-01b7c53ee0f3"
+ },
+ "relation/5312138": {
+  "rating": 5.9,
+  "rating_exact": 5.85,
+  "count": 3506,
+  "recommend_pct": 99,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-140",
+  "url": "https://www.holidaycheck.de/hi/jaz-makadi-gardens-tui-blue-makadi-gardens-adults-friendly-16-years-plus/c2997f87-8149-3b83-ad07-52ded06b77c0"
+ },
+ "way/103697116": {
+  "rating": 5.7,
+  "rating_exact": 5.71,
+  "count": 14,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-141",
+  "url": "https://www.holidaycheck.de/hi/sharm-el-naga-resort-and-diving-center/b51b4314-8311-4f0e-abbc-6849b3174637"
+ },
+ "way/1446667926": {
+  "rating": 5.6,
+  "rating_exact": 5.58,
+  "count": 928,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-142",
+  "url": "https://www.holidaycheck.de/hi/sentido-naga-bay/36fb872a-2d7e-4a65-8cfa-67c071168cf8"
+ },
+ "way/99861812": {
+  "rating": 5.7,
+  "rating_exact": 5.69,
+  "count": 3267,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-143",
+  "url": "https://www.holidaycheck.de/hi/shams-prestige-abu-soma-adults-only/82768a0d-8678-310a-9135-2b65d8a5d83b"
+ },
+ "way/148332396": {
+  "rating": 5.3,
+  "rating_exact": 5.31,
+  "count": 3985,
+  "recommend_pct": 93,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-144",
+  "url": "https://www.holidaycheck.de/hi/imperial-shams-abu-soma/51522f11-193c-3ac9-a97d-2d07dbb0a6d3"
+ },
+ "way/294907931": {
+  "rating": 4.7,
+  "rating_exact": 4.7,
+  "count": 1349,
+  "recommend_pct": 84,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-102",
+  "url": "https://www.holidaycheck.de/hi/amc-royal-hotel-spa/f5a2f939-e430-36a3-9244-f0621020cdc4"
+ },
+ "node/13962544584": {
+  "rating": 5,
+  "rating_exact": 4.97,
+  "count": 505,
+  "recommend_pct": 85,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-123",
+  "url": "https://www.holidaycheck.de/hi/elysees-dream-beach-hotel-by-amarina-hotels-resorts/a71ce50c-5c61-302c-9d29-7947d3bc67c7"
+ },
+ "way/99771305": {
+  "rating": 5,
+  "rating_exact": 5.02,
+  "count": 639,
+  "recommend_pct": 85,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-124",
+  "url": "https://www.holidaycheck.de/hi/marlin-inn-azur-resort/01fad42c-87e8-3602-9155-67e788360515"
+ },
+ "way/99756968": {
+  "rating": 5.5,
+  "rating_exact": 5.45,
+  "count": 2273,
+  "recommend_pct": 96,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-129",
+  "url": "https://www.holidaycheck.de/hi/sunrise-aqua-joy-resort/b1c2f2af-292f-39ee-9910-51bd22c15660"
+ },
+ "node/13977958153": {
+  "rating": 5.5,
+  "rating_exact": 5.47,
+  "count": 4733,
+  "recommend_pct": 97,
+  "checked_at": "2026-12-08",
+  "seen_via": "page",
+  "source": "holidaycheck-scrape",
+  "id": "hrg-131",
+  "url": "https://www.holidaycheck.de/hi/gravity-hotel-aqua-park-hurghada/27ebb555-7401-4b29-a983-593346ac4af2"
  }
 }

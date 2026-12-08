@@ -27,10 +27,12 @@ const BASE = 'https://www.holidaycheck.de';
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
 export const HC_MATCH_METRES = 3000;
 export const HC_WEAK_MATCH_METRES = 300;
+export const WEAK_NAME_MIN_REVIEWS = 30;
 
 /** Latin look-alikes for Cyrillic letters (one OSM name contains a Cyrillic "а" that breaks every search). */
 const HOMOGLYPHS = { а: 'a', е: 'e', о: 'o', р: 'p', с: 'c', х: 'x', у: 'y', і: 'i', А: 'A', Е: 'E', О: 'O', Р: 'P', С: 'C', Х: 'X' };
-export const cleanName = (s) => s.replace(/[а-яА-Я]/g, (c) => HOMOGLYPHS[c] ?? c).replace(/\s*\(ex\.?[^)]*\)/i, '').replace(/\s+/g, ' ').trim();
+const asText = (x) => (typeof x === 'string' ? x : x?.name ?? x?.value ?? '');
+export const cleanName = (s) => asText(s).replace(/[а-яА-Я]/g, (c) => HOMOGLYPHS[c] ?? c).replace(/\s*\(ex\.?[^)]*\)/i, '').replace(/\s+/g, ' ').trim();
 export const shortName = (s) => cleanName(s).replace(/\b(resort|hotel|beach|spa|aqua|park|aquapark|club|the|and|&|by)\b/gi, ' ').replace(/\s+/g, ' ').trim();
 
 /** Pulls the hotel's own figures out of a hotel page (embedded state: native 1–6 rating, not the rounded /10 one). */
@@ -55,7 +57,7 @@ export function parseHotelPage(html, hotelId) {
   };
 }
 
-const UNIT_WORDS = /apartment|apartments|studio|chalet|villa|bedroom|\bunit\b|\bBR\b|شاليه/i;
+const UNIT_WORDS = /apartments?|studios?|chalets?|bedroom|\bunit\b|\bBR\b|شاليه/i; // not "villas": "Resort, Spa & Villas" is a resort
 
 export function acceptHolidayCheck(resort, names, hotelNames, distanceM) {
   if (!Number.isFinite(distanceM)) return false;
@@ -71,6 +73,7 @@ export function explainHcMiss(reason) {
   if (r === 'no hotel found') return 'HolidayCheck search returned no hotel in Egypt with a similar name.';
   let m;
   if ((m = r.match(/^no reviews: "(.+)"$/))) return `HolidayCheck has "${m[1]}" but no reviews or rating yet.`;
+  if ((m = r.match(/^rejected "(.+)": partial name, only (\d+) review/))) return `HolidayCheck's closest match "${m[1]}" only partly matches our name and has just ${m[2]} review(s), so it is probably a different hotel and is not used.`;
   if ((m = r.match(/^rejected "(.+)" at (\d+) m$/))) return `HolidayCheck's closest match "${m[1]}" is ${m[2]} m from our map point and the name does not match closely enough, so it is not used.`;
   return `Not used: ${r}`;
 }
@@ -92,10 +95,13 @@ export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapM
     if (gapMs) await sleep(gapMs);
     const hits = (search.hotels?.entities ?? []).filter((h) => h.classifier === 'HOTEL' && (h.parents ?? []).includes('Ägypten'));
     const named = hits
-      .map((h) => ({ h, hn: [h.name, ...(h.alternativeNames ?? [])].filter(Boolean).map(cleanName) }))
+      .map((h) => ({ h, hn: [h.name, ...(h.alternativeNames ?? [])].map(cleanName).filter(Boolean) }))
       .filter(({ hn }) => [resort.name, ...names].map(cleanName).some((a) => hn.some((b) => namesEquivalent(a, b) || sharesDistinctiveWord(a, b))))
       .filter(({ h }) => !tried.has(h.id))
       .slice(0, 3);
+    // Evaluate every candidate, then prefer: same name over partial name, then the most reviews
+    // (a resort's main page has far more reviews than a sub-listing such as "Fort Arabesque - The West Bay").
+    const accepted = [];
     for (const { h, hn } of named) {
       tried.add(h.id);
       const html = await get(`${BASE}/hi/x/${h.id}`, false);
@@ -103,9 +109,17 @@ export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapM
       const page = parseHotelPage(html, h.id);
       if (!page?.geo) continue;
       const distanceM = haversineMetres(resort.geo, page.geo);
-      const allNames = [...hn, ...(page.name ? [cleanName(page.name)] : []), ...page.former_names.map(cleanName)];
+      const allNames = [...hn, ...(page.name ? [cleanName(page.name)] : []), ...page.former_names.map(cleanName).filter(Boolean)];
       if (!acceptHolidayCheck(resort, names, allNames, distanceM)) { nearest ??= `rejected "${page.name}" at ${Math.round(distanceM)} m`; continue; }
       if (page.rating == null || !page.count) { nearest = `no reviews: "${page.name}"`; continue; }
+      const mine = [resort.name, ...names].map(cleanName);
+      const sameName = mine.some((a) => allNames.some((b) => namesEquivalent(a, b)));
+      // a partly matching name needs real evidence: a hotel with a handful of reviews is more likely a namesake
+      if (!sameName && page.count < WEAK_NAME_MIN_REVIEWS) { nearest = `rejected "${page.name}": partial name, only ${page.count} review(s)`; continue; }
+      accepted.push({ h, page, distanceM, sameName });
+    }
+    if (accepted.length) {
+      const { h, page, distanceM } = accepted.sort((a, b) => b.sameName - a.sameName || b.page.count - a.page.count)[0];
       return {
         hc_id: h.id,
         url: `${BASE}/hi/${h.landingLink?.split('/')[0] ?? 'x'}/${h.id}`,
@@ -134,13 +148,16 @@ if (isCli) {
   const recheck = process.argv.includes('--recheck');
   const seed = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/resorts_master.json'), 'utf8'));
   const aliases = fs.existsSync(path.join(ROOT, 'workflows/ta_aliases.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'workflows/ta_aliases.json'), 'utf8')) : {};
+  const ratings = fs.existsSync(path.join(ROOT, 'workflows/ratings.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'workflows/ratings.json'), 'utf8')) : {};
+  // Extra names to search by and to accept: researched aliases plus the name Tripadvisor uses for the same hotel
+  const namesFor = (id) => [...new Set([...(aliases[id]?.names ?? []), ratings[id]?.ta?.matched_name].filter(Boolean))];
   const done = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
   const todo = seed.filter((r) => (!only || only.includes(r.id)) && (recheck || !done[r.id])).slice(0, limit ?? seed.length);
   console.log(`HolidayCheck: ${todo.length} resort(s) to scrape (${seed.length - todo.length} skipped), one request every ${gapMs} ms`);
   let ok = 0; let miss = 0; let failed = 0;
   for (const r of todo) {
     try {
-      const res = await scrapeResort({ id: r.id, name: r.name, geo: r.geo }, { names: aliases[r.id]?.names ?? [], gapMs });
+      const res = await scrapeResort({ id: r.id, name: r.name, geo: r.geo }, { names: namesFor(r.id), gapMs });
       done[r.id] = { osm_ref: r.osm_ref, name: r.name, ...res };
       if (res.miss) { miss += 1; console.log(`  · ${r.id} ${r.name}: ${res.miss.reason}`); } else { ok += 1; console.log(`  ✓ ${r.id} ${r.name} → ${res.rating} (${res.count}, ${res.recommend_pct ?? '–'} %) "${res.matched_name}" ${res.distance_m} m`); }
       fs.writeFileSync(OUT, `${JSON.stringify(done, null, 2)}\n`);

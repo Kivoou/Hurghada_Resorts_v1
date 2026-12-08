@@ -12,6 +12,7 @@ const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const old = read('workflows/holidaycheck_manual.previous.json');
 const scraped = read('workflows/holidaycheck_scraped.json');
 const master = read('src/data/resorts_master.json');
+const live = read('workflows/holidaycheck_manual.json'); // what the app uses now
 
 const stats = (xs) => {
   const s = [...xs].sort((a, b) => a - b);
@@ -70,7 +71,7 @@ ${[...both].sort((a, b) => Math.abs(b.dr) - Math.abs(a.dr)).slice(0, 15).map((r)
 
 ## Old value, but the scraper found nothing (${onlyOld.length})
 
-${onlyOld.map((r) => `- ${r.id.slice(4)} ${r.name}: old ${r.o.rating} (${r.o.count}). ${r.miss?.comment ?? 'not scraped'}`).join('\n') || 'None.'}
+${onlyOld.map((r) => `- ${r.id.slice(4)} ${r.name}: old ${r.o.rating} (${r.o.count}). ${r.miss?.comment ?? 'not scraped'}${live[master.find((m) => m.id === r.id).osm_ref] ? ' Old value kept.' : ' **Old value dropped**: it is identical to another resort\'s page (a copy error in the pasted data).'}`).join('\n') || 'None.'}
 
 ## Not on HolidayCheck at all (${neither.length})
 

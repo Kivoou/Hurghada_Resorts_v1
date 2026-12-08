@@ -62,3 +62,13 @@ test('acceptHolidayCheck: single apartments named after a resort are not the res
   assert.equal(acceptHolidayCheck({ name: 'Selena Bay Resort' }, [], ['Selena Bay Luxury Sea View 1BR Apartment'], 20), false);
   assert.equal(acceptHolidayCheck({ name: 'Sea Breeze Studios' }, [], ['Sea Breeze Studios'], 20), true);
 });
+
+test('scrapeResort: prefers the main page (most reviews) and rejects a few-review namesake', async () => {
+  const ID2 = '11111111-2222-3333-4444-555555555555';
+  const mk = (id, name, count) => page().replaceAll(ID, id).replace('"name":"Casa Cook El Gouna - Adults Only"', `"name":"${name}"`).replace('"reviewCount":400', `"reviewCount":${count}`);
+  const search = { hotels: { entities: [entity(ID, 'Casa Cook El Gouna'), entity(ID2, 'Casa Cook El Gouna - The West Bay')] } };
+  const r = await scrapeResort(RESORT, { fetchImpl: fake(search, { [ID]: mk(ID, 'Casa Cook El Gouna', 5000), [ID2]: mk(ID2, 'Casa Cook El Gouna - The West Bay', 458) }) });
+  assert.equal(r.hc_id, ID);
+  const namesake = await scrapeResort(RESORT, { fetchImpl: fake({ hotels: { entities: [entity(ID2, 'Casa Cook Garden')] } }, { [ID2]: mk(ID2, 'Casa Cook Garden', 3) }) });
+  assert.match(namesake.miss.comment, /only partly matches/);
+});

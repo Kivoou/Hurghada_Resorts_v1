@@ -110,7 +110,7 @@
     "miss": {
       "reason": "no reviews: \"Selena Bay Beach Resort - Premium Suites\"",
       "comment": "HolidayCheck has \"Selena Bay Beach Resort - Premium Suites\" but no reviews or rating yet.",
-      "at": "2026-12-08T15:15:45.873Z"
+      "at": "2026-12-08T15:30:29.908Z"
     }
   },
   "hrg-010": {
@@ -171,7 +171,7 @@
     "recommend_pct": 52,
     "distance_m": 2632,
     "query": "Nefertiti Bella Rose Aqua Park Beach Resort",
-    "scraped_at": "2026-12-08T15:16:19.989Z"
+    "scraped_at": "2026-12-08T15:28:58.618Z"
   },
   "hrg-016": {
     "osm_ref": "way/99870856",
@@ -187,5 +187,1899 @@
     "distance_m": 101,
     "query": "Sea Star Beau Rivage Hotel",
     "scraped_at": "2026-12-08T15:16:25.465Z"
+  },
+  "hrg-017": {
+    "osm_ref": "way/99870842",
+    "name": "Shedwan Golden Beach Hotel",
+    "miss": {
+      "reason": "rejected \"Hotel Shedwan Garden\": partial name, only 3 review(s)",
+      "comment": "HolidayCheck's closest match \"Hotel Shedwan Garden\" only partly matches our name and has just 3 review(s), so it is probably a different hotel and is not used.",
+      "at": "2026-12-08T15:30:43.053Z"
+    }
+  },
+  "hrg-018": {
+    "osm_ref": "way/99870854",
+    "name": "Hilton Hurghada Plaza",
+    "hc_id": "2973b3ff-9af8-46a2-9ab9-c12b53f231e7",
+    "url": "https://www.holidaycheck.de/hi/hilton-hurghada-plaza/2973b3ff-9af8-46a2-9ab9-c12b53f231e7",
+    "matched_name": "Hilton Hurghada Plaza",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.18,
+    "count": 647,
+    "recommend_pct": 85,
+    "distance_m": 153,
+    "query": "Hilton Hurghada Plaza",
+    "scraped_at": "2026-12-08T15:16:35.755Z"
+  },
+  "hrg-019": {
+    "osm_ref": "way/99870848",
+    "name": "Ananea Hurghada",
+    "hc_id": "30446840-24cf-4700-8c3b-23c92e43dfaf",
+    "url": "https://www.holidaycheck.de/hi/ananea-hurghada-adults-only/30446840-24cf-4700-8c3b-23c92e43dfaf",
+    "matched_name": "ananea Hurghada - Adults Only",
+    "former_names": [],
+    "stars": null,
+    "rating": 5.62,
+    "count": 792,
+    "recommend_pct": 97,
+    "distance_m": 37,
+    "query": "Ananea Hurghada",
+    "scraped_at": "2026-12-08T15:16:40.695Z"
+  },
+  "hrg-020": {
+    "osm_ref": "way/146215119",
+    "name": "Sunny Days El Palacio Resort & Spa",
+    "hc_id": "54121341-3fa7-3b3d-9f01-e935e7a7593c",
+    "url": "https://www.holidaycheck.de/hi/sunny-days-el-palacio-resort-spa/54121341-3fa7-3b3d-9f01-e935e7a7593c",
+    "matched_name": "Sunny Days El Palacio Resort & Spa",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.16,
+    "count": 2361,
+    "recommend_pct": 90,
+    "distance_m": 230,
+    "query": "Sunny Days El Palacio Resort & Spa",
+    "scraped_at": "2026-12-08T15:16:44.363Z"
+  },
+  "hrg-023": {
+    "osm_ref": "way/30685556",
+    "name": "Arabia Azur",
+    "hc_id": "f2cd9821-0a4a-34eb-8924-6b270193cbcd",
+    "url": "https://www.holidaycheck.de/hi/arabia-azur-resort/f2cd9821-0a4a-34eb-8924-6b270193cbcd",
+    "matched_name": "Arabia Azur Resort",
+    "former_names": [],
+    "stars": 3,
+    "rating": 5.37,
+    "count": 12076,
+    "recommend_pct": 96,
+    "distance_m": 116,
+    "query": "Arabia Azur",
+    "scraped_at": "2026-12-08T15:16:56.519Z"
+  },
+  "hrg-024": {
+    "osm_ref": "way/30685555",
+    "name": "Arabella Azur",
+    "hc_id": "849d0358-faff-3f42-bc90-711f83b99083",
+    "url": "https://www.holidaycheck.de/hi/arabella-azur-resort/849d0358-faff-3f42-bc90-711f83b99083",
+    "matched_name": "Arabella Azur Resort",
+    "former_names": [],
+    "stars": 3,
+    "rating": 5.53,
+    "count": 8020,
+    "recommend_pct": 98,
+    "distance_m": 165,
+    "query": "Arabella Azur",
+    "scraped_at": "2026-12-08T15:17:03.991Z"
+  },
+  "hrg-025": {
+    "osm_ref": "way/99872508",
+    "name": "Moreno Horizon Spa & Resort",
+    "hc_id": "7fa36473-5631-3a1f-a5aa-a3c36b205548",
+    "url": "https://www.holidaycheck.de/hi/moreno-horizon-spa-resort/7fa36473-5631-3a1f-a5aa-a3c36b205548",
+    "matched_name": "Moreno Horizon Spa & Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 3.76,
+    "count": 585,
+    "recommend_pct": 59,
+    "distance_m": 20,
+    "query": "Moreno Horizon Spa & Resort",
+    "scraped_at": "2026-12-08T15:17:11.058Z"
+  },
+  "hrg-026": {
+    "osm_ref": "way/99799883",
+    "name": "Regina Resort",
+    "hc_id": "ef1365f2-c37f-3752-81fa-05b47feda24d",
+    "url": "https://www.holidaycheck.de/hi/regina-resort-and-aqua-park-hurghada/ef1365f2-c37f-3752-81fa-05b47feda24d",
+    "matched_name": "Regina Resort and Aqua Park Hurghada",
+    "former_names": [],
+    "stars": 4,
+    "rating": 4.89,
+    "count": 1492,
+    "recommend_pct": 85,
+    "distance_m": 117,
+    "query": "Regina Resort",
+    "scraped_at": "2026-12-08T15:17:17.769Z"
+  },
+  "hrg-027": {
+    "osm_ref": "way/99799888",
+    "name": "La Pacha Resort",
+    "hc_id": "4e52e877-ddb1-39eb-b5a9-09b4a36a8d66",
+    "url": "https://www.holidaycheck.de/hi/hotel-le-pacha-beach-resort/4e52e877-ddb1-39eb-b5a9-09b4a36a8d66",
+    "matched_name": "Hotel Le Pacha Beach Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 3.94,
+    "count": 914,
+    "recommend_pct": 64,
+    "distance_m": 110,
+    "query": "La Pacha Resort",
+    "scraped_at": "2026-12-08T15:17:22.685Z"
+  },
+  "hrg-028": {
+    "osm_ref": "way/99799889",
+    "name": "Seagull Beach Resort",
+    "hc_id": "4b239d47-0964-39c3-a5af-992804326ab5",
+    "url": "https://www.holidaycheck.de/hi/seagull-beach-resort/4b239d47-0964-39c3-a5af-992804326ab5",
+    "matched_name": "Seagull Beach Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.43,
+    "count": 1308,
+    "recommend_pct": 93,
+    "distance_m": 56,
+    "query": "Seagull Beach Resort",
+    "scraped_at": "2026-12-08T15:17:27.813Z"
+  },
+  "hrg-029": {
+    "osm_ref": "way/171375107",
+    "name": "Old Vic Village Hotel",
+    "miss": {
+      "reason": "rejected \"Old Vic Village\" at 6285 m",
+      "comment": "HolidayCheck's closest match \"Old Vic Village\" is 6285 m from our map point and the name does not match closely enough, so it is not used.",
+      "at": "2026-12-08T15:30:51.389Z"
+    }
+  },
+  "hrg-030": {
+    "osm_ref": "way/99771290",
+    "name": "Serry Beach Resort",
+    "hc_id": "b6315876-8844-477c-a7cd-4b4bf414fb4f",
+    "url": "https://www.holidaycheck.de/hi/serry-beach-resort/b6315876-8844-477c-a7cd-4b4bf414fb4f",
+    "matched_name": "Serry Beach Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.61,
+    "count": 1081,
+    "recommend_pct": 95,
+    "distance_m": 184,
+    "query": "Serry Beach Resort",
+    "scraped_at": "2026-12-08T15:17:41.467Z"
+  },
+  "hrg-031": {
+    "osm_ref": "way/99771315",
+    "name": "Siva Grand Beach",
+    "hc_id": "3bf63dab-6a3b-300a-9b05-ee8be8a1f2a2",
+    "url": "https://www.holidaycheck.de/hi/siva-grand-beach/3bf63dab-6a3b-300a-9b05-ee8be8a1f2a2",
+    "matched_name": "Siva Grand Beach",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.44,
+    "count": 15436,
+    "recommend_pct": 96,
+    "distance_m": 25,
+    "query": "Siva Grand Beach",
+    "scraped_at": "2026-12-08T15:17:45.050Z"
+  },
+  "hrg-032": {
+    "osm_ref": "way/99771311",
+    "name": "Giftun Azur Resort",
+    "hc_id": "7d2077e0-50fb-3017-9f74-e7965e70be18",
+    "url": "https://www.holidaycheck.de/hi/giftun-azur-resort/7d2077e0-50fb-3017-9f74-e7965e70be18",
+    "matched_name": "Giftun Azur Resort",
+    "former_names": [],
+    "stars": 3,
+    "rating": 5.37,
+    "count": 8692,
+    "recommend_pct": 94,
+    "distance_m": 161,
+    "query": "Giftun Azur Resort",
+    "scraped_at": "2026-12-08T15:17:49.784Z"
+  },
+  "hrg-033": {
+    "osm_ref": "way/99771306",
+    "name": "Pickalbatros Blu Spa Resort",
+    "hc_id": "948bcc17-41b1-4dd8-a46b-95cba7104ea8",
+    "url": "https://www.holidaycheck.de/hi/pickalbatros-blu-spa-resort/948bcc17-41b1-4dd8-a46b-95cba7104ea8",
+    "matched_name": "Pickalbatros Blu Spa Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.82,
+    "count": 5009,
+    "recommend_pct": 99,
+    "distance_m": 143,
+    "query": "Pickalbatros Blu Spa Resort",
+    "scraped_at": "2026-12-08T15:17:54.900Z"
+  },
+  "hrg-034": {
+    "osm_ref": "way/99756104",
+    "name": "The Grand Hotel",
+    "hc_id": "4851fa45-0bf8-3a6d-ade1-ff8d392fa9f6",
+    "url": "https://www.holidaycheck.de/hi/the-grand-hotel-hurghada/4851fa45-0bf8-3a6d-ade1-ff8d392fa9f6",
+    "matched_name": "The Grand Hotel Hurghada",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.15,
+    "count": 5340,
+    "recommend_pct": 91,
+    "distance_m": 141,
+    "query": "The Grand Hotel",
+    "scraped_at": "2026-12-08T15:17:59.051Z"
+  },
+  "hrg-035": {
+    "osm_ref": "way/99756110",
+    "name": "Steigenberger Al Dau Beach",
+    "hc_id": "3010ea0d-4c58-31ed-8f2b-acdf7a28e8c3",
+    "url": "https://www.holidaycheck.de/hi/steigenberger-aldau-beach-hotel/3010ea0d-4c58-31ed-8f2b-acdf7a28e8c3",
+    "matched_name": "Steigenberger ALDAU Beach Hotel",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.76,
+    "count": 10094,
+    "recommend_pct": 99,
+    "distance_m": 124,
+    "query": "Steigenberger Al Dau Beach",
+    "scraped_at": "2026-12-08T15:18:02.622Z"
+  },
+  "hrg-036": {
+    "osm_ref": "way/99756099",
+    "name": "Steigenberger Aqua Magic",
+    "hc_id": "85642ada-ab04-35b3-b073-f6ce0741806e",
+    "url": "https://www.holidaycheck.de/hi/steigenberger-aqua-magic/85642ada-ab04-35b3-b073-f6ce0741806e",
+    "matched_name": "Steigenberger Aqua Magic",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.5,
+    "count": 12537,
+    "recommend_pct": 96,
+    "distance_m": 70,
+    "query": "Steigenberger Aqua Magic",
+    "scraped_at": "2026-12-08T15:18:06.165Z"
+  },
+  "hrg-038": {
+    "osm_ref": "way/99756101",
+    "name": "JAZ Elite Casa Del Mar Beach",
+    "hc_id": "12301882-937d-4fc9-bc48-cf242a76303e",
+    "url": "https://www.holidaycheck.de/hi/jaz-elite-casa-del-mar-beach/12301882-937d-4fc9-bc48-cf242a76303e",
+    "matched_name": "JAZ Elite Casa del Mar Beach",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.85,
+    "count": 2256,
+    "recommend_pct": 98,
+    "distance_m": 63,
+    "query": "JAZ Elite Casa Del Mar Beach",
+    "scraped_at": "2026-12-08T15:18:16.942Z"
+  },
+  "hrg-040": {
+    "osm_ref": "way/99750730",
+    "name": "Mercure",
+    "hc_id": "5287147f-7eb3-378b-bb29-6acf7e2d1a09",
+    "url": "https://www.holidaycheck.de/hi/hotel-mercure-hurghada/5287147f-7eb3-378b-bb29-6acf7e2d1a09",
+    "matched_name": "Hotel Mercure Hurghada",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.31,
+    "count": 2988,
+    "recommend_pct": 92,
+    "distance_m": 128,
+    "query": "Mercure Hurghada Hotel",
+    "scraped_at": "2026-12-08T15:30:59.702Z"
+  },
+  "hrg-041": {
+    "osm_ref": "way/95099260",
+    "name": "Beach Albatros Resort",
+    "hc_id": "a5249c2c-ab81-3d46-aed7-96646429917e",
+    "url": "https://www.holidaycheck.de/hi/beach-albatros-resort/a5249c2c-ab81-3d46-aed7-96646429917e",
+    "matched_name": "Beach Albatros Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.67,
+    "count": 19811,
+    "recommend_pct": 98,
+    "distance_m": 63,
+    "query": "Beach Albatros Resort",
+    "scraped_at": "2026-12-08T15:18:22.800Z"
+  },
+  "hrg-042": {
+    "osm_ref": "way/171496460",
+    "name": "Pickalbatros Palace Resort",
+    "hc_id": "6963d35e-fdaa-3229-8c4d-50676048a2eb",
+    "url": "https://www.holidaycheck.de/hi/pickalbatros-palace-resort/6963d35e-fdaa-3229-8c4d-50676048a2eb",
+    "matched_name": "Pickalbatros Palace Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.51,
+    "count": 18167,
+    "recommend_pct": 94,
+    "distance_m": 213,
+    "query": "Pickalbatros Palace Resort",
+    "scraped_at": "2026-12-08T15:18:26.928Z"
+  },
+  "hrg-043": {
+    "osm_ref": "way/99750710",
+    "name": "SUNRISE Alma Bay Resort",
+    "hc_id": "03358169-9823-3e32-b092-583b136eb758",
+    "url": "https://www.holidaycheck.de/hi/sunrise-alma-bay-resort/03358169-9823-3e32-b092-583b136eb758",
+    "matched_name": "SUNRISE Alma Bay Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.53,
+    "count": 2186,
+    "recommend_pct": 95,
+    "distance_m": 7,
+    "query": "SUNRISE Alma Bay Resort",
+    "scraped_at": "2026-12-08T15:18:30.436Z"
+  },
+  "hrg-044": {
+    "osm_ref": "way/171496463",
+    "name": "Titanic Royal",
+    "hc_id": "a5f394b6-7870-4022-975e-50ccbc0bfb65",
+    "url": "https://www.holidaycheck.de/hi/titanic-royal/a5f394b6-7870-4022-975e-50ccbc0bfb65",
+    "matched_name": "Titanic Royal",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.57,
+    "count": 2839,
+    "recommend_pct": 96,
+    "distance_m": 66,
+    "query": "Titanic Royal",
+    "scraped_at": "2026-12-08T15:18:35.232Z"
+  },
+  "hrg-046": {
+    "osm_ref": "way/99750708",
+    "name": "Aladdin Beach Resort",
+    "hc_id": "08c0826d-79ad-3bc6-9221-1bf7ff63e4d5",
+    "url": "https://www.holidaycheck.de/hi/aladdin-beach-resort/08c0826d-79ad-3bc6-9221-1bf7ff63e4d5",
+    "matched_name": "Aladdin Beach Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.43,
+    "count": 3317,
+    "recommend_pct": 93,
+    "distance_m": 305,
+    "query": "Aladdin Beach Resort",
+    "scraped_at": "2026-12-08T15:18:39.550Z"
+  },
+  "hrg-047": {
+    "osm_ref": "way/99750726",
+    "name": "Ali Baba Palace",
+    "hc_id": "f89c3688-01b1-34d8-9892-67384dc99309",
+    "url": "https://www.holidaycheck.de/hi/ali-baba-palace-resort-families-and-couples-only/f89c3688-01b1-34d8-9892-67384dc99309",
+    "matched_name": "Ali Baba Palace Resort - Families and Couples Only",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.25,
+    "count": 6021,
+    "recommend_pct": 91,
+    "distance_m": 168,
+    "query": "Ali Baba Palace",
+    "scraped_at": "2026-12-08T15:18:43.264Z"
+  },
+  "hrg-049": {
+    "osm_ref": "way/99750727",
+    "name": "Sentido Mamlouk Palace",
+    "hc_id": "2d8c0bff-62be-3083-8bf3-ed3f6e44c5b4",
+    "url": "https://www.holidaycheck.de/hi/sunrise-mamlouk-palace-resort-sentido-mamlouk-palace-resort/2d8c0bff-62be-3083-8bf3-ed3f6e44c5b4",
+    "matched_name": "Sunrise Mamlouk Palace Resort\\u002F Sentido Mamlouk Palace Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.72,
+    "count": 10431,
+    "recommend_pct": 98,
+    "distance_m": 252,
+    "query": "Sentido Mamlouk Palace",
+    "scraped_at": "2026-12-08T15:18:52.918Z"
+  },
+  "hrg-050": {
+    "osm_ref": "way/99750717",
+    "name": "Sunrise Select Garden Beach Resort & Spa",
+    "hc_id": "08e5cc3a-c7ac-38ba-92ec-0326914d3a23",
+    "url": "https://www.holidaycheck.de/hi/sunrise-garden-beach-resort/08e5cc3a-c7ac-38ba-92ec-0326914d3a23",
+    "matched_name": "SUNRISE Garden Beach Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.74,
+    "count": 10766,
+    "recommend_pct": 98,
+    "distance_m": 238,
+    "query": "Sunrise Select Garden Beach Resort & Spa",
+    "scraped_at": "2026-12-08T15:18:58.441Z"
+  },
+  "hrg-051": {
+    "osm_ref": "relation/19134244",
+    "name": "Dana Beach Resort",
+    "hc_id": "1aa4c4ad-f9ea-3367-a163-8a3a6884d450",
+    "url": "https://www.holidaycheck.de/hi/pickalbatros-dana-beach-resort-hurghada/1aa4c4ad-f9ea-3367-a163-8a3a6884d450",
+    "matched_name": "Pickalbatros Dana Beach Resort - Hurghada",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.64,
+    "count": 28646,
+    "recommend_pct": 96,
+    "distance_m": 293,
+    "query": "Dana Beach Resort",
+    "scraped_at": "2026-12-08T15:19:02.558Z"
+  },
+  "hrg-052": {
+    "osm_ref": "way/754598079",
+    "name": "Desert Rose Resort",
+    "hc_id": "406e56c2-0711-3f85-805a-aeaee0ae9405",
+    "url": "https://www.holidaycheck.de/hi/desert-rose/406e56c2-0711-3f85-805a-aeaee0ae9405",
+    "matched_name": "Desert Rose",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.58,
+    "count": 11928,
+    "recommend_pct": 97,
+    "distance_m": 332,
+    "query": "Desert Rose",
+    "scraped_at": "2026-12-08T15:19:08.692Z"
+  },
+  "hrg-053": {
+    "osm_ref": "way/99750732",
+    "name": "Golden 5 City",
+    "hc_id": "25f5ea0c-2763-4d6b-9661-2dd6dcc4ab4b",
+    "url": "https://www.holidaycheck.de/hi/calimera-blend-paradise/25f5ea0c-2763-4d6b-9661-2dd6dcc4ab4b",
+    "matched_name": "Calimera Blend Paradise",
+    "former_names": [],
+    "stars": 4.5,
+    "rating": 5.21,
+    "count": 1134,
+    "recommend_pct": 92,
+    "distance_m": 263,
+    "query": "Calimera Blend Paradise Resort",
+    "scraped_at": "2026-12-08T15:31:09.410Z"
+  },
+  "hrg-055": {
+    "osm_ref": "way/99750703",
+    "name": "Reemyvera Resort",
+    "hc_id": "fa5abf07-3f8a-30be-ae99-3963a9d7e076",
+    "url": "https://www.holidaycheck.de/hi/hotel-reemyvera-resort/fa5abf07-3f8a-30be-ae99-3963a9d7e076",
+    "matched_name": "Hotel Reemyvera Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 3.21,
+    "count": 224,
+    "recommend_pct": 35,
+    "distance_m": 273,
+    "query": "Reemyvera Resort",
+    "scraped_at": "2026-12-08T15:19:24.823Z"
+  },
+  "hrg-056": {
+    "osm_ref": "way/171247656",
+    "name": "Jaz Aquamarine",
+    "hc_id": "a0d680a9-8bb4-3635-a55b-49747443692f",
+    "url": "https://www.holidaycheck.de/hi/jaz-aquamarine-resort/a0d680a9-8bb4-3635-a55b-49747443692f",
+    "matched_name": "JAZ Aquamarine Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.4,
+    "count": 7131,
+    "recommend_pct": 90,
+    "distance_m": 150,
+    "query": "Jaz Aquamarine",
+    "scraped_at": "2026-12-08T15:19:28.331Z"
+  },
+  "hrg-057": {
+    "osm_ref": "way/171497285",
+    "name": "Titanic Palace",
+    "hc_id": "82fb1e9b-4fed-3346-98fb-a5547fd18f09",
+    "url": "https://www.holidaycheck.de/hi/hotel-titanic-palace/82fb1e9b-4fed-3346-98fb-a5547fd18f09",
+    "matched_name": "Hotel Titanic Palace",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.09,
+    "count": 4487,
+    "recommend_pct": 87,
+    "distance_m": 236,
+    "query": "Titanic Palace",
+    "scraped_at": "2026-12-08T15:19:32.963Z"
+  },
+  "hrg-058": {
+    "osm_ref": "way/99750705",
+    "name": "Titanic Beach Hotel Spa and Aquapark",
+    "hc_id": "693f0508-e183-3d89-879c-faa1d4fb6532",
+    "url": "https://www.holidaycheck.de/hi/titanic-beach-spa-aqua-park/693f0508-e183-3d89-879c-faa1d4fb6532",
+    "matched_name": "Titanic Beach Spa & Aqua Park",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.11,
+    "count": 8748,
+    "recommend_pct": 87,
+    "distance_m": 205,
+    "query": "Titanic Beach Hotel Spa and Aquapark",
+    "scraped_at": "2026-12-08T15:19:38.878Z"
+  },
+  "hrg-059": {
+    "osm_ref": "way/99750697",
+    "name": "Pharaoh Azur Beach Resort",
+    "hc_id": "d3de167c-95c8-3bfe-8ad0-8211c6db3879",
+    "url": "https://www.holidaycheck.de/hi/pharaoh-azur-resort/d3de167c-95c8-3bfe-8ad0-8211c6db3879",
+    "matched_name": "Pharaoh Azur Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.38,
+    "count": 5012,
+    "recommend_pct": 95,
+    "distance_m": 27,
+    "query": "Pharaoh Azur Beach Resort",
+    "scraped_at": "2026-12-08T15:19:42.444Z"
+  },
+  "hrg-060": {
+    "osm_ref": "way/171497288",
+    "name": "Jasmine Palace Resort & Spa",
+    "hc_id": "14016999-7418-3fef-8b30-c66b5f6872a7",
+    "url": "https://www.holidaycheck.de/hi/jasmine-palace-resort-spa/14016999-7418-3fef-8b30-c66b5f6872a7",
+    "matched_name": "Jasmine Palace Resort & Spa",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.02,
+    "count": 3910,
+    "recommend_pct": 91,
+    "distance_m": 232,
+    "query": "Jasmine Palace Resort & Spa",
+    "scraped_at": "2026-12-08T15:19:51.742Z"
+  },
+  "hrg-062": {
+    "osm_ref": "way/99750704",
+    "name": "Coral Beach Hotel Hurghada",
+    "hc_id": "9debed1a-72be-3fa7-8aaa-010be8185975",
+    "url": "https://www.holidaycheck.de/hi/coral-beach-hurghada/9debed1a-72be-3fa7-8aaa-010be8185975",
+    "matched_name": "Coral Beach Hurghada",
+    "former_names": [],
+    "stars": 4,
+    "rating": 4.59,
+    "count": 2618,
+    "recommend_pct": 80,
+    "distance_m": 156,
+    "query": "Coral Beach Hotel Hurghada",
+    "scraped_at": "2026-12-08T15:19:59.295Z"
+  },
+  "hrg-063": {
+    "osm_ref": "relation/12758433",
+    "name": "Pickalbatros Citadel Resort",
+    "hc_id": "434f580e-ec40-3d63-bab6-4523644f4163",
+    "url": "https://www.holidaycheck.de/hi/pickalbatros-citadel-resort/434f580e-ec40-3d63-bab6-4523644f4163",
+    "matched_name": "Pickalbatros Citadel Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.72,
+    "count": 7604,
+    "recommend_pct": 98,
+    "distance_m": 68,
+    "query": "Pickalbatros Citadel Resort",
+    "scraped_at": "2026-12-08T15:20:04.648Z"
+  },
+  "hrg-066": {
+    "osm_ref": "relation/12767287",
+    "name": "Old Palace Resort Sahl Hashesh",
+    "hc_id": "21c5d3ac-d056-3b13-ac96-933207a0b9a3",
+    "url": "https://www.holidaycheck.de/hi/old-palace-resort-sahl-hasheesh/21c5d3ac-d056-3b13-ac96-933207a0b9a3",
+    "matched_name": "Old Palace Resort Sahl Hasheesh",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.12,
+    "count": 1956,
+    "recommend_pct": 87,
+    "distance_m": 42,
+    "query": "Old Palace Resort Sahl Hashesh",
+    "scraped_at": "2026-12-08T15:20:20.430Z"
+  },
+  "hrg-067": {
+    "osm_ref": "way/1412981715",
+    "name": "Pyramisa Beach Resort Sahl Hasheesh",
+    "hc_id": "e1295216-95bd-31b6-99e8-707b1855ec94",
+    "url": "https://www.holidaycheck.de/hi/v-grand-sahl-hasheesh/e1295216-95bd-31b6-99e8-707b1855ec94",
+    "matched_name": "V Grand Sahl Hasheesh",
+    "former_names": [
+      {
+        "until": 1788307200000,
+        "name": "Pyramisa Beach Resort Sahl Hasheesh"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.15,
+    "count": 1329,
+    "recommend_pct": 86,
+    "distance_m": 135,
+    "query": "V Grand Sahl Hasheesh",
+    "scraped_at": "2026-12-08T15:31:20.108Z"
+  },
+  "hrg-068": {
+    "osm_ref": "way/99750731",
+    "name": "Al Kasr",
+    "hc_id": "12211ccf-f002-4801-a54d-79278546bf2e",
+    "url": "https://www.holidaycheck.de/hi/al-kasr-sahl-hasheesh-ultra-all-inclusive/12211ccf-f002-4801-a54d-79278546bf2e",
+    "matched_name": "Al Kasr Sahl Hasheesh - Ultra All-Inclusive",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.52,
+    "count": 549,
+    "recommend_pct": 96,
+    "distance_m": 294,
+    "query": "Al Kasr Sahl Hasheesh - Ultra All-Inclusive",
+    "scraped_at": "2026-12-08T15:31:27.015Z"
+  },
+  "hrg-069": {
+    "osm_ref": "way/99756095",
+    "name": "Baron Palace Sahl Hasheesh",
+    "hc_id": "0286093f-d828-30a8-be64-2d90d10b5d6a",
+    "url": "https://www.holidaycheck.de/hi/baron-palace-sahl-hasheesh/0286093f-d828-30a8-be64-2d90d10b5d6a",
+    "matched_name": "Baron Palace Sahl Hasheesh",
+    "former_names": [],
+    "stars": 5.5,
+    "rating": 5.43,
+    "count": 2959,
+    "recommend_pct": 91,
+    "distance_m": 106,
+    "query": "Baron Palace Sahl Hasheesh",
+    "scraped_at": "2026-12-08T15:20:34.419Z"
+  },
+  "hrg-070": {
+    "osm_ref": "way/99751367",
+    "name": "Tropitel Sahl Hasheesh",
+    "hc_id": "7eeceba4-259b-37e2-ab87-59db9877b5de",
+    "url": "https://www.holidaycheck.de/hi/tropitel-sahl-hasheesh/7eeceba4-259b-37e2-ab87-59db9877b5de",
+    "matched_name": "Tropitel Sahl Hasheesh",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.62,
+    "count": 5509,
+    "recommend_pct": 96,
+    "distance_m": 13,
+    "query": "Tropitel Sahl Hasheesh",
+    "scraped_at": "2026-12-08T15:20:39.376Z"
+  },
+  "hrg-071": {
+    "osm_ref": "way/99751363",
+    "name": "Gravity Sahl Hasheesh",
+    "hc_id": "cce8d83e-2e54-46a7-a785-c17bc657d08a",
+    "url": "https://www.holidaycheck.de/hi/gravity-hotel-aquapark-sahl-hasheesh/cce8d83e-2e54-46a7-a785-c17bc657d08a",
+    "matched_name": "Gravity Hotel & Aquapark Sahl Hasheesh",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.49,
+    "count": 4456,
+    "recommend_pct": 96,
+    "distance_m": 200,
+    "query": "Gravity Sahl Hasheesh",
+    "scraped_at": "2026-12-08T15:20:46.362Z"
+  },
+  "hrg-072": {
+    "osm_ref": "way/673422372",
+    "name": "JAZ Elite Asteria",
+    "hc_id": "7ccf54bf-f27e-46f8-99d7-4ae92b323c47",
+    "url": "https://www.holidaycheck.de/hi/jaz-elite-asteria/7ccf54bf-f27e-46f8-99d7-4ae92b323c47",
+    "matched_name": "JAZ Elite Asteria",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.87,
+    "count": 1024,
+    "recommend_pct": 99,
+    "distance_m": 115,
+    "query": "JAZ Elite Asteria",
+    "scraped_at": "2026-12-08T15:20:50.123Z"
+  },
+  "hrg-074": {
+    "osm_ref": "way/327114916",
+    "name": "The Makadi Palace",
+    "hc_id": "74551fe8-f697-399b-b449-518976ec9511",
+    "url": "https://www.holidaycheck.de/hi/makadi-palace/74551fe8-f697-399b-b449-518976ec9511",
+    "matched_name": "Makadi Palace",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.14,
+    "count": 9770,
+    "recommend_pct": 92,
+    "distance_m": 182,
+    "query": "The Makadi Palace",
+    "scraped_at": "2026-12-08T15:20:58.396Z"
+  },
+  "hrg-075": {
+    "osm_ref": "way/327116904",
+    "name": "Makadi Palace Family Star",
+    "hc_id": "9ce7b29b-5992-456c-b501-3ec25b73e2ab",
+    "url": "https://www.holidaycheck.de/hi/family-star-makadi/9ce7b29b-5992-456c-b501-3ec25b73e2ab",
+    "matched_name": "Family Star Makadi",
+    "former_names": [],
+    "stars": null,
+    "rating": 3.63,
+    "count": 6,
+    "recommend_pct": 70,
+    "distance_m": 181,
+    "query": "Makadi Palace Family Star",
+    "scraped_at": "2026-12-08T15:29:18.468Z"
+  },
+  "hrg-076": {
+    "osm_ref": "way/99751364",
+    "name": "Prima Life Makadi Resort",
+    "hc_id": "ef7d23a2-5f8b-3512-841c-eb5279b0b65c",
+    "url": "https://www.holidaycheck.de/hi/prima-life-makadi-resort/ef7d23a2-5f8b-3512-841c-eb5279b0b65c",
+    "matched_name": "Prima Life Makadi Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.31,
+    "count": 1967,
+    "recommend_pct": 93,
+    "distance_m": 142,
+    "query": "Prima Life Makadi Resort",
+    "scraped_at": "2026-12-08T15:21:08.331Z"
+  },
+  "hrg-077": {
+    "osm_ref": "relation/5311593",
+    "name": "Fort Arabesque",
+    "hc_id": "264731d6-41f4-3244-b977-52e5f6e8b9f0",
+    "url": "https://www.holidaycheck.de/hi/fort-arabesque-resort-spa-villas/264731d6-41f4-3244-b977-52e5f6e8b9f0",
+    "matched_name": "Fort Arabesque Resort, Spa & Villas",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.54,
+    "count": 5530,
+    "recommend_pct": 97,
+    "distance_m": 151,
+    "query": "Fort Arabesque",
+    "scraped_at": "2026-12-08T15:31:34.109Z"
+  },
+  "hrg-078": {
+    "osm_ref": "way/164688608",
+    "name": "Xanadu Club Makadi Bay",
+    "hc_id": "41902170-2ba8-428c-b713-3d952f28cd3a",
+    "url": "https://www.holidaycheck.de/hi/xanadu-club-makadi-bay/41902170-2ba8-428c-b713-3d952f28cd3a",
+    "matched_name": "Xanadu Club Makadi Bay",
+    "former_names": [],
+    "stars": null,
+    "rating": 5.72,
+    "count": 65,
+    "recommend_pct": 93,
+    "distance_m": 564,
+    "query": "Xanadu Club Makadi Bay",
+    "scraped_at": "2026-12-08T15:21:17.691Z"
+  },
+  "hrg-079": {
+    "osm_ref": "relation/5312134",
+    "name": "Iberotel Makadi Beach",
+    "hc_id": "ca33e829-762e-36b9-afca-cc6a4e690d43",
+    "url": "https://www.holidaycheck.de/hi/iberotel-makadi-beach-by-jaz/ca33e829-762e-36b9-afca-cc6a4e690d43",
+    "matched_name": "Iberotel Makadi Beach by JAZ",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.83,
+    "count": 10542,
+    "recommend_pct": 98,
+    "distance_m": 123,
+    "query": "Iberotel Makadi Beach",
+    "scraped_at": "2026-12-08T15:21:23.544Z"
+  },
+  "hrg-080": {
+    "osm_ref": "relation/5313832",
+    "name": "Jaz Makadi Saraya Resort",
+    "hc_id": "973037dd-71ff-35b2-ada9-af3c1fe2faea",
+    "url": "https://www.holidaycheck.de/hi/jaz-makadi-saraya-resort/973037dd-71ff-35b2-ada9-af3c1fe2faea",
+    "matched_name": "Jaz Makadi Saraya Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.71,
+    "count": 7146,
+    "recommend_pct": 97,
+    "distance_m": 111,
+    "query": "Jaz Makadi Saraya Resort",
+    "scraped_at": "2026-12-08T15:21:27.390Z"
+  },
+  "hrg-082": {
+    "osm_ref": "way/99751800",
+    "name": "Cleopatra Luxury Resort Makadi Bay",
+    "hc_id": "e838ac89-22b4-3a73-aa06-41d6fc558756",
+    "url": "https://www.holidaycheck.de/hi/cleopatra-luxury-resort-makadi-bay/e838ac89-22b4-3a73-aa06-41d6fc558756",
+    "matched_name": "Cleopatra Luxury Resort Makadi Bay",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.59,
+    "count": 7095,
+    "recommend_pct": 96,
+    "distance_m": 199,
+    "query": "Cleopatra Luxury Resort Makadi Bay",
+    "scraped_at": "2026-12-08T15:21:36.708Z"
+  },
+  "hrg-083": {
+    "osm_ref": "way/216979489",
+    "name": "Stella Beach Resort & Spa",
+    "hc_id": "a13ec8a9-c024-306c-828b-17f8e006b59e",
+    "url": "https://www.holidaycheck.de/hi/stella-beach-resort-spa-makadi-bay/a13ec8a9-c024-306c-828b-17f8e006b59e",
+    "matched_name": "Stella Beach Resort & Spa Makadi Bay",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.34,
+    "count": 7745,
+    "recommend_pct": 93,
+    "distance_m": 55,
+    "query": "Stella Beach Resort & Spa",
+    "scraped_at": "2026-12-08T15:21:40.409Z"
+  },
+  "hrg-085": {
+    "osm_ref": "way/99751804",
+    "name": "Albatros Makadi Resort",
+    "hc_id": "794725f5-adb2-4431-8b52-51b6bbe07a81",
+    "url": "https://www.holidaycheck.de/hi/albatros-makadi-resort/794725f5-adb2-4431-8b52-51b6bbe07a81",
+    "matched_name": "Albatros Makadi Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.66,
+    "count": 2928,
+    "recommend_pct": 97,
+    "distance_m": 95,
+    "query": "Albatros Makadi Resort",
+    "scraped_at": "2026-12-08T15:21:49.651Z"
+  },
+  "hrg-089": {
+    "osm_ref": "way/1446669589",
+    "name": "Aldiana Club Naga Bay",
+    "hc_id": "14de1df3-54b7-4ca0-9c3f-ca09543839ea",
+    "url": "https://www.holidaycheck.de/hi/aldiana-club-naga-bay/14de1df3-54b7-4ca0-9c3f-ca09543839ea",
+    "matched_name": "Aldiana Club Naga Bay",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.44,
+    "count": 1735,
+    "recommend_pct": 93,
+    "distance_m": 95,
+    "query": "Aldiana Club Naga Bay",
+    "scraped_at": "2026-12-08T15:22:08.315Z"
+  },
+  "hrg-090": {
+    "osm_ref": "way/99861829",
+    "name": "Robinson Club Soma Bay",
+    "hc_id": "8cc14679-4838-3d7c-8a2e-5dbde6856b46",
+    "url": "https://www.holidaycheck.de/hi/robinson-soma-bay/8cc14679-4838-3d7c-8a2e-5dbde6856b46",
+    "matched_name": "ROBINSON SOMA BAY",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.49,
+    "count": 4649,
+    "recommend_pct": 94,
+    "distance_m": 80,
+    "query": "Robinson Club Soma Bay",
+    "scraped_at": "2026-12-08T15:22:11.913Z"
+  },
+  "hrg-091": {
+    "osm_ref": "way/99861808",
+    "name": "Palm Royale Resort Soma Bay",
+    "hc_id": "bdd6f326-d611-346d-8471-058c0a82f94d",
+    "url": "https://www.holidaycheck.de/hi/palm-royale-resort-soma-bay/bdd6f326-d611-346d-8471-058c0a82f94d",
+    "matched_name": "Palm Royale Resort - Soma Bay",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.49,
+    "count": 2164,
+    "recommend_pct": 95,
+    "distance_m": 56,
+    "query": "Palm Royale Resort Soma Bay",
+    "scraped_at": "2026-12-08T15:22:15.475Z"
+  },
+  "hrg-094": {
+    "osm_ref": "way/633514934",
+    "name": "Mövenpick Waterpark Resort & Spa Soma Bay",
+    "hc_id": "8466243e-a15c-3827-851f-0cc7e4ac1b15",
+    "url": "https://www.holidaycheck.de/hi/moevenpick-waterpark-resort-spa-soma-bay/8466243e-a15c-3827-851f-0cc7e4ac1b15",
+    "matched_name": "Mövenpick Waterpark Resort & Spa Soma Bay",
+    "former_names": [],
+    "stars": 5,
+    "rating": 4.87,
+    "count": 1515,
+    "recommend_pct": 80,
+    "distance_m": 191,
+    "query": "Mövenpick Waterpark Resort & Spa Soma Bay",
+    "scraped_at": "2026-12-08T15:22:30.584Z"
+  },
+  "hrg-095": {
+    "osm_ref": "way/633514935",
+    "name": "Amwaj Beach Club Abu Soma",
+    "hc_id": "f82124a9-7545-38a8-a1fa-e66844bd340a",
+    "url": "https://www.holidaycheck.de/hi/amwaj-beach-club-abu-soma-resort/f82124a9-7545-38a8-a1fa-e66844bd340a",
+    "matched_name": "Amwaj Beach Club Abu Soma Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 4.94,
+    "count": 3424,
+    "recommend_pct": 90,
+    "distance_m": 162,
+    "query": "Amwaj Beach Club Abu Soma",
+    "scraped_at": "2026-12-08T15:22:35.345Z"
+  },
+  "hrg-096": {
+    "osm_ref": "way/99861776",
+    "name": "Shams Safaga Resort",
+    "hc_id": "7d439f7d-cbae-31a7-be39-3679c7d7f3cb",
+    "url": "https://www.holidaycheck.de/hi/shams-safaga-resort/7d439f7d-cbae-31a7-be39-3679c7d7f3cb",
+    "matched_name": "Shams Safaga Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.16,
+    "count": 3566,
+    "recommend_pct": 93,
+    "distance_m": 76,
+    "query": "Shams Safaga Resort",
+    "scraped_at": "2026-12-08T15:22:39.420Z"
+  },
+  "hrg-098": {
+    "osm_ref": "way/99861803",
+    "name": "Amarina Abu Soma Resort & Aquapark",
+    "hc_id": "42014575-dd3b-45b1-b1f9-5ca592f73994",
+    "url": "https://www.holidaycheck.de/hi/amarina-abu-soma-resort-aquapark/42014575-dd3b-45b1-b1f9-5ca592f73994",
+    "matched_name": "Amarina Abu Soma Resort & Aquapark",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.59,
+    "count": 6826,
+    "recommend_pct": 97,
+    "distance_m": 97,
+    "query": "Amarina Abu Soma Resort & Aquapark",
+    "scraped_at": "2026-12-08T15:22:46.594Z"
+  },
+  "hrg-100": {
+    "osm_ref": "way/99861785",
+    "name": "Lotus Bay Hotel",
+    "hc_id": "04880634-8894-3cce-994f-b4cad3f685ad",
+    "url": "https://www.holidaycheck.de/hi/lotus-bay-beach-resort/04880634-8894-3cce-994f-b4cad3f685ad",
+    "matched_name": "Lotus Bay Beach Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 4.56,
+    "count": 1741,
+    "recommend_pct": 78,
+    "distance_m": 54,
+    "query": "Lotus Bay",
+    "scraped_at": "2026-12-08T15:22:56.068Z"
+  },
+  "hrg-103": {
+    "osm_ref": "node/13947730532",
+    "name": "Hawaii Le Jardin Aqua Park",
+    "miss": {
+      "reason": "rejected \"Hawaii Caesar Dreams Resort & Aqua Park - Families and Couples only\": partial name, only 1 review(s)",
+      "comment": "HolidayCheck's closest match \"Hawaii Caesar Dreams Resort & Aqua Park - Families and Couples only\" only partly matches our name and has just 1 review(s), so it is probably a different hotel and is not used.",
+      "at": "2026-12-08T15:31:44.587Z"
+    }
+  },
+  "hrg-105": {
+    "osm_ref": "way/171504389",
+    "name": "Royal Beach",
+    "miss": {
+      "reason": "rejected \"Rehana Royal Beach Resort Aqua Park & Spa\" at 104960 m",
+      "comment": "HolidayCheck's closest match \"Rehana Royal Beach Resort Aqua Park & Spa\" is 104960 m from our map point and the name does not match closely enough, so it is not used.",
+      "at": "2026-12-08T15:31:52.857Z"
+    }
+  },
+  "hrg-106": {
+    "osm_ref": "way/99870852",
+    "name": "Casablanca Beach",
+    "hc_id": "53804b71-a1bf-43b1-9a56-62b381c9b929",
+    "url": "https://www.holidaycheck.de/hi/casablanca-beach/53804b71-a1bf-43b1-9a56-62b381c9b929",
+    "matched_name": "Casablanca Beach",
+    "former_names": [],
+    "stars": null,
+    "rating": 1,
+    "count": 1,
+    "recommend_pct": 0,
+    "distance_m": 72,
+    "query": "Casablanca Beach",
+    "scraped_at": "2026-12-08T15:23:16.279Z"
+  },
+  "hrg-107": {
+    "osm_ref": "node/13950303453",
+    "name": "Magic Beach",
+    "hc_id": "2e7baf2b-143a-347b-86f9-cab65b93c1d4",
+    "url": "https://www.holidaycheck.de/hi/magic-beach-hotel-hurghada/2e7baf2b-143a-347b-86f9-cab65b93c1d4",
+    "matched_name": "Magic Beach Hotel Hurghada",
+    "former_names": [],
+    "stars": 4,
+    "rating": 4.84,
+    "count": 2758,
+    "recommend_pct": 83,
+    "distance_m": 43,
+    "query": "Magic Beach",
+    "scraped_at": "2026-12-08T15:23:20.848Z"
+  },
+  "hrg-108": {
+    "osm_ref": "way/99870840",
+    "name": "Empire Beach",
+    "hc_id": "ee13d794-0fdf-36b6-958c-e37476b47b8d",
+    "url": "https://www.holidaycheck.de/hi/royal-star-empire-beach-resort/ee13d794-0fdf-36b6-958c-e37476b47b8d",
+    "matched_name": "Royal Star Empire Beach Resort",
+    "former_names": [],
+    "stars": 3,
+    "rating": 3.7,
+    "count": 449,
+    "recommend_pct": 61,
+    "distance_m": 83,
+    "query": "Empire Beach",
+    "scraped_at": "2026-12-08T15:23:24.372Z"
+  },
+  "hrg-109": {
+    "osm_ref": "way/99870832",
+    "name": "Meraki Resort",
+    "hc_id": "448d33b4-4664-42f1-b81f-5996ea0949e1",
+    "url": "https://www.holidaycheck.de/hi/meraki-resort-adults-only/448d33b4-4664-42f1-b81f-5996ea0949e1",
+    "matched_name": "Meraki Resort (Adults Only)",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.61,
+    "count": 3291,
+    "recommend_pct": 97,
+    "distance_m": 36,
+    "query": "Meraki Resort",
+    "scraped_at": "2026-12-08T15:23:29.347Z"
+  },
+  "hrg-110": {
+    "osm_ref": "way/99870853",
+    "name": "El Geisum Village",
+    "hc_id": "d34a0665-5511-3fb7-8c1c-04d03bc1cead",
+    "url": "https://www.holidaycheck.de/hi/hotel-geisum-village/d34a0665-5511-3fb7-8c1c-04d03bc1cead",
+    "matched_name": "Hotel Geisum Village",
+    "former_names": [],
+    "stars": 2,
+    "rating": 4.01,
+    "count": 12,
+    "recommend_pct": 100,
+    "distance_m": 365,
+    "query": "El Geisum Village",
+    "scraped_at": "2026-12-08T15:23:33.549Z"
+  },
+  "hrg-112": {
+    "osm_ref": "way/100017173",
+    "name": "King Tut Hotel",
+    "hc_id": "1141533b-bcc8-3bce-ac75-6b34ff25a311",
+    "url": "https://www.holidaycheck.de/hi/king-tut-resort/1141533b-bcc8-3bce-ac75-6b34ff25a311",
+    "matched_name": "King Tut Resort",
+    "former_names": [],
+    "stars": 4,
+    "rating": 4.58,
+    "count": 331,
+    "recommend_pct": 78,
+    "distance_m": 70,
+    "query": "King Tut Hotel",
+    "scraped_at": "2026-12-08T15:23:41.513Z"
+  },
+  "hrg-113": {
+    "osm_ref": "way/98933254",
+    "name": "Beirut Hotel",
+    "miss": {
+      "reason": "no hotel found",
+      "comment": "HolidayCheck search returned no hotel in Egypt with a similar name.",
+      "at": "2026-12-08T15:31:56.177Z"
+    }
+  },
+  "hrg-114": {
+    "osm_ref": "way/146215045",
+    "name": "Sunny Days Palma de Mirette Resort",
+    "hc_id": "99beaf59-ac79-3ebd-8130-270d74b08df8",
+    "url": "https://www.holidaycheck.de/hi/sunny-days-palma-de-mirette-resort-spa/99beaf59-ac79-3ebd-8130-270d74b08df8",
+    "matched_name": "Sunny Days Palma De Mirette Resort & Spa",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.29,
+    "count": 1364,
+    "recommend_pct": 92,
+    "distance_m": 59,
+    "query": "Sunny Days Palma de Mirette Resort",
+    "scraped_at": "2026-12-08T15:23:49.227Z"
+  },
+  "hrg-115": {
+    "osm_ref": "way/171485824",
+    "name": "Florenza Khamsin Beach Resort",
+    "miss": {
+      "reason": "no reviews: \"Florenza Khamsin K203 Hurgada\"",
+      "comment": "HolidayCheck has \"Florenza Khamsin K203 Hurgada\" but no reviews or rating yet.",
+      "at": "2026-12-08T15:32:10.382Z"
+    }
+  },
+  "hrg-116": {
+    "osm_ref": "way/236225899",
+    "name": "Bel Air Azur",
+    "hc_id": "e617fb97-cbdc-354d-87a2-a5c31aff4626",
+    "url": "https://www.holidaycheck.de/hi/bel-air-azur-resort-adults-only/e617fb97-cbdc-354d-87a2-a5c31aff4626",
+    "matched_name": "Bel Air Azur Resort - Adults only",
+    "former_names": [],
+    "stars": 3,
+    "rating": 5.33,
+    "count": 5329,
+    "recommend_pct": 94,
+    "distance_m": 21,
+    "query": "Bel Air Azur",
+    "scraped_at": "2026-12-08T15:24:08.845Z"
+  },
+  "hrg-117": {
+    "osm_ref": "way/99799882",
+    "name": "Aqua Fun",
+    "miss": {
+      "reason": "no reviews: \"Aqua Fun Resort\"",
+      "comment": "HolidayCheck has \"Aqua Fun Resort\" but no reviews or rating yet.",
+      "at": "2026-12-08T15:32:17.834Z"
+    }
+  },
+  "hrg-118": {
+    "osm_ref": "way/171371044",
+    "name": "Tabia Hotel",
+    "hc_id": "1732201c-3d6a-3e90-b3c5-aabf1df4ed43",
+    "url": "https://www.holidaycheck.de/hi/hotel-el-tabia/1732201c-3d6a-3e90-b3c5-aabf1df4ed43",
+    "matched_name": "Hotel El Tabia",
+    "former_names": [],
+    "stars": 2,
+    "rating": 2.24,
+    "count": 7,
+    "recommend_pct": 25,
+    "distance_m": 33,
+    "query": "Tabia Hotel",
+    "scraped_at": "2026-12-08T15:24:19.079Z"
+  },
+  "hrg-119": {
+    "osm_ref": "relation/5284497",
+    "name": "Sunrise Holidаys Resort",
+    "hc_id": "e07117d5-c6eb-3654-893a-47d50891ceef",
+    "url": "https://www.holidaycheck.de/hi/sunrise-holidays-resort-adults-only/e07117d5-c6eb-3654-893a-47d50891ceef",
+    "matched_name": "SUNRISE Holidays Resort (Adults Only)",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.49,
+    "count": 5897,
+    "recommend_pct": 94,
+    "distance_m": 47,
+    "query": "Sunrise Holidays Resort",
+    "scraped_at": "2026-12-08T15:24:25.078Z"
+  },
+  "hrg-120": {
+    "osm_ref": "node/13962076109",
+    "name": "The View",
+    "miss": {
+      "reason": "rejected \"Sky View Suites Hotel\": partial name, only 10 review(s)",
+      "comment": "HolidayCheck's closest match \"Sky View Suites Hotel\" only partly matches our name and has just 10 review(s), so it is probably a different hotel and is not used.",
+      "at": "2026-12-08T15:32:26.738Z"
+    }
+  },
+  "hrg-121": {
+    "osm_ref": "way/99799891",
+    "name": "Sea Shell",
+    "miss": {
+      "reason": "no hotel found",
+      "comment": "HolidayCheck search returned no hotel in Egypt with a similar name.",
+      "at": "2026-12-08T15:32:30.144Z"
+    }
+  },
+  "hrg-122": {
+    "osm_ref": "way/99771307",
+    "name": "Hurghada Marriott Beach Resort",
+    "hc_id": "67062415-dc3d-3bf0-ad99-7f9851afbd45",
+    "url": "https://www.holidaycheck.de/hi/marriott-hurghada-beach-resort/67062415-dc3d-3bf0-ad99-7f9851afbd45",
+    "matched_name": "Marriott Hurghada Beach Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.26,
+    "count": 927,
+    "recommend_pct": 91,
+    "distance_m": 19,
+    "query": "Hurghada Marriott Beach Resort",
+    "scraped_at": "2026-12-08T15:24:36.988Z"
+  },
+  "hrg-126": {
+    "osm_ref": "way/764529606",
+    "name": "The Grand Palace",
+    "hc_id": "15fed0b7-99f3-49ff-82a9-c3387903a1db",
+    "url": "https://www.holidaycheck.de/hi/the-grand-palace-adults-only/15fed0b7-99f3-49ff-82a9-c3387903a1db",
+    "matched_name": "The Grand Palace - Adults only",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.68,
+    "count": 4457,
+    "recommend_pct": 97,
+    "distance_m": 118,
+    "query": "The Grand Palace",
+    "scraped_at": "2026-12-08T15:24:53.276Z"
+  },
+  "hrg-127": {
+    "osm_ref": "way/99756985",
+    "name": "El Samaka Beach",
+    "hc_id": "45f7de46-3faa-3355-b2a6-968758c71856",
+    "url": "https://www.holidaycheck.de/hi/hotel-el-samaka-beach/45f7de46-3faa-3355-b2a6-968758c71856",
+    "matched_name": "Hotel El Samaka Beach",
+    "former_names": [],
+    "stars": 3,
+    "rating": 1.97,
+    "count": 95,
+    "recommend_pct": 2,
+    "distance_m": 207,
+    "query": "El Samaka Beach",
+    "scraped_at": "2026-12-08T15:24:57.332Z"
+  },
+  "hrg-130": {
+    "osm_ref": "node/13977958164",
+    "name": "Continental",
+    "hc_id": "20dec5ac-2b18-3a48-804d-86112d14bc7c",
+    "url": "https://www.holidaycheck.de/hi/continental-hotel-hurghada/20dec5ac-2b18-3a48-804d-86112d14bc7c",
+    "matched_name": "Continental Hotel Hurghada",
+    "former_names": [
+      {
+        "until": 1485734400000,
+        "name": "Moevenpick Resort Hurghada"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.54,
+    "count": 2872,
+    "recommend_pct": 96,
+    "distance_m": 24,
+    "query": "Continental Hotel Hurghada",
+    "scraped_at": "2026-12-08T15:32:42.633Z"
+  },
+  "hrg-133": {
+    "osm_ref": "way/375349448",
+    "name": "White Valley",
+    "hc_id": "1202a061-b970-4a03-9d19-5939d33f308e",
+    "url": "https://www.holidaycheck.de/hi/white-valley-palace/1202a061-b970-4a03-9d19-5939d33f308e",
+    "matched_name": "White Valley Palace",
+    "former_names": [],
+    "stars": null,
+    "rating": 1.68,
+    "count": 3,
+    "recommend_pct": 0,
+    "distance_m": 511,
+    "query": "White Valley",
+    "scraped_at": "2026-12-08T15:29:42.009Z"
+  },
+  "hrg-134": {
+    "osm_ref": "way/1534583086",
+    "name": "Azzurra",
+    "miss": {
+      "reason": "no reviews: \"OSKENA Azzurra Sahl Hasheesh Hurghada\"",
+      "comment": "HolidayCheck has \"OSKENA Azzurra Sahl Hasheesh Hurghada\" but no reviews or rating yet.",
+      "at": "2026-12-08T15:32:48.295Z"
+    }
+  },
+  "hrg-135": {
+    "osm_ref": "way/1412981714",
+    "name": "The V Luxury Resort Sahl Hasheesh",
+    "hc_id": "f02489a4-2fe5-4f7a-8103-237f1d953ac9",
+    "url": "https://www.holidaycheck.de/hi/the-v-luxury-resort-sahl-hasheesh/f02489a4-2fe5-4f7a-8103-237f1d953ac9",
+    "matched_name": "The V Luxury Resort Sahl Hasheesh",
+    "former_names": [],
+    "stars": null,
+    "rating": 5.39,
+    "count": 643,
+    "recommend_pct": 93,
+    "distance_m": 79,
+    "query": "The V Luxury Resort Sahl Hasheesh",
+    "scraped_at": "2026-12-08T15:25:28.043Z"
+  },
+  "hrg-136": {
+    "osm_ref": "way/123204296",
+    "name": "Premier Le Reve Hotel & Spa",
+    "hc_id": "52f6a20c-bbc4-3a79-9f67-a12cc63d2750",
+    "url": "https://www.holidaycheck.de/hi/premier-le-reve-hotel-spa/52f6a20c-bbc4-3a79-9f67-a12cc63d2750",
+    "matched_name": "Premier Le Reve Hotel & Spa",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.78,
+    "count": 2537,
+    "recommend_pct": 98,
+    "distance_m": 72,
+    "query": "Premier Le Reve Hotel & Spa",
+    "scraped_at": "2026-12-08T15:25:32.194Z"
+  },
+  "hrg-137": {
+    "osm_ref": "way/327116905",
+    "name": "The Makadi Spa",
+    "miss": {
+      "reason": "no hotel found",
+      "comment": "HolidayCheck search returned no hotel in Egypt with a similar name.",
+      "at": "2026-12-08T15:32:53.307Z"
+    }
+  },
+  "hrg-138": {
+    "osm_ref": "node/13985550730",
+    "name": "Sunrise Royal Makadi Resort",
+    "hc_id": "06360f55-2555-31cc-af58-af6857c6b905",
+    "url": "https://www.holidaycheck.de/hi/sunrise-royal-makadi-resort/06360f55-2555-31cc-af58-af6857c6b905",
+    "matched_name": "SUNRISE Royal Makadi Resort",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.73,
+    "count": 9461,
+    "recommend_pct": 98,
+    "distance_m": 41,
+    "query": "Sunrise Royal Makadi Resort",
+    "scraped_at": "2026-12-08T15:25:39.813Z"
+  },
+  "hrg-139": {
+    "osm_ref": "node/3648496671",
+    "name": "Jaz Makadina",
+    "hc_id": "0e80382e-6ca6-31d4-bdf8-01b7c53ee0f3",
+    "url": "https://www.holidaycheck.de/hi/jaz-makadina/0e80382e-6ca6-31d4-bdf8-01b7c53ee0f3",
+    "matched_name": "Jaz Makadina",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.89,
+    "count": 10441,
+    "recommend_pct": 99,
+    "distance_m": 144,
+    "query": "Jaz Makadina",
+    "scraped_at": "2026-12-08T15:25:43.848Z"
+  },
+  "hrg-140": {
+    "osm_ref": "relation/5312138",
+    "name": "Tui Blue Makadi Gardens",
+    "hc_id": "c2997f87-8149-3b83-ad07-52ded06b77c0",
+    "url": "https://www.holidaycheck.de/hi/jaz-makadi-gardens-tui-blue-makadi-gardens-adults-friendly-16-years-plus/c2997f87-8149-3b83-ad07-52ded06b77c0",
+    "matched_name": "Jaz Makadi Gardens - TUI BLUE Makadi Gardens - Adults Friendly 16 Years Plus",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.85,
+    "count": 3506,
+    "recommend_pct": 99,
+    "distance_m": 2,
+    "query": "Tui Blue Makadi Gardens",
+    "scraped_at": "2026-12-08T15:25:48.246Z"
+  },
+  "hrg-141": {
+    "osm_ref": "way/103697116",
+    "name": "Sharm El Naga Resort Bungalows",
+    "hc_id": "b51b4314-8311-4f0e-abbc-6849b3174637",
+    "url": "https://www.holidaycheck.de/hi/sharm-el-naga-resort-and-diving-center/b51b4314-8311-4f0e-abbc-6849b3174637",
+    "matched_name": "Sharm El Naga Resort and Diving Center",
+    "former_names": [],
+    "stars": 3.5,
+    "rating": 5.71,
+    "count": 14,
+    "recommend_pct": 96,
+    "distance_m": 36,
+    "query": "Sharm El Naga Resort Bungalows",
+    "scraped_at": "2026-12-08T15:25:53.037Z"
+  },
+  "hrg-142": {
+    "osm_ref": "way/1446667926",
+    "name": "Sentido Naga Bay",
+    "hc_id": "36fb872a-2d7e-4a65-8cfa-67c071168cf8",
+    "url": "https://www.holidaycheck.de/hi/sentido-naga-bay/36fb872a-2d7e-4a65-8cfa-67c071168cf8",
+    "matched_name": "Sentido Naga Bay",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.58,
+    "count": 928,
+    "recommend_pct": 96,
+    "distance_m": 387,
+    "query": "Sentido Naga Bay",
+    "scraped_at": "2026-12-08T15:25:58.985Z"
+  },
+  "hrg-143": {
+    "osm_ref": "way/99861812",
+    "name": "Shams Prestige Abu Soma",
+    "hc_id": "82768a0d-8678-310a-9135-2b65d8a5d83b",
+    "url": "https://www.holidaycheck.de/hi/shams-prestige-abu-soma-adults-only/82768a0d-8678-310a-9135-2b65d8a5d83b",
+    "matched_name": "Shams Prestige Abu Soma-Adults Only",
+    "former_names": [],
+    "stars": 5,
+    "rating": 5.69,
+    "count": 3267,
+    "recommend_pct": 96,
+    "distance_m": 49,
+    "query": "Shams Prestige Abu Soma",
+    "scraped_at": "2026-12-08T15:26:03.081Z"
+  },
+  "hrg-144": {
+    "osm_ref": "way/148332396",
+    "name": "Imperial Shams Abu Soma",
+    "hc_id": "51522f11-193c-3ac9-a97d-2d07dbb0a6d3",
+    "url": "https://www.holidaycheck.de/hi/imperial-shams-abu-soma/51522f11-193c-3ac9-a97d-2d07dbb0a6d3",
+    "matched_name": "Imperial Shams Abu Soma",
+    "former_names": [],
+    "stars": 4,
+    "rating": 5.31,
+    "count": 3985,
+    "recommend_pct": 93,
+    "distance_m": 30,
+    "query": "Imperial Shams Abu Soma",
+    "scraped_at": "2026-12-08T15:26:06.563Z"
+  },
+  "hrg-009": {
+    "osm_ref": "way/99905044",
+    "name": "Rewaya Inn Resort",
+    "hc_id": "8e06136e-ebf9-4c34-90fe-0af3034c9a48",
+    "url": "https://www.holidaycheck.de/hi/rewaya-inn-resort/8e06136e-ebf9-4c34-90fe-0af3034c9a48",
+    "matched_name": "Rewaya Inn Resort",
+    "former_names": [
+      {
+        "until": 1765324800000,
+        "name": "Hawaii Paradise Aqua Park"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.39,
+    "count": 648,
+    "recommend_pct": 92,
+    "distance_m": 177,
+    "query": "Rewaya Inn Resort",
+    "scraped_at": "2026-12-08T15:26:27.354Z"
+  },
+  "hrg-011": {
+    "osm_ref": "way/99905056",
+    "name": "Golden Beach Resort",
+    "hc_id": "f186695e-c031-3b5c-ae2c-5bc40f7a56dc",
+    "url": "https://www.holidaycheck.de/hi/golden-beach-resort/f186695e-c031-3b5c-ae2c-5bc40f7a56dc",
+    "matched_name": "Golden Beach Resort",
+    "former_names": [
+      {
+        "until": 1543795200000,
+        "name": "Movie Gate Golden Beach Hurghada"
+      }
+    ],
+    "stars": 4,
+    "rating": 5.2,
+    "count": 8936,
+    "recommend_pct": 91,
+    "distance_m": 167,
+    "query": "Golden Beach Resort",
+    "scraped_at": "2026-12-08T15:26:31.326Z"
+  },
+  "hrg-013": {
+    "osm_ref": "way/666242436",
+    "name": "SUNRISE Alora Aqua Park Resort",
+    "hc_id": "ef9d148a-9f9a-37bd-bf0e-5499eafdccd2",
+    "url": "https://www.holidaycheck.de/hi/sunrise-alora-aqua-park-resort/ef9d148a-9f9a-37bd-bf0e-5499eafdccd2",
+    "matched_name": "SUNRISE Alora Aqua Park Resort",
+    "former_names": [
+      {
+        "until": 1738713600000,
+        "name": "Hawaii Caesar Palace"
+      }
+    ],
+    "stars": 4,
+    "rating": 5.03,
+    "count": 1250,
+    "recommend_pct": 87,
+    "distance_m": 148,
+    "query": "SUNRISE Alora Aqua Park Resort",
+    "scraped_at": "2026-12-08T15:26:34.763Z"
+  },
+  "hrg-022": {
+    "osm_ref": "way/99870835",
+    "name": "Zahbia Beach Resort",
+    "hc_id": "6bf27944-4b34-3205-b504-ba95b81c664f",
+    "url": "https://www.holidaycheck.de/hi/new-eagles-downtown-zahabia-resort-aqua-park/6bf27944-4b34-3205-b504-ba95b81c664f",
+    "matched_name": "NEW Eagles Downtown Zahabia Resort & Aqua Park",
+    "former_names": [
+      {
+        "until": 1714003200000,
+        "name": "Hotel Zahabia"
+      }
+    ],
+    "stars": 4,
+    "rating": 4.77,
+    "count": 285,
+    "recommend_pct": 81,
+    "distance_m": 126,
+    "query": "Zahabia Hotel & Beach Resort",
+    "scraped_at": "2026-12-08T15:26:48.017Z"
+  },
+  "hrg-037": {
+    "osm_ref": "way/99756107",
+    "name": "Swiss Inn Resort Hurghada",
+    "hc_id": "80fa2c80-bcec-3699-aa43-d5040949b2c1",
+    "url": "https://www.holidaycheck.de/hi/swiss-inn-resort-hurghada/80fa2c80-bcec-3699-aa43-d5040949b2c1",
+    "matched_name": "Swiss Inn Resort Hurghada",
+    "former_names": [
+      {
+        "until": 1606694400000,
+        "name": "Hilton Hurghada Resort"
+      }
+    ],
+    "stars": 5,
+    "rating": 4.97,
+    "count": 896,
+    "recommend_pct": 83,
+    "distance_m": 263,
+    "query": "Swiss Inn Resort Hurghada",
+    "scraped_at": "2026-12-08T15:26:52.215Z"
+  },
+  "hrg-048": {
+    "osm_ref": "way/99750702",
+    "name": "Sunrise Crystal Bay Resort",
+    "hc_id": "b9878f66-ece9-3dbd-9b68-b13aeaf76a19",
+    "url": "https://www.holidaycheck.de/hi/sunrise-crystal-bay-resort/b9878f66-ece9-3dbd-9b68-b13aeaf76a19",
+    "matched_name": "SUNRISE Crystal Bay Resort",
+    "former_names": [
+      {
+        "until": 1753660800000,
+        "name": "SUNRISE Crystal Bay - TUI BLUE"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.74,
+    "count": 6636,
+    "recommend_pct": 98,
+    "distance_m": 269,
+    "query": "Sunrise Crystal Bay Resort",
+    "scraped_at": "2026-12-08T15:26:55.556Z"
+  },
+  "hrg-054": {
+    "osm_ref": "way/99750723",
+    "name": "Mirage Bay Resort & Aqua Park",
+    "hc_id": "2d4b9c8a-9bae-3380-ab17-1f0c10d966ab",
+    "url": "https://www.holidaycheck.de/hi/mirage-bay-resort-aqua-park/2d4b9c8a-9bae-3380-ab17-1f0c10d966ab",
+    "matched_name": "Mirage Bay Resort & Aqua Park",
+    "former_names": [
+      {
+        "until": 1505088000000,
+        "name": "Lillyland Beach Club"
+      }
+    ],
+    "stars": 4,
+    "rating": 2.41,
+    "count": 1961,
+    "recommend_pct": 25,
+    "distance_m": 173,
+    "query": "Mirage Bay Resort & Aqua Park",
+    "scraped_at": "2026-12-08T15:26:59.132Z"
+  },
+  "hrg-061": {
+    "osm_ref": "relation/19894180",
+    "name": "Hurghada Long Beach Resort",
+    "hc_id": "68e11bd9-4f19-3f3c-84ee-03379debc641",
+    "url": "https://www.holidaycheck.de/hi/hurghada-long-beach-resort/68e11bd9-4f19-3f3c-84ee-03379debc641",
+    "matched_name": "Hurghada Long Beach Resort",
+    "former_names": [
+      {
+        "until": 1539043200000,
+        "name": "Hilton Long Beach Resort"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.19,
+    "count": 4956,
+    "recommend_pct": 92,
+    "distance_m": 263,
+    "query": "Hurghada Long Beach Resort",
+    "scraped_at": "2026-12-08T15:27:02.482Z"
+  },
+  "hrg-064": {
+    "osm_ref": "way/99750728",
+    "name": "KaiSol Romance Resort",
+    "hc_id": "7fba4eba-aef3-33be-af88-82f4030dd859",
+    "url": "https://www.holidaycheck.de/hi/kaisol-romance-resort/7fba4eba-aef3-33be-af88-82f4030dd859",
+    "matched_name": "Kaisol Romance Resort",
+    "former_names": [
+      {
+        "until": 1609200000000,
+        "name": "SUNRISE Romance Resort -Grand Select"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.66,
+    "count": 1774,
+    "recommend_pct": 95,
+    "distance_m": 89,
+    "query": "KaiSol Romance Resort",
+    "scraped_at": "2026-12-08T15:27:05.816Z"
+  },
+  "hrg-065": {
+    "osm_ref": "way/902067823",
+    "name": "Serenity Sky Arc Sahl Hasheesh",
+    "hc_id": "98b5355c-86e0-41d5-a6b4-0231a188d06d",
+    "url": "https://www.holidaycheck.de/hi/srnty-sahl-hasheesh/98b5355c-86e0-41d5-a6b4-0231a188d06d",
+    "matched_name": "SRNTY Sahl Hasheesh",
+    "former_names": [
+      {
+        "until": 1772582400000,
+        "name": "Serenity Sky Arc Sahl Hasheesh"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.73,
+    "count": 626,
+    "recommend_pct": 99,
+    "distance_m": 231,
+    "query": "SRNTY Sahl Hasheesh",
+    "scraped_at": "2026-12-08T15:27:11.194Z"
+  },
+  "hrg-073": {
+    "osm_ref": "way/327114918",
+    "name": "The Grand Makadi",
+    "hc_id": "dacc796e-4357-3c1f-b274-1e4962ddccd8",
+    "url": "https://www.holidaycheck.de/hi/grand-makadi/dacc796e-4357-3c1f-b274-1e4962ddccd8",
+    "matched_name": "Grand Makadi",
+    "former_names": [],
+    "stars": 4.5,
+    "rating": 5.46,
+    "count": 7580,
+    "recommend_pct": 96,
+    "distance_m": 105,
+    "query": "The Grand Makadi",
+    "scraped_at": "2026-12-08T15:27:16.584Z"
+  },
+  "hrg-081": {
+    "osm_ref": "relation/5312140",
+    "name": "Jaz Makadi Oasis",
+    "hc_id": "8ba048c1-29d6-358b-aa1c-0884b819ba39",
+    "url": "https://www.holidaycheck.de/hi/jaz-makadi-oasis-resort/8ba048c1-29d6-358b-aa1c-0884b819ba39",
+    "matched_name": "Jaz Makadi Oasis Resort",
+    "former_names": [
+      {
+        "until": 1461628800000,
+        "name": "Iberotel Makadi Oasis Club &"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.76,
+    "count": 10020,
+    "recommend_pct": 98,
+    "distance_m": 158,
+    "query": "Jaz Makadi Oasis",
+    "scraped_at": "2026-12-08T15:27:20.446Z"
+  },
+  "hrg-084": {
+    "osm_ref": "way/99751798",
+    "name": "JAZ Palmariva Beach",
+    "hc_id": "562d383c-b015-3387-878b-d4ae7de22f70",
+    "url": "https://www.holidaycheck.de/hi/jaz-palmariva-beach/562d383c-b015-3387-878b-d4ae7de22f70",
+    "matched_name": "JAZ Palmariva Beach",
+    "former_names": [
+      {
+        "until": 1761609600000,
+        "name": "LABRANDA Club Makadi"
+      }
+    ],
+    "stars": 5,
+    "rating": 4.99,
+    "count": 4835,
+    "recommend_pct": 86,
+    "distance_m": 134,
+    "query": "JAZ Palmariva Beach",
+    "scraped_at": "2026-12-08T15:27:24.238Z"
+  },
+  "hrg-086": {
+    "osm_ref": "way/99751805",
+    "name": "Serenity Alpha Beach",
+    "hc_id": "fadedeea-bb90-3760-a98b-86d1e950f9b7",
+    "url": "https://www.holidaycheck.de/hi/srnty-sea-reef-x-serenity-alpha-beach/fadedeea-bb90-3760-a98b-86d1e950f9b7",
+    "matched_name": "SRNTY Sea Reef - X Serenity Alpha Beach",
+    "former_names": [
+      {
+        "until": 1715731200000,
+        "name": "Serenity Makadi Beach"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.56,
+    "count": 8400,
+    "recommend_pct": 97,
+    "distance_m": 195,
+    "query": "Serenity Alpha Beach",
+    "scraped_at": "2026-12-08T15:27:27.737Z"
+  },
+  "hrg-087": {
+    "osm_ref": "way/216979474",
+    "name": "Serenity Alma Heights",
+    "hc_id": "644a69fd-1f0b-3bd7-b519-35465c0aa232",
+    "url": "https://www.holidaycheck.de/hi/srnty-sun-ray-x-serenity-alma-heights/644a69fd-1f0b-3bd7-b519-35465c0aa232",
+    "matched_name": "SRNTY Sun Ray - X Serenity Alma Heights",
+    "former_names": [
+      {
+        "until": 1715731200000,
+        "name": "Serenity Fun City"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.55,
+    "count": 2679,
+    "recommend_pct": 96,
+    "distance_m": 273,
+    "query": "Serenity Alma Heights",
+    "scraped_at": "2026-12-08T15:27:31.128Z"
+  },
+  "hrg-088": {
+    "osm_ref": "way/777125436",
+    "name": "Siva Golden Bay Makadi",
+    "hc_id": "b9aae208-1943-4591-b964-8f438d01933f",
+    "url": "https://www.holidaycheck.de/hi/siva-golden-bay-makadi/b9aae208-1943-4591-b964-8f438d01933f",
+    "matched_name": "Siva Golden Bay Makadi",
+    "former_names": [
+      {
+        "until": 1693785600000,
+        "name": "Red Sea Taj Mahal Resort & Aqua Park"
+      }
+    ],
+    "stars": 4,
+    "rating": 5.05,
+    "count": 1895,
+    "recommend_pct": 89,
+    "distance_m": 182,
+    "query": "Siva Golden Bay Makadi",
+    "scraped_at": "2026-12-08T15:27:34.446Z"
+  },
+  "hrg-092": {
+    "osm_ref": "way/633514933",
+    "name": "Jaz Soma Bay",
+    "hc_id": "ae8916bf-e815-4592-873b-43f96b006228",
+    "url": "https://www.holidaycheck.de/hi/jaz-soma-beach/ae8916bf-e815-4592-873b-43f96b006228",
+    "matched_name": "JAZ Soma Beach",
+    "former_names": [
+      {
+        "until": 1727654400000,
+        "name": "Solymar Soma Beach"
+      }
+    ],
+    "stars": 4,
+    "rating": 5.77,
+    "count": 4721,
+    "recommend_pct": 98,
+    "distance_m": 102,
+    "query": "Jaz Soma Bay",
+    "scraped_at": "2026-12-08T15:27:37.930Z"
+  },
+  "hrg-093": {
+    "osm_ref": "way/99861820",
+    "name": "Caribbean World Resort",
+    "hc_id": "0b43d687-f22e-34a5-94d1-c3b405265674",
+    "url": "https://www.holidaycheck.de/hi/sentido-caribbean-world-soma-bay/0b43d687-f22e-34a5-94d1-c3b405265674",
+    "matched_name": "Sentido Caribbean World Soma Bay",
+    "former_names": [
+      {
+        "until": 1729814400000,
+        "name": "Caribbean World Resort Soma Bay"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.39,
+    "count": 6127,
+    "recommend_pct": 92,
+    "distance_m": 174,
+    "query": "Caribbean World Resort",
+    "scraped_at": "2026-12-08T15:27:41.290Z"
+  },
+  "hrg-097": {
+    "osm_ref": "way/99861827",
+    "name": "Seven Seas Jolie Bay (ex. Aqua Mondo Abu Soma) Resort",
+    "hc_id": "b36457b1-8fb6-4f69-ac93-013534bc6d4a",
+    "url": "https://www.holidaycheck.de/hi/seven-seas-jolie-bay-resort/b36457b1-8fb6-4f69-ac93-013534bc6d4a",
+    "matched_name": "Seven Seas Jolie Bay Resort",
+    "former_names": [
+      {
+        "until": 1740009600000,
+        "name": "Aqua Mondo Abu Soma Resort"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.29,
+    "count": 832,
+    "recommend_pct": 92,
+    "distance_m": 103,
+    "query": "Seven Seas Jolie Bay Resort",
+    "scraped_at": "2026-12-08T15:27:44.663Z"
+  },
+  "hrg-099": {
+    "osm_ref": "way/99861813",
+    "name": "Eagle Paradise Abu Soma",
+    "hc_id": "369793e4-39f9-3fca-a596-c5a120838b99",
+    "url": "https://www.holidaycheck.de/hi/eagles-paradise-abu-soma/369793e4-39f9-3fca-a596-c5a120838b99",
+    "matched_name": "Eagles Paradise Abu Soma",
+    "former_names": [
+      {
+        "until": 1712534400000,
+        "name": "Paradise Abu Soma"
+      }
+    ],
+    "stars": 4,
+    "rating": 4.79,
+    "count": 3853,
+    "recommend_pct": 83,
+    "distance_m": 164,
+    "query": "Eagle Paradise Abu Soma",
+    "scraped_at": "2026-12-08T15:27:49.134Z"
+  },
+  "hrg-102": {
+    "osm_ref": "way/294907931",
+    "name": "AMC Royal Hotel & Spa",
+    "hc_id": "f5a2f939-e430-36a3-9244-f0621020cdc4",
+    "url": "https://www.holidaycheck.de/hi/amc-royal-hotel-spa/f5a2f939-e430-36a3-9244-f0621020cdc4",
+    "matched_name": "AMC Royal Hotel & SPA",
+    "former_names": [
+      {
+        "until": 1534204800000,
+        "name": "AMC Royal Hotel Hurghada"
+      }
+    ],
+    "stars": 5,
+    "rating": 4.7,
+    "count": 1349,
+    "recommend_pct": 84,
+    "distance_m": 1,
+    "query": "AMC Royal Hotel & Spa",
+    "scraped_at": "2026-12-08T15:27:52.554Z"
+  },
+  "hrg-123": {
+    "osm_ref": "node/13962544584",
+    "name": "Elysees Dream Beach",
+    "hc_id": "a71ce50c-5c61-302c-9d29-7947d3bc67c7",
+    "url": "https://www.holidaycheck.de/hi/elysees-dream-beach-hotel-by-amarina-hotels-resorts/a71ce50c-5c61-302c-9d29-7947d3bc67c7",
+    "matched_name": "Elysees Dream Beach Hotel by Amarina Hotels & Resorts",
+    "former_names": [
+      {
+        "until": 1527206400000,
+        "name": "Elysees Hotel"
+      }
+    ],
+    "stars": 4,
+    "rating": 4.97,
+    "count": 505,
+    "recommend_pct": 85,
+    "distance_m": 20,
+    "query": "Elysees Dream Beach",
+    "scraped_at": "2026-12-08T15:27:55.843Z"
+  },
+  "hrg-124": {
+    "osm_ref": "way/99771305",
+    "name": "Marlin Inn",
+    "hc_id": "01fad42c-87e8-3602-9155-67e788360515",
+    "url": "https://www.holidaycheck.de/hi/marlin-inn-azur-resort/01fad42c-87e8-3602-9155-67e788360515",
+    "matched_name": "Marlin Inn Azur Resort",
+    "former_names": [
+      {
+        "until": 1517875200000,
+        "name": "Marlin Inn Beach"
+      }
+    ],
+    "stars": 4,
+    "rating": 5.02,
+    "count": 639,
+    "recommend_pct": 85,
+    "distance_m": 46,
+    "query": "Marlin Inn",
+    "scraped_at": "2026-12-08T15:28:00.194Z"
+  },
+  "hrg-129": {
+    "osm_ref": "way/99756968",
+    "name": "SUNRISE Aqua Joy Resort",
+    "hc_id": "b1c2f2af-292f-39ee-9910-51bd22c15660",
+    "url": "https://www.holidaycheck.de/hi/sunrise-aqua-joy-resort/b1c2f2af-292f-39ee-9910-51bd22c15660",
+    "matched_name": "SUNRISE Aqua Joy Resort",
+    "former_names": [
+      {
+        "until": 1574899200000,
+        "name": "Hawaii Palm Aqua Park"
+      }
+    ],
+    "stars": 4,
+    "rating": 5.45,
+    "count": 2273,
+    "recommend_pct": 96,
+    "distance_m": 169,
+    "query": "SUNRISE Aqua Joy Resort",
+    "scraped_at": "2026-12-08T15:28:03.508Z"
+  },
+  "hrg-131": {
+    "osm_ref": "node/13977958153",
+    "name": "Gravity",
+    "hc_id": "27ebb555-7401-4b29-a983-593346ac4af2",
+    "url": "https://www.holidaycheck.de/hi/gravity-hotel-aqua-park-hurghada/27ebb555-7401-4b29-a983-593346ac4af2",
+    "matched_name": "Gravity Hotel & Aqua Park Hurghada",
+    "former_names": [
+      {
+        "until": 1644710400000,
+        "name": "Samra Bay Hotel & Resort"
+      }
+    ],
+    "stars": 5,
+    "rating": 5.47,
+    "count": 4733,
+    "recommend_pct": 97,
+    "distance_m": 31,
+    "query": "Gravity",
+    "scraped_at": "2026-12-08T15:28:08.738Z"
   }
 }

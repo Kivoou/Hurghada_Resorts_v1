@@ -14,10 +14,12 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const file = (p) => path.join(ROOT, p);
 const scraped = JSON.parse(fs.readFileSync(file('workflows/holidaycheck_scraped.json'), 'utf8'));
-const current = JSON.parse(fs.readFileSync(file('workflows/holidaycheck_manual.json'), 'utf8'));
+const live = JSON.parse(fs.readFileSync(file('workflows/holidaycheck_manual.json'), 'utf8'));
 if (!fs.existsSync(file('workflows/holidaycheck_manual.previous.json'))) {
-  fs.writeFileSync(file('workflows/holidaycheck_manual.previous.json'), `${JSON.stringify(current, null, 1)}\n`);
+  fs.writeFileSync(file('workflows/holidaycheck_manual.previous.json'), `${JSON.stringify(live, null, 1)}\n`);
 }
+// Always start from the ORIGINAL values, so re-running this script is safe and a resort the scraper later rejects reverts to its old value.
+const current = JSON.parse(fs.readFileSync(file('workflows/holidaycheck_manual.previous.json'), 'utf8'));
 const today = new Date().toISOString().slice(0, 10);
 const next = {};
 let replaced = 0; let added = 0; let kept = 0;
@@ -41,5 +43,16 @@ for (const [id, s] of Object.entries(scraped)) {
   };
   if (had) replaced += 1; else added += 1;
 }
+// An old value whose rating+count pair is exactly another resort's freshly scraped pair was copied from that resort
+// (e.g. old hrg-017 = 5.6 (3291) = hrg-109 Meraki): drop it instead of keeping a wrong value.
+const pair = (x) => `${Math.round(x.rating * 10) / 10}|${x.count}`;
+const scrapedPairs = new Map(Object.entries(scraped).filter(([, s]) => !s.miss).map(([id, s]) => [pair(s), id]));
+const dropped = [];
+for (const [id, s] of Object.entries(scraped)) {
+  if (!s.miss || !current[s.osm_ref]) continue;
+  const owner = scrapedPairs.get(pair(current[s.osm_ref]));
+  if (owner && owner !== id) { dropped.push(`${id} (old value is ${owner}'s)`); delete next[s.osm_ref]; kept -= 1; }
+}
+if (dropped.length) console.log(`Dropped old values copied from another resort: ${dropped.join(', ')}`);
 fs.writeFileSync(file('workflows/holidaycheck_manual.json'), `${JSON.stringify(next, null, 1)}\n`);
 console.log(`HolidayCheck values: ${replaced} overwritten, ${added} new, ${kept} old value kept (scraper found no match). Original saved in workflows/holidaycheck_manual.previous.json`);
