@@ -143,3 +143,31 @@ h3{margin:0;font-size:16px;line-height:20px;font-weight:700;letter-spacing:-.2px
 .vr.up .k{color:var(--up)}.vr.dn .k{color:var(--dn)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.icons .grid{grid-template-columns:minmax(0,1.6fr) minmax(0,.85fr) minmax(0,.8fr);column-gap:6px}.icons .grid .k{letter-spacing:.4px;white-space:nowrap}.nr{margin:0;color:var(--ink3);font-size:12px}`;
 const page=(k,o)=>`<!doctype html><html lang=en><meta charset=utf8><style>${css}</style><h2>${k}</h2>`+pick.map(r=>card(r,o)).join('');
 V.forEach(([k,o],i)=>fs.writeFileSync(`f${i+1}.html`,page(k,o)));
+
+/* Keyboard-navigable viewer: ← / → (or 1–9, 0) switch versions */
+const NOTES=['Gold stars in an outlined chip · reference version','Stars on the stub under the rank · cleanest title row','Solid gold star badge · counts inside the pills · most compact',
+ 'Five-star scale with glow · beach and guest tags','Segmented ratings, one segment per scale point','Pastel stub · stars with caption','Black card · graphite stub with gold labels',
+ 'Icon fields · ▲/▼ verdict','Dense 3×3 details · no route line','Navy stub with score-coloured top edge · segmented ratings'];
+const slides=V.map(([k,o],i)=>`<section class=slide data-i=${i} ${i?'hidden':''} aria-label="${k}"><div class=cards>${pick.map(r=>card(r,o)).join('')}</div></section>`).join('');
+const viewer=`<!doctype html><html lang=en><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><title>First class · F1–F10</title><style>${css}
+body{padding:0;min-height:100vh}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px 14px;background:#0f1015ee;backdrop-filter:blur(8px);border-bottom:1px solid #22242e}
+.bar h1{margin:0;font-size:15px;line-height:20px}.bar p{margin:0;font-size:12px;color:#a9a9b8}.bar .t{flex:1;min-width:0}
+.nav{width:36px;height:36px;border-radius:10px;border:1px solid #33354a;background:#1b1c25;color:#ecebf3;font-size:16px;cursor:pointer}.nav:focus-visible{outline:2px solid #a99cf0}
+.dots{display:flex;gap:4px;justify-content:center;padding:8px 0 0}.dots button{min-width:28px;height:24px;border-radius:6px;border:0;background:#22242e;color:#a9a9b8;font:600 11px system-ui;cursor:pointer}.dots button[aria-current=true]{background:#a99cf0;color:#121318}
+.cards{width:390px;max-width:100%;margin:0 auto;padding:12px}
+.hint{text-align:center;font-size:11px;color:#6f7080;padding:4px 0 16px}kbd{border:1px solid #3a3c4a;border-radius:4px;padding:0 4px;font:inherit}
+</style>
+<div class=bar><button class=nav id=prev aria-label="Previous version">←</button><div class=t><h1 id=ttl></h1><p id=note></p></div><button class=nav id=next aria-label="Next version">→</button></div>
+<div class=dots role=tablist>${V.map(([k],i)=>`<button data-go=${i} aria-label="${k}">F${i+1}</button>`).join('')}</div>
+<p class=hint><kbd>←</kbd> <kbd>→</kbd> to switch · <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd> to jump</p>
+${slides}
+<script>
+const T=${JSON.stringify(V.map(([k])=>k))},N=${JSON.stringify(NOTES)};let i=0;
+const S=[...document.querySelectorAll('.slide')],D=[...document.querySelectorAll('[data-go]')];
+function show(n){i=(n+S.length)%S.length;S.forEach((s,j)=>s.hidden=j!==i);D.forEach((d,j)=>d.setAttribute('aria-current',j===i));ttl.textContent=T[i]+'  ('+(i+1)+'/'+S.length+')';note.textContent=N[i];scrollTo(0,0);history.replaceState(null,'','#F'+(i+1));}
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'&&e.altKey){show(i+1);e.preventDefault();}else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}else if(/^[0-9]$/.test(e.key))show(e.key==='0'?9:+e.key-1);});
+prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);D.forEach(d=>d.onclick=()=>show(+d.dataset.go));
+show(Math.max(0,(+location.hash.slice(2)||1)-1));focus();
+</script>`;
+fs.writeFileSync('/home/user/Hurghada_Resorts_v1/docs/redesign/first-class/index.html',viewer);
