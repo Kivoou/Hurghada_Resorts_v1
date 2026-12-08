@@ -126,7 +126,7 @@ export async function scrapeResort(resort, { names = [], fetchImpl = fetch, gapM
         matched_name: page.name,
         former_names: page.former_names,
         stars: page.stars,
-        rating: Math.round(page.rating * 100) / 100, // native 1–6 scale
+        rating: Math.round(page.rating * 10000) / 10000, // native 1–6 scale, 4 decimals (rounded once, to 1 decimal, only when applied)
         count: page.count,
         recommend_pct: page.recommend == null ? null : Math.round(page.recommend * 100),
         distance_m: Math.round(distanceM),

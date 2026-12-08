@@ -1,7 +1,7 @@
 {
  "way/752990050": {
-  "rating": 5.9,
-  "rating_exact": 5.85,
+  "rating": 5.8,
+  "rating_exact": 5.8497,
   "count": 400,
   "recommend_pct": 99,
   "checked_at": "2026-12-08",
@@ -111,7 +111,7 @@
  },
  "way/171504392": {
   "rating": 5.3,
-  "rating_exact": 5.25,
+  "rating_exact": 5.2538,
   "count": 909,
   "recommend_pct": 91,
   "checked_at": "2026-12-08",
@@ -133,7 +133,7 @@
  },
  "way/171504380": {
   "rating": 5.3,
-  "rating_exact": 5.25,
+  "rating_exact": 5.2533,
   "count": 1666,
   "recommend_pct": 89,
   "checked_at": "2026-12-08",
@@ -320,7 +320,7 @@
  },
  "way/99756104": {
   "rating": 5.2,
-  "rating_exact": 5.15,
+  "rating_exact": 5.1531,
   "count": 5340,
   "recommend_pct": 91,
   "checked_at": "2026-12-08",
@@ -363,8 +363,8 @@
   "url": "https://www.holidaycheck.de/hi/swiss-inn-resort-hurghada/80fa2c80-bcec-3699-aa43-d5040949b2c1"
  },
  "way/99756101": {
-  "rating": 5.9,
-  "rating_exact": 5.85,
+  "rating": 5.8,
+  "rating_exact": 5.8463,
   "count": 2256,
   "recommend_pct": 98,
   "checked_at": "2026-12-08",
@@ -441,7 +441,7 @@
  },
  "way/99750726": {
   "rating": 5.3,
-  "rating_exact": 5.25,
+  "rating_exact": 5.2516,
   "count": 6021,
   "recommend_pct": 91,
   "checked_at": "2026-12-08",
@@ -639,7 +639,7 @@
  },
  "way/1412981715": {
   "rating": 5.2,
-  "rating_exact": 5.15,
+  "rating_exact": 5.1539,
   "count": 1329,
   "recommend_pct": 86,
   "checked_at": "2026-12-08",
@@ -859,7 +859,7 @@
  },
  "way/216979474": {
   "rating": 5.6,
-  "rating_exact": 5.55,
+  "rating_exact": 5.5504,
   "count": 2679,
   "recommend_pct": 96,
   "checked_at": "2026-12-08",
@@ -869,8 +869,8 @@
   "url": "https://www.holidaycheck.de/hi/srnty-sun-ray-x-serenity-alma-heights/644a69fd-1f0b-3bd7-b519-35465c0aa232"
  },
  "way/777125436": {
-  "rating": 5.1,
-  "rating_exact": 5.05,
+  "rating": 5,
+  "rating_exact": 5.0499,
   "count": 1895,
   "recommend_pct": 89,
   "checked_at": "2026-12-08",
@@ -1244,7 +1244,7 @@
  },
  "relation/5312138": {
   "rating": 5.9,
-  "rating_exact": 5.85,
+  "rating_exact": 5.8532,
   "count": 3506,
   "recommend_pct": 99,
   "checked_at": "2026-12-08",
@@ -1332,7 +1332,7 @@
  },
  "way/99756968": {
   "rating": 5.5,
-  "rating_exact": 5.45,
+  "rating_exact": 5.4542,
   "count": 2273,
   "recommend_pct": 96,
   "checked_at": "2026-12-08",

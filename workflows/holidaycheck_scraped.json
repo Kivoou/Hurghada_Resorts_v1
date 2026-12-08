@@ -7,12 +7,12 @@
     "matched_name": "Casa Cook El Gouna - Adults Only",
     "former_names": [],
     "stars": 5,
-    "rating": 5.85,
+    "rating": 5.8497,
     "count": 400,
     "recommend_pct": 99,
     "distance_m": 85,
     "query": "Casa Cook El Gouna",
-    "scraped_at": "2026-12-08T15:14:58.476Z"
+    "scraped_at": "2026-12-08T15:46:01.374Z"
   },
   "hrg-002": {
     "osm_ref": "node/13260209996",
@@ -136,12 +136,12 @@
     "matched_name": "Bellagio Beach Resort & Spa",
     "former_names": [],
     "stars": 5,
-    "rating": 5.25,
+    "rating": 5.2538,
     "count": 909,
     "recommend_pct": 91,
     "distance_m": 229,
     "query": "Bellagio Beach Resort and Spa",
-    "scraped_at": "2026-12-08T15:16:02.983Z"
+    "scraped_at": "2026-12-08T15:46:05.136Z"
   },
   "hrg-014": {
     "osm_ref": "way/171504380",
@@ -151,12 +151,12 @@
     "matched_name": "SUNRISE Azalea Aqua Park Resort",
     "former_names": [],
     "stars": 4,
-    "rating": 5.25,
+    "rating": 5.2533,
     "count": 1666,
     "recommend_pct": 89,
     "distance_m": 140,
     "query": "SUNRISE Azalea Aqua Park Resort",
-    "scraped_at": "2026-12-08T15:16:13.210Z"
+    "scraped_at": "2026-12-08T15:46:08.758Z"
   },
   "hrg-015": {
     "osm_ref": "way/99870845",
@@ -409,12 +409,12 @@
     "matched_name": "The Grand Hotel Hurghada",
     "former_names": [],
     "stars": 4,
-    "rating": 5.15,
+    "rating": 5.1531,
     "count": 5340,
     "recommend_pct": 91,
     "distance_m": 141,
     "query": "The Grand Hotel",
-    "scraped_at": "2026-12-08T15:17:59.051Z"
+    "scraped_at": "2026-12-08T15:46:15.251Z"
   },
   "hrg-035": {
     "osm_ref": "way/99756110",
@@ -454,12 +454,12 @@
     "matched_name": "JAZ Elite Casa del Mar Beach",
     "former_names": [],
     "stars": 5,
-    "rating": 5.85,
+    "rating": 5.8463,
     "count": 2256,
     "recommend_pct": 98,
     "distance_m": 63,
     "query": "JAZ Elite Casa Del Mar Beach",
-    "scraped_at": "2026-12-08T15:18:16.942Z"
+    "scraped_at": "2026-12-08T15:46:22.551Z"
   },
   "hrg-040": {
     "osm_ref": "way/99750730",
@@ -559,12 +559,12 @@
     "matched_name": "Ali Baba Palace Resort - Families and Couples Only",
     "former_names": [],
     "stars": 4,
-    "rating": 5.25,
+    "rating": 5.2516,
     "count": 6021,
     "recommend_pct": 91,
     "distance_m": 168,
     "query": "Ali Baba Palace",
-    "scraped_at": "2026-12-08T15:18:43.264Z"
+    "scraped_at": "2026-12-08T15:46:30.849Z"
   },
   "hrg-049": {
     "osm_ref": "way/99750727",
@@ -789,12 +789,12 @@
       }
     ],
     "stars": 5,
-    "rating": 5.15,
+    "rating": 5.1539,
     "count": 1329,
     "recommend_pct": 86,
     "distance_m": 135,
     "query": "V Grand Sahl Hasheesh",
-    "scraped_at": "2026-12-08T15:31:20.108Z"
+    "scraped_at": "2026-12-08T15:46:40.194Z"
   },
   "hrg-068": {
     "osm_ref": "way/99750731",
@@ -1520,12 +1520,12 @@
     "matched_name": "Jaz Makadi Gardens - TUI BLUE Makadi Gardens - Adults Friendly 16 Years Plus",
     "former_names": [],
     "stars": 4,
-    "rating": 5.85,
+    "rating": 5.8532,
     "count": 3506,
     "recommend_pct": 99,
     "distance_m": 2,
     "query": "Tui Blue Makadi Gardens",
-    "scraped_at": "2026-12-08T15:25:48.246Z"
+    "scraped_at": "2026-12-08T15:46:55.898Z"
   },
   "hrg-141": {
     "osm_ref": "way/103697116",
@@ -1875,12 +1875,12 @@
       }
     ],
     "stars": 5,
-    "rating": 5.55,
+    "rating": 5.5504,
     "count": 2679,
     "recommend_pct": 96,
     "distance_m": 273,
     "query": "Serenity Alma Heights",
-    "scraped_at": "2026-12-08T15:27:31.128Z"
+    "scraped_at": "2026-12-08T15:46:44.011Z"
   },
   "hrg-088": {
     "osm_ref": "way/777125436",
@@ -1895,12 +1895,12 @@
       }
     ],
     "stars": 4,
-    "rating": 5.05,
+    "rating": 5.0499,
     "count": 1895,
     "recommend_pct": 89,
     "distance_m": 182,
     "query": "Siva Golden Bay Makadi",
-    "scraped_at": "2026-12-08T15:27:34.446Z"
+    "scraped_at": "2026-12-08T15:46:47.880Z"
   },
   "hrg-092": {
     "osm_ref": "way/633514933",
@@ -2055,12 +2055,12 @@
       }
     ],
     "stars": 4,
-    "rating": 5.45,
+    "rating": 5.4542,
     "count": 2273,
     "recommend_pct": 96,
     "distance_m": 169,
     "query": "SUNRISE Aqua Joy Resort",
-    "scraped_at": "2026-12-08T15:28:03.508Z"
+    "scraped_at": "2026-12-08T15:46:51.362Z"
   },
   "hrg-131": {
     "osm_ref": "node/13977958153",
