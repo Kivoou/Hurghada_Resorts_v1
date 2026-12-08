@@ -1,0 +1,71 @@
+# Automatic integration: every push to a claude/* branch (one per chat) is tested and, if green,
+# moved into main without any pull request or manual merge (ADR-0014).
+#
+#   1. test       full quality gate on the pushed commit (its check "test" is the one the main
+#                 ruleset requires, so main can only ever point at a tested commit)
+#   2. integrate  main is an ancestor   → fast-forward main to this exact commit, delete the branch
+#                 main has moved on     → merge main into the branch (API ledgers: union driver;
+#                                         generated files: rebuilt), push the branch → a new run
+#                                         tests the merge result and fast-forwards
+#                 real conflict         → red run; main and the live site stay unchanged
+# The push to main is made with INTEGRATE_TOKEN, so it starts "Deploy" (pushes made with the
+# built-in token start no workflows, and it may not change workflow files).
+name: Integrate
+
+on:
+  push:
+    branches: ['claude/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: integrate-${{ github.ref }}
+  cancel-in-progress: true # a newer push to the same branch supersedes this run
+
+env:
+  BASE_PATH: /${{ github.event.repository.name }}/
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/checks
+
+  integrate:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # No shared concurrency group: GitHub keeps only one waiting run per group and cancels the rest.
+    # Races between chats are safe instead: git refuses a non-fast-forward push to main, and the
+    # script then merges the newer main and retries.
+    steps:
+      - name: Integration token present and not about to expire
+        env:
+          TOKEN: ${{ secrets.INTEGRATE_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error title=One-time setup missing::Repository secret INTEGRATE_TOKEN is not set. See docs/OPERATIONS.md section 5."
+            exit 1
+          fi
+          expiry=$(curl -sSI -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$REPO" | tr -d '\r' \
+            | awk -F': ' 'tolower($1)=="github-authentication-token-expiration"{print $2}')
+          if [ -n "$expiry" ]; then
+            days=$(( ( $(date -d "$expiry" +%s) - $(date +%s) ) / 86400 ))
+            echo "INTEGRATE_TOKEN expires $expiry ($days days)"
+            if [ "$days" -lt 30 ]; then echo "::warning title=Renew INTEGRATE_TOKEN::expires in $days days - see docs/OPERATIONS.md section 5"; fi
+          fi
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.INTEGRATE_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Integrate into main
+        run: bash scripts/integrate.sh "${GITHUB_REF_NAME}" "${GITHUB_SHA}"

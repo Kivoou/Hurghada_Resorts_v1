@@ -1,0 +1,74 @@
+# Deploy: the only workflow that publishes. Runs when main moves (Integrate fast-forwards it) or by hand
+# (Actions → Deploy → Run workflow: re-publishes main, e.g. after a Pages outage). ADR-0014.
+#   test    the full quality gate again on main (defence in depth: a red run publishes nothing,
+#           the live site stays on the last good version)
+#   deploy  GitHub Pages
+#   cleanup deletes claude/* branches already contained in main, and the retired ledger branch
+#           `ta-ledger` once main's ledger holds all its calls
+# Deliberately NO schedule and NO data fetching: data changes arrive as commits from chats.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false # never interrupt a Pages deployment; the newest push deploys last
+
+env:
+  # Build and test exactly as served by GitHub Pages (/<repo>/).
+  BASE_PATH: /${{ github.event.repository.name }}/
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/checks
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  cleanup:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # delete merged branches only; the main ruleset blocks deleting main
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Delete branches whose work is already in main
+        run: |
+          git fetch -q origin '+refs/heads/*:refs/remotes/origin/*'
+          for ref in $(git for-each-ref --format='%(refname:strip=3)' refs/remotes/origin/claude/); do
+            if git merge-base --is-ancestor "origin/$ref" origin/main; then
+              git push -q origin --delete "$ref" && echo "deleted $ref (contained in main)"
+            fi
+          done
+          if git rev-parse -q --verify origin/ta-ledger >/dev/null; then
+            git show origin/ta-ledger:workflows/ta_usage.json > "$RUNNER_TEMP/ta-ledger.json"
+            if node scripts/merge_ledger.mjs --covers workflows/ta_usage.json "$RUNNER_TEMP/ta-ledger.json"; then
+              git push -q origin --delete ta-ledger && echo "deleted retired branch ta-ledger (all its calls are in main's ledger)"
+            fi
+          fi

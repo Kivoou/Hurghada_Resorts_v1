@@ -1,0 +1,30 @@
+# The complete quality gate, shared by Integrate (every claude/* push) and Deploy (main).
+# Same as `npm run check` + UI tests + production build. Expects a checkout and env BASE_PATH.
+name: Quality gate
+description: config, guard, lint, docs, unit tests, data build + data-quality gate, reproducibility, UI tests, build
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version-file: .nvmrc
+        cache: npm
+    - shell: bash
+      run: npm ci
+    - name: Static checks, unit tests, data build + quality gate, reproducibility
+      shell: bash
+      run: npm run check
+    - name: Data quality + selection report (job summary)
+      shell: bash
+      run: |
+        sed -n '/^## 1\./,/^## 3\./p' docs/generated/DATA_QUALITY.md | sed '$d' >> "$GITHUB_STEP_SUMMARY"
+        cat docs/generated/SELECTION.md >> "$GITHUB_STEP_SUMMARY"
+    - name: Install Chromium for Playwright
+      shell: bash
+      run: npx playwright install --with-deps chromium
+    - name: UI + PWA tests (iPhone profile)
+      shell: bash
+      run: npx playwright test --trace off
+    - name: Build site
+      shell: bash
+      run: npm run build

@@ -28,10 +28,10 @@ self-correcting). "Before" = state at the start of the restructuring; "now" = th
 | Data completeness | 3 | 3 | Ratings 67–100 %, research 67 % | WS-1, WS-3 |
 | Lineage & documentation | 2 | **5** | Input hash manifest, data catalogue, dictionary 33/33 fields, ADR-0011 | — |
 | Reproducibility | 3 | **5** | Byte-identical rebuild, drift gate on all generated files | exports/ have no generator (WS-5) |
-| Tests | 3 | **4** | 156 unit (93.8 % lines), 80 UI; gate and scoring now tested | pipeline scripts with top-level side effects |
-| CI/CD & config | 3 | **4** | Ruleset on `main`, required check, config + docs checks | SHA-pinned actions, least-privilege jobs (WS-5) |
-| Security | 3 | 3 | 0 runtime advisories, no secrets in history, ledger guard fixed | secret scanning, push protection, Dependabot off (owner) |
-| Process & workflow | 1 | **4** | `CLAUDE.md`, one workstream per chat, PR template, runbook | settings: delete-branch-on-merge, single merge method (owner) |
+| Tests | 3 | **4** | 159 unit (93.8 % lines), 80 UI; gate, scoring and ledger merge tested | pipeline scripts with top-level side effects |
+| CI/CD & config | 3 | **5** | Automated integration (gate → fast-forward → deploy), ruleset unchanged, config + docs checks, deploy-scoped permissions | SHA-pinned actions (WS-5) |
+| Security | 3 | 3 | 0 runtime advisories, no secrets in history, ledger guard fixed | secret scanning, push protection, Dependabot alerts off (owner) |
+| Process & workflow | 1 | **5** | `CLAUDE.md`, one workstream per chat, zero manual release steps (ADR-0014), runbook | — |
 | Legal / compliance | 1 | 1 | — | terms, licence, legal notice (WS-6) |
 
 ## 3. Findings register
@@ -40,7 +40,7 @@ Severity: **H** high · **M** medium · **L** low. Disposition: ✅ fixed on thi
 
 | ID | Area | Finding | Sev | Disposition |
 |---|---|---|:-:|---|
-| Q-01 | Budget | Tripadvisor ledger split across `main` (217 calls) and `ta-ledger` (12): paid cap bypassable by 205 calls | H | ✅ merge logic · 🔑 heal branch copy |
+| Q-01 | Budget | Tripadvisor ledger split across `main` (217 calls) and `ta-ledger` (12): paid cap bypassable by 205 calls | H | ✅ removed at the root: API calls only in chats, one ledger, union merge driver; `ta-ledger` (all 12 calls already on main) deleted automatically |
 | Q-02 | Reporting | Coverage report showed HolidayCheck 0 % instead of 93 % | H | ✅ |
 | Q-03 | CI | Pipeline YAML made invalid by the first restructuring commit (caught before any PR) | H | ✅ fixed + `config:check` |
 | Q-04 | Evidence | 11 level-A facts rest only on a bare hotel-group homepage (hrg-023 azurhospitality.com, hrg-033 pickalbatros.com, hrg-076 primalife-egypt.com); 1 duplicate source | H | ✅ detector · WS-2 data fix |
@@ -52,13 +52,14 @@ Severity: **H** high · **M** medium · **L** low. Disposition: ✅ fixed on thi
 | Q-10 | Lineage | Data version hashed outputs only; inputs not traceable | M | ✅ lineage manifest |
 | Q-11 | Docs | 6 broken path references (moved files, typos) | L | ✅ fixed + `docs:check` |
 | Q-12 | Ops | 4 operator scripts without npm script or documentation | L | ✅ scripts + `docs/OPERATIONS.md` |
-| Q-13 | Repo | No toolchain pin, editor config, line-ending policy, PR template, dependency automation | L | ✅ `.nvmrc`, `engines`, `.editorconfig`, `.gitattributes`, template, `dependabot.yml` |
-| Q-14 | Security | Secret scanning, push protection, Dependabot security updates disabled (free for public repos) | M | 🔑 |
-| Q-15 | Process | Merged branches not auto-deleted (4 stale chat branches); three merge methods allowed | L | 🔑 |
-| Q-16 | Supply chain | 4 moderate advisories in build-time tooling only (glob, minimatch via workbox-build ← vite-plugin-pwa); the offered fix downgrades vite-plugin-pwa to 1.1.0 (breaking) | L | accepted, re-check on Dependabot PRs |
-| Q-17 | CI | Actions pinned by tag, not commit SHA; `pages: write` and `id-token: write` are granted workflow-wide, so the PR test job holds them too | L | WS-5 |
+| Q-13 | Repo | No toolchain pin, editor config, line-ending policy, PR template, dependency automation | L | ✅ `.nvmrc`, `engines`, `.editorconfig`, `.gitattributes`; dependency review in the monthly check (PR template and Dependabot dropped with PRs, ADR-0014) |
+| Q-14 | Security | Secret scanning, push protection, Dependabot alerts disabled (free for public repos; alerts open no PRs) | M | 🔑 |
+| Q-15 | Process | Merged branches not auto-deleted (4 stale chat branches); manual PR/merge steps per chat | L | ✅ Integrate + Deploy cleanup (ADR-0014) |
+| Q-16 | Supply chain | 4 moderate advisories in build-time tooling only (glob, minimatch via workbox-build ← vite-plugin-pwa); the offered fix downgrades vite-plugin-pwa to 1.1.0 (breaking) | L | accepted, re-checked monthly (`npm audit`) |
+| Q-17 | CI | Actions pinned by tag, not commit SHA; `pages: write` / `id-token: write` were granted workflow-wide | L | ✅ permissions scoped to the deploy job · WS-5 SHA pinning |
 | Q-18 | Legal | Public repo without LICENSE; dataset derived from OSM (ODbL share-alike); platform content not relicensable | M | WS-6 |
 | Q-19 | Reproducibility | `exports/` has no generator | M | WS-5 |
+| Q-21 | Security | API keys stored as Actions secrets in a public repo's workflows | M | ✅ API workflows removed; keys only as Claude environment network secrets · 🔑 delete the old Actions secrets |
 | Q-20 | Backlog | WS-4 "polarising flag" already shipped (`tabsDetail.jsx`, tested) | L | ✅ backlog corrected |
 
 ## 4. Control framework
@@ -73,29 +74,32 @@ Severity: **H** high · **M** medium · **L** low. Disposition: ✅ fixed on thi
 | Config check | preventive | ✅ | `npm run check` | invalid workflow files disabling CI |
 | Docs reference check | detective | ✅ | `npm run check`, CI | documentation rot |
 | Architecture guard, lint | preventive | ✅ | `npm run check`, CI | layer violations, colour/contrast regressions |
-| Unit + UI tests (156 + 80) | preventive | ✅ | `npm run check`, CI | regressions |
-| Required `test` check + ruleset on `main` | preventive | ✅ | GitHub | unreviewed or failing merges, force-push, deletion |
-| API budget ledgers (merge-only) | preventive | ✅ | every API call | overspending paid quotas |
+| Unit + UI tests (159 + 80) | preventive | ✅ | `npm run check`, Integrate, Deploy | regressions |
+| Integrate: gate on every pushed commit, fast-forward only to that commit | preventive | ✅ | GitHub | untested code reaching `main` |
+| Deploy: gate again on `main` before Pages | preventive | ✅ | GitHub | a bad commit going live (site stays on last good version) |
+| Required `test` check + ruleset on `main` | preventive | ✅ | GitHub | failing commits on `main`, force-push, deletion |
+| API budget ledgers + union merge driver | preventive | ✅ | every API call, every merge | overspending paid quotas, lost calls |
 | Match review list | corrective | manual | WS-2 | wrong-hotel ratings in the score |
-| PR template / `CLAUDE.md` definition of done | preventive | manual | every PR | stale status, undocumented decisions |
+| `CLAUDE.md` definition of done | preventive | chat | every chat | stale status, undocumented decisions |
 | Secret scanning + push protection | preventive | 🔑 to enable | GitHub | leaked keys |
 
 ## 5. Process model
 
 ### 5.1 Change lifecycle (every chat)
-`BACKLOG item` → new chat reads `CLAUDE.md`, `STATUS.md`, item → branch `claude/<ws>-<topic>` → work →
-`npm run data` (if data) → `npm run check` → PR (template checklist, data-impact section) → CI (`test`) →
-merge → Pages deploy → STATUS/BACKLOG updated in the same PR.
+`BACKLOG item` → new chat (iPhone) reads `CLAUDE.md`, `STATUS.md`, item → works on its `claude/*` branch →
+`npm run data` (if data) → `npm run check` → push → **Integrate** (gate, fast-forward `main`) → **Deploy**
+(gate, Pages, branch cleanup) → chat checks both runs and reports. No pull request, no manual step (ADR-0014).
 
-**Parallel chats:** allowed only for workstreams that touch different files. `docs/STATUS.md` and
-`docs/BACKLOG.md` are shared: update them in the last commit and rebase on `main` before opening the PR.
+**Parallel chats:** allowed. Integrate merges `main` into a branch that fell behind, rebuilds generated files
+and the ledgers (union), and tests again; only a conflict in the same source lines stops it (red run, the chat
+merges `main` itself). Keep API-spending chats to one at a time.
 
 ### 5.2 Data lifecycle
 1. **Acquire**: API (ledgered, owner go-ahead), scrape, or research batch → raw inputs in `workflows/`.
 2. **Register**: new file → `workflows/lib/registry.mjs` (the build refuses unregistered files).
 3. **Build**: `npm run data` → selection, merge, schema validation.
 4. **Gate**: hard rules; on failure nothing may be committed.
-5. **Review**: diff of `docs/generated/DATA_QUALITY.md` §2 in the PR ("data impact").
+5. **Review**: diff of `docs/generated/DATA_QUALITY.md` §2, explained in the commit message ("data impact").
 6. **Publish**: merge → deploy. **Archive**: removals only via `npm run resort:remove` (restorable).
 
 ### 5.3 Decision rights
@@ -105,8 +109,8 @@ merge → Pages deploy → STATUS/BACKLOG updated in the same PR.
 | Spend paid API calls | decides (per run, with count) | proposes, runs, records ledger |
 | Scoring model, ranking rules | decides (ADR) | measures impact, drafts ADR |
 | Licences, terms, legal notice | decides | researches, drafts |
-| Repository settings | applies | recommends |
-| Code, tests, docs, data fixes within rules | reviews PR | does |
+| Repository settings, integration token | applies (once; token yearly) | recommends |
+| Code, tests, docs, data fixes within rules | informed by the chat's report | does; the gate decides release |
 
 ## 6. Targets (KPIs)
 
@@ -128,8 +132,8 @@ merge → Pages deploy → STATUS/BACKLOG updated in the same PR.
 
 | Phase | Content | Who | Depends on |
 |---|---|---|---|
-| **0 · Foundation** (done) | Restructuring + this quality round (branch `claude/festive-tesla-5smn9l`) | chat | — |
-| **1 · Activate** | Review and merge the branch; enable secret scanning, push protection, Dependabot security updates, delete-branch-on-merge; choose one merge method; heal the `ta-ledger` copy | owner | Phase 0 |
+| **0 · Foundation** (done) | Restructuring, quality round, automated integration (branch `claude/festive-tesla-5smn9l`) | chat | — |
+| **1 · Activate** | Set `INTEGRATE_TOKEN` (goes live automatically: no merge), API keys as Claude network secrets, delete old Actions secrets, enable secret scanning + push protection | owner, ~5 min | Phase 0 |
 | **2 · Accuracy first** (parallel) | WS-2 matches + evidence grading · WS-6 terms, licence, legal notice · WS-5 hygiene, exports generator, CI hardening | chats | Phase 1 |
 | **3 · Completeness** | WS-1 Google (quota) · WS-3 research of 45 resorts | chats | WS-2 (alias fixes) |
 | **4 · Ranking** | Decide ADR-0013; WS-4 reliability signals + minimum review count | owner → chat | WS-2, ADR-0013 |
@@ -137,7 +141,7 @@ merge → Pages deploy → STATUS/BACKLOG updated in the same PR.
 
 ## 8. Review cadence
 
-- **Every PR:** checklist in the PR template; data-impact section from the scorecard.
+- **Every chat:** `CLAUDE.md` definition of done; scorecard changes explained in the commit message.
 - **Every data run:** read `docs/generated/DATA_QUALITY.md` §2–3; new findings go to `BACKLOG.md`.
 - **Monthly (owner-triggered, no schedules):** one chat reviews this plan: KPIs vs targets, findings
-  register, Dependabot PRs, promotes rules (Phase 5). Data refreshes stay manual by policy.
+  register, `npm outdated` + `npm audit` (no Dependabot PRs, ADR-0014), promotes rules (Phase 5). Data refreshes stay manual by policy.

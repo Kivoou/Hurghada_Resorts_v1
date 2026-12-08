@@ -4,7 +4,7 @@ Harvested on 2026-12-08 from the six archived chats ("Hurghada resort SPA iOS bu
 "Holidaycheck ratings collection", "Token efficiency analysis", "TripAdvisor resort scraper setup",
 "Missing Tripadvisor ratings analysis") and from the restructuring audit; extended the same day by the quality round (`docs/QUALITY_PLAN.md`,
 findings `Q-nn`). Each workstream is sized for one
-chat, one branch (`claude/<ws-id>-<topic>`) and one PR. Rules: `CLAUDE.md`.
+chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-0014). Rules: `CLAUDE.md`.
 
 | ID | Workstream | Needs owner go-ahead | Depends on |
 |---|---|---|---|
@@ -12,14 +12,15 @@ chat, one branch (`claude/<ws-id>-<topic>`) and one PR. Rules: `CLAUDE.md`.
 | WS-2 | Match verification & fact conflicts | Yes, if Tripadvisor re-checks are used (≤ 75 calls) | — |
 | WS-3 | Research the 45 unresearched resorts | No | — |
 | WS-4 | Dashboard: rating-reliability signals | No | WS-2 helpful |
-| WS-5 | Platform hygiene & reproducibility | No (ledger-branch sync: yes) | — |
+| WS-5 | Platform hygiene & reproducibility | No | — |
 | WS-6 | Launch readiness (terms, legal, licence, device test) | Yes: legal decisions | — |
 | OA | Owner actions (repository settings, decisions) | owner only | — |
 
 ## WS-1 · Google ratings completion
 - 30 resorts never fetched (daily quota hit) + 14 rejected, several being renames now covered by aliases.
-- Run Actions → **Pipeline** → *Run workflow* → `refresh_data`, `only=google`, `recheck` = the 14 rejected ids, after 09:00 CET.
-- Commit the downloaded `ratings` artifact, `npm run data`, update STATUS §3.
+- Needs the Google key as a Claude environment network secret (`docs/OPERATIONS.md` §5.2).
+- In the chat, after 09:00 CET: `GOOGLE_PLACES_API_KEY=proxy-injected npm run ratings -- --only=google --recheck=<the 14 rejected ids>`, then the never-fetched ones.
+- Commit ratings + ledger, `npm run data`, update STATUS §3, push (goes live automatically).
 - **Done when:** every resort has a Google value or a documented miss reason.
 
 ## WS-2 · Match verification & fact conflicts
@@ -48,13 +49,11 @@ chat, one branch (`claude/<ws-id>-<topic>`) and one PR. Rules: `CLAUDE.md`.
 - **Done when:** Playwright covers the new markers; ADR-0013 accepted or rejected; ADR added if the scoring rule changes.
 
 ## WS-5 · Platform hygiene & reproducibility
-- Sync branch `ta-ledger` with `main`'s ledger (merge, never overwrite) — or run any Tripadvisor Action, which now merges.
 - Write a generator (planned name: workflows/export_all_sources.mjs) + `npm run export` that reproduces `exports/resorts_all_sources.{json,csv}`, and add them to the drift check.
 - Triage the 446 validator warnings (grouped in `docs/generated/DATA_QUALITY.md` §3.5; fix or downgrade with reason; WS-2 owns the grading and contradiction classes).
-- CI hardening (Q-17): pin actions by commit SHA (Dependabot keeps them current); move `pages: write` / `id-token: write` from workflow level to the deploy job — verify on a PR that the deploy still runs after merge.
-- Dev-tooling advisories (Q-16): 4 moderate in glob / minimatch via workbox-build; re-check when Dependabot proposes vite-plugin-pwa updates; never apply `npm audit fix --force` (downgrade).
+- CI hardening (Q-17): pin actions by commit SHA (record the versions in the monthly review). Permissions are already scoped to the deploy job (ADR-0014).
+- Dev-tooling advisories (Q-16): 4 moderate in glob / minimatch via workbox-build; re-check monthly (`npm outdated`, `npm audit`); never apply `npm audit fix --force` (downgrade).
 - Register the exports generator in `workflows/lib/registry.mjs` (producer field) once it exists; the catalogue currently says "NONE".
-- Delete the merged remote chat branches (`claude/keen-thompson-9ssj9i`, `claude/loving-gauss-p53ty3`, `claude/modest-lamport-zg2jcc`, `claude/stoic-sagan-xvplan`).
 - Consider (ADR first): rename `workflows/` → `pipeline/` to end the confusion with `.github/workflows/`.
 
 ## WS-6 · Launch readiness
@@ -63,15 +62,15 @@ chat, one branch (`claude/<ws-id>-<topic>`) and one PR. Rules: `CLAUDE.md`.
 - Legal notice (Impressum) with real operator details.
 - Real iPhone + VoiceOver walk-through; record results in STATUS §2.
 
-## OA · Owner actions (no chat needed, a few minutes in GitHub settings)
-- Review and merge branch `claude/festive-tesla-5smn9l` (restructuring + quality round).
-- Settings → Code security: enable **secret scanning**, **push protection**, **Dependabot alerts and security updates** (free for public repos) — Q-14.
-- Settings → General: enable **Automatically delete head branches**; allow one merge method only (recommended: squash) — Q-15.
-- Heal `ta-ledger`: run any Tripadvisor Action once (it now merges), or let a chat merge the ledgers on explicit go-ahead.
-- Decide `docs/adr/0013-composite-score-prior.md` (accept, amend or reject).
+## OA · Owner actions (one-time, ~5 minutes, all possible on the iPhone)
+- **Set `INTEGRATE_TOKEN`** (`docs/OPERATIONS.md` §5.2). This is the only step between this branch and the live site: once it exists, re-run the failed Integrate run (or any chat pushes) and everything goes live automatically.
+- Add the **Google Places key** as a Claude environment network secret (a chat opens the form); delete the old Actions secrets `TRIPADVISOR_API_KEY`, `GOOGLE_PLACES_API_KEY`.
+- Settings → Code security: enable **secret scanning**, **push protection**, **Dependabot alerts** (alerts only; no PRs) — Q-14.
+- Decide `docs/adr/0013-composite-score-prior.md` (accept, amend or reject) — tell any chat.
 
 ## Done
 - 2026-12-08 · Restructuring: docs consolidated, coverage HolidayCheck defect fixed, Tripadvisor ledger merge, reproducibility gate, `CLAUDE.md` contract.
 - 2026-12-08 · Quality round: data-quality gate (7 hard rules, scorecard, lineage manifest, data dictionary), data catalogue, closed schema, removal script fix, evidence-grading rule, scoring golden tests, config + docs checks, runbook, ADR-0011/0012, ADR-0013 proposed — `docs/QUALITY_PLAN.md`.
 - WS-4 "polarising" flag: found already shipped (`tabsDetail.jsx`).
+- 2026-12-08 · Automated integration without PRs (ADR-0014): Integrate → Deploy, ledger union merge driver, API workflows / Dependabot / PR template removed, `ta-ledger` retired, merged chat branches cleaned up automatically.
 - HolidayCheck detail shown in the tabbed detail (`src/features/variants/tabsDetail.jsx`, PR #25).

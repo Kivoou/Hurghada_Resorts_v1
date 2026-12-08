@@ -34,8 +34,8 @@ export const DATA_FILES = [
   { path: 'workflows/curated_tags.json', key: 'list', role: 'source', producer: 'hand-curated (legacy)', description: 'Early curated tags; fallback only where research is missing.' },
   { path: 'workflows/short_phrases.json', key: 'other', role: 'source', producer: 'hand-maintained', description: 'Short display phrases for guest points.' },
   // ---- ledgers
-  { path: 'workflows/ta_usage.json', key: 'ledger', role: 'ledger', producer: 'lib/ta_budget.mjs', description: 'Tripadvisor call ledger (hard cap 300 / rolling 7 days); merged with branch ta-ledger.' },
-  { path: 'workflows/google_usage.json', key: 'ledger', role: 'ledger', producer: 'lib/google_budget.mjs', description: 'Google Places call ledger.' },
+  { path: 'workflows/ta_usage.json', key: 'ledger', role: 'ledger', producer: 'lib/ta_budget.mjs', description: 'Tripadvisor call ledger (hard cap 300 / rolling 7 days); git merges it as a union (scripts/merge_ledger.mjs).' },
+  { path: 'workflows/google_usage.json', key: 'ledger', role: 'ledger', producer: 'lib/google_budget.mjs', description: 'Google Places call ledger; git merges it as a union (scripts/merge_ledger.mjs).' },
   // ---- configuration-like inputs
   { path: 'workflows/ratings_import/', key: 'other', role: 'archive', producer: 'owner paste', description: 'Raw imported rating tables (provenance).' },
   { path: 'schema/resort.schema.json', key: 'other', role: 'source', producer: 'hand-maintained', description: 'JSON Schema every output record must pass.' },

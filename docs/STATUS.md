@@ -1,7 +1,7 @@
 # Project status — single source of truth
 
 _As of 2026-12-08 · data version `2026-12-08.14c565` · supersedes `docs/archive/PLAN.md` and `docs/archive/QA_REPORT.md` (both describe the earlier 100-resort state)._
-Update this file in the same PR as any change that moves a number below. Strategy, findings register and
+Update this file in the same chat as any change that moves a number below. Strategy, findings register and
 targets: `docs/QUALITY_PLAN.md`. Full generated quality report: `docs/generated/DATA_QUALITY.md`.
 
 ## 1. Verdict
@@ -15,11 +15,11 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 
 | Gate | Command | Result |
 |---|---|---|
-| Config (workflow YAML, Dependabot, JSON configs) | `npm run config:check` | ✅ 5 YAML + 3 JSON, 0 problems |
+| Config (workflow + composite action YAML, JSON configs) | `npm run config:check` | ✅ 3 YAML + 3 JSON, 0 problems |
 | Architecture guard (layer boundaries, colour tokens, contrast) | `npm run guard` | ✅ ok, 61 files |
 | Lint | `npm run lint` | ✅ 0 errors · 1 warning (React Compiler skips the virtualiser hook, by design) |
 | Documentation references | `npm run docs:check` | ✅ 0 broken references |
-| Unit tests (pipeline, domain, scoring, data-quality rules) | `npm run test:unit` | ✅ 156 / 156 · 93.8 % lines, 88.6 % branches |
+| Unit tests (pipeline, domain, scoring, data-quality rules) | `npm run test:unit` | ✅ 159 / 159 · 93.8 % lines, 88.6 % branches |
 | UI + PWA tests (iPhone profile, Chromium) | `npx playwright test` | ✅ 80 / 80 |
 | Data build + schema validation (33 / 33 fields required and documented) | `npm run data` | ✅ 135 resorts, 0 errors, 446 research warnings (see §5) |
 | Data-quality hard rules (identity, referential, uniqueness, validity, lineage, reproducible score, catalogue) | `npm run dq` (also inside `npm run data`) | ✅ 0 violations |
@@ -50,27 +50,28 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 | Item | State |
 |---|---|
 | Tripadvisor budget | 217 / 300 calls used in the rolling 7 days; oldest call leaves the window 2026-12-14 19:51 UTC |
-| Tripadvisor ledger copies | ⚠️ `main` holds 217 calls, branch `ta-ledger` holds 12. Fixed in code (Actions now **merge** both); the branch heals on the next Actions run or by a manual merge (QUALITY_PLAN roadmap phase 1) |
+| Tripadvisor ledger | ✅ one copy (`workflows/ta_usage.json`); git merges concurrent copies as a union. The 12 calls on the retired branch `ta-ledger` are all on `main` (verified); Deploy deletes the branch |
 | Google quota | daily ≈ 100 calls; 44 resorts outstanding (≈ 44 calls) |
 | Data refresh | manual only, no schedules |
-| Deploy | merge to `main` → Pipeline → GitHub Pages |
-| Repository settings | ⚠️ secret scanning, push protection, Dependabot security updates and delete-branch-on-merge are off (owner action, QUALITY_PLAN phase 1) |
+| Release | push to a `claude/*` branch → **Integrate** (gate, fast-forward `main`) → **Deploy** (gate, GitHub Pages, branch cleanup). No PRs, no manual merges (ADR-0014) |
+| Integration token | ⏳ `INTEGRATE_TOKEN` not yet set (owner, one-time, `docs/OPERATIONS.md` §5.2). Until then Integrate stops after its tests and nothing goes live |
+| API keys | Tripadvisor: Claude environment network secret ✅ · Google: ⏳ to add as network secret · old Actions secrets: ⏳ to delete |
+| Repository settings | ⚠️ secret scanning, push protection and Dependabot alerts are off (owner action, QUALITY_PLAN phase 1) |
 
 ## 5. Known risks and defects (ranked)
 
 | # | Severity | Finding | Owner item |
 |---|---|---|---|
-| 1 | High | Tripadvisor ledger split across `main` and `ta-ledger` could have let an Actions run overspend the paid cap by up to 205 calls. **Code fixed 2026-12-08**; branch copy still stale until next run. | owner / WS-5 |
-| 2 | High | Terms of Google Places, Tripadvisor Terra and HolidayCheck on storing/showing ratings are **not checked**; the repo and its Actions logs are public. No LICENSE (OSM data is ODbL). | WS-6 |
-| 3 | High | 11 level-A facts rest on a hotel-group homepage only (hrg-023, 033, 076); hrg-033 (adults 16+) is recorded with a kids club and aqua park. | WS-2 |
-| 4 | Medium | Composite prior 0.72 sits below every platform mean (0.83–0.86): few-review resorts are penalised; 43 resorts would move ≥ 10 ranks if calibrated. | ADR-0013 (owner) → WS-4 |
-| 5 | Medium | 5 doubtful matches; hrg-054 platform disagreement unexplained. | WS-2 |
-| 6 | Medium | `exports/resorts_all_sources.{json,csv}` have **no generator**: not reproducible. | WS-5 |
-| 7 | Medium | 45 resorts have no research; 0 records meet the completeness rubric. | WS-3 |
-| 8 | Medium | 16 thin ratings rank without a warning. | WS-4 |
-| 9 | Medium | Secret scanning and push protection off on a public repo that handles API keys. | owner |
-| 10 | Low | 446 research warnings (358 single-source guest points, 73 thin guest points, 12 grading, 3 contradictions), untriaged. | WS-2 / WS-5 |
-| 11 | Low | Legal notice (Impressum) missing; required before a public launch in Germany. | WS-6 |
+| 1 | High | Terms of Google Places, Tripadvisor Terra and HolidayCheck on storing/showing ratings are **not checked**; the repo and its Actions logs are public. No LICENSE (OSM data is ODbL). | WS-6 |
+| 2 | High | 11 level-A facts rest on a hotel-group homepage only (hrg-023, 033, 076); hrg-033 (adults 16+) is recorded with a kids club and aqua park. | WS-2 |
+| 3 | Medium | Composite prior 0.72 sits below every platform mean (0.83–0.86): few-review resorts are penalised; 43 resorts would move ≥ 10 ranks if calibrated. | ADR-0013 (owner) → WS-4 |
+| 4 | Medium | 5 doubtful matches; hrg-054 platform disagreement unexplained. | WS-2 |
+| 5 | Medium | `exports/resorts_all_sources.{json,csv}` have **no generator**: not reproducible. | WS-5 |
+| 6 | Medium | 45 resorts have no research; 0 records meet the completeness rubric. | WS-3 |
+| 7 | Medium | 16 thin ratings rank without a warning. | WS-4 |
+| 8 | Medium | Secret scanning and push protection off on a public repo. | owner |
+| 9 | Low | 446 research warnings (358 single-source guest points, 73 thin guest points, 12 grading, 3 contradictions), untriaged. | WS-2 / WS-5 |
+| 10 | Low | Legal notice (Impressum) missing; required before a public launch in Germany. | WS-6 |
 
 Fixed on 2026-12-08 (restructuring): coverage report showed HolidayCheck 0 % instead of 93 % (it read a
 legacy research field); docs consolidated; 38 MB of superseded mockups and non-reproducible generators
@@ -80,5 +81,9 @@ Fixed on 2026-12-08 (quality round, `docs/QUALITY_PLAN.md` §3): data-quality ga
 generated scorecard, lineage manifest and data dictionary; data catalogue; schema closed and fully
 documented; resort removal now cleans every side file (9 orphaned aliases migrated); evidence-grading rule;
 golden tests for the composite score; config and docs-reference checks (an invalid pipeline YAML from the
-restructuring commit was caught and fixed before any PR); toolchain pin, editor/line-ending policy, PR
-template, Dependabot config, runbook `docs/OPERATIONS.md`.
+restructuring commit was caught and fixed before any PR); toolchain pin, editor/line-ending policy, runbook
+`docs/OPERATIONS.md`.
+
+Changed on 2026-12-08 (ADR-0014): pull requests replaced by automated integration (Integrate → Deploy);
+ratings fetches moved from Actions into chats (3 API workflows removed), which removes the Tripadvisor ledger
+split at its root (former risk #1); Dependabot and PR template removed; Pages permissions scoped to the deploy job.

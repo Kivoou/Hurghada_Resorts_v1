@@ -126,8 +126,8 @@ unchanged data version means the build was not re-run. Ledgers (API call logs) a
 | `workflows/research/` | source | osm_ref | research batches + apply_official / apply_audit | Researched facts and guest points with evidence levels (one file per batch). |
 | `workflows/curated_tags.json` | source | list | hand-curated (legacy) | Early curated tags; fallback only where research is missing. |
 | `workflows/short_phrases.json` | source | other | hand-maintained | Short display phrases for guest points. |
-| `workflows/ta_usage.json` | ledger | ledger | lib/ta_budget.mjs | Tripadvisor call ledger (hard cap 300 / rolling 7 days); merged with branch ta-ledger. |
-| `workflows/google_usage.json` | ledger | ledger | lib/google_budget.mjs | Google Places call ledger. |
+| `workflows/ta_usage.json` | ledger | ledger | lib/ta_budget.mjs | Tripadvisor call ledger (hard cap 300 / rolling 7 days); git merges it as a union (scripts/merge_ledger.mjs). |
+| `workflows/google_usage.json` | ledger | ledger | lib/google_budget.mjs | Google Places call ledger; git merges it as a union (scripts/merge_ledger.mjs). |
 | `workflows/ratings_import/` | archive | other | owner paste | Raw imported rating tables (provenance). |
 | `schema/resort.schema.json` | source | other | hand-maintained | JSON Schema every output record must pass. |
 | `src/data/resorts_master.json` | output | list | build_data.mjs | The dataset the app reads. |

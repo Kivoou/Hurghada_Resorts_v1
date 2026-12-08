@@ -29,7 +29,9 @@ paid API runs need the owner's go-ahead.
 
 ## Deploy / rollback
 
-Every pull request runs the `test` check; merging to `main` tests again and publishes to GitHub Pages. Roll back with a reverting pull request.
+No pull requests, no manual merges (ADR-0014): every push to a `claude/*` branch is tested by **Integrate** and,
+if green, moved into `main`; **Deploy** tests `main` again and publishes to GitHub Pages. Roll back by pushing a
+revert commit. Details and the one-time token setup: `docs/OPERATIONS.md` §5.
 
 ## Before a public launch
 

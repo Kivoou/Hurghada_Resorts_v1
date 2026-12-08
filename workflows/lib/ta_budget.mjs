@@ -15,9 +15,10 @@
  *   node workflows/lib/ta_budget.mjs                 → print usage
  *   node workflows/lib/ta_budget.mjs --merge <file>  → fold another copy of the ledger into this one
  *
- * Two copies exist by design: the one committed on main (local / Claude Code runs) and the one on
- * branch `ta-ledger` (GitHub Actions runs). Overwriting one with the other loses calls and lets a run
- * believe more budget is left than really is. Always MERGE (union of calls): a call is never forgotten.
+ * One copy, committed with the chat's work (ADR-0014: API calls run only in chats, never in Actions).
+ * Two chats that both spent calls are merged by the git merge driver scripts/merge_ledger.mjs (union
+ * of calls). Never overwrite one copy with another: that loses calls and lets a run believe more budget
+ * is left than really is. `--merge` folds in any other copy by hand (also a union).
  */
 import fs from 'node:fs';
 import path from 'node:path';

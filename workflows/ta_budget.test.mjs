@@ -179,7 +179,7 @@ test('probe: response headers are recorded; fieldInventory lists every path with
   assert.equal(inv['names[].primary'], 'boolean');
 });
 
-// ---- ledger merge (two copies: main and branch ta-ledger) ----
+// ---- ledger merge (union of copies; see also scripts/merge_ledger.mjs) ----
 test('mergeLedgers keeps every call from both copies, once, in time order', () => {
   const a = { calls: [{ at: '2026-12-07T10:00:00.000Z', endpoint: '/locations/search', query: 'A' }, { at: '2026-12-07T11:00:00.000Z', endpoint: '/locations/search', query: 'B' }] };
   const b = { calls: [{ at: '2026-12-07T11:00:00.000Z', endpoint: '/locations/search', query: 'B' }, { at: '2026-12-07T09:00:00.000Z', endpoint: '/locations/{id}', location_id: '7' }] };
