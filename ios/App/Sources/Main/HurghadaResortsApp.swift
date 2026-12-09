@@ -4,12 +4,14 @@ import SwiftUI
 @main
 struct HurghadaResortsApp: App {
     @State private var model: AppModel
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
         let model = AppModel()
         _model = State(initialValue: model)
         IntentSetup.register(model)
+        AppDelegate.model = model
         TipSetup.configure()
     }
 
@@ -25,5 +27,6 @@ struct HurghadaResortsApp: App {
                 .onOpenURL { url in model.handle(url) }
         }
         .onChange(of: scenePhase) { _, phase in model.scenePhaseChanged(phase) }
+        .backgroundTask(.appRefresh(BackgroundRefresh.identifier)) { await BackgroundRefresh.run() }
     }
 }

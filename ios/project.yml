@@ -56,6 +56,20 @@ targets:
               - hurghadaresorts
         ALTAppGroups:
           - group.io.github.kivoou.hurghadaresorts
+        UIBackgroundModes:
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - io.github.kivoou.hurghadaresorts.refresh
+        UIApplicationShortcutItems:
+          - UIApplicationShortcutItemType: search
+            UIApplicationShortcutItemTitle: Search
+            UIApplicationShortcutItemIconSymbolName: magnifyingglass
+          - UIApplicationShortcutItemType: saved
+            UIApplicationShortcutItemTitle: Shortlist
+            UIApplicationShortcutItemIconSymbolName: heart
+          - UIApplicationShortcutItemType: map
+            UIApplicationShortcutItemTitle: Map
+            UIApplicationShortcutItemIconSymbolName: map
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.kivoou.hurghadaresorts

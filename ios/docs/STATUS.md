@@ -1,6 +1,6 @@
 # iOS status — single source of truth for the iOS app
 
-_As of 2026-12-09 · plan `ios/docs/PLAN.md` v1.1 · autonomous mode (plan §11.8) · latest release **0.1.0 (137)**._
+_As of 2026-12-09 · plan `ios/docs/PLAN.md` v1.1 · autonomous mode (plan §11.8) · latest release **0.1.0** (rolling `ios-latest`, build = commit count)._
 
 ## 1. Phase state
 
@@ -11,22 +11,22 @@ _As of 2026-12-09 · plan `ios/docs/PLAN.md` v1.1 · autonomous mode (plan §11.
 | P2 Data & core | ✅ | parity 100 %: 490 queries, 183 fuzzy, 520 states, 70 facet cases, 100 links, 40 compare sets, 135 scores |
 | P3 Design system | ✅ | generated Display-P3 palette (contrast-gated), components, Dynamic Type layouts |
 | P4 Resorts + Detail | ✅ | K2 rows, sort, filters, swipe/context actions, relaxers, 5-tab detail (`.tabs` picker) |
-| P5 Search | ✅ | tokens from understood phrases, suggestions, Smart search (Labs, Foundation Models, validated) |
+| P5 Search | ✅ | bottom search field (search tab activates it), tokens from understood phrases, suggestions, Smart search (Labs, Foundation Models, validated) |
 | P6 Map | ✅ | clusters, 4 colour modes, satellite reef view, airport rings, selection card |
 | P7 Saved / Compare / Share | ✅ | reorder, notes, saved searches, backup/restore, compare tray (bottom accessory), share links |
 | P8 Insights | ✅ | 6 chart cards from precomputed statistics, Audio Graphs, tap-to-filter |
-| P9 System integration | ✅ partly | App Intents + App Shortcuts, Spotlight (`IndexedEntity`), widgets (Top, Shortlist), deep links · Quick Actions and background refresh open |
-| P10 Hardening | 🟡 | diagnostics, unclean-exit marker, expiry banner/reminder, TipKit; VoiceOver order tests open |
+| P9 System integration | ✅ | App Intents + App Shortcuts, Spotlight (`IndexedEntity`), widgets (Top, Shortlist), deep links, Quick Actions, background refresh (expiry reminder, widgets) |
+| P10 Hardening | 🟡 | diagnostics, unclean-exit marker, expiry banner/reminder, TipKit, accessibility audits clean (list + detail); VoiceOver order tests and device checks open |
 
-## 2. Gates (latest green run, commit f6cae16)
+## 2. Gates (latest green run, commit c632220)
 
 | Gate | Result |
 |---|---|
 | L tier `ios/Tools/check.sh` (Linux) | ✅ generate --check, guard + self-test, detect self-test, swift format --strict, 37 Core tests, coverage 94.6 % |
 | `ios-core` (GitHub Ubuntu, Swift 6.4.3) | ✅ |
-| `ios-app` (GitHub `xcode-27`, Xcode 27.2, iPhone 17 Pro Max iOS 27.2 simulator) | ✅ build 0 errors / 0 warnings · 11 / 11 tests incl. accessibility audits · IPA checks |
-| `iOS release` | ✅ 0.1.0 (137) → `ios-latest` |
-| Visual QA (loop L3) | 2 rounds on CI screenshots: 5 layout defects fixed (label truncation, cluster titles, chart labels, plurals) |
+| `ios-app` (GitHub `xcode-27`, Xcode 27.2, iPhone 17 Pro Max iOS 27.2 simulator) | ✅ build 0 errors / 0 warnings · 17 / 17 tests: unit, journeys J1–J5, J14, J15, launch, tabs, accessibility audits (list + detail) · IPA 1.39 MB, checks passed |
+| `iOS release` | ✅ → `ios-latest` (IPA + AltStore v2 source) |
+| Visual QA (loop L3) | 4 rounds on CI screenshots: 7 defects fixed (label truncation, cluster titles, chart labels, plurals, compare row tint, hidden search field, header hit area) |
 
 ## 3. Owner checklist (asynchronous, plan Appendix E) — answer `OK` / `ISSUE: …`
 

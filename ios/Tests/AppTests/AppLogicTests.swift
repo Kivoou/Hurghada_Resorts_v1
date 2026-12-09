@@ -71,3 +71,24 @@ struct AppLogicTests {
 
 /// Anchor for locating the test bundle.
 final class BundleAnchor {}
+
+@MainActor
+@Suite("Quick Actions route through the deep-link router")
+struct QuickActionTests {
+    @Test(arguments: [("search", AppTab.search), ("saved", AppTab.saved), ("map", AppTab.map)])
+    func quickActionSelectsTab(type: String, tab: AppTab) throws {
+        let url = try #require(URL(string: "hurghadaresorts://\(type)"))
+        let catalog = try #require(QuickActionTests.catalog)
+        let link = try #require(DeepLinkRouter.parse(url, rules: catalog.rules, knownIDs: Set(catalog.byID.keys)))
+        let router = Router()
+        router.apply(link, browse: BrowseModel())
+        #expect(router.tab == tab)
+    }
+
+    private static let catalog: ResortCatalog? = {
+        guard let url = Bundle.main.url(forResource: "ResortBundle", withExtension: "json"),
+            let bundle = try? BundleLoader.load(contentsOf: url)  // guard:allow try? test fixture
+        else { return nil }
+        return ResortCatalog(bundle: bundle)
+    }()
+}

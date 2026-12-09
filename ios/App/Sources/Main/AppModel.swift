@@ -92,6 +92,7 @@ final class AppModel {
         case .background:
             diagnostics.cleanExit()
             if let catalog { WidgetSync.write(user.state, catalog: catalog) }
+            BackgroundRefresh.schedule()
         case .active:
             diagnostics.launchStarted()
             ExpiryReminder.reschedule()
