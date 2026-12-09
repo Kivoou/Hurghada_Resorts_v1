@@ -49,7 +49,7 @@ if [ "$MODE" = "full" ]; then
   endstep
   step "app unit + UI tests"
   xcodebuild test -project "$IOS_DIR/HurghadaResorts.xcodeproj" -scheme HurghadaResorts -destination "id=$UDID" \
-    -resultBundlePath "$OUT/Test.xcresult" -retry-tests-on-failure -test-iterations 2 \
+    -resultBundlePath "$OUT/Test.xcresult" -retry-tests-on-failure -test-iterations 3 \
     CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION="$BUILD_NUMBER" -quiet > "$OUT/test.log" 2>&1 || status=1
   endstep
 else

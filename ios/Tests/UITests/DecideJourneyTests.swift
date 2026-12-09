@@ -69,7 +69,11 @@ final class DecideJourneyTests: XCTestCase {
             .matching(NSPredicate(format: "identifier BEGINSWITH %@", AccessibilityID.resortRowPrefix))
         var compared: Set<String> = []
         for _ in 0..<12 where compared.count < 4 {
-            let candidates = rowQuery.allElementsBoundByIndex.filter { !compared.contains($0.identifier) && $0.isHittable }
+            // Only rows in the upper part of the screen: near the bottom the glass tab bar can take the swipe.
+            let limit = robot.app.frame.height * 0.7
+            let candidates = rowQuery.allElementsBoundByIndex.filter {
+                !compared.contains($0.identifier) && $0.isHittable && $0.frame.minY < limit
+            }
             guard let row = candidates.first else {
                 robot.app.swipeUp()
                 continue
