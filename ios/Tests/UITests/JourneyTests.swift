@@ -8,21 +8,27 @@ final class JourneyTests: XCTestCase {
         continueAfterFailure = false
     }
 
-    /// J1: launch → list → detail → every tab → back.
-    func testBrowseToDetailAndTabs() throws {
+    /// Launch: the full ranked list appears (one query only — 135 rows make large snapshots slow on CI).
+    func testLaunchShowsRankedList() throws {
         let robot = AppRobot.launch()
-        _ = robot.firstRow()
+        _ = robot.firstRow(timeout: 20)
         robot.screenshot("01-resorts", in: self)
+    }
+
+    /// J1: list → detail → every tab → back, on a filtered list (same behaviour, small hierarchy).
+    func testBrowseToDetailAndTabs() throws {
+        let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=El+Gouna"])
+        _ = robot.firstRow()
         _ = robot.openFirstResort()
         robot.screenshot("02-detail-ratings", in: self)
         for tab in ["Guests", "Fit", "Stay", "Data"] {
             let button = robot.app.buttons[tab].firstMatch
-            XCTAssertTrue(button.waitForExistence(timeout: 5), "tab \(tab) missing")
+            XCTAssertTrue(button.waitForExistence(timeout: 8), "tab \(tab) missing")
             button.tap()
         }
         robot.screenshot("03-detail-data", in: self)
         robot.app.navigationBars.buttons.element(boundBy: 0).tap()
-        XCTAssertTrue(robot.list.waitForExistence(timeout: 5))
+        XCTAssertTrue(robot.list.waitForExistence(timeout: 8))
     }
 
     /// J8 + J15: settings show the data version; diagnostics open.
