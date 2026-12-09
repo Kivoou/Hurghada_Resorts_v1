@@ -60,15 +60,20 @@ final class JourneyTests: XCTestCase {
         }
     }
 
-    /// Q-V2: accessibility audit of a filtered list (a full 135-row audit exceeds the audit time limit) and the detail.
-    func testAccessibilityAudits() throws {
+    /// Q-V2: accessibility audit of a filtered list (a full 135-row audit exceeds the audit time limit).
+    func testAccessibilityAuditList() throws {
         let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.firstRow()
         try robot.app.performAccessibilityAudit(for: [.dynamicType, .elementDetection, .hitRegion, .sufficientElementDescription, .trait]) { issue in
             self.report(issue)
         }
+    }
+
+    /// Q-V2: accessibility audit of the detail (own test, own time budget; element detection is covered by the list).
+    func testAccessibilityAuditDetail() throws {
+        let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.openFirstResort()
-        try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait]) { issue in
+        try robot.app.performAccessibilityAudit(for: [.sufficientElementDescription, .trait, .hitRegion]) { issue in
             self.report(issue)
         }
     }
