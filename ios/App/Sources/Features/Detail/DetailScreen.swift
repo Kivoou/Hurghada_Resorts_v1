@@ -66,6 +66,10 @@ struct DetailScreen: View {
                 Text(resort.zone.rawValue).font(.subheadline).foregroundStyle(Palette.fg2)
                 Label(DataFormat.km(resort.distances.airportKm), systemImage: "airplane").font(.subheadline).foregroundStyle(Palette.fg2)
             }
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(
+                "\(resort.stars.map { "\($0) of 5 stars" } ?? "Stars unknown"), \(resort.zone.rawValue), \(DataFormat.km(resort.distances.airportKm)) to the airport"
+            )
             ScoreStubView(
                 score: resort.compositeScore, band: catalog.rules.band(for: resort.compositeScore),
                 position: derived.position("score"), platforms: derived.platformRows, wide: true)
