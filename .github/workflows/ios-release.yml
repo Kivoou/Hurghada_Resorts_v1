@@ -16,6 +16,9 @@ on:
       - 'src/design/tokens.js'
       - 'schema/**'
       - '.github/workflows/ios-release.yml'
+      - '!ios/docs/**'
+      - '!ios/README.md'
+      - '!ios/CLAUDE.md'
   workflow_dispatch:
 
 permissions:

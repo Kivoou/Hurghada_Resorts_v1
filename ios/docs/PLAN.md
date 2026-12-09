@@ -1484,6 +1484,7 @@ L = likelihood, I = impact (H/M/L).
 | 2026-12-08 | 1.0 | Created after five refinement iterations (below). |
 | 2026-12-08 | 1.1 | Owner start instruction + "no questions, apply recommendations" → autonomous mode (D-23, §11.8); 👤 defaults applied: iOS 27.0 target, both install paths documented (Path B recommended), English, display name "HRG Resorts", Smart search (Labs) and widgets included. Critic round: 34 of 36 findings accepted (below); runner/toolchain facts verified from primary sources. |
 | 2026-12-09 | 1.1 | Implementation log: P0–P8 built in one session (autonomous mode); first green macOS run and release 0.1.0 (137). Deviations: Quick Actions and `BGAppRefreshTask` deferred (IOS-004, IOS-007); UI journeys run on filtered launches because CI accessibility snapshots of 135 elements time out (IOS-008). |
+| 2026-12-09 | 1.1 | All iOS gates green (18 / 18 tests incl. accessibility audits); Quick Actions and background refresh delivered (IOS-007 closed). Deviation from §9.5: UI-test retry budget raised to 3 because the `xcode-27` runner showed rotating infrastructure faults; every test must still pass once, re-runs are recorded in the iOS status (IOS-011). iOS docs-only changes skip the macOS gate. |
 
 **How this plan was built (iteration log).**
 1. **v0.1 Ground truth.** Read the root contract, status, backlog and all 14 ADRs; a scout agent inventoried

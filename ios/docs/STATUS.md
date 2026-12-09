@@ -16,17 +16,18 @@ _As of 2026-12-09 · plan `ios/docs/PLAN.md` v1.1 · autonomous mode (plan §11.
 | P7 Saved / Compare / Share | ✅ | reorder, notes, saved searches, backup/restore, compare tray (bottom accessory), share links |
 | P8 Insights | ✅ | 6 chart cards from precomputed statistics, Audio Graphs, tap-to-filter |
 | P9 System integration | ✅ | App Intents + App Shortcuts, Spotlight (`IndexedEntity`), widgets (Top, Shortlist), deep links, Quick Actions, background refresh (expiry reminder, widgets) |
-| P10 Hardening | 🟡 | diagnostics, unclean-exit marker, expiry banner/reminder, TipKit, accessibility audits clean (list + detail); VoiceOver order tests and device checks open |
+| P10 Hardening | ✅ in CI · ⏳ device | diagnostics, unclean-exit marker, expiry banner/reminder + background refresh, TipKit, accessibility audits clean (list + detail), filters pinned outside List cells; open: VoiceOver order tests, owner device checks |
 
-## 2. Gates (latest green run, commit c632220)
+## 2. Gates (latest green run, commit bef8aba)
 
 | Gate | Result |
 |---|---|
 | L tier `ios/Tools/check.sh` (Linux) | ✅ generate --check, guard + self-test, detect self-test, swift format --strict, 37 Core tests, coverage 94.6 % |
 | `ios-core` (GitHub Ubuntu, Swift 6.4.3) | ✅ |
-| `ios-app` (GitHub `xcode-27`, Xcode 27.2, iPhone 17 Pro Max iOS 27.2 simulator) | ✅ build 0 errors / 0 warnings · 17 / 17 tests: unit, journeys J1–J5, J14, J15, launch, tabs, accessibility audits (list + detail) · IPA 1.39 MB, checks passed |
+| `ios-app` (GitHub `xcode-27`, Xcode 27.2, iPhone 17 Pro Max iOS 27.2 simulator) | ✅ build 0 errors / 0 warnings · 18 / 18 tests: unit (deep links, Quick Actions, symbols), journeys J1–J5, J14, J15, launch, tabs, accessibility audits (list + detail) · IPA 1.40 MB, checks passed |
 | `iOS release` | ✅ → `ios-latest` (IPA + AltStore v2 source) |
-| Visual QA (loop L3) | 4 rounds on CI screenshots: 7 defects fixed (label truncation, cluster titles, chart labels, plurals, compare row tint, hidden search field, header hit area) |
+| Visual QA (loop L3) | 4 rounds on CI screenshots: 8 defects fixed (label truncation, cluster titles, chart labels, plurals, compare row tint, hidden search field, header hit area, filter-bar Dynamic Type) |
+| CI runner stability | UI tests retry up to 3 attempts (each must pass once); 2 infrastructure re-runs recorded (lost helper connection; runner cancelled after 15 min without steps) |
 
 ## 3. Owner checklist (asynchronous, plan Appendix E) — answer `OK` / `ISSUE: …`
 
