@@ -43,6 +43,7 @@ final class AppModel {
                 handle(url)
             }
             WidgetSync.write(user.state, catalog: catalog)
+            await indexForSpotlight(dataVersion: bundle.dataVersion)
         } catch {
             diagnostics.signposter.endInterval("boot.ready", interval)
             let message = Self.describe(error)
@@ -63,6 +64,15 @@ final class AppModel {
         case .unsupportedFormat(let format): return "This build cannot read data format \(format)."
         case .invalid(let detail): return "The resort data is invalid: \(detail)"
         case .countMismatch(let expected, let actual): return "Expected \(expected) resorts, found \(actual)."
+        }
+    }
+
+    /// Spotlight: index all resorts once per data version (plan WP-9.2).
+    private func indexForSpotlight(dataVersion: String) async {
+        guard !LaunchOptions.isUITesting else { return }
+        if await IntentCatalog.indexIfNeeded(dataVersion: dataVersion, stored: preferences.indexedDataVersion) {
+            preferences.indexedDataVersion = dataVersion
+            diagnostics.log.info("spotlight indexed \(dataVersion, privacy: .public)")
         }
     }
 

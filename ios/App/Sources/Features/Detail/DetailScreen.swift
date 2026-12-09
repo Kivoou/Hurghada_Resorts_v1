@@ -39,7 +39,7 @@ struct DetailScreen: View {
                     Picker("Section", selection: $tab) {
                         ForEach(DetailTab.allCases) { Text($0.title).tag($0) }
                     }
-                    .pickerStyle(.segmented)
+                    .pickerStyle(.tabs)
                     .padding(.horizontal, Space.l)
                     .padding(.vertical, Space.s)
                     .background(Palette.bg0)

@@ -23,6 +23,15 @@ struct SettingsScreen: View {
                     }
                     Toggle("Haptics", isOn: $preferences.haptics)
                 }
+                Section {
+                    Toggle("Smart search (Apple Intelligence)", isOn: $preferences.smartSearch)
+                } header: {
+                    Text("Labs")
+                } footer: {
+                    Text(
+                        "Turns free text into suggested filters on this iPhone. Suggestions are only applied when you tap them; nothing about a resort is ever generated."
+                    )
+                }
                 Section("Data") {
                     LabeledContent("Data version", value: catalog.bundle.dataVersion)
                         .accessibilityIdentifier(AccessibilityID.settingsDataVersion)

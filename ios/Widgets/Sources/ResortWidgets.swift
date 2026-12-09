@@ -50,9 +50,9 @@ struct ResortEntry: TimelineEntry {
 struct TopProvider: TimelineProvider {
     func placeholder(in context: Context) -> ResortEntry { ResortEntry(date: .now, title: "Top resorts", items: [], placeholder: nil) }
 
-    func getSnapshot(in context: Context, completion: @escaping (ResortEntry) -> Void) { completion(entry()) }
+    func getSnapshot(in context: Context, completion: @escaping @Sendable (ResortEntry) -> Void) { completion(entry()) }
 
-    func getTimeline(in context: Context, completion: @escaping (Timeline<ResortEntry>) -> Void) {
+    func getTimeline(in context: Context, completion: @escaping @Sendable (Timeline<ResortEntry>) -> Void) {
         completion(Timeline(entries: [entry()], policy: .never))
     }
 
@@ -68,9 +68,9 @@ struct TopProvider: TimelineProvider {
 struct ShortlistProvider: TimelineProvider {
     func placeholder(in context: Context) -> ResortEntry { ResortEntry(date: .now, title: "Shortlist", items: [], placeholder: nil) }
 
-    func getSnapshot(in context: Context, completion: @escaping (ResortEntry) -> Void) { completion(entry()) }
+    func getSnapshot(in context: Context, completion: @escaping @Sendable (ResortEntry) -> Void) { completion(entry()) }
 
-    func getTimeline(in context: Context, completion: @escaping (Timeline<ResortEntry>) -> Void) {
+    func getTimeline(in context: Context, completion: @escaping @Sendable (Timeline<ResortEntry>) -> Void) {
         completion(Timeline(entries: [entry()], policy: .never))
     }
 

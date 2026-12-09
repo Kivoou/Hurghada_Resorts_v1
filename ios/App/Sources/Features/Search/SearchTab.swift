@@ -15,6 +15,7 @@ struct SearchTab: View {
     let catalog: ResortCatalog
     @Environment(BrowseModel.self) private var browse
     @Environment(Router.self) private var router
+    @Environment(Preferences.self) private var preferences
     @Namespace private var zoom
     @State private var recents: [String] = []
 
@@ -69,6 +70,9 @@ struct SearchTab: View {
                     Label(text, systemImage: "clock").searchCompletion(text)
                 }
             }
+        }
+        if preferences.smartSearch, SmartSearch.isAvailable, parsed.freeText.split(separator: " ").count >= 2 {
+            SmartSearchSuggestion(text: parsed.freeText, catalog: catalog)
         }
         if !parsed.freeText.isEmpty {
             let hits = catalog.engine.fuzzy.search(parsed.freeText).prefix(5)

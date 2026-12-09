@@ -29,6 +29,14 @@ struct MainTabView: View {
             }
         }
         .tabBarMinimizeBehavior(.onScrollDown)
+        .tabViewBottomAccessory(isEnabled: !user.state.compare.isEmpty) {
+            Button {
+                router.sheet = .compare
+            } label: {
+                Label("\(user.state.compare.count) in compare · Compare", systemImage: "square.split.2x1")
+            }
+            .accessibilityHint("Opens the side-by-side comparison")
+        }
         .sheet(item: $router.sheet) { sheet in
             switch sheet {
             case .filters: FilterSheet(catalog: catalog)

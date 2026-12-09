@@ -73,7 +73,6 @@ struct ResortListScreen: View {
 struct ResortsToolbar: ToolbarContent {
     let catalog: ResortCatalog
     @Environment(BrowseModel.self) private var browse
-    @Environment(UserModel.self) private var user
     @Environment(Router.self) private var router
 
     var body: some ToolbarContent {
@@ -105,14 +104,6 @@ struct ResortsToolbar: ToolbarContent {
             .badge(browse.activeCount)
             .accessibilityIdentifier(AccessibilityID.filterButton)
             .accessibilityValue(browse.activeCount > 0 ? "\(browse.activeCount) active" : "")
-            if !user.state.compare.isEmpty {
-                Button {
-                    router.sheet = .compare
-                } label: {
-                    Label("Compare", systemImage: "square.split.2x1")
-                }
-                .badge(user.state.compare.count)
-            }
         }
     }
 }

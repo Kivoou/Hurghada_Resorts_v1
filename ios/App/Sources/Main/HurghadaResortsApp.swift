@@ -3,10 +3,13 @@ import SwiftUI
 
 @main
 struct HurghadaResortsApp: App {
-    @State private var model = AppModel()
+    @State private var model: AppModel
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
+        let model = AppModel()
+        _model = State(initialValue: model)
+        IntentSetup.register(model)
         TipSetup.configure()
     }
 

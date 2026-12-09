@@ -40,6 +40,23 @@ final class Preferences {
     @ObservationIgnored private var storedHaptics: Bool
     @ObservationIgnored private var storedExpiryReminder: Bool
 
+    /// Labs: Smart search with the on-device model (off by default).
+    var smartSearch: Bool {
+        get {
+            access(keyPath: \.smartSearch)
+            return defaults.bool(forKey: "smartSearch")
+        }
+        set {
+            withMutation(keyPath: \.smartSearch) { defaults.set(newValue, forKey: "smartSearch") }
+        }
+    }
+
+    /// Data version last indexed in Spotlight (not observed by views).
+    var indexedDataVersion: String? {
+        get { defaults.string(forKey: "indexedDataVersion") }
+        set { defaults.set(newValue, forKey: "indexedDataVersion") }
+    }
+
     var theme: Theme {
         get {
             access(keyPath: \.theme)
