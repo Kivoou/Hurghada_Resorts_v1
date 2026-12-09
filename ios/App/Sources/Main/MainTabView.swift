@@ -30,6 +30,7 @@ struct MainTabView: View {
         }
         .tabBarMinimizeBehavior(.onScrollDown)
         .resortSearch(catalog: catalog)
+        .tabViewSearchActivation(.searchTabSelection)
         .tabViewBottomAccessory(isEnabled: !user.state.compare.isEmpty) {
             Button {
                 router.sheet = .compare
