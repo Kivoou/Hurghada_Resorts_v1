@@ -81,6 +81,7 @@ struct OpenResortIntent: OpenIntent {
 
     @Dependency private var model: AppModel
 
+    @MainActor
     func perform() async throws -> some IntentResult {
         if let url = DeepLinkRouter.appURL(resort: target.id) { model.handle(url) }
         return .result()
@@ -97,6 +98,7 @@ struct SearchResortsIntent: AppIntent {
 
     @Dependency private var model: AppModel
 
+    @MainActor
     func perform() async throws -> some IntentResult {
         model.browse.query = query
         model.router.tab = .search
