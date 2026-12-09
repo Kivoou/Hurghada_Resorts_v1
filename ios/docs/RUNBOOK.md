@@ -7,20 +7,39 @@ apps per device, 10 App IDs (this app uses 2: app + widgets).
 1. Update the iPhone to **iOS 27** (Settings → General → Software Update).
 2. Developer Mode: Settings → Privacy & Security → Developer Mode → On (appears after the device was paired with a computer or a development app was installed), restart.
 
-## Path B — no Mac (recommended for this owner)
-1. Once, on any computer (Windows, macOS or Linux), with the iPhone on USB and "Trust This Computer" accepted: install
-   **SideStore 0.7** with iloader (iloader also writes the pairing file; LocalDevVPN from the App Store on the phone).
-   As of Dec 2026, 0.7 is published only as alpha/nightly; stable 0.6.4 and earlier are marked "sign-in is broken".
-   Fallback: **AltStore Classic 2.3** (AltServer on the computer, then Remote AltServer + LocalDevVPN).
-   On the phone: Settings → General → VPN & Device Management → trust your Apple ID's developer app.
-   Sign in with your Apple ID inside the store app. Keep "Randomize Bundle IDs" **off**.
-2. In the store app add the source `https://github.com/Kivoou/Hurghada_Resorts_v1/releases/download/ios-latest/source.json` and install **HRG Resorts**.
-3. Weekly: keep LocalDevVPN on and let the store refresh in the background, or tap Refresh All. Updates appear in the source.
+## Path B — SideStore (recommended: a computer is needed only once)
+Follows the official guide at docs.sidestore.io (checked 2026-12-09); the app installs from our published, tested IPA.
+1. iPhone: iOS 27, a passcode, **Wi-Fi** (installs and refreshes do not work on mobile data). Install **LocalDevVPN**
+   from the App Store, open it, tap Connect and allow the VPN configuration.
+2. Computer (macOS High Sierra or later; Windows/Linux also work): install iloader from
+   `https://github.com/nab138/iloader/releases/latest/download/iloader-darwin-universal.dmg` (macOS build). If macOS
+   blocks it: System Settings → Privacy & Security → Open Anyway.
+3. Connect the iPhone by USB, tap "Trust This Computer", enter the passcode.
+4. In iloader: "Reset Anisette State" (asked by iloader 2.4.3), sign in with your Apple Account (case-sensitive; a
+   secondary account works), select the iPhone, **Install SideStore (Stable)**. iloader writes the pairing file.
+5. iPhone: Settings → General → VPN & Device Management → Developer App → your Apple Account → Trust. Then
+   Settings → Privacy & Security → Developer Mode → On → restart → Turn On.
+6. LocalDevVPN → Connect. Open SideStore, sign in with the same Apple Account, My Apps → tap "7 DAYS" next to
+   SideStore (answer Yes / Refresh Now if asked about the certificate). SideStore 0.6.4 and older cannot sign in:
+   if sign-in fails, check the version in SideStore's Settings and reinstall a 0.7 build.
+7. SideStore → Sources → + → `https://github.com/Kivoou/Hurghada_Resorts_v1/releases/download/ios-latest/source.json`
+   → install **HRG Resorts**. Fallback: download the IPA in Safari, then My Apps → + → pick it in Files.
+   Keep "Randomize Bundle IDs" **off** if your store offers it (the widget's App Group depends on stable ids).
+8. Weekly, before day 7: Wi-Fi on, LocalDevVPN connected, SideStore → My Apps → Refresh All.
+   Updates to the app appear in the source.
+
+Fallback store: **AltStore Classic 2.3** (AltServer on the computer, then Remote AltServer + LocalDevVPN).
 
 ## Path A — a Mac with Xcode 27 (Apple silicon, macOS 26.6+)
-1. Install Xcode 27.2, sign in with the Apple ID (Settings → Accounts).
-2. Clone the repository and run `ios/Tools/mac/bootstrap.sh`; set your team id in the generated `Signing.local.xcconfig`.
-3. Run the HurghadaResorts scheme on the iPhone. Weekly: pull and run again.
+1. Install Xcode 27.2 from the Mac App Store, open it once (include the iOS platform), then Xcode → Settings →
+   Accounts → + → Apple Account.
+2. Node 22: `brew install node@22` and put `/opt/homebrew/opt/node@22/bin` on PATH (Homebrew prints the line).
+3. `git clone https://github.com/Kivoou/Hurghada_Resorts_v1.git` and run `ios/Tools/mac/bootstrap.sh` in it; it
+   generates the data and the project and opens Xcode.
+4. Signing (Automatic): in Xcode select the project → targets **HurghadaResorts** and **HurghadaResortsWidgets** →
+   Signing & Capabilities → Team → "<your name> (Personal Team)". Or put the team id in `ios/Config/Signing.local.xcconfig`.
+5. Choose the iPhone as run destination, scheme HurghadaResorts, Product → Run (⌘R). First launch: trust the
+   developer (Settings → General → VPN & Device Management). Weekly: connect the iPhone and press ⌘R again.
 
 ## What survives
 Updates and re-signs keep your shortlist, notes and saved searches. Deleting the app, or switching between Path A and
