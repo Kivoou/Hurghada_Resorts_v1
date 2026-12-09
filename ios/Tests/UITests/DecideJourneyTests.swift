@@ -27,7 +27,9 @@ final class DecideJourneyTests: XCTestCase {
             robot.screenshot("08-search-no-chip", in: self)
             return XCTFail("understood phrase did not become a filter")
         }
-        XCTAssertTrue(robot.app.buttons["Makadi Bay"].firstMatch.waitForExistence(timeout: 5), "zone filter chip missing")
+        // The typed text was lowercase "makadi": the label "Makadi Bay" exists only if it was understood (as a token
+        // in the search field or a chip in the pinned filter bar, whichever element type iOS exposes).
+        XCTAssertTrue(robot.app.descendants(matching: .any)["Makadi Bay"].firstMatch.waitForExistence(timeout: 5), "zone filter missing")
         robot.screenshot("08-search-tokens", in: self)
     }
 
