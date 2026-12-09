@@ -36,10 +36,6 @@ struct ResortListScreen: View {
         List {
             Section {
                 SwipeToSaveTipRow().listRowBackground(Color.clear).listRowSeparator(.hidden)
-                ActiveFilterBar(catalog: catalog, derived: derived)
-                    .listRowInsets(EdgeInsets())
-                    .listRowBackground(Color.clear)
-                    .listRowSeparator(.hidden)
             }
             if derived.results.isEmpty {
                 EmptyResultsView(catalog: catalog)
@@ -64,6 +60,9 @@ struct ResortListScreen: View {
         }
         .listStyle(.plain)
         .scrollContentBackground(.hidden)
+        // Pinned under the navigation bar (iOS 26 safe-area bar with scroll-edge effect): active filters stay
+        // visible while scrolling, and their text is not inside a List row (Dynamic Type audit, IOS-010).
+        .safeAreaBar(edge: .top) { ActiveFilterBar(catalog: catalog, derived: derived) }
         .background(Palette.bg0)
         .accessibilityIdentifier(AccessibilityID.resortList)
     }
