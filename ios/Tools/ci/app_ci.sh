@@ -39,6 +39,9 @@ endstep
 
 UDID="$(bash "$IOS_DIR/Tools/ci/ensure_simulator.sh")" || exit 1
 echo "simulator $UDID"
+# Pre-boot and wait until the simulator is fully up: avoids "test runner hung before establishing connection".
+xcrun simctl boot "$UDID" 2>/dev/null || true
+xcrun simctl bootstatus "$UDID" -b > /dev/null 2>&1 || true
 
 if [ "$MODE" = "full" ]; then
   step "ResortCore tests on Darwin"
