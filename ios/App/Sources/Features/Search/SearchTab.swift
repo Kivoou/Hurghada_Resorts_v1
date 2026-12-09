@@ -10,17 +10,13 @@ struct FilterToken: Identifiable, Hashable {
     var id: String { "\(key.rawValue)=\(value)" }
 }
 
-/// Natural-language search with removable tokens, suggestions and recent searches.
+/// The Search tab's content: the shared ranked list (search state lives on the TabView, see `ResortSearch`).
 struct SearchTab: View {
     let catalog: ResortCatalog
-    @Environment(BrowseModel.self) private var browse
     @Environment(Router.self) private var router
-    @Environment(Preferences.self) private var preferences
     @Namespace private var zoom
-    @State private var recents: [String] = []
 
     var body: some View {
-        @Bindable var browse = browse
         @Bindable var router = router
         NavigationStack(path: $router.searchPath) {
             ResortListScreen(catalog: catalog, zoom: zoom)
@@ -28,16 +24,31 @@ struct SearchTab: View {
                 .navigationDestination(for: Route.self) { route in
                     RouteDestination(route: route, catalog: catalog).navigationTransition(.zoom(sourceID: route, in: zoom))
                 }
-                .searchable(text: $browse.query, tokens: tokensBinding, prompt: Text("Try “family reef makadi cheap”")) { token in
-                    Text(token.label)
-                }
-                .searchSuggestions { suggestions }
-                .onSubmit(of: .search) {
-                    let text = browse.query.trimmingCharacters(in: .whitespaces)
-                    if !text.isEmpty { recents = ([text] + recents.filter { $0 != text }).prefix(8).map { $0 } }
-                    browse.commitQuery(using: catalog.engine.parser)
-                }
         }
+    }
+}
+
+/// Natural-language search on the TabView (iOS 26+: the search tab becomes a bottom search field in thumb
+/// reach): removable tokens, suggestions, recents, Smart search (plan S-05).
+struct ResortSearch: ViewModifier {
+    let catalog: ResortCatalog
+    @Environment(BrowseModel.self) private var browse
+    @Environment(Router.self) private var router
+    @Environment(Preferences.self) private var preferences
+    @State private var recents: [String] = []
+
+    func body(content: Content) -> some View {
+        @Bindable var browse = browse
+        content
+            .searchable(text: $browse.query, tokens: tokensBinding, prompt: Text("Try “family reef makadi cheap”")) { token in
+                Text(token.label)
+            }
+            .searchSuggestions { suggestions }
+            .onSubmit(of: .search) {
+                let text = browse.query.trimmingCharacters(in: .whitespaces)
+                if !text.isEmpty { recents = ([text] + recents.filter { $0 != text }).prefix(8).map { $0 } }
+                browse.commitQuery(using: catalog.engine.parser)
+            }
     }
 
     private var tokensBinding: Binding<[FilterToken]> {
@@ -80,6 +91,7 @@ struct SearchTab: View {
                 ForEach(Array(hits), id: \.id) { hit in
                     if let resort = catalog.byID[hit.id] {
                         Button {
+                            router.tab = .search
                             router.open(resort.id)
                         } label: {
                             Label(resort.name, systemImage: "building.2")
@@ -96,4 +108,9 @@ struct SearchTab: View {
             return parsed.intents.values(key).map { value in group.options.first { $0.value == value }?.label ?? value }
         }
     }
+}
+
+extension View {
+    /// Attaches the app's natural-language search (apply to the TabView).
+    func resortSearch(catalog: ResortCatalog) -> some View { modifier(ResortSearch(catalog: catalog)) }
 }

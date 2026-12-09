@@ -64,16 +64,24 @@ final class DecideJourneyTests: XCTestCase {
     func testCompareHoldsThree() throws {
         let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Makadi+Bay"])
         _ = robot.firstRow()
-        let rows = robot.app.descendants(matching: .any)
+        // Rows are picked by stable identifier (list cells recycle while scrolling, so indexes go stale).
+        let rowQuery = robot.app.descendants(matching: .any)
             .matching(NSPredicate(format: "identifier BEGINSWITH %@", AccessibilityID.resortRowPrefix))
-        for index in 0..<4 {
-            let row = rows.element(boundBy: index)
-            if !row.isHittable { robot.app.swipeUp() }
+        var compared: Set<String> = []
+        for _ in 0..<12 where compared.count < 4 {
+            let candidates = rowQuery.allElementsBoundByIndex.filter { !compared.contains($0.identifier) && $0.isHittable }
+            guard let row = candidates.first else {
+                robot.app.swipeUp()
+                continue
+            }
+            let id = row.identifier
             row.swipeLeft()
             let compare = robot.app.buttons["Compare"].firstMatch
-            XCTAssertTrue(compare.waitForExistence(timeout: 5))
+            XCTAssertTrue(compare.waitForExistence(timeout: 5), "Compare swipe action missing on \(id)")
             compare.tap()
+            compared.insert(id)
         }
+        XCTAssertEqual(compared.count, 4, "could not reach four resorts")
         XCTAssertTrue(robot.app.descendants(matching: .any)["Compare holds 3 resorts. Remove one first."].firstMatch.waitForExistence(timeout: 5))
         let tray = robot.app.buttons.matching(NSPredicate(format: "label CONTAINS 'in compare'")).firstMatch
         XCTAssertTrue(tray.waitForExistence(timeout: 5))
