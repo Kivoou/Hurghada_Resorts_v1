@@ -64,7 +64,11 @@ final class JourneyTests: XCTestCase {
     func testAccessibilityAuditList() throws {
         let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.firstRow()
-        try robot.app.performAccessibilityAudit(for: [.dynamicType, .elementDetection, .hitRegion, .sufficientElementDescription, .trait]) { issue in
+        // Two calls with fewer audit types each: XCTest's time limit applies per call (CI simulators are slow).
+        try robot.app.performAccessibilityAudit(for: [.dynamicType, .hitRegion]) { issue in
+            self.report(issue)
+        }
+        try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait]) { issue in
             self.report(issue)
         }
     }
