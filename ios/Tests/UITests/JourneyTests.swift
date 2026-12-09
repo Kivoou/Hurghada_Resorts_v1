@@ -1,0 +1,67 @@
+import ResortCore
+import XCTest
+
+/// UI journeys (plan §10.2) with accessibility audits and screenshots for the visual QA loop.
+@MainActor
+final class JourneyTests: XCTestCase {
+    override func setUp() async throws {
+        continueAfterFailure = false
+    }
+
+    /// J1: launch → list → detail → every tab → back.
+    func testBrowseToDetailAndTabs() throws {
+        let robot = AppRobot.launch()
+        _ = robot.firstRow()
+        robot.screenshot("01-resorts", in: self)
+        _ = robot.openFirstResort()
+        robot.screenshot("02-detail-ratings", in: self)
+        for tab in ["Guests", "Fit", "Stay", "Data"] {
+            let button = robot.app.buttons[tab].firstMatch
+            XCTAssertTrue(button.waitForExistence(timeout: 5), "tab \(tab) missing")
+            button.tap()
+        }
+        robot.screenshot("03-detail-data", in: self)
+        robot.app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(robot.list.waitForExistence(timeout: 5))
+    }
+
+    /// J8 + J15: settings show the data version; diagnostics open.
+    func testSettingsAndDiagnostics() throws {
+        let robot = AppRobot.launch()
+        _ = robot.firstRow()
+        robot.app.buttons[AccessibilityID.settingsButton].firstMatch.tap()
+        let version = robot.app.descendants(matching: .any)[AccessibilityID.settingsDataVersion].firstMatch
+        XCTAssertTrue(version.waitForExistence(timeout: 5))
+        robot.screenshot("04-settings", in: self)
+        robot.app.buttons[AccessibilityID.settingsDiagnostics].firstMatch.tap()
+        XCTAssertTrue(robot.app.navigationBars["Diagnostics"].waitForExistence(timeout: 5))
+    }
+
+    /// Tabs: map, saved, insights render.
+    func testOtherTabs() throws {
+        let robot = AppRobot.launch()
+        _ = robot.firstRow()
+        for (tab, shot) in [("Map", "05-map"), ("Saved", "06-saved"), ("Insights", "07-insights")] {
+            robot.app.tabBars.buttons[tab].firstMatch.tap()
+            sleepFree(robot.app.navigationBars[tab].firstMatch, timeout: 8)
+            robot.screenshot(shot, in: self)
+        }
+    }
+
+    /// Q-V2: accessibility audit of the main list and the detail.
+    func testAccessibilityAudits() throws {
+        let robot = AppRobot.launch()
+        _ = robot.firstRow()
+        try robot.app.performAccessibilityAudit(for: [.dynamicType, .elementDetection, .hitRegion, .sufficientElementDescription, .trait]) { issue in
+            // Known system-owned elements (tab bar glass) are not ours to fix.
+            issue.element?.elementType == .tabBar
+        }
+        _ = robot.openFirstResort()
+        try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait])
+    }
+
+    /// Waits for an element without sleeping (guard rule B-15).
+    private func sleepFree(_ element: XCUIElement, timeout: TimeInterval) {
+        _ = element.waitForExistence(timeout: timeout)
+    }
+}

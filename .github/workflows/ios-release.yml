@@ -1,0 +1,73 @@
+# iOS release (ADR-0015, ios/docs/PLAN.md §9.2): when main moves with iOS, data, domain, token or schema changes,
+# publish the IPA to the rolling release `ios-latest` with an AltStore v2 source file. For iOS changes the IPA
+# tested by Integrate for this exact commit is reused; otherwise it is built here and smoke-tested first.
+# Deliberately NO schedule and NO paid API (CLAUDE.md rule 10).
+name: iOS release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ios/**'
+      - 'src/data/**'
+      - 'src/domain/**'
+      - 'src/scoring.js'
+      - 'src/lib/freshness.js'
+      - 'src/design/tokens.js'
+      - 'schema/**'
+      - '.github/workflows/ios-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: xcode-27
+    timeout-minutes: 50
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Reuse the IPA Integrate tested for this commit
+        id: reuse
+        run: |
+          mkdir -p ios/build
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&per_page=30" \
+            --jq '[.workflow_runs[] | select(.name=="Integrate" and .conclusion=="success")][0].id // empty')
+          art=""
+          [ -n "$run" ] && art=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/artifacts" --jq '.artifacts[] | select(.name=="ios-ipa") | .id' | head -1)
+          if [ -n "$art" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$art/zip" > /tmp/ipa.zip && unzip -oq /tmp/ipa.zip -d ios/build
+            echo "reused=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "reused=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build and smoke-test (data/domain/token change)
+        if: steps.reuse.outputs.reused != 'true'
+        run: bash ios/Tools/ci/app_ci.sh --release
+      - name: Publish to the rolling release ios-latest
+        run: |
+          version=$(grep -E '^MARKETING_VERSION' ios/Config/Base.xcconfig | awk '{print $3}')
+          build=$(git rev-list --count HEAD)
+          git log -10 --format='- %s' -- ios src/data > /tmp/notes.md
+          node ios/Tools/ci/make_source.mjs ios/build/HurghadaResorts.ipa "$version" "$build" /tmp/notes.md ios/build/source.json
+          (cd ios/build && shasum -a 256 HurghadaResorts.ipa > SHA256SUMS)
+          gh release view ios-latest >/dev/null 2>&1 || gh release create ios-latest --title "HRG Resorts (iOS, rolling)" \
+            --notes "Install with AltStore/SideStore: add the source https://github.com/$GITHUB_REPOSITORY/releases/download/ios-latest/source.json — see ios/docs/RUNBOOK.md" --latest=false
+          gh release upload ios-latest ios/build/HurghadaResorts.ipa ios/build/source.json ios/build/SHA256SUMS --clobber
+          echo "Published $version ($build)" >> "$GITHUB_STEP_SUMMARY"

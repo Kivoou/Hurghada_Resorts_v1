@@ -27,3 +27,6 @@ playwright-report/
 
 # raw Tripadvisor probe output (their content, for inspection only)
 workflows/ta_probe/
+
+# Claude Code subagent worktrees (ios/docs/PLAN.md §11.1)
+.claude/worktrees/

@@ -8,6 +8,9 @@
 #                                         generated files: rebuilt), push the branch → a new run
 #                                         tests the merge result and fast-forwards
 #                 real conflict         → red run; main and the live site stay unchanged
+#   iOS gates (ADR-0015, ios/docs/PLAN.md §9.1): `changes` decides; `ios-core` (Linux: generator, guard, format,
+#   ResortCore tests + parity) runs for iOS/data/domain/token/schema changes; `ios-app` (macOS: build, unit + UI
+#   tests, accessibility audits, IPA) runs for iOS changes. `integrate` waits for all of them; skipped = passed.
 # The push to main is made with INTEGRATE_TOKEN, so it starts "Deploy" (pushes made with the
 # built-in token start no workflows, and it may not change workflow files).
 name: Integrate
@@ -34,8 +37,89 @@ jobs:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/checks
 
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      core: ${{ steps.detect.outputs.core }}
+      app: ${{ steps.detect.outputs.app }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: detect
+        shell: bash # -eo pipefail: a detector error must fail the job, never read as "skipped"
+        run: |
+          git fetch -q origin main
+          bash ios/Tools/ci/detect_changes.sh origin/main | tee -a "$GITHUB_OUTPUT"
+
+  ios-core:
+    needs: changes
+    if: needs.changes.outputs.core == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: L-tier gate (generate + drift, guard, format, ResortCore tests + parity, coverage)
+        run: |
+          swift --version
+          bash ios/Tools/check.sh
+
+  ios-app:
+    needs: changes
+    if: needs.changes.outputs.app == 'true'
+    runs-on: xcode-27
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Build, test, archive (ios/Tools/ci/app_ci.sh)
+        run: bash ios/Tools/ci/app_ci.sh
+      - name: Upload summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-ci-summary
+          path: ios/build/ios-ci-summary.md
+          if-no-files-found: ignore
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-screens
+          path: ios/build/screens
+          if-no-files-found: ignore
+      - name: Upload SDK interfaces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-sdk-interfaces
+          path: ios/build/interfaces
+          if-no-files-found: ignore
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-ipa
+          path: ios/build/HurghadaResorts.ipa
+          if-no-files-found: error
+
   integrate:
-    needs: test
+    needs: [test, changes, ios-core, ios-app]
+    if: >-
+      ${{ !cancelled() && needs.test.result == 'success' && needs.changes.result == 'success'
+      && contains(fromJSON('["success","skipped"]'), needs.ios-core.result)
+      && contains(fromJSON('["success","skipped"]'), needs.ios-app.result) }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     # No shared concurrency group: GitHub keeps only one waiting run per group and cancels the rest.

@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const tracked = execSync('git ls-files -co --exclude-standard', { cwd: ROOT, encoding: 'utf8' }).split('\n').filter(Boolean);
 const mdFiles = tracked.filter((f) => f.endsWith('.md') && !f.startsWith('docs/archive/') && !f.startsWith('docs/generated/') && !f.startsWith('node_modules/') && fs.existsSync(path.join(ROOT, f)));
 const EXT = /\.(md|json|mjs|js|jsx|yml|yaml|css|html|svg|png|csv)$/;
-const ROOTS = /^(src|docs|workflows|scripts|schema|tests|public|exports|assets|build|\.github)\//;
+const ROOTS = /^(src|docs|workflows|scripts|schema|tests|public|exports|assets|build|ios|\.github)\//;
 const ignored = (p) => { try { execSync(`git check-ignore -q ${JSON.stringify(p)}`, { cwd: ROOT }); return true; } catch { return false; } };
 const placeholder = /[*<>…]|NNN|NN\b|\{|\$/;
 
