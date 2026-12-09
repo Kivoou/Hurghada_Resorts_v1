@@ -47,9 +47,14 @@ nonisolated struct ResortQuery: EntityStringQuery {
 
 /// The catalog for intents running outside the app's UI (decoded once per process).
 nonisolated enum IntentCatalog {
-    private static let cached: Result<ResortCatalog, BundleLoader.LoadError> = Result {
-        try BundleLoader.load(contentsOf: Bundle.main.url(forResource: "ResortBundle", withExtension: "json"))
-    }.map(ResortCatalog.init)
+    private static let cached: Result<ResortCatalog, BundleLoader.LoadError> = {
+        do throws(BundleLoader.LoadError) {
+            let bundle = try BundleLoader.load(contentsOf: Bundle.main.url(forResource: "ResortBundle", withExtension: "json"))
+            return .success(ResortCatalog(bundle: bundle))
+        } catch {
+            return .failure(error)
+        }
+    }()
 
     static func load() throws -> ResortCatalog { try cached.get() }
 
