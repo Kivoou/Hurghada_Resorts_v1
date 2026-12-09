@@ -108,6 +108,7 @@ struct MapTab: View {
                     .labelStyle(.iconOnly).frame(width: 44, height: 44)
                 }
                 .glassEffect(.regular, in: Circle())
+                .reefViewTip()
                 Button {
                     withAnimation { position = .automatic }
                 } label: {

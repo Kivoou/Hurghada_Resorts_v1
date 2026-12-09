@@ -35,6 +35,7 @@ struct ResortListScreen: View {
         let derived = browse.results(catalog, shortlist: user.state.shortlist)
         List {
             Section {
+                SwipeToSaveTipRow().listRowBackground(Color.clear).listRowSeparator(.hidden)
                 ActiveFilterBar(catalog: catalog, derived: derived)
                     .listRowInsets(EdgeInsets())
                     .listRowBackground(Color.clear)

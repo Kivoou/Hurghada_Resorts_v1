@@ -6,6 +6,10 @@ struct HurghadaResortsApp: App {
     @State private var model = AppModel()
     @Environment(\.scenePhase) private var scenePhase
 
+    init() {
+        TipSetup.configure()
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
