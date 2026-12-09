@@ -65,10 +65,20 @@ final class JourneyTests: XCTestCase {
         let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.firstRow()
         try robot.app.performAccessibilityAudit(for: [.dynamicType, .elementDetection, .hitRegion, .sufficientElementDescription, .trait]) { issue in
-            // Known system-owned elements (tab bar glass) are not ours to fix.
-            issue.element?.elementType == .tabBar
+            report(issue)
         }
         _ = robot.openFirstResort()
-        try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait])
+        try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait]) { issue in
+            report(issue)
+        }
+    }
+
+    /// Records every audit issue with its element (identifier, label, frame) so CI summaries name the cause.
+    /// System-owned tab bar glass is not ours to fix and is skipped.
+    private func report(_ issue: XCUIAccessibilityAuditIssue) -> Bool {
+        if issue.element?.elementType == .tabBar { return true }
+        let element = issue.element.map { "\($0.elementType.rawValue) id='\($0.identifier)' label='\($0.label)' frame=\($0.frame)" } ?? "-"
+        XCTFail("audit \(issue.auditType.rawValue): \(issue.compactDescription) · \(element)")
+        return true
     }
 }

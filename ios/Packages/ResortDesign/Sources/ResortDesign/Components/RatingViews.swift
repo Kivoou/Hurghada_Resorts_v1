@@ -63,7 +63,11 @@ public struct PlatformLineView: View {
     public var body: some View {
         VStack(alignment: .leading, spacing: 2) {
             HStack {
-                Text(row.label).font(.caption2.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.7)
+                ViewThatFits(in: .horizontal) {
+                    Text(row.label)
+                    Text(row.shortLabel)
+                }
+                .font(.caption2.weight(.semibold))
                 Spacer(minLength: Space.xs)
                 Text(row.rating.map(DataFormat.one) ?? "—").font(.caption.weight(.bold)).monospacedDigit()
             }
@@ -145,5 +149,16 @@ public struct ScoreBadge: View {
             .padding(.vertical, Space.xs)
             .background(score == nil ? Palette.bg3 : Palette.fill(Tone.band(band.tone)), in: Capsule())
             .accessibilityLabel(score.map { "Score \(DataFormat.score($0)), \(band.label)" } ?? band.label)
+    }
+}
+
+extension PlatformRow {
+    /// Short platform name for narrow layouts (VoiceOver always reads the full name).
+    public var shortLabel: String {
+        switch key {
+        case .google: "Google"
+        case .hc: "HC"
+        case .ta: "TA"
+        }
     }
 }
