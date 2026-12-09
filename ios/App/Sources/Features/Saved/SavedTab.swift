@@ -126,7 +126,7 @@ struct SavedTab: View {
 }
 
 /// The exported backup as a shareable JSON file.
-struct BackupFile: Transferable {
+nonisolated struct BackupFile: Transferable {
     let data: Data
 
     static var transferRepresentation: some TransferRepresentation {

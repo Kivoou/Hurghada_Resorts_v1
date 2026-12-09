@@ -24,10 +24,10 @@ enum DeepLinkRouter {
         if isApp, let host = url.host {
             link.tab =
                 switch host {
-                case "map": .map
-                case "saved": .saved
-                case "insights": .insights
-                case "search": .search
+                case "map": AppTab.map
+                case "saved": AppTab.saved
+                case "insights": AppTab.insights
+                case "search": AppTab.search
                 default: nil
                 }
         }

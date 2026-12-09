@@ -167,7 +167,7 @@ struct InsightsTab: View {
 }
 
 /// Audio Graph description for a simple category chart.
-struct BarDescriptor: AXChartDescriptorRepresentable {
+nonisolated struct BarDescriptor: AXChartDescriptorRepresentable {
     let title: String
     let items: [(String, Double)]
 

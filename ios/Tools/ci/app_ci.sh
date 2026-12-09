@@ -31,7 +31,7 @@ step "SDK interfaces (for API lookups in chats)"
 SDK="$(xcrun --sdk iphoneos --show-sdk-path)"
 mkdir -p "$OUT/interfaces"
 for fw in SwiftUI SwiftUICore MapKit _MapKit_SwiftUI Charts WidgetKit AppIntents FoundationModels TipKit; do
-  f="$(find "$SDK/System/Library/Frameworks/$fw.framework/Modules" -name 'arm64-apple-ios.swiftinterface' 2>/dev/null | head -1)"
+  f="$(find "$SDK/System/Library/Frameworks/$fw.framework" -name '*-apple-ios.swiftinterface' ! -name '*.private.*' 2>/dev/null | sort | head -1)"
   [ -n "$f" ] && cp "$f" "$OUT/interfaces/$fw.swiftinterface"
 done
 ls "$OUT/interfaces" | tr '\n' ' '; echo

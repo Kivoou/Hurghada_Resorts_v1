@@ -32,21 +32,86 @@ final class Preferences {
         var id: String { rawValue }
     }
 
-    private let defaults = UserDefaults.standard
+    @ObservationIgnored private let defaults = UserDefaults.standard
+    @ObservationIgnored private var storedTheme: Theme
+    @ObservationIgnored private var storedDensity: Density
+    @ObservationIgnored private var storedColourMode: ColourMode
+    @ObservationIgnored private var storedSatellite: Bool
+    @ObservationIgnored private var storedHaptics: Bool
+    @ObservationIgnored private var storedExpiryReminder: Bool
 
-    var theme: Theme { didSet { defaults.set(theme.rawValue, forKey: "theme") } }
-    var density: Density { didSet { defaults.set(density.rawValue, forKey: "density") } }
-    var colourMode: ColourMode { didSet { defaults.set(colourMode.rawValue, forKey: "colourMode") } }
-    var satellite: Bool { didSet { defaults.set(satellite, forKey: "satellite") } }
-    var haptics: Bool { didSet { defaults.set(haptics, forKey: "haptics") } }
-    var expiryReminder: Bool { didSet { defaults.set(expiryReminder, forKey: "expiryReminder") } }
+    var theme: Theme {
+        get {
+            access(keyPath: \.theme)
+            return storedTheme
+        }
+        set {
+            withMutation(keyPath: \.theme) { storedTheme = newValue }
+            defaults.set(newValue.rawValue, forKey: "theme")
+        }
+    }
+
+    var density: Density {
+        get {
+            access(keyPath: \.density)
+            return storedDensity
+        }
+        set {
+            withMutation(keyPath: \.density) { storedDensity = newValue }
+            defaults.set(newValue.rawValue, forKey: "density")
+        }
+    }
+
+    var colourMode: ColourMode {
+        get {
+            access(keyPath: \.colourMode)
+            return storedColourMode
+        }
+        set {
+            withMutation(keyPath: \.colourMode) { storedColourMode = newValue }
+            defaults.set(newValue.rawValue, forKey: "colourMode")
+        }
+    }
+
+    var satellite: Bool {
+        get {
+            access(keyPath: \.satellite)
+            return storedSatellite
+        }
+        set {
+            withMutation(keyPath: \.satellite) { storedSatellite = newValue }
+            defaults.set(newValue, forKey: "satellite")
+        }
+    }
+
+    var haptics: Bool {
+        get {
+            access(keyPath: \.haptics)
+            return storedHaptics
+        }
+        set {
+            withMutation(keyPath: \.haptics) { storedHaptics = newValue }
+            defaults.set(newValue, forKey: "haptics")
+        }
+    }
+
+    var expiryReminder: Bool {
+        get {
+            access(keyPath: \.expiryReminder)
+            return storedExpiryReminder
+        }
+        set {
+            withMutation(keyPath: \.expiryReminder) { storedExpiryReminder = newValue }
+            defaults.set(newValue, forKey: "expiryReminder")
+        }
+    }
 
     init() {
-        theme = Theme(rawValue: defaults.string(forKey: "theme") ?? "") ?? .dusk
-        density = Density(rawValue: defaults.string(forKey: "density") ?? "") ?? .comfortable
-        colourMode = ColourMode(rawValue: defaults.string(forKey: "colourMode") ?? "") ?? .score
-        satellite = defaults.bool(forKey: "satellite")
-        haptics = defaults.object(forKey: "haptics") as? Bool ?? true
-        expiryReminder = defaults.bool(forKey: "expiryReminder")
+        storedTheme = Theme(rawValue: defaults.string(forKey: "theme") ?? "") ?? .dusk
+        storedDensity = Density(rawValue: defaults.string(forKey: "density") ?? "") ?? .comfortable
+        storedColourMode = ColourMode(rawValue: defaults.string(forKey: "colourMode") ?? "") ?? .score
+        storedSatellite = defaults.bool(forKey: "satellite")
+        storedHaptics = defaults.object(forKey: "haptics") as? Bool ?? true
+        storedExpiryReminder = defaults.bool(forKey: "expiryReminder")
     }
 }

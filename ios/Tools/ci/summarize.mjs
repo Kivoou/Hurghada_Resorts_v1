@@ -47,7 +47,7 @@ for (const log of ['core-tests.log', 'archive.log']) {
   const file = path.join(dir, log);
   if (!fs.existsSync(file)) continue;
   const text = fs.readFileSync(file, 'utf8');
-  const errs = [...new Set(text.split('\n').filter((l) => /error:|✘|failed/.test(l)))].slice(0, 10);
+  const errs = [...new Set(text.split('\n').filter((l) => /error:|✘/.test(l)))].slice(0, 10);
   if (errs.length) out.push(`${log}:`, ...errs.map((l) => `- ${l.trim().slice(0, 220)}`));
 }
 const ipa = path.join(dir, 'HurghadaResorts.ipa');
