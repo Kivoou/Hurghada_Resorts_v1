@@ -12,13 +12,22 @@ final class DecideJourneyTests: XCTestCase {
     func testSearchTokens() throws {
         let robot = AppRobot.launch()
         _ = robot.firstRow(timeout: 20)
-        robot.app.tabBars.buttons["Search"].firstMatch.tap()
+        let tab = robot.app.tabBars.buttons["Search"].firstMatch
+        XCTAssertTrue(tab.waitForExistence(timeout: 8), "Search tab button missing")
+        tab.tap()
         let field = robot.app.searchFields.firstMatch
-        XCTAssertTrue(field.waitForExistence(timeout: 8))
+        guard field.waitForExistence(timeout: 8) else {
+            robot.screenshot("08-search-no-field", in: self)
+            return XCTFail("search field missing after selecting the Search tab")
+        }
         field.tap()
         field.typeText("family reef makadi cheap\n")
-        XCTAssertTrue(robot.app.buttons["Families"].waitForExistence(timeout: 8), "understood phrase did not become a filter")
-        XCTAssertTrue(robot.app.buttons["Makadi Bay"].exists)
+        let families = robot.app.buttons["Families"].firstMatch
+        guard families.waitForExistence(timeout: 8) else {
+            robot.screenshot("08-search-no-chip", in: self)
+            return XCTFail("understood phrase did not become a filter")
+        }
+        XCTAssertTrue(robot.app.buttons["Makadi Bay"].firstMatch.waitForExistence(timeout: 5), "zone filter chip missing")
         robot.screenshot("08-search-tokens", in: self)
     }
 

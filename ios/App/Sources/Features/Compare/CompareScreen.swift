@@ -18,27 +18,31 @@ struct CompareScreen: View {
                 VStack(alignment: .leading, spacing: Space.m) {
                     Text("\(ids.count) of \(UserState.maxCompare) · highlighted rows differ").font(.subheadline).foregroundStyle(Palette.fg2)
                     Toggle("Differences only", isOn: $differencesOnly)
-                    Grid(alignment: .topLeading, horizontalSpacing: Space.s, verticalSpacing: Space.s) {
-                        GridRow {
-                            Text("")
-                            ForEach(ids, id: \.self) { id in header(id) }
-                        }
-                        ForEach(matrix.rows.filter { !differencesOnly || $0.differs }) { row in
-                            GridRow {
+                    HStack(alignment: .top, spacing: Space.s) {
+                        Color.clear.frame(width: 92, height: 1)
+                        ForEach(ids, id: \.self) { id in header(id).frame(maxWidth: .infinity, alignment: .leading) }
+                    }
+                    ForEach(matrix.rows.filter { !differencesOnly || $0.differs }) { row in
+                        HStack(alignment: .top, spacing: Space.s) {
+                            HStack(spacing: 2) {
+                                if row.differs { Text("●").foregroundStyle(Palette.lavenderInk).accessibilityHidden(true) }
                                 Text(row.label).font(.caption.weight(.semibold)).foregroundStyle(Palette.fg2)
-                                ForEach(Array(row.cells.enumerated()), id: \.offset) { _, cell in
-                                    HStack(spacing: 2) {
-                                        Text(cell.v ?? cell.empty ?? "Unknown").font(.footnote)
-                                            .foregroundStyle(cell.v == nil ? Palette.fg3 : Palette.fg1)
-                                        if let lvl = cell.lvl { EvidenceBadge(level: lvl) }
-                                    }
-                                }
                             }
-                            .padding(.vertical, 2)
-                            .background(row.differs ? Palette.lavender.opacity(0.18) : Color.clear)
-                            .accessibilityElement(children: .combine)
-                            .accessibilityHint(row.differs ? "Values differ" : "")
+                            .frame(width: 92, alignment: .leading)
+                            ForEach(Array(row.cells.enumerated()), id: \.offset) { _, cell in
+                                HStack(spacing: 2) {
+                                    Text(cell.v ?? cell.empty ?? "Unknown").font(.footnote)
+                                        .foregroundStyle(cell.v == nil ? Palette.fg3 : Palette.fg1)
+                                    if let lvl = cell.lvl { EvidenceBadge(level: lvl) }
+                                }
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                            }
                         }
+                        .padding(.vertical, Space.xs)
+                        .padding(.horizontal, Space.xs)
+                        .background(row.differs ? Palette.lavender.opacity(0.18) : Color.clear, in: RoundedRectangle(cornerRadius: Radius.badge))
+                        .accessibilityElement(children: .combine)
+                        .accessibilityHint(row.differs ? "Values differ" : "")
                     }
                     if !ids.isEmpty {
                         Button("Clear compare", role: .destructive) {
