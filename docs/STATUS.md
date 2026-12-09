@@ -56,7 +56,7 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 | Release | push to a `claude/*` branch → **Integrate** (gate, fast-forward `main`) → **Deploy** (gate, GitHub Pages, branch cleanup). No PRs, no manual merges (ADR-0014) |
 | Integration token | ✅ `INTEGRATE_TOKEN` set — the Integrate run of 2026-12-08 22:00 UTC passed "Integration token present" and fast-forwarded main; Deploy ran green |
 | API keys | Tripadvisor: Claude environment network secret ✅ · Google: ✅ environment variable `GOOGLE_MAPS_API_KEY` (network secret recommended) · old Actions secrets: ⏳ to delete |
-| iOS app (WS-7) | 🚧 started 2026-12-08 — plan `ios/docs/PLAN.md`, ADR-0015; iOS status lives in the iOS folder (plan §7) |
+| iOS app (WS-7) | ✅ 0.1.0 (137) released 2026-12-09 to the rolling GitHub release `ios-latest` (install: `ios/docs/RUNBOOK.md`); all iOS gates green; device check pending (owner). State: `ios/docs/STATUS.md` |
 | Repository settings | ⚠️ secret scanning, push protection and Dependabot alerts are off (owner action, QUALITY_PLAN phase 1) |
 
 ## 5. Known risks and defects (ranked)

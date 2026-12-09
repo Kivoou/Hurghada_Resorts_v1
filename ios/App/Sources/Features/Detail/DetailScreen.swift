@@ -121,7 +121,7 @@ struct SourcesLine: View {
     var body: some View {
         let facts = Set((resort.research?.facts.values.flatMap(\.sources) ?? [])).count
         Button(action: openData) {
-            Text("Sources: Google · HolidayCheck · Tripadvisor · \(facts) fact sources · OpenStreetMap")
+            Text("Sources: Google · HolidayCheck · Tripadvisor · ^[\(facts) fact source](inflect: true) · OpenStreetMap")
                 .font(.caption)
                 .foregroundStyle(Palette.fg3)
                 .multilineTextAlignment(.leading)

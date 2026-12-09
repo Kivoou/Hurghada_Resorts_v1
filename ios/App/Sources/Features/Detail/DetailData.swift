@@ -42,7 +42,7 @@ struct DataTab: View {
         let factSources = Hosts.grouped(resort.research?.facts ?? [:])
         VStack(alignment: .leading, spacing: Space.l) {
             let ratingCount = [resort.googleURL, resort.hcDetail?.url, resort.taURL].compactMap { $0 }.count
-            Text("\(ratingCount) rating sources · \(factSources.count) fact sources").font(.subheadline.weight(.semibold))
+            Text("^[\(ratingCount) rating source](inflect: true) · ^[\(factSources.count) fact source](inflect: true)").font(.subheadline.weight(.semibold))
             SectionCard("Ratings from") {
                 link("Google Maps", resort.googleURL, date: resort.googleFetchedAt)
                 link("HolidayCheck", resort.hcDetail?.url, date: resort.hcDetail?.scrapedAt)

@@ -78,6 +78,7 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 - Decide `docs/adr/0013-composite-score-prior.md` (accept, amend or reject) — tell any chat.
 
 ## Done
+- 2026-12-09 · WS-7: native iOS app 0.1.0 released through CI (`ios/docs/STATUS.md`); remaining iOS work in `ios/docs/BACKLOG.md`.
 - 2026-12-08 · WS-7 started: iOS coding strategy plan `ios/docs/PLAN.md`, ADR-0015 accepted on the owner's start instruction.
 - 2026-12-08 · Restructuring: docs consolidated, coverage HolidayCheck defect fixed, Tripadvisor ledger merge, reproducibility gate, `CLAUDE.md` contract.
 - 2026-12-08 · Quality round: data-quality gate (7 hard rules, scorecard, lineage manifest, data dictionary), data catalogue, closed schema, removal script fix, evidence-grading rule, scoring golden tests, config + docs checks, runbook, ADR-0011/0012, ADR-0013 proposed — `docs/QUALITY_PLAN.md`.
