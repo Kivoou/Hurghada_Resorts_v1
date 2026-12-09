@@ -52,7 +52,8 @@ struct InsightsTab: View {
                     .annotation(position: .trailing) { Text("\(band.count)").font(.caption2) }
             }
             .chartXAxis(.hidden)
-            .frame(height: 200)
+            .chartYAxis { AxisMarks(position: .leading) { _ in AxisValueLabel() } }
+            .frame(height: 230)
             .accessibilityChartDescriptor(BarDescriptor(title: "Resorts per score band", items: bands.map { ($0.label, Double($0.count)) }))
             HStack {
                 ForEach([90, 80, 70], id: \.self) { minimum in
@@ -66,13 +67,13 @@ struct InsightsTab: View {
     private func zones(_ zones: [InsightStats.ZoneStat]) -> some View {
         SectionCard("By area (north → south)") {
             Chart(zones, id: \.zone) { zone in
-                BarMark(x: .value("Area", zone.zone), y: .value("Resorts", zone.count))
+                BarMark(x: .value("Resorts", zone.count), y: .value("Area", zone.zone))
                     .foregroundStyle(Palette.fill(Tone.zone(Zone(rawValue: zone.zone) ?? .elGouna)))
+                    .annotation(position: .trailing) { Text("\(zone.count)").font(.caption2) }
             }
-            .chartXAxis {
-                AxisMarks { _ in AxisValueLabel(orientation: .verticalReversed) }
-            }
-            .frame(height: 220)
+            .chartXAxis(.hidden)
+            .chartYAxis { AxisMarks(position: .leading) { _ in AxisValueLabel() } }
+            .frame(height: 280)
             .accessibilityChartDescriptor(BarDescriptor(title: "Resorts per area", items: zones.map { ($0.zone, Double($0.count)) }))
             ForEach(zones, id: \.zone) { zone in
                 Button {

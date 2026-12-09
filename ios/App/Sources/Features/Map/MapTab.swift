@@ -40,6 +40,7 @@ struct MapTab: View {
                                 .background(Palette.accent, in: Circle())
                                 .onTapGesture { zoom(to: cluster.members) }
                         }
+                        .annotationTitles(.hidden)
                     }
                 }
                 if browse.sort == .airport || !browse.filters.airport.isEmpty {

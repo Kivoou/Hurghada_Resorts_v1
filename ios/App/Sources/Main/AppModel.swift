@@ -38,6 +38,7 @@ final class AppModel {
             user.catalog = catalog
             diagnostics.signposter.endInterval("boot.ready", interval)
             diagnostics.log.info("boot ready: \(catalog.resorts.count) resorts, data \(bundle.dataVersion, privacy: .public)")
+            if let url = LaunchOptions.link { pendingURL = url }
             if let url = pendingURL {
                 pendingURL = nil
                 handle(url)
@@ -103,4 +104,11 @@ final class AppModel {
 /// Launch arguments used by UI tests.
 enum LaunchOptions {
     static var isUITesting: Bool { ProcessInfo.processInfo.arguments.contains("-uiTesting") }
+
+    /// UI tests only: a deep link applied right after boot (`-uiTestingLink <url>`).
+    static var link: URL? {
+        let args = ProcessInfo.processInfo.arguments
+        guard isUITesting, let index = args.firstIndex(of: "-uiTestingLink"), index + 1 < args.count else { return nil }
+        return URL(string: args[index + 1])
+    }
 }

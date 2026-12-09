@@ -33,7 +33,9 @@ final class JourneyTests: XCTestCase {
         let version = robot.app.descendants(matching: .any)[AccessibilityID.settingsDataVersion].firstMatch
         XCTAssertTrue(version.waitForExistence(timeout: 5))
         robot.screenshot("04-settings", in: self)
-        robot.app.buttons[AccessibilityID.settingsDiagnostics].firstMatch.tap()
+        let diagnostics = robot.app.descendants(matching: .any)[AccessibilityID.settingsDiagnostics].firstMatch
+        for _ in 0..<4 where !diagnostics.isHittable { robot.app.swipeUp() }
+        diagnostics.tap()
         XCTAssertTrue(robot.app.navigationBars["Diagnostics"].waitForExistence(timeout: 5))
     }
 
@@ -48,9 +50,9 @@ final class JourneyTests: XCTestCase {
         }
     }
 
-    /// Q-V2: accessibility audit of the main list and the detail.
+    /// Q-V2: accessibility audit of a filtered list (a full 135-row audit exceeds the audit time limit) and the detail.
     func testAccessibilityAudits() throws {
-        let robot = AppRobot.launch()
+        let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.firstRow()
         try robot.app.performAccessibilityAudit(for: [.dynamicType, .elementDetection, .hitRegion, .sufficientElementDescription, .trait]) { issue in
             // Known system-owned elements (tab bar glass) are not ours to fix.

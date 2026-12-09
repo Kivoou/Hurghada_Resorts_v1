@@ -63,7 +63,7 @@ public struct PlatformLineView: View {
     public var body: some View {
         VStack(alignment: .leading, spacing: 2) {
             HStack {
-                Text(row.label).font(.caption2.weight(.semibold))
+                Text(row.label).font(.caption2.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.7)
                 Spacer(minLength: Space.xs)
                 Text(row.rating.map(DataFormat.one) ?? "—").font(.caption.weight(.bold)).monospacedDigit()
             }
