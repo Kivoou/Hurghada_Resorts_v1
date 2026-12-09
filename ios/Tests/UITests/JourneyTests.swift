@@ -39,13 +39,17 @@ final class JourneyTests: XCTestCase {
         XCTAssertTrue(robot.app.navigationBars["Diagnostics"].waitForExistence(timeout: 5))
     }
 
-    /// Tabs: map, saved, insights render.
+    /// Tabs: saved, insights, map render. Filtered so the map's accessibility snapshot stays small
+    /// (135 annotation views exceed XCUITest's query time limit).
     func testOtherTabs() throws {
-        let robot = AppRobot.launch()
+        let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.firstRow()
-        for (tab, shot) in [("Map", "05-map"), ("Saved", "06-saved"), ("Insights", "07-insights")] {
-            robot.app.tabBars.buttons[tab].firstMatch.tap()
-            sleepFree(robot.app.navigationBars[tab].firstMatch, timeout: 8)
+        for (tab, shot) in [("Saved", "06-saved"), ("Insights", "07-insights"), ("Map", "05-map")] {
+            let button = robot.app.tabBars.buttons[tab].firstMatch
+            XCTAssertTrue(button.waitForExistence(timeout: 8), "tab \(tab) missing")
+            button.tap()
+            let selected = expectation(for: NSPredicate(format: "isSelected == true"), evaluatedWith: button)
+            wait(for: [selected], timeout: 8)
             robot.screenshot(shot, in: self)
         }
     }
@@ -60,10 +64,5 @@ final class JourneyTests: XCTestCase {
         }
         _ = robot.openFirstResort()
         try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait])
-    }
-
-    /// Waits for an element without sleeping (guard rule B-15).
-    private func sleepFree(_ element: XCUIElement, timeout: TimeInterval) {
-        _ = element.waitForExistence(timeout: timeout)
     }
 }
