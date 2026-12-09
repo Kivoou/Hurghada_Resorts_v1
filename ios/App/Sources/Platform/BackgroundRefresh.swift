@@ -9,10 +9,12 @@ enum BackgroundRefresh {
     static func schedule() {
         let request = BGAppRefreshTaskRequest(identifier: identifier)
         request.earliestBeginDate = Date.now.addingTimeInterval(12 * 3600)
-        do {
-            try BGTaskScheduler.shared.submit(request)
-        } catch {
-            Diagnostics.shared.log.notice("background refresh not scheduled: \(String(describing: error), privacy: .public)")
+        Task {
+            do {
+                try await BGTaskScheduler.shared.submitTaskRequest(request)
+            } catch {
+                Diagnostics.shared.log.notice("background refresh not scheduled: \(String(describing: error), privacy: .public)")
+            }
         }
     }
 
