@@ -65,11 +65,11 @@ final class JourneyTests: XCTestCase {
         let robot = AppRobot.launch(["-uiTestingLink", "hurghadaresorts://open?zones=Soma+Bay"])
         _ = robot.firstRow()
         try robot.app.performAccessibilityAudit(for: [.dynamicType, .elementDetection, .hitRegion, .sufficientElementDescription, .trait]) { issue in
-            report(issue)
+            self.report(issue)
         }
         _ = robot.openFirstResort()
         try robot.app.performAccessibilityAudit(for: [.elementDetection, .sufficientElementDescription, .trait]) { issue in
-            report(issue)
+            self.report(issue)
         }
     }
 
