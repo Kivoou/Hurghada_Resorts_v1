@@ -1,6 +1,6 @@
 # Project status — single source of truth
 
-_As of 2026-12-08 · data version `2026-12-08.14c565` · supersedes `docs/archive/PLAN.md` and `docs/archive/QA_REPORT.md` (both describe the earlier 100-resort state)._
+_As of 2026-12-10 · data version `2026-12-10.055efd` · supersedes `docs/archive/PLAN.md` and `docs/archive/QA_REPORT.md` (both describe the earlier 100-resort state)._
 Update this file in the same chat as any change that moves a number below. Strategy, findings register and
 targets: `docs/QUALITY_PLAN.md`. Full generated quality report: `docs/generated/DATA_QUALITY.md`.
 
@@ -35,11 +35,11 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 | Resorts (frozen ids `hrg-001`…`hrg-144`, gaps = removed) | 135 | unique ids and OSM refs enforced by the data-quality gate |
 | Tripadvisor rating | 135 / 135 (100 %) | Terra API; full profile + sub-ratings stored |
 | HolidayCheck rating | 126 / 135 (93 %) | scraped page detail; 9 have no listing with reviews |
-| Google rating | 91 / 135 (67 %) | 30 never fetched (quota), 14 rejected (several are renames) |
-| Composite score | 132 / 135 | 3 excluded because all their platform matches are unverified |
-| Platform agreement (Pearson r) | 0.75 – 0.82 | Tripadvisor–HolidayCheck 0.749 · Tripadvisor–Google 0.819 · HolidayCheck–Google 0.762 |
+| Google rating | 121 / 135 (90 %) | WS-1 done 2026-12-10 (34 calls). 14 without: 12 documented misses (different hotel, too far, or same place as a neighbour) + hrg-029, hrg-053 not re-checked (doubtful, WS-2) |
+| Composite score | 133 / 135 | 2 excluded because all their platform matches are unverified |
+| Platform agreement (Pearson r) | 0.75 – 0.79 | Tripadvisor–HolidayCheck 0.749 · Tripadvisor–Google 0.785 · HolidayCheck–Google 0.784 |
 | Strong platform disagreements | 1 | hrg-054 Mirage Bay (HolidayCheck 2.4 / 6 vs Tripadvisor 3.7, Google 3.3) |
-| Doubtful matches (excluded from score) | 5 | hrg-015, 029, 053, 127, 134 — `workflows/match_review.json` |
+| Doubtful matches (excluded from score) | 7 | hrg-015, 029, 053, 127, 134 + Google for hrg-106 (single chalet), hrg-115 (real-estate listing) — `workflows/match_review.json` |
 | Thin ratings (< 20 reviews on a platform) | 16 values, 14 resorts | no UI warning yet |
 | Researched (facts / upsides / downsides) | 90 / 135 | 0 complete to rubric R4 |
 | Verified facts (evidence level A/B) | low | e.g. board 20 / 135, dining 9 / 135 — see `docs/generated/COVERAGE.md` |
@@ -51,7 +51,7 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 |---|---|
 | Tripadvisor budget | 217 / 300 calls used in the rolling 7 days; oldest call leaves the window 2026-12-14 19:51 UTC |
 | Tripadvisor ledger | ✅ one copy (`workflows/ta_usage.json`); git merges concurrent copies as a union. The 12 calls on the retired branch `ta-ledger` are all on `main` (verified); Deploy deletes the branch |
-| Google quota | daily ≈ 100 calls; 44 resorts outstanding (≈ 44 calls) |
+| Google quota | daily ≈ 100 calls; 34 used on 2026-12-10 (WS-1); nothing outstanding |
 | Data refresh | manual only, no schedules |
 | Release | push to a `claude/*` branch → **Integrate** (gate, fast-forward `main`) → **Deploy** (gate, GitHub Pages, branch cleanup). No PRs, no manual merges (ADR-0014) |
 | Integration token | ✅ `INTEGRATE_TOKEN` set — the Integrate run of 2026-12-08 22:00 UTC passed "Integration token present" and fast-forwarded main; Deploy ran green |
@@ -66,7 +66,7 @@ Nothing missing is guessed; unknowns show as "Unknown" in the app.
 | 1 | High | Terms of Google Places, Tripadvisor Terra and HolidayCheck on storing/showing ratings are **not checked**; the repo and its Actions logs are public. No LICENSE (OSM data is ODbL). | WS-6 |
 | 2 | High | 11 level-A facts rest on a hotel-group homepage only (hrg-023, 033, 076); hrg-033 (adults 16+) is recorded with a kids club and aqua park. | WS-2 |
 | 3 | Medium | Composite prior 0.72 sits below every platform mean (0.83–0.86): few-review resorts are penalised; 43 resorts would move ≥ 10 ranks if calibrated. | ADR-0013 (owner) → WS-4 |
-| 4 | Medium | 5 doubtful matches; hrg-054 platform disagreement unexplained. | WS-2 |
+| 4 | Medium | 7 doubtful matches; hrg-054 platform disagreement unexplained. | WS-2 |
 | 5 | Medium | `exports/resorts_all_sources.{json,csv}` have **no generator**: not reproducible. | WS-5 |
 | 6 | Medium | 45 resorts have no research; 0 records meet the completeness rubric. | WS-3 |
 | 7 | Medium | 16 thin ratings rank without a warning. | WS-4 |

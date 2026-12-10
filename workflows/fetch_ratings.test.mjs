@@ -282,6 +282,15 @@ test('explainMiss: every kind of "not used" gets a plain-English comment', () =>
   assert.match(explainMiss('something else'), /^Not used: something else/);
 });
 
+test("explainMiss: Google misses are explained with Google's own rule, never Tripadvisor's", () => {
+  const near = explainMiss('rejected "Hotel Beirut Beach" at 53 m', 'google');
+  assert.match(near, /^Google's nearest result "Hotel Beirut Beach" is 53 m/);
+  assert.match(near, /same name within 600 m.*shared distinctive word within 300 m/);
+  assert.doesNotMatch(near, /Tripadvisor|3000/);
+  assert.match(explainMiss('same place as hrg-074', 'google'), /^Google's place was already given to hrg-074/);
+  assert.match(explainMiss('rejected "Zeta Club" at 400 m'), /^Tripadvisor's closest match/); // default stays Tripadvisor
+});
+
 test('a resort that is not used is saved with a reason AND a comment', async () => {
   const fetchImpl = async () => json({ data: [] });
   const { ratings } = await fetchAll({ seed: [RESORT], keys: { ta: 'k' }, gapMs: 0, log: () => {}, fetchImpl });

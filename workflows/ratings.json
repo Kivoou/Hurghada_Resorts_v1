@@ -1328,7 +1328,7 @@
     "google_miss": {
       "at": "2026-12-08T14:38:24.773Z",
       "reason": "rejected \"Sunny Days El Palacio Resort\" at 15429 m",
-      "comment": "Tripadvisor has \"Sunny Days El Palacio Resort\", but it is 15429 m from our map point (limit 3000 m), so it is not used."
+      "comment": "Google's nearest result \"Sunny Days El Palacio Resort\" is 15429 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-009": {
@@ -2771,7 +2771,7 @@
     "google_miss": {
       "at": "2026-12-08T14:38:33.914Z",
       "reason": "rejected \"Sand Beach Resort\" at 431 m",
-      "comment": "Tripadvisor's closest match \"Sand Beach Resort\" is 431 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+      "comment": "Google's nearest result \"Sand Beach Resort\" is 431 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-018": {
@@ -3391,7 +3391,7 @@
     "google_miss": {
       "at": "2026-12-08T14:38:36.234Z",
       "reason": "rejected \"The Grand Resort, Hurghada\" at 7812 m",
-      "comment": "Tripadvisor has \"The Grand Resort, Hurghada\", but it is 7812 m from our map point (limit 3000 m), so it is not used."
+      "comment": "Google's nearest result \"The Grand Resort, Hurghada\" is 7812 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-023": {
@@ -4506,7 +4506,7 @@
     "google_miss": {
       "at": "2026-12-08T14:38:42.743Z",
       "reason": "rejected \"Old Vic Beach Hurghada\" at 23 m",
-      "comment": "Tripadvisor's closest match \"Old Vic Beach Hurghada\" is 23 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+      "comment": "Google's nearest result \"Old Vic Beach Hurghada\" is 23 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-030": {
@@ -8174,7 +8174,7 @@
     "google_miss": {
       "at": "2026-12-08T14:39:00.783Z",
       "reason": "rejected \"Golden 5 Paradise Resort\" at 642 m",
-      "comment": "Tripadvisor's closest match \"Golden 5 Paradise Resort\" is 642 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+      "comment": "Google's nearest result \"Golden 5 Paradise Resort\" is 642 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-054": {
@@ -8507,7 +8507,7 @@
     "google_miss": {
       "at": "2026-12-08T14:39:02.166Z",
       "reason": "rejected \"Rewaya Inn Resort\" at 27567 m",
-      "comment": "Tripadvisor has \"Rewaya Inn Resort\", but it is 27567 m from our map point (limit 3000 m), so it is not used."
+      "comment": "Google's nearest result \"Rewaya Inn Resort\" is 27567 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-056": {
@@ -10091,10 +10091,15 @@
       },
       "fetched_at": "2026-12-08T14:27:02.926Z"
     },
-    "google_miss": {
-      "at": "2026-12-08T14:39:08.570Z",
-      "reason": "rejected \"SRNTY Sahl Hasheesh\" at 68 m",
-      "comment": "Tripadvisor's closest match \"SRNTY Sahl Hasheesh\" is 68 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    "google": {
+      "rating": 4.6,
+      "count": 346,
+      "matched_name": "SRNTY Sahl Hasheesh",
+      "distance_m": 68,
+      "place_id": "ChIJscBDfAB9TRQR8MgOtrEX7ZM",
+      "website": "https://srntyhotels.com/",
+      "maps_url": "https://maps.google.com/?cid=10659201945086904560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:08.811Z"
     }
   },
   "hrg-066": {
@@ -10418,7 +10423,7 @@
     "google_miss": {
       "at": "2026-12-08T14:39:09.653Z",
       "reason": "rejected \"V Grand Sahl Hasheesh\" at 132 m",
-      "comment": "Tripadvisor's closest match \"V Grand Sahl Hasheesh\" is 132 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+      "comment": "Google's nearest result \"V Grand Sahl Hasheesh\" is 132 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-068": {
@@ -11601,7 +11606,7 @@
     "google_miss": {
       "at": "2026-12-08T14:39:13.719Z",
       "reason": "same place as hrg-074",
-      "comment": "Tripadvisor's listing was already given to hrg-074, which is closer to it; one listing is never used for two resorts."
+      "comment": "Google's place was already given to hrg-074, which is closer to it; one place is never used for two resorts."
     }
   },
   "hrg-076": {
@@ -13385,10 +13390,15 @@
       },
       "fetched_at": "2026-12-08T14:30:39.318Z"
     },
-    "google_miss": {
-      "at": "2026-12-08T14:39:20.053Z",
-      "reason": "rejected \"SRNTY Sea Reef\" at 189 m",
-      "comment": "Tripadvisor's closest match \"SRNTY Sea Reef\" is 189 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    "google": {
+      "rating": 4.5,
+      "count": 6037,
+      "matched_name": "SRNTY Sea Reef",
+      "distance_m": 189,
+      "place_id": "ChIJTW7fjuSHUhQRrBSwfCWOVxw",
+      "website": "https://srntyhotels.com/",
+      "maps_url": "https://maps.google.com/?cid=2042257247692657836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:09.325Z"
     }
   },
   "hrg-087": {
@@ -13527,7 +13537,7 @@
     "google_miss": {
       "at": "2026-12-08T14:39:20.496Z",
       "reason": "rejected \"Serenity Fun City Resort\" at 64 m",
-      "comment": "Tripadvisor's closest match \"Serenity Fun City Resort\" is 64 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+      "comment": "Google's nearest result \"Serenity Fun City Resort\" is 64 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-088": {
@@ -14310,10 +14320,15 @@
       },
       "fetched_at": "2026-12-08T14:27:04.686Z"
     },
-    "google_miss": {
-      "at": "2026-12-08T14:39:23.976Z",
-      "reason": "rejected \"JAZ Soma Beach\" at 183 m",
-      "comment": "Tripadvisor's closest match \"JAZ Soma Beach\" is 183 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    "google": {
+      "rating": 4.9,
+      "count": 8368,
+      "matched_name": "JAZ Soma Beach",
+      "distance_m": 183,
+      "place_id": "ChIJsdPZaRhzTRQRXfW6eElOOB4",
+      "website": "https://www.jazhotels.com/hoteldetail/62-egypt-safaga-jaz-soma-beach?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-soma-beach",
+      "maps_url": "https://maps.google.com/?cid=2177576497298732381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:09.811Z"
     }
   },
   "hrg-093": {
@@ -15903,7 +15918,7 @@
     "google_miss": {
       "at": "2026-12-08T14:39:31.402Z",
       "reason": "rejected \"Hawaii Paradise Aqua Park Resort\" at 1600 m",
-      "comment": "Tripadvisor's closest match \"Hawaii Paradise Aqua Park Resort\" is 1600 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+      "comment": "Google's nearest result \"Hawaii Paradise Aqua Park Resort\" is 1600 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-105": {
@@ -16050,6 +16065,16 @@
         "official_email": "reservations@royalbeach-rental.com"
       },
       "fetched_at": "2026-12-08T14:24:46.403Z"
+    },
+    "google": {
+      "rating": 4,
+      "count": 882,
+      "matched_name": "Royal Beach Hurghada",
+      "distance_m": 17,
+      "place_id": "ChIJtazgVyJjUhQRWeRlHQqSM6U",
+      "website": "http://royalbeach-hurghada.com/",
+      "maps_url": "https://maps.google.com/?cid=11904018812210898009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:10.288Z"
     }
   },
   "hrg-106": {
@@ -16172,6 +16197,16 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:46.770Z"
+    },
+    "google": {
+      "rating": 4.5,
+      "count": 24,
+      "matched_name": "Chalet Number 306 Casablanca beach كازابلانكا بيتش",
+      "distance_m": 58,
+      "place_id": "ChIJh4DJwwVjUhQRlSyOAsBm83s",
+      "website": "https://www.airbnb.com/rooms/820087564462297771?unique_share_id=30cf6410-1604-42c0-b130-89d61ffdc6cf&viralityEntryPoint=1&s=76",
+      "maps_url": "https://maps.google.com/?cid=8931595460868451477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:10.758Z"
     }
   },
   "hrg-107": {
@@ -16482,6 +16517,16 @@
         "official_email": "info@royalstarhotels.net"
       },
       "fetched_at": "2026-12-08T14:24:47.528Z"
+    },
+    "google": {
+      "rating": 3,
+      "count": 1757,
+      "matched_name": "Empire Beach Hotel",
+      "distance_m": 93,
+      "place_id": "ChIJ10qSl9-HUhQRI5GXejQzvMQ",
+      "website": "https://royalstarempirebeachresort.net/",
+      "maps_url": "https://maps.google.com/?cid=14176262027543548195&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:11.270Z"
     }
   },
   "hrg-109": {
@@ -16628,6 +16673,16 @@
         "official_email": "info@merakiresort.com"
       },
       "fetched_at": "2026-12-08T14:24:47.888Z"
+    },
+    "google": {
+      "rating": 4.8,
+      "count": 20697,
+      "matched_name": "Meraki Resort Adults Only",
+      "distance_m": 21,
+      "place_id": "ChIJj43_6PKBNxQRrDQH28E2JWc",
+      "website": "https://meraki-resort.com/hrg/",
+      "maps_url": "https://maps.google.com/?cid=7432406966276142252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:11.885Z"
     }
   },
   "hrg-110": {
@@ -16781,6 +16836,16 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:48.259Z"
+    },
+    "google": {
+      "rating": 3.7,
+      "count": 424,
+      "matched_name": "Geisum Hotel Hurghada",
+      "distance_m": 59,
+      "place_id": "ChIJ94diLdmHUhQRenzF70DOqwQ",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=336589375465159802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:12.372Z"
     }
   },
   "hrg-112": {
@@ -17094,6 +17159,11 @@
         "official_email": "sales@beiruthotelseg.com"
       },
       "fetched_at": "2026-12-08T14:24:49.389Z"
+    },
+    "google_miss": {
+      "at": "2026-12-10T07:37:13.065Z",
+      "reason": "rejected \"Hotel Beirut Beach\" at 53 m",
+      "comment": "Google's nearest result \"Hotel Beirut Beach\" is 53 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-114": {
@@ -17243,6 +17313,16 @@
         "official_email": "info@sunnydaysegypt.com"
       },
       "fetched_at": "2026-12-08T14:24:49.767Z"
+    },
+    "google": {
+      "rating": 4,
+      "count": 5952,
+      "matched_name": "Sunny Days Palma De Mirette Resort & SPA",
+      "distance_m": 53,
+      "place_id": "ChIJExwr7DKGUhQRNf7bKKYB8o0",
+      "website": "http://www.sunnydaysegypt.com/",
+      "maps_url": "https://maps.google.com/?cid=10228239516873522741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:13.520Z"
     }
   },
   "hrg-115": {
@@ -17369,6 +17449,16 @@
         "official_email": "Sales@florenzakhamsin.com"
       },
       "fetched_at": "2026-12-08T14:27:06.097Z"
+    },
+    "google": {
+      "rating": 4.2,
+      "count": 81,
+      "matched_name": "Florenza Khamsin Beach Resort & Real Estate / Properties * APARTMENTS with SEA VIEW for sale",
+      "distance_m": 44,
+      "place_id": "ChIJ-5JZ9uCHUhQRAaia_-u3rjE",
+      "website": "http://www.florenzakhamsin.com/",
+      "maps_url": "https://maps.google.com/?cid=3580000978039646209&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:14.164Z"
     }
   },
   "hrg-116": {
@@ -17519,6 +17609,16 @@
         "official_email": "belairazur@azur.travel"
       },
       "fetched_at": "2026-12-08T14:24:50.514Z"
+    },
+    "google": {
+      "rating": 4.6,
+      "count": 7020,
+      "matched_name": "Bel Air Azur Resort",
+      "distance_m": 31,
+      "place_id": "ChIJIbyPP7GHUhQRKuAIdH3ceZk",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=11059112791360725034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:14.676Z"
     }
   },
   "hrg-117": {
@@ -17674,6 +17774,16 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:50.882Z"
+    },
+    "google": {
+      "rating": 4.2,
+      "count": 37,
+      "matched_name": "Aqua Fun Resort",
+      "distance_m": 94,
+      "place_id": "ChIJ3Tx4H-mHUhQRB2oXqA0nZJE",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=10476541572778781191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:15.230Z"
     }
   },
   "hrg-118": {
@@ -17806,6 +17916,11 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:51.249Z"
+    },
+    "google_miss": {
+      "at": "2026-12-10T07:37:16.195Z",
+      "reason": "rejected \"Sea Life Hotel\" at 6034 m",
+      "comment": "Google's nearest result \"Sea Life Hotel\" is 6034 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-119": {
@@ -17967,10 +18082,15 @@
       },
       "fetched_at": "2026-12-08T14:27:06.451Z"
     },
-    "google_miss": {
-      "at": "2026-12-08T14:39:36.752Z",
-      "reason": "rejected \"SUNRISE Holidays Resort\" at 107 m",
-      "comment": "Tripadvisor's closest match \"SUNRISE Holidays Resort\" is 107 m away and its name only partly matches ours (a partial name must be within 300 m), so it is not used."
+    "google": {
+      "rating": 4.8,
+      "count": 30256,
+      "matched_name": "SUNRISE Holidays Resort",
+      "distance_m": 107,
+      "place_id": "ChIJqX7TSuSHUhQRodVmVn8suu4",
+      "website": "http://www.sunrise-resorts.com/",
+      "maps_url": "https://maps.google.com/?cid=17202110652117079457&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:16.655Z"
     }
   },
   "hrg-120": {
@@ -18088,6 +18208,16 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:51.977Z"
+    },
+    "google": {
+      "rating": 4.4,
+      "count": 1144,
+      "matched_name": "The View Hurghada",
+      "distance_m": 36,
+      "place_id": "ChIJff6GOvuGUhQR5izTOrJWXbY",
+      "website": "https://ekd.com.eg/",
+      "maps_url": "https://maps.google.com/?cid=13140754611228060902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:17.385Z"
     }
   },
   "hrg-121": {
@@ -18226,6 +18356,11 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:52.435Z"
+    },
+    "google_miss": {
+      "at": "2026-12-10T07:37:17.888Z",
+      "reason": "rejected \"Shellghada Hotel and Beach\" at 104 m",
+      "comment": "Google's nearest result \"Shellghada Hotel and Beach\" is 104 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-122": {
@@ -18739,6 +18874,16 @@
         "official_email": "gr.marlininn@azur.travel"
       },
       "fetched_at": "2026-12-08T14:24:53.542Z"
+    },
+    "google": {
+      "rating": 4.3,
+      "count": 5943,
+      "matched_name": "Marlin Inn Beach Resort",
+      "distance_m": 76,
+      "place_id": "ChIJncAV-yOHUhQR6M4GGY9huIs",
+      "website": "https://www.azurhospitality.com/en/hurghada/hotel/marlin-inn-azur",
+      "maps_url": "https://maps.google.com/?cid=10067904234214837992&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:18.326Z"
     }
   },
   "hrg-126": {
@@ -18884,6 +19029,16 @@
         "official_email": "fo.gpalace@redseahotels.com"
       },
       "fetched_at": "2026-12-08T14:24:54.271Z"
+    },
+    "google": {
+      "rating": 4.4,
+      "count": 1877,
+      "matched_name": "The Grand Palace Hotel",
+      "distance_m": 132,
+      "place_id": "ChIJP4bBpOOBUhQRVIEHRzX8KMU",
+      "website": "https://redseahotels.com/resorts/hurghada/the-grand-palace-hurghada/",
+      "maps_url": "https://maps.google.com/?cid=14206882330295370068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:18.855Z"
     }
   },
   "hrg-127": {
@@ -19022,6 +19177,11 @@
         }
       },
       "fetched_at": "2026-12-08T14:30:40.834Z"
+    },
+    "google_miss": {
+      "at": "2026-12-10T07:37:19.344Z",
+      "reason": "rejected \"Elsamaka Beach\" at 534 m",
+      "comment": "Google's nearest result \"Elsamaka Beach\" is 534 m from our map point but fails the match rule (same name within 600 m, or a shared distinctive word within 300 m; rated hotels only), so it is not used."
     }
   },
   "hrg-129": {
@@ -19342,6 +19502,16 @@
         "official_email": "info@continental-hurghada.com"
       },
       "fetched_at": "2026-12-08T14:24:55.809Z"
+    },
+    "google": {
+      "rating": 4.4,
+      "count": 3942,
+      "matched_name": "Continental Hotel Hurghada",
+      "distance_m": 165,
+      "place_id": "ChIJ0yhPuMOAUhQR1Cogl7WCDGw",
+      "website": "https://www.continental-hurghada.com/",
+      "maps_url": "https://maps.google.com/?cid=7785741572252904148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:19.869Z"
     }
   },
   "hrg-131": {
@@ -19487,6 +19657,16 @@
         "official_email": "reservation@gravityhurghada.com"
       },
       "fetched_at": "2026-12-08T14:24:56.262Z"
+    },
+    "google": {
+      "rating": 4.3,
+      "count": 3561,
+      "matched_name": "Gravity Hotel & Aqua Park Hurghada",
+      "distance_m": 20,
+      "place_id": "ChIJc6t8s-mAUhQR1Q6dw0MlHXE",
+      "website": "http://www.hotelsgravity.com/",
+      "maps_url": "https://maps.google.com/?cid=8150711873585352405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:20.308Z"
     }
   },
   "hrg-133": {
@@ -19633,6 +19813,16 @@
         "official_email": "info@whitevalleyhotels.com"
       },
       "fetched_at": "2026-12-08T14:24:57.098Z"
+    },
+    "google": {
+      "rating": 3.1,
+      "count": 768,
+      "matched_name": "White Valley hotels & Resort",
+      "distance_m": 57,
+      "place_id": "ChIJ6yBc5yyAUhQRpjzCFdc7oHY",
+      "website": "https://whitevalleyhotels.com/",
+      "maps_url": "https://maps.google.com/?cid=8547897887718259878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:20.789Z"
     }
   },
   "hrg-134": {
@@ -19777,6 +19967,16 @@
         "official_email": "fo@azzurra-redsea.com"
       },
       "fetched_at": "2026-12-08T14:27:06.814Z"
+    },
+    "google": {
+      "rating": 4.5,
+      "count": 643,
+      "matched_name": "Azzurra Sahl Hasheesh",
+      "distance_m": 118,
+      "place_id": "ChIJMTXp1Nx9TRQRiUfUWy8mDn8",
+      "website": null,
+      "maps_url": "https://maps.google.com/?cid=9155297077336754057&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:21.271Z"
     }
   },
   "hrg-135": {
@@ -19917,6 +20117,16 @@
         "official_email": "reservation@thevhotelsegypt.com"
       },
       "fetched_at": "2026-12-08T14:24:57.844Z"
+    },
+    "google": {
+      "rating": 4.6,
+      "count": 3976,
+      "matched_name": "V Luxury Resort Sahl Hasheesh",
+      "distance_m": 82,
+      "place_id": "ChIJrbiCbYF-TRQRQk6pTDMU_bg",
+      "website": "https://thevhotelsegypt.com/the-v-luxury-resort-sahl-hasheesh/",
+      "maps_url": "https://maps.google.com/?cid=13329832682648587842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:21.926Z"
     }
   },
   "hrg-136": {
@@ -20072,6 +20282,16 @@
         "official_email": "reservation1@premieregypthotels.com"
       },
       "fetched_at": "2026-12-08T14:24:58.210Z"
+    },
+    "google": {
+      "rating": 4.7,
+      "count": 4155,
+      "matched_name": "Premier Le Reve Hotel & Spa Adult Only",
+      "distance_m": 63,
+      "place_id": "ChIJz1gaS-SHUhQRibT4tjvbrWw",
+      "website": "https://premieregypthotels.com/",
+      "maps_url": "https://maps.google.com/?cid=7831156376586466441&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:22.421Z"
     }
   },
   "hrg-137": {
@@ -20220,6 +20440,16 @@
         }
       },
       "fetched_at": "2026-12-08T14:24:58.581Z"
+    },
+    "google": {
+      "rating": 4.4,
+      "count": 2466,
+      "matched_name": "The Makadi Spa Hotel",
+      "distance_m": 84,
+      "place_id": "ChIJNS3PmXJ8TRQRReYlUcSfwK0",
+      "website": "https://redseahotels.com/resorts/makadi-bay/the-makadi-spa/",
+      "maps_url": "https://maps.google.com/?cid=12520182629613823557&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:22.876Z"
     }
   },
   "hrg-138": {
@@ -20380,6 +20610,16 @@
         "official_email": "info@sunrise-resorts.com"
       },
       "fetched_at": "2026-12-08T14:24:58.949Z"
+    },
+    "google": {
+      "rating": 4.9,
+      "count": 46935,
+      "matched_name": "SUNRISE Royal Makadi Resort",
+      "distance_m": 28,
+      "place_id": "ChIJIbyPP7GHUhQRljFw4ESZzx8",
+      "website": "https://www.sunrise-resorts.com/royal-makadi-resort",
+      "maps_url": "https://maps.google.com/?cid=2292219256457146774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:23.391Z"
     }
   },
   "hrg-139": {
@@ -20550,6 +20790,16 @@
         "official_email": "info@jazhotels.com"
       },
       "fetched_at": "2026-12-08T14:24:59.316Z"
+    },
+    "google": {
+      "rating": 4.9,
+      "count": 10610,
+      "matched_name": "JAZ Makadina",
+      "distance_m": 11,
+      "place_id": "ChIJU9docvd7TRQRWkHoDAVceus",
+      "website": "https://www.jazhotels.com/hoteldetail/22-egypt-hurghada-makadi-bay-jaz-makadina?utm_source=google&utm_medium=gmb-profile&utm_campaign=profile_jaz-makadina",
+      "maps_url": "https://maps.google.com/?cid=16967975722832904538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:23.927Z"
     }
   },
   "hrg-140": {
@@ -20695,6 +20945,16 @@
         "official_email": "info@jazhotels.com"
       },
       "fetched_at": "2026-12-08T14:24:59.671Z"
+    },
+    "google": {
+      "rating": 4.9,
+      "count": 1156,
+      "matched_name": "Jaz Makadi Gardens - TUI BLUE Makadi Gardens - Adults Friendly 16 Years Plus",
+      "distance_m": 1,
+      "place_id": "ChIJqayJxT57TRQRDZgHRRce_hA",
+      "website": "https://www.jazhotels.com/hoteldetail/70-egypt-hurghada-madinat-makadi-jaz-makadi-gardens",
+      "maps_url": "https://maps.google.com/?cid=1224449233982560269&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:24.448Z"
     }
   },
   "hrg-141": {
@@ -20841,6 +21101,16 @@
         "official_email": "mohamedmohiey537@gmail.com"
       },
       "fetched_at": "2026-12-08T14:27:07.177Z"
+    },
+    "google": {
+      "rating": 4.5,
+      "count": 494,
+      "matched_name": "Sharm El Naga Resort & Diving Center",
+      "distance_m": 29,
+      "place_id": "ChIJaZQdpqV6TRQRkETMsD3vM4k",
+      "website": "https://www.sharmelnaga.com/",
+      "maps_url": "https://maps.google.com/?cid=9886508655246591120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:25.842Z"
     }
   },
   "hrg-142": {
@@ -20987,6 +21257,16 @@
         "official_email": "reservations@sentido.com"
       },
       "fetched_at": "2026-12-08T14:25:00.433Z"
+    },
+    "google": {
+      "rating": 4.8,
+      "count": 1004,
+      "matched_name": "Sentido Naga Bay",
+      "distance_m": 112,
+      "place_id": "ChIJrYcQWjZzTRQRh6VG6WmuAic",
+      "website": "https://www.sentido.com/en/Sentido-Naga-Bay.html",
+      "maps_url": "https://maps.google.com/?cid=2811000887341131143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:26.328Z"
     }
   },
   "hrg-143": {
@@ -21132,6 +21412,16 @@
         "official_email": "reservation@shamshotels.com"
       },
       "fetched_at": "2026-12-08T14:25:00.792Z"
+    },
+    "google": {
+      "rating": 4.6,
+      "count": 734,
+      "matched_name": "Shams Prestige Abu Soma-Adults Only",
+      "distance_m": 15,
+      "place_id": "ChIJuQ-IQTtyTRQRO1NTBzMIliI",
+      "website": "https://shamshotels.com/shams-prestige/",
+      "maps_url": "https://maps.google.com/?cid=2492188459055403835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:26.809Z"
     }
   },
   "hrg-144": {
@@ -21283,6 +21573,16 @@
         "official_email": "Imperial@shamshotels.com"
       },
       "fetched_at": "2026-12-08T14:25:01.166Z"
+    },
+    "google": {
+      "rating": 4.2,
+      "count": 2871,
+      "matched_name": "Imperial Shams Abu Soma",
+      "distance_m": 9,
+      "place_id": "ChIJq1Z5KDhyTRQRzHp4NbycK3c",
+      "website": "https://shamshotels.com/imperial-shams/",
+      "maps_url": "https://maps.google.com/?cid=8587129446676855500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "fetched_at": "2026-12-10T07:37:27.309Z"
     }
   }
 }

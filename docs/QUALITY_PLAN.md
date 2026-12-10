@@ -25,7 +25,7 @@ self-correcting). "Before" = state at the start of the restructuring; "now" = th
 |---|:-:|:-:|---|---|
 | Data integrity & consistency | 3 | **5** | 7 hard rules, 0 violations, gated in every build path | — |
 | Data accuracy | 2 | **3** | Platform agreement r = 0.75–0.82; disagreement and grading detectors | 5 doubtful matches, 12 grading findings open (WS-2) |
-| Data completeness | 3 | 3 | Ratings 67–100 %, research 67 % | WS-1, WS-3 |
+| Data completeness | 3 | 3 | Ratings 90–100 %, research 67 % | WS-3 |
 | Lineage & documentation | 2 | **5** | Input hash manifest, data catalogue, dictionary 33/33 fields, ADR-0011 | — |
 | Reproducibility | 3 | **5** | Byte-identical rebuild, drift gate on all generated files | exports/ have no generator (WS-5) |
 | Tests | 3 | **4** | 159 unit (93.8 % lines), 80 UI; gate, scoring and ledger merge tested | pipeline scripts with top-level side effects |
@@ -117,10 +117,10 @@ merges `main` itself). Keep API-spending chats to one at a time.
 | KPI | Now | Target | By |
 |---|---:|---:|---|
 | Hard-rule violations | 0 | 0 | always |
-| Doubtful matches | 5 | 0 | WS-2 |
+| Doubtful matches | 7 | 0 | WS-2 |
 | Evidence-grading findings | 12 | 0 → then hard rule | WS-2 |
 | Unexplained platform disagreements | 1 | 0 | WS-2 |
-| Google coverage | 67 % | ≥ 95 % | WS-1 |
+| Google coverage | 90 % (rest documented misses) | ≥ 95 % or documented misses | WS-1 ✅ · WS-2 |
 | HolidayCheck coverage | 93 % | ≥ 95 % or documented misses | WS-2 |
 | Research coverage | 67 % | 100 % | WS-3 |
 | Thin ratings flagged in UI | 0 of 16 | 16 of 16 | WS-4 |
@@ -135,7 +135,7 @@ merges `main` itself). Keep API-spending chats to one at a time.
 | **0 · Foundation** (done) | Restructuring, quality round, automated integration (branch `claude/festive-tesla-5smn9l`) | chat | — |
 | **1 · Activate** | Set `INTEGRATE_TOKEN` (goes live automatically: no merge), API keys as Claude network secrets, delete old Actions secrets, enable secret scanning + push protection | owner, ~5 min | Phase 0 |
 | **2 · Accuracy first** (parallel) | WS-2 matches + evidence grading · WS-6 terms, licence, legal notice · WS-5 hygiene, exports generator, CI hardening | chats | Phase 1 |
-| **3 · Completeness** | WS-1 Google (quota) · WS-3 research of 45 resorts | chats | WS-2 (alias fixes) |
+| **3 · Completeness** | WS-1 Google ✅ (2026-12-10) · WS-3 research of 45 resorts | chats | WS-2 (alias fixes) |
 | **4 · Ranking** | Decide ADR-0013; WS-4 reliability signals + minimum review count | owner → chat | WS-2, ADR-0013 |
 | **5 · Tighten** | Promote soft rules that reached target to hard rules (grading, doubtful matches); raise the scorecard targets | chat | Phases 2–4 |
 

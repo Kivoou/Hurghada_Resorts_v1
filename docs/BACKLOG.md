@@ -8,7 +8,6 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 
 | ID | Workstream | Needs owner go-ahead | Depends on |
 |---|---|---|---|
-| WS-1 | Google ratings completion | Yes: ≈ 44 Google calls | — |
 | WS-2 | Match verification & fact conflicts | Yes, if Tripadvisor re-checks are used (≤ 75 calls) | — |
 | WS-3 | Research the 45 unresearched resorts | No | — |
 | WS-4 | Dashboard: rating-reliability signals | No | WS-2 helpful |
@@ -17,18 +16,15 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 | WS-7 | Native iOS app (plan `ios/docs/PLAN.md`, ADR-0015) | No (started 2026-12-08); device install steps are the owner's | — |
 | OA | Owner actions (repository settings, decisions) | owner only | — |
 
-## WS-1 · Google ratings completion
-- 30 resorts never fetched (daily quota hit) + 14 rejected, several being renames now covered by aliases.
-- The Google key is already in the Claude environment (`GOOGLE_MAPS_API_KEY`, `docs/OPERATIONS.md` §4).
-- In the chat, after 09:00 CET: `npm run ratings -- --only=google --recheck=<the 14 rejected ids>`, then the never-fetched ones.
-- Commit ratings + ledger, `npm run data`, update STATUS §3, push (goes live automatically).
-- **Done when:** every resort has a Google value or a documented miss reason.
-
 ## WS-2 · Match verification & fact conflicts
 - Doubtful platform matches: hrg-015 (Bella Rose), 029 (Old Vic), 053 (Calimera Blend vs Golden 5 City), 127, 134 → confirm or correct; remove from `match_review.json` when settled.
 - Fact conflicts: aqua park at hrg-044 Titanic Royal and hrg-081 Jaz Makadi Oasis (research "no" vs HolidayCheck tag "yes").
 - Room-count conflicts vs Tripadvisor descriptions: hrg-001 (100 vs 129), hrg-099 (236 vs 190), hrg-077 (unclear).
 - Optional: automatic shorter-name retry for Tripadvisor misses; re-check early matches (budget-bound).
+- *Added by WS-1 (2026-12-10):*
+  - Doubtful Google matches (in `match_review.json`): hrg-106 Casablanca Beach → a single chalet listing; hrg-115 Florenza Khamsin → a real-estate sales listing. Find the resort's own Google place or record a final miss.
+  - Plausible Google matches the name rule rejected — research the names, then add aliases and re-check (1 call each, owner go-ahead): hrg-113 Beirut Hotel ↔ "Hotel Beirut Beach" 53 m; hrg-121 Sea Shell ↔ "Shellghada Hotel and Beach" 104 m; hrg-127 El Samaka Beach ↔ "Elsamaka Beach" 534 m.
+  - hrg-029 Old Vic would now match Google "Old Vic Beach Hurghada" (23 m) via its alias; deliberately not re-checked while its Tripadvisor match is doubtful.
 - *Added by the quality round:*
   - Platform disagreement (Q-05): hrg-054 Mirage Bay, HolidayCheck 2.4 / 6 on 1 961 reviews vs Tripadvisor 3.7, Google 3.3 → check it is the same hotel; record the outcome.
   - Evidence grading (Q-04, `docs/generated/DATA_QUALITY.md` §3.4): 11 level-A facts rest on a hotel-group homepage only — hrg-023 Arabia Azur (azurhospitality.com, 5 facts), hrg-033 Pickalbatros Blu Spa (pickalbatros.com, 5 facts), hrg-076 Prima Life Makadi (primalife-egypt.com, 1 fact + 1 duplicate URL) → cite the hotel's own page or regrade to B/C.
@@ -51,6 +47,7 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 
 ## WS-5 · Platform hygiene & reproducibility
 - Write a generator (planned name: workflows/export_all_sources.mjs) + `npm run export` that reproduces `exports/resorts_all_sources.{json,csv}`, and add them to the drift check.
+- hrg-119's name contains a Cyrillic "а" (U+0430: "Sunrise Holidаys Resort"), so searching "holidays" in the app misses it. Fix the name at its source and add a data-quality rule against mixed-script names.
 - Triage the 446 validator warnings (grouped in `docs/generated/DATA_QUALITY.md` §3.5; fix or downgrade with reason; WS-2 owns the grading and contradiction classes).
 - CI hardening (Q-17): pin actions by commit SHA (record the versions in the monthly review). Permissions are already scoped to the deploy job (ADR-0014).
 - Dev-tooling advisories (Q-16): 4 moderate in glob / minimatch via workbox-build; re-check monthly (`npm outdated`, `npm audit`); never apply `npm audit fix --force` (downgrade).
@@ -83,5 +80,6 @@ chat; the chat's pushes go live automatically through Integrate → Deploy (ADR-
 - 2026-12-08 · Restructuring: docs consolidated, coverage HolidayCheck defect fixed, Tripadvisor ledger merge, reproducibility gate, `CLAUDE.md` contract.
 - 2026-12-08 · Quality round: data-quality gate (7 hard rules, scorecard, lineage manifest, data dictionary), data catalogue, closed schema, removal script fix, evidence-grading rule, scoring golden tests, config + docs checks, runbook, ADR-0011/0012, ADR-0013 proposed — `docs/QUALITY_PLAN.md`.
 - WS-4 "polarising" flag: found already shipped (`tabsDetail.jsx`).
+- 2026-12-10 · WS-1 Google ratings: 34 calls, 30 matched (121 / 135), 2 flagged doubtful, 12 documented misses; Google miss explanations fixed (they quoted Tripadvisor's rule).
 - 2026-12-08 · Automated integration without PRs (ADR-0014): Integrate → Deploy, ledger union merge driver, API workflows / Dependabot / PR template removed, `ta-ledger` retired, merged chat branches cleaned up automatically.
 - HolidayCheck detail shown in the tabbed detail (`src/features/variants/tabsDetail.jsx`, PR #25).

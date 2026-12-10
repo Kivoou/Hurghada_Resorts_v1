@@ -234,10 +234,18 @@ const PROVIDERS = {
   ta: { env: 'TRIPADVISOR_API_KEY', fetch: fetchTripadvisor },
 };
 
-/** Plain-English comment for a resort that is NOT used, derived from the machine-readable reason. */
-export function explainMiss(reason) {
+/** Plain-English comment for a resort that is NOT used, derived from the machine-readable reason and the platform. */
+export function explainMiss(reason, provider = 'ta') {
   const r = String(reason ?? '');
   let m;
+  if (provider === 'google') {
+    if ((m = r.match(/^same place as (hrg-\d+)$/))) return `Google's place was already given to ${m[1]}, which is closer to it; one place is never used for two resorts.`;
+    if ((m = r.match(/^rejected "(.+)" at (\d+) m$/))) {
+      return `Google's nearest result "${m[1]}" is ${m[2]} m from our map point but fails the match rule (same name within ${GOOGLE_STRONG_MATCH_METRES} m, or a shared distinctive word within ${GOOGLE_MAX_MATCH_METRES} m; rated hotels only), so it is not used.`;
+    }
+    if (r === 'no result nearby') return 'Google returned no place for this name near our map point.';
+    return `Not used: ${r}`;
+  }
   if (r === 'no result nearby') return 'Tripadvisor returned no hotel for this name in Egypt (not listed, listed under another name, or outside the API package).';
   if ((m = r.match(/^same place as (hrg-\d+)$/))) return `Tripadvisor's listing was already given to ${m[1]}, which is closer to it; one listing is never used for two resorts.`;
   if ((m = r.match(/^rejected "(.+)" at (\d+) m$/))) {
@@ -290,7 +298,7 @@ export async function fetchAll({ seed, existing = {}, keys, only, limit, recheck
   const providers = Object.entries(PROVIDERS).filter(([name]) => (!only || only === name) && keys[name]);
   const summary = Object.fromEntries(providers.map(([name]) => [name, { matched: 0, unmatched: 0, failed: 0, skipped: 0 }]));
   const markMiss = (resort, name, reason) => {
-    const entry = { ...ratings[resort.id], [`${name}_miss`]: { at: new Date().toISOString(), reason, comment: explainMiss(reason) } };
+    const entry = { ...ratings[resort.id], [`${name}_miss`]: { at: new Date().toISOString(), reason, comment: explainMiss(reason, name) } };
     delete entry[name];
     ratings[resort.id] = entry;
   };
